@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.gz binary
+*.drive text eol=lf -diff
+*.cc text eol=lf
+*.lean text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf

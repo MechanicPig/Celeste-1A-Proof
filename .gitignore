@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.cache/
+.venv/
+*.olean
+*.ilean
+.lake/
+*.exe
+.local/
+*.tmp
+build/

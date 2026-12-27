@@ -1,0 +1,128 @@
+import Init
+set_option maxHeartbeats 50000000
+set_option maxRecDepth 12288
+
+namespace Chapter
+
+/- This is a theorem about ALL finite walks through the exported monitor.
+   The translation "legal run → bill" is an explicit premise, not a claim
+   about an imported game engine. -/
+
+def bought : List (Nat × Nat) := [(157,162),(153,166),(153,170)]
+def Prefix (p : Nat) : Prop := ∃ a b, (a,b) ∈ bought ∧ 627+a+b ≤ p
+
+theorem early {p : Nat} (h : Prefix p) : 946 ≤ p := by
+  obtain ⟨a,b,h,le⟩ := h
+  have both : (bought.all fun r => decide (319 ≤ r.1+r.2)) = true := by decide
+  have q : 319 ≤ a+b := of_decide_eq_true (List.all_eq_true.mp both (a,b) h)
+  omega
+
+abbrev Edge := Nat × Nat × Nat
+def labels : List Nat := %%PAY%%
+def edges : List Edge := [
+  %%EDGES%%
+]
+def label (u : Nat) : Nat := labels.getD u 0
+
+inductive Journey : Nat → Nat → Prop where
+  | start : Journey 0 0
+  | pay {i j cost x y : Nat} :
+    Journey i x → (i,j,cost) ∈ edges → x+cost ≤ y → Journey j y
+
+theorem valid :
+    (edges.all fun e => decide
+      (e.1 < 92 ∧ e.2.1 < 92 ∧ label e.2.1 ≤ label e.1 + e.2.2)) = true := by
+  decide +kernel
+
+theorem potential {i f : Nat} (w : Journey i f) : label i ≤ f := by
+  induction w with
+  | start => exact Nat.le_refl 0
+  | @pay u v c g h _ e t ih =>
+    have localBound : u < 92 ∧ v < 92 ∧ label v ≤ label u + c :=
+      of_decide_eq_true (List.all_eq_true.mp valid (u,v,c) e)
+    omega
+
+theorem through {v m : Nat} (j : Journey v m) (final : v=56 ∨ v=86) :
+    775 ≤ m := by
+  have h := potential j
+  rcases final with rfl | rfl
+  · have : label 56 = 775 := by rfl
+    omega
+  · have : label 86 = 779 := by rfl
+    omega
+
+-- W before E and E before W are different histories.
+inductive First where | east | west
+def gateFees : List Nat := [80+129,4*37+(12-2)+(20+12-2)+26,232,228,255,232]
+def via10a := min (40+min 170 (26+144)) (min (80+178) (3*37+102))
+def eastPrice := 209 + via10a
+theorem gates :
+    (gateFees.all fun f => decide (eastPrice ≤ f + via10a)) = true := by decide
+theorem gate {f : Nat} (h : f ∈ gateFees) : 419 ≤ f + via10a := by
+  have : eastPrice ≤ f + via10a := of_decide_eq_true (List.all_eq_true.mp gates f h)
+  exact this
+
+def ordinary : First → Nat
+  | .east => eastPrice
+  | .west => 163+121+174
+def afterZ := 3*37 + 102
+def priorZ : First → Nat
+  | .east => 203 + min (2*37+23+32+80) (5*37) + afterZ
+  | .west => 163 + min 135 (121+185) + afterZ
+def waitCost := 90+15+24+29+90+29+15-14
+def after12 := 305+47
+def fees (x : First) : List Nat :=
+  let a := ordinary x
+  let b := priorZ x
+  let detour := min (waitCost+3*37) (min (37+2*37+7*37+18) (37+after12))
+  let late := 179 + 2*37 + min (waitCost+7*37) (afterZ+71+2*37+47)
+  [a+179+after12, a+3*37+afterZ+detour, a+late,
+   b+179+after12, b+37+afterZ+detour, b+late,
+   b+waitCost+225+18]
+
+theorem prices : fees .east = [950,1131,1077,1132,1239,1259,1122] ∧
+    fees .west = [989,1170,1116,1042,1149,1169,1032] := by decide
+def tariff : First → Nat
+  | .east => 950
+  | .west => 989
+theorem always {x : First} {v : Nat} (member : v ∈ fees x) : tariff x ≤ v := by
+  have h : ((fees x).all fun q => decide (tariff x ≤ q)) = true := by
+    cases x <;> decide
+  exact of_decide_eq_true (List.all_eq_true.mp h v member)
+
+def Bill (x : First) (t : Nat) : Prop :=
+  ∃ p m v b, Prefix p ∧ Journey v m ∧ (v=56 ∨ v=86) ∧ b ∈ fees x ∧ p+m+b ≤ t
+
+theorem charge {x : First} {t : Nat} (h : Bill x t) :
+    1721 + tariff x ≤ t := by
+  obtain ⟨p,m,v,b,start,leg,finish,pay,total⟩ := h
+  have k := early start
+  have j := through leg finish
+  have s := always pay
+  omega
+
+theorem chapter (feasible : Nat → Prop)
+    (covers : ∀ t, feasible t → t ≤ 2886 → ∃ x, Bill x t)
+    {t : Nat} (w : feasible t) : 2671 ≤ t := by
+  by_cases short : t ≤ 2886
+  · obtain ⟨x,b⟩ := covers t w short
+    have p := charge b
+    cases x <;> simp [tariff] at p <;> omega
+  omega
+
+theorem viaWest {t : Nat} (h : Bill .west t) : 2710 ≤ t := charge h
+
+theorem unresolved (feasible : Nat → Prop)
+    (covers : ∀ t, feasible t → t ≤ 2886 → ∃ x, Bill x t) :
+    (∃ t, feasible t ∧ t < 2887) ↔
+      (∃ t, feasible t ∧ 2671 ≤ t ∧ t ≤ 2886) := by
+  constructor
+  · rintro ⟨t,w,v⟩
+    exact ⟨t,w,chapter _ covers w,by omega⟩
+  · rintro ⟨t,w,_,v⟩
+    exact ⟨t,w,by omega⟩
+
+theorem clock : 2671*17=45407 ∧ 2887*17=49079 ∧ 2710*17=46070 ∧
+    2887-2671=216 := by decide
+%%PRINT%%
+end Chapter

@@ -1,0 +1,13 @@
+{
+  "map": "Celeste/1-ForsakenCity",
+  "side": "A",
+  "recorded_from_start": true,
+  "valid": true,
+  "completed": true,
+  "deaths": 0,
+  "registered_frame": 4021,
+  "native_ticks_100ns": 490790000,
+  "native_seconds": 49.079,
+  "paid_game_ticks": 2887,
+  "source_sha256": "ccc38646551e81f431479eced52a14a3553987b88c043a93ed386fa7122ae110"
+}
