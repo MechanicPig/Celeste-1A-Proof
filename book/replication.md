@@ -2,6 +2,8 @@
 
 [从分项开始](sources.md) · [历史资料目录](../derivations/README.md) · [为何仍是条件下界](assumptions.md)
 
+不想逐段找脚本时，用[统一入口与命令清单](replay.md)：`python3 replicate.py --plan` 列出全部费用，`python3 replicate.py 209` 单独跑该段，`python3 replicate.py --all` 执行整批。
+
 所有命令在本库根目录运行。`python` 指 Python 3.14（有的系统叫 `python3`）。无需运行游戏或连接网络。**查到了同一个数、重新推导出同一个数、证明控制器涵盖游戏，是三件不同的事。**
 
 ## 第一层：核对分段、入口、收据

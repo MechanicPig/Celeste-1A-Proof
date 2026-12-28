@@ -9,6 +9,22 @@
 | 既有正式通关上界 | 2887 | 49.079 | [原生计时摘要](data/native-summary.json)，不含录像与按键 |
 | 待排除的更短时长 | 216 | 3.672 | 2671…2886 内有无合法整章通关？ |
 
+## 只拿到仓库，从这里开始
+
+**[一条命令复算](book/replay.md)** · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
+
+~~~sh
+python3 replicate.py --plan              # 不运行，只列九段分工
+python3 verify.py                        # 快查账本、图和证据
+python3 replicate.py --proofs --lean lean # 含测试、全部压缩表、Lean 4.24.0
+# 以下需要 Linux x86-64、g++ 15.2、OpenMP 和 prlimit
+python3 replicate.py --smoke             # 实编三个代表任务
+python3 replicate.py 47                  # 按数字点名一段或几段
+python3 replicate.py --all               # 774 个复算命令，长时，先读资源说明
+~~~
+
+未指定 `--lean` 不会调用 Lean。`--all` 可加 `--work` 指定新目录；中断时保留日志，可按[恢复说明](book/replay.md)核实后续算。
+
 ## 交付清单：现在拿到这个仓库能查什么
 
 九段的文字推导、原研究程序文本和脱敏数表**均已入库**。下表只把能从本库给出的起点和碰撞数据重新编译、跑出逐层结果的部分列作“可复算”。每段的入口、计算范围和没有机器化的环节分列，不能把交接图的计算当成对游戏的直接穷举。各行都还须人工核对[原版到计算模型的包含](book/assumptions.md)。
@@ -25,7 +41,7 @@
 |[12→end · 305](book/chamber.md)|前后房 55 个交接节点、86 个基础任务、13 组对照，复核 110 个短绕行词|末次低穿、移动物时序、返房后重置的是哪些资源|
 |[end→登记 · 47](book/crest.md)|17 列、升力到期、全井四项拒绝、一项正对照、加宽攻击及重建|转场状态、存速分组与读数、中断的原生语义|
 
-执行入口见[分层说明](book/replication.md)；默认 `verify.py` 不跑长时 C++。**能复算某一行不等于证明了整章。** 另须核对回 1、先西后东、提前放飞等[非直达历史](book/prices.md)。
+统一入口见[复算手册](book/replay.md)，单项执行见[分层说明](book/replication.md)；默认 `verify.py` 不跑长时 C++。**能复算某一行不等于证明了整章。** 另须核对回 1、先西后东、提前放飞等[非直达历史](book/prices.md)。
 
 [Towpath](cases/towpath/README.md) 把 9→10a 的下界从 203 提至 209。后房需要同时满足一组速度、位置和动作时龄；前房不能同时提供。原本同价的回返也另外检查。**不是提速了六帧，而是下界多证明了六帧。**
 
