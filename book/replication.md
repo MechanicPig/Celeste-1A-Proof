@@ -36,6 +36,7 @@ python -m tools.atlas.proofs --workers 3
 python3 audit.py
 python3 audit.py archway10
 python3 audit.py archway10 low ladder
+python3 -m tools.atlas.spool10
 python3 audit.py mull --all
 python3 audit.py needle12a --all
 python3 reproduce.py unaskedQ j3
@@ -54,7 +55,7 @@ python3 reproduce.py --all
 |[balcony9](../packages/balcony9.json)|37|低层和上井的 69、43、12 三个日期条件，含发车、重建、过井和再传|
 |[cam9](../packages/cam9.json)|7|9b 的 7 组前沿验收，`max35` 给通用门价至少 36。这里不依靠 Cam 旧的前房联合报价|
 |[harbor9](../packages/harbor9.json)|64|传递、重建和晚段入口。`extend → g10` 给特定入口至少 42；41 是检查截止，不是实测售价|
-|[archway10](../packages/archway10.json)|12|低口、梯子对照、重建、9 级直接链。时限和水晶领取前提见 [CUT](../derivations/archway10/CUT.md)|
+|[archway10](../packages/archway10.json)|12|低口、梯子对照、重建、9 级直接链。水晶计时、120,421,484 项坐标检查见[西井](crystal.md)。另跑 `spool10` 才重建较宽三种入口的 411 行|
 |[harp11](../packages/harp11.json)|11|原始 11:E 时间界及 `XA/XB` 两份首次感应全包|
 |[vernier11](../packages/vernier11.json)|25|分时接力和重建控制器，`ordered`、`XA`、`XB` 都按各自时窗交接|
 |[oriel12](../packages/oriel12.json)|44|12 区上游的 112 种日期交接及静态分支；前房另见 [Slalom](chamber.md)|

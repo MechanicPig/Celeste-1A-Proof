@@ -78,7 +78,7 @@ K₆ 是 6a 西区的最后一次合格低穿，依据是[过口](../derivations
 <a id="crystal"></a>
 ## 5　首次 10a → 首次 11 东
 
-[Archway 的西井割](../derivations/archway10/CUT.md) 从 9375 个宽根先查到 45，低口以后仍至少需要 46。一次费用 ≤169 的反例必须很早完成最后一次相关领取；水晶重置 150 读，不能再领。这个一次性条件只在该反证窗使用，不是说游戏中的水晶普遍一次性。
+[按实际入口、时钟及回门重算 210](crystal.md)。[Archway 的西井割](../derivations/archway10/CUT.md) 从 9375 个宽根先查到 45，低口以后仍至少需要 46。一次费用 ≤169 的反例必须很早完成最后一次相关领取；水晶重置 150 读，不能再领。这个一次性条件只在该反证窗使用，不是说游戏中的水晶普遍一次性。
 
 [控制器和消融](../derivations/archway10/CHECK.md) 中 `mistb` 等中间项的终点不为空。它们给后续精化留下了核查义务，直到 `dew` 拒绝至 169。`startR` 把重建后的上界起点另算至 143。故直达至少 min(170,26+144)+40=210。[Shuttle 回返](../derivations/shuttle10/COVER.md) 分别 ≥80+178 和 ≥111+102。三者最小仍为 210。对照 [12 个独立任务](../packages/archway10.json) 与 [jobs、witness.ladder](../derivations/archway10/certificate.json)。
 

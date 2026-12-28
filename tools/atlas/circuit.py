@@ -46,7 +46,7 @@ def inventory(sections,deep,expected):
 
 
 def check(deep=False):
-    from . import dove,exchange,receiver,return12,upper8,support8
+    from . import dove,exchange,receiver,return12,upper8,support8,crystal10
     groups=networks()
     counts=inventory(groups,deep,GROUPS)
     first=exchange.opening(groups,deep)
@@ -60,7 +60,8 @@ def check(deep=False):
             "opening and chapter ledger disagree")
     bridge=upper8.check(groups,manifests(),ledger)
     fares=support8.check(groups,bridge)
+    east=crystal10.check(manifests(),deep)
     ridge=return12.check(groups,manifests())
     return12.chapters(ledger,min(ridge["prices"]))
     return {"jobs/programs/packed":counts,"1-5":first,"rise":entry,
-            "5-K6":socket,"7-9":bridge,"bypass":fares,"12-end":ridge}
+            "5-K6":socket,"7-9":bridge,"bypass":fares,"10a":east,"12-end":ridge}
