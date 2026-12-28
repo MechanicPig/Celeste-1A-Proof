@@ -1,0 +1,426 @@
+{
+  "name": "shatter3b",
+  "witness": "238639acb4e5c4c4ef2e50c3951344f521d645ee1ef5fceaadbf0f0bfc76d23c",
+  "jobs": {
+    "reset": {
+      "inputs": {
+        "cells": {
+          "file": "tables/4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f.grid",
+          "id": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/reset-pull.cpp",
+            "id": "81e133242aa312743430f42c174d00e8e9fc16d6de6b8ffee40fefd25849cc8b",
+            "pad": {
+              "202": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/reset-pull.out",
+            "id": "a6538c3b99e6d11357782ef634ab71294b09b04890c98dc94a5717b5f5c6a38a"
+          },
+          "args": [
+            "cells",
+            "61",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/reset-push.cpp",
+            "id": "6ca8445fa7acaa46b549a283c7edff1e66a86ac48f535fbe93aea6c5aa749e6c"
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/reset-push.out",
+            "id": "b3fda4d91f8d84f890c1a0e7c37350b9aef3d87f8afcab7f1deb776edfee1c7b"
+          },
+          "args": [
+            "cells",
+            "61",
+            "320",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "reset",
+          "id": "b33e76357c515a25091049d146d7acf2ace055261b0fb28aff0572f8c448efb6",
+          "size": 244,
+          "both": true
+        },
+        "dye": {
+          "key": "reset",
+          "id": "3ff7c569cc2aec131353a5674b83f8c7ba62535a20170b5414fcb73047bc9ece",
+          "size": 1088913
+        }
+      }
+    },
+    "a80": {
+      "inputs": {
+        "cells": {
+          "file": "tables/4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f.grid",
+          "id": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/a80-pull.cpp",
+            "id": "164bc47b7bf4570131106ad136d2a851f8cbed868f51f8158a70eb32c8c26c6b",
+            "pad": {
+              "202": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/a80-pull.out",
+            "id": "cd0617a03e5d003e5fb7f778551bece7c6ca12d745bd3681130e40d8bafa5e0d"
+          },
+          "args": [
+            "cells",
+            "80",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/a80-push.cpp",
+            "id": "ab25256507422719ddbefd04ca897e16a362380506a66bf62ad82e419896108d"
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/a80-push.out",
+            "id": "8d61a9799473162b6b7c0af0c9be365069ffae41a6b9d7f3f4972d31cae2042b"
+          },
+          "args": [
+            "cells",
+            "80",
+            "320",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "a80",
+          "id": "9c909666bda6813dca8fe5d47f433dfe9ed12386af8b70a58aedca1a154b6fa2",
+          "size": 36649820,
+          "both": true
+        },
+        "dye": {
+          "key": "a80",
+          "id": "5b2581daa66ddd9881b70beee3a93c742ec8d53b8e498f482ad5a981969273ca",
+          "size": 17739962
+        }
+      }
+    },
+    "b80": {
+      "inputs": {
+        "cells": {
+          "file": "tables/4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f.grid",
+          "id": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "a80",
+          "id": "9c909666bda6813dca8fe5d47f433dfe9ed12386af8b70a58aedca1a154b6fa2",
+          "size": 36649820,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/b80-pull.cpp",
+            "id": "b964452ed60a489baa3e893aa63f4b8f2a13948bac577b21ec31927506a90e32",
+            "pad": {
+              "216": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/b80-pull.out",
+            "id": "b9c5c245a97f5a03ca711173c33811d2b0ab0762fb6dd6b426486533017c313b"
+          },
+          "args": [
+            "cells",
+            "80",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/b80-push.cpp",
+            "id": "4061603c608e9ccda25a61738f3e7f953258c14fe41cd4aafd1cdce4f15a00b0"
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/b80-push.out",
+            "id": "5619fa99445d9307df94f97a64e57a391529262bd165aa6307bdfd5bb0debcc7"
+          },
+          "args": [
+            "cells",
+            "80",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "b80",
+          "id": "a37d81ba4aa6d4610c2be873ffc4442212cd5c771c768dbd7cad5940493ed1e4",
+          "size": 21526632,
+          "both": true
+        },
+        "dye": {
+          "key": "b80",
+          "id": "5c1a7cf82885b47cc294b674d6f34229c978053b4627483f9911534a2a13589a",
+          "size": 27332912
+        },
+        "slice": {
+          "key": "b80",
+          "id": "d37b61cc757bfc6f405b0daaf60492bb77bf10acf42e222704b21f2458de12df",
+          "size": 21432020,
+          "prefix": 75,
+          "both": true
+        }
+      }
+    },
+    "e75": {
+      "inputs": {
+        "cells": {
+          "file": "tables/4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f.grid",
+          "id": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "b80",
+          "id": "d37b61cc757bfc6f405b0daaf60492bb77bf10acf42e222704b21f2458de12df",
+          "size": 21432020,
+          "prefix": 75,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/e75-pull.cpp",
+            "id": "43d58ab1fcf62f798dc744c6780765ac9d26d52e11010b6bed65d44fde576cc6",
+            "pad": {
+              "214": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/e75-pull.out",
+            "id": "951710395e0ea0966d8c8599732043ac2ac3d4f07eedd3c3987bcd928a816216"
+          },
+          "args": [
+            "cells",
+            "75",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/e75-push.cpp",
+            "id": "a6800421321e6935a0902d73f6ba83cd8da117e716791617f99754386bd23af8"
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/e75-push.out",
+            "id": "5d2ebe56fcfff4cf45201814f8c21f19024caddebd19a6a185bc97e43107d6a6"
+          },
+          "args": [
+            "cells",
+            "75",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "e75",
+          "id": "702831e40972a5351dc02d11e74d5db58f9f0ace4a34a74eb58d04dc38c130f6",
+          "size": 8322888,
+          "both": true
+        },
+        "dye": {
+          "key": "e75",
+          "id": "a737d72339218b029d11aac064d5b610c8a762b87485a7e57e2276eabe8dd368",
+          "size": 14460002
+        }
+      }
+    },
+    "f75": {
+      "inputs": {
+        "cells": {
+          "file": "tables/4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f.grid",
+          "id": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "e75",
+          "id": "702831e40972a5351dc02d11e74d5db58f9f0ace4a34a74eb58d04dc38c130f6",
+          "size": 8322888,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/f75-pull.cpp",
+            "id": "163f91a2ac1330299f75c78a9d446033c0f824f0dd8205bae7b0ffd032ee5380",
+            "pad": {
+              "223": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/f75-pull.out",
+            "id": "6f2479d3eda019f05b6fcc30aa8cd208678a09d0258408530de17e94234db252"
+          },
+          "args": [
+            "cells",
+            "75",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/f75-push.cpp",
+            "id": "5b0c3ea0337125e62db2e31f8b802fb9e6ff07533a22dcd345643befdbf11755"
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/f75-push.out",
+            "id": "dad4e24b1fc16cf6473adfc80c336398621db67ee8e07c95e9d1ef0ef0fc8e67"
+          },
+          "args": [
+            "cells",
+            "75",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "f75",
+          "id": "cf90b9a57f885dc3f1c518238d9a766659faf8405957fe4984a5d89399f45397",
+          "size": 4453500,
+          "both": true
+        },
+        "dye": {
+          "key": "f75",
+          "id": "e417fd7f47a7feb7adc13bc92af76ca448ba49a53fd9c54e2ca8d9e41a3d7a72",
+          "size": 9058271
+        }
+      }
+    },
+    "g75": {
+      "inputs": {
+        "cells": {
+          "file": "tables/4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f.grid",
+          "id": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "f75",
+          "id": "cf90b9a57f885dc3f1c518238d9a766659faf8405957fe4984a5d89399f45397",
+          "size": 4453500,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/g75-pull.cpp",
+            "id": "99d7ed94232f5feff661e799669587ea74d1260ffeb52c1201f82c83e1cf9ad3",
+            "pad": {
+              "229": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/g75-pull.out",
+            "id": "5c7df6b834fb5b887a024066770c20c44dd659410b63acaed3548a37330738c3"
+          },
+          "args": [
+            "cells",
+            "75",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/shatter3b/units/g75-push.cpp",
+            "id": "9ebe437266c0283ab4d4a479239b2115497e145d6878c690026bee54440f3069"
+          },
+          "ledger": {
+            "file": "derivations/shatter3b/units/g75-push.out",
+            "id": "bb8f51c9194f0f9a55b4aeb8c463e38a813f6caa635ec6ecfcf664ef1ef60330"
+          },
+          "args": [
+            "cells",
+            "75",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "g75",
+          "id": "56fba5ea5bfc0651470e80768d975b36e745abb036193c9985c34bf5d70f9dfe",
+          "size": 2917688,
+          "both": true
+        },
+        "dye": {
+          "key": "g75",
+          "id": "cb96cd0a4a40a19da8fd734bbace357451f6f58ada09aee8702069591c40e700",
+          "size": 14578330
+        }
+      }
+    }
+  }
+}

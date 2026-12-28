@@ -54,13 +54,16 @@ def accounts(job,days,initial):
 
 
 EARLY={"escapement5":("closure",[75,1,75,75,75,75])}
-SETS={}
+SETS={"skylift4":("closure",[1]),
+      "prism2":("stages",[1]+[99]*5),
+      "helix3":("admission",[1]+[75]*4+[50]*2),
+      "shatter3b":("closure",[1]+[75]*5)}
 
 
 def history(jobs,label,document):
     section,starts={**SETS,**EARLY}[label]
     d=document[section]
-    keys=list(d["data"])
+    keys=["renew"] if label=="skylift4" else list(d["data"])
     require(keys==list(jobs) and len(jobs)==len(starts),"root set")
     costs=[0]*3
     dates=[]
@@ -93,5 +96,5 @@ def history(jobs,label,document):
         dates.append((info["first"],info["slots"],days))
     require([p for p,_,_ in dates]==d["first"][:len(jobs)] and
             [q for _,q,_ in dates]==d["survivors"][:len(jobs)] and
-            costs==d["checks"],"incomplete invoice")
+            (label=="skylift4" or costs==d["checks"]),"incomplete invoice")
     return [day or limit+1 for day,_,limit in dates],costs[0]

@@ -1,0 +1,1294 @@
+{
+  "name": "lamina",
+  "witness": "170bef18cea54d9d433e9fcc590fe11eb4d065f4e6c6c6bdb8c487166ce12a1b",
+  "jobs": {
+    "lens2b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        },
+        "cut": {
+          "file": "tables/613852b0f777317dea39d918ff6e6aa4561045ef7ae135195cdb34b2adefa737.lx",
+          "id": "613852b0f777317dea39d918ff6e6aa4561045ef7ae135195cdb34b2adefa737",
+          "lens": 108,
+          "stamps": 6982103,
+          "size": 27928844,
+          "compressed": "e88b50331f9b23ad1be3d322fa222d01c1abdf49f6492379481df780e044ccf8"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/lens2b-walk.cpp",
+            "id": "8dd5056943fe8700712b44fefce895b5a175217bc6b5a92c372d8da01e15ff88"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/lens2b-walk.out",
+            "id": "9f95acb846abf70f0a50dc3fb87d7e26cc927b9a6c0e14c572a490a8cb63b8ef"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "cut",
+            "-"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/lens2b-check.cpp",
+            "id": "b621156a4ad96a24568f249dd147f99614b3321afbece3a180fd08eb9d0e9680"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/lens2b-check.out",
+            "id": "3bb9c43f19235cdd5d4c7d5d2eb8701ec17e4972382fee072b9e05680596a202"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "cut",
+            "-"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "lens2b",
+          "id": "eae2a9cda70c76c3efe4bc4f28a2e9f8d92025dc5b8de75b2396eca36612546f",
+          "size": 259377852
+        }
+      }
+    },
+    "front2b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "lens2b",
+          "id": "eae2a9cda70c76c3efe4bc4f28a2e9f8d92025dc5b8de75b2396eca36612546f",
+          "size": 259377852
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/front2b-walk.cpp",
+            "id": "3cbdeae5a34f13f1258ad6f62f3921611c0fd23d312a1568684e328a55983499"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/front2b-walk.out",
+            "id": "2089f5688d27119ca6ef6906e75e519c779c8325c2fb3ca72e2e4bfa3c3e3a3c"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/front2b-check.cpp",
+            "id": "1aa7bb0759cd10aa083261c5847a66694965f1887c439e8202cb02d80fa7b42f"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/front2b-check.out",
+            "id": "efe4e6dd6a7c4a91356a4b5419acfefad068cbd912d9209f4ff9e1f550d39e73"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "front2b",
+          "id": "c40134c41f46215ff07283f853855e4787c95634ec47a6dd520a930706fbcb51",
+          "size": 304825916
+        }
+      }
+    },
+    "arch2b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "front2b",
+          "id": "c40134c41f46215ff07283f853855e4787c95634ec47a6dd520a930706fbcb51",
+          "size": 304825916
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/arch2b-walk.cpp",
+            "id": "ac67c838918ff831f4c20b79e6728f293b38ff6969a2a78d7893a3ca0997c49c"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/arch2b-walk.out",
+            "id": "32defd5e09fd2ea178087bbe7115237d30679cb0f70a86b69d347f85186e42c5"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/arch2b-check.cpp",
+            "id": "3a31c7dfcd12df4b1c0c692c6f2e9208ab72a8717b1d13cba8f7338658efde6a"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/arch2b-check.out",
+            "id": "5cc970e9b3fc5e050b51706f2c3e1ac919fa2d20059f0ce4cc41362595e7e317"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "arch2b",
+          "id": "baec14958f802753dd82c13dcef89be6064fe6e8f993459b230b329676e5e3c5",
+          "size": 209212764
+        }
+      }
+    },
+    "cross2b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "arch2b",
+          "id": "baec14958f802753dd82c13dcef89be6064fe6e8f993459b230b329676e5e3c5",
+          "size": 209212764
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/cross2b-walk.cpp",
+            "id": "03eaa6a0539cef5ed117311d0db17ff74de4b97425f34ccae2649b69c97943a9"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/cross2b-walk.out",
+            "id": "9bca060b5fc82c8aa8a44d8b2da084866e6f926f9f70b33df98d4359a52af803"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/cross2b-check.cpp",
+            "id": "5d0d91a4c6de8607e793f489e490c1478fa33fa351c23387cc36d6212407b570"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/cross2b-check.out",
+            "id": "2b57aba584f5c68bfc7784267d25e921a614f9b6a0060f5b9b94ef4c47c723b9"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "cross2b",
+          "id": "351c355bb5864494487f76bb7210e3b14bae6d6a07de4d3ac2ab58c361637a3a",
+          "size": 77663868
+        }
+      }
+    },
+    "leaf2b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "cross2b",
+          "id": "351c355bb5864494487f76bb7210e3b14bae6d6a07de4d3ac2ab58c361637a3a",
+          "size": 77663868
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/leaf2b-walk.cpp",
+            "id": "c8519cabc277dd4bd1bc4d6151db8f6120338887cd4cf6da483176b51043bcca"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/leaf2b-walk.out",
+            "id": "8ade97d9966530dd20c36dae8e70a918b2e1838adb388f573e601d7ff545e972"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/leaf2b-check.cpp",
+            "id": "d319a137a7f1fc82c043157726b1d2002552999498d9c52da75f2d9d502a9723"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/leaf2b-check.out",
+            "id": "7f89ac800afba3da68361382128a576ced04d74d8caa239b6efffac2afe38ac5"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "leaf2b",
+          "id": "2be8aa202321f3e2b39c6cdf2bf9942fe2df91fa8b48f56baf3dfdc6bcf84609",
+          "size": 63772380
+        }
+      }
+    },
+    "wing2b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "leaf2b",
+          "id": "2be8aa202321f3e2b39c6cdf2bf9942fe2df91fa8b48f56baf3dfdc6bcf84609",
+          "size": 63772380
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/wing2b-walk.cpp",
+            "id": "b3a72040ea41e6347844ac1af43a806f30626d412d321b88fa47a57a069cae6c"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/wing2b-walk.out",
+            "id": "e0abb87e6f7fcac6e1bcfc71ec5be0fa604037d104d79fe63305a1f8ce56a45b"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/wing2b-check.cpp",
+            "id": "ab7da0767ee71075d75aff60fd91e4fe1494469b64304167e3dbb37cac5c467b"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/wing2b-check.out",
+            "id": "3840a65ba94450661fb672df7809106c49b63f4c3f7a8fbbd0b78755243d9fbf"
+          },
+          "args": [
+            "cells",
+            "103",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "wing2b",
+          "id": "3419f3c1e29542f1d059e2873a29abf74080546905db9afd36b40ecd7127ecfd",
+          "size": 37450588
+        }
+      }
+    },
+    "pass2": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        },
+        "cut": {
+          "file": "tables/613852b0f777317dea39d918ff6e6aa4561045ef7ae135195cdb34b2adefa737.lx",
+          "id": "613852b0f777317dea39d918ff6e6aa4561045ef7ae135195cdb34b2adefa737",
+          "lens": 108,
+          "stamps": 6982103,
+          "size": 27928844,
+          "compressed": "e88b50331f9b23ad1be3d322fa222d01c1abdf49f6492379481df780e044ccf8"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/pass2-walk.cpp",
+            "id": "541940ab9ce4552f64f39935a3b96308cd90130fa2095e4fc3e64e24b864551a"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/pass2-walk.out",
+            "id": "e3c928ebf58ec2f2e3ade8161e537124d6c405a8ebb8b192a884422a35b28d03"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "0",
+            "-",
+            "cut",
+            "-"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/pass2-check.cpp",
+            "id": "ce8e6c8c4adc4491f1e3e075f744978a3b06d5831a6866490dcc8be483bac065"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/pass2-check.out",
+            "id": "5b1e7c006bd43f13c0bea24c3044cebbc701dad527a8705bce95607aea4498fe"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "0",
+            "-",
+            "cut",
+            "-"
+          ]
+        }
+      },
+      "outputs": {}
+    },
+    "top3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        },
+        "cut": {
+          "file": "tables/9187fc32804549c824b957228e7219cee833704507e8bf3efc69f5b914c74edd.lx",
+          "id": "9187fc32804549c824b957228e7219cee833704507e8bf3efc69f5b914c74edd",
+          "lens": 97,
+          "stamps": 24282973,
+          "size": 97132280,
+          "compressed": "40ea1936896a6c1eb48a07b992bdee5bb1b061bff37d68374b7d05b943a7ab59"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/top3b-walk.cpp",
+            "id": "1e919e1a570f3ddc685c3ad41b117173d706aa1fd35b395c1f235cf65f8cfb6b"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/top3b-walk.out",
+            "id": "c2bbf4ae1c82bd62b43ed7a4438878a9a0f40aaa9458c882dc9ae36b1b36c31b"
+          },
+          "args": [
+            "cells",
+            "96",
+            "320",
+            "0",
+            "bank",
+            "cut",
+            "-"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/top3b-check.cpp",
+            "id": "7cdf0fc2996626263d74355e337c7ccc7da161901498f8c27756169856f1730f"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/top3b-check.out",
+            "id": "3da1895ac290736ed209316f68fac80b82df058f81e21b9306cf9043e1717e26"
+          },
+          "args": [
+            "cells",
+            "96",
+            "320",
+            "0",
+            "bank",
+            "cut",
+            "-"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "top3b",
+          "id": "282b837419d73b41ee04269a8b71b727708a982afb6ceedf8bbd63f3f89825f7",
+          "size": 703377088
+        }
+      }
+    },
+    "tilt3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "top3b",
+          "id": "282b837419d73b41ee04269a8b71b727708a982afb6ceedf8bbd63f3f89825f7",
+          "size": 703377088
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/tilt3b-walk.cpp",
+            "id": "dfeee85d508d196f93e99416e781e29c0af002df4b5ec3c8895ff13f738ee0cc"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/tilt3b-walk.out",
+            "id": "7acde120e22bb73e0bbc150ed464ea935972c04b88c81943b3a828cc0be6e11f"
+          },
+          "args": [
+            "cells",
+            "92",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/tilt3b-check.cpp",
+            "id": "8720b75e40552859c61a01ffb8e8da1d609e571db93848caa37bfe588ede6776"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/tilt3b-check.out",
+            "id": "c89ed267ad62b15b1171c62594ca4f2ab6039a80ab2d9959704416b76591463a"
+          },
+          "args": [
+            "cells",
+            "92",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "tilt3b",
+          "id": "3f82eb428b3d3757dc2bed1c3e9cd7d22cfd337e2103659dbbb2c0cda45a4516",
+          "size": 469956144
+        }
+      }
+    },
+    "eaves3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "tilt3b",
+          "id": "3f82eb428b3d3757dc2bed1c3e9cd7d22cfd337e2103659dbbb2c0cda45a4516",
+          "size": 469956144
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/eaves3b-walk.cpp",
+            "id": "b0170b14bb2083206b4f3597d78d7746c07118b276fd4a1bf376f9397f17a450"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/eaves3b-walk.out",
+            "id": "35d41665069f89a543070bf37fd1118f21a3476648ea1b216c7df2879678239a"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/eaves3b-check.cpp",
+            "id": "e5b145622cf01a9ed71ff283ff4234ba6fdee83bec82647ad13a0c973cdc3d07"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/eaves3b-check.out",
+            "id": "a8a270455be67b910d1f74d87ea2118c0a98e290f88e780c30a0c73149e4bbda"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "eaves3b",
+          "id": "5a42f80f8870f8e90ffc446afed74baf2338d673cbdefbcc729a5554a4c5443d",
+          "size": 289472460
+        }
+      }
+    },
+    "rim3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "eaves3b",
+          "id": "5a42f80f8870f8e90ffc446afed74baf2338d673cbdefbcc729a5554a4c5443d",
+          "size": 289472460
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/rim3b-walk.cpp",
+            "id": "0abe065fc10aee11bc6315e10c3f16dc03d7ce78b7386e16b0cfc7ea0f524139"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/rim3b-walk.out",
+            "id": "256d862224ec54369b700e5921def87e48415cb57234b67a25934005a4d4b35b"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/rim3b-check.cpp",
+            "id": "1d66843b19aed78d3449ed26d301835cf2dd90b05dd88688f1b4c2c8a32d0036"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/rim3b-check.out",
+            "id": "21a94cc9110c8d3cd88577aef6f15105b7b21a6f286020dd154c904ce116df3f"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "rim3b",
+          "id": "33d390301c6edfe15098d29fa43b1b331df7e32567fa10213bb9dcc3d41f85db",
+          "size": 187160684
+        }
+      }
+    },
+    "pane3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "rim3b",
+          "id": "33d390301c6edfe15098d29fa43b1b331df7e32567fa10213bb9dcc3d41f85db",
+          "size": 187160684
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/pane3b-walk.cpp",
+            "id": "cda4fa294843d6fcd3b13e5ed4e457f30d6744d4fe7354a094fd55c2a379e6c2"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/pane3b-walk.out",
+            "id": "d52a1f5b7f864e4459ae01e630175983f241d2d91260c2cb3bf718362329566f"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/pane3b-check.cpp",
+            "id": "b657928c82458bdfd59977c8758f840d5a7a3a20e0c82f15d910a98a82ae9a37"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/pane3b-check.out",
+            "id": "7213f37cbd65175ca42c42d289bca7e83137645c02e8a772d37db44df40b0f46"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "pane3b",
+          "id": "b1036274911788f4bee2a1467cad7d7db8b3db4da01244f35b72f111669e6519",
+          "size": 12878156
+        }
+      }
+    },
+    "quad3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "pane3b",
+          "id": "b1036274911788f4bee2a1467cad7d7db8b3db4da01244f35b72f111669e6519",
+          "size": 12878156
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/quad3b-walk.cpp",
+            "id": "e8c2d817ddc86dc1016b695b3c5eb2b1806fd789b4c66f193d53c9b9c89b597a"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/quad3b-walk.out",
+            "id": "0757d4cc517ea8f8bdfe8e45e742ffc8694053536d1a34c1159e71f877617943"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/quad3b-check.cpp",
+            "id": "73d32269309c2b4781a4be484e517d2bc4476bf103df0bdb11d712ab632b614c"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/quad3b-check.out",
+            "id": "8f50991f407bee246ae059bb2bd15d4015f6f8b938195c9ebec110a3274b62ec"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "quad3b",
+          "id": "9796ad6807aa37d37ad54b6a0dc50d0e819967ab3f753127c06171ebef25a895",
+          "size": 6493868
+        }
+      }
+    },
+    "eve3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "quad3b",
+          "id": "9796ad6807aa37d37ad54b6a0dc50d0e819967ab3f753127c06171ebef25a895",
+          "size": 6493868
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/eve3b-walk.cpp",
+            "id": "ef21e0070432abea5f96c3a53140fd72540603ef20bd06c7f736167eaeb102c7"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/eve3b-walk.out",
+            "id": "706421aa68a232f7052c371fa7698dcda49511c8ebd97038a5f09dee8a2e1d85"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/eve3b-check.cpp",
+            "id": "451469ceabd3d62d06b2dbdd14cb35c150c486a13ecdab697ca9dfab2b4dfa93"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/eve3b-check.out",
+            "id": "cb30753340aae593e4e0dfda7b0575c6c6ada292308361e7971167ac82da55b5"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "eve3b",
+          "id": "aa9737df3be22ceb1af0ec2e0e44b7b641c1919b4e7eb21c5469f3e17f1dc005",
+          "size": 1472684
+        }
+      }
+    },
+    "stern3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "eve3b",
+          "id": "aa9737df3be22ceb1af0ec2e0e44b7b641c1919b4e7eb21c5469f3e17f1dc005",
+          "size": 1472684
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/stern3b-walk.cpp",
+            "id": "19136c637981f95dfcd5251f3cd3b42e0fb265b520f4518171b8498fd23b6492"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/stern3b-walk.out",
+            "id": "6a00e4b673a2a6ef19bd62c430a1dda6e1d1892493d94278443fbc2c6639e13d"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/stern3b-check.cpp",
+            "id": "7b6b6375e401320b7acc5535f614433eded31a4c65896d0c31e6e13e31b0d790"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/stern3b-check.out",
+            "id": "9b34727b1a64a6331f97b05f1965f31e5aac9fcd0ea7fdd56aa8d352a9c470da"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "stern3b",
+          "id": "78f910a663cebfc90030786df560d899305c8d7bf42dfd2c99dd67684fd627c1",
+          "size": 101228
+        }
+      }
+    },
+    "signed3": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "stern3b",
+          "id": "78f910a663cebfc90030786df560d899305c8d7bf42dfd2c99dd67684fd627c1",
+          "size": 101228
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/signed3-walk.cpp",
+            "id": "9918685eb2344e9c6969ec75bedfbe1842d74b888948151c0ae66dc489de0415"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/signed3-walk.out",
+            "id": "d1a26fc6b8ee3cb59ee363bfdaa8cc0c2ee8452ab991486d0690f39273c7eb7c"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "-",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/signed3-check.cpp",
+            "id": "2cb96aab064ca65eea4a03693a3ad23330c13461eb5a983e286c9a2f67a8420c"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/signed3-check.out",
+            "id": "7d24ec3e35a13a0c8b64c50bf6c690e12afc8f6a7b29f73271a7ca5dff2b7da9"
+          },
+          "args": [
+            "cells",
+            "91",
+            "320",
+            "0",
+            "-",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {}
+    },
+    "rich3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "rim3b",
+          "id": "33d390301c6edfe15098d29fa43b1b331df7e32567fa10213bb9dcc3d41f85db",
+          "size": 187160684
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/rich3b-walk.cpp",
+            "id": "19526d01535ab4286b16cdd7699f7bdc845a850c2e72e82f6d10a03063e971ae"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/rich3b-walk.out",
+            "id": "fb3e7fbb2fb649c77106dc899010b8bb519244fcd556dc860d244aa302709ba1"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/rich3b-check.cpp",
+            "id": "9e44dcffbf721c24d4e1dc884bb34892678fc1f2e48969519339570f0fbc1d14"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/rich3b-check.out",
+            "id": "2f24c59ff8d7d09636e2162a380baa87f27453a15c829a65709f923af377ec1e"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "rich3b",
+          "id": "36aee5757ccc7d5a3e149e5dce897812df3b1e2a0c07c3af750d65871e869c70",
+          "size": 18132484
+        }
+      }
+    },
+    "atop3b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "rich3b",
+          "id": "36aee5757ccc7d5a3e149e5dce897812df3b1e2a0c07c3af750d65871e869c70",
+          "size": 18132484
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/atop3b-walk.cpp",
+            "id": "1248d1e4a3d1e9b7894a86e5eb08bdfa30071bb71ceba4e98439cd7df5c1a3f9"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/atop3b-walk.out",
+            "id": "a7d2aef228b1b4f61e40b03b1896cb6979cb2b61290a0f07cc5f11b4f354de88"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/atop3b-check.cpp",
+            "id": "987775201845a22b49e4a5932c11a5f5e879fb391728dbd96e70752404bfb1bd"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/atop3b-check.out",
+            "id": "d3836f75e799aff946e750a8d30d41f849d72ae61f0788baac9f3b6d3bad830d"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "atop3b",
+          "id": "1855483f1bb6457f4b3c6ac11f1f375aee07d2e022ede5496597664d334a4dcd",
+          "size": 10367268
+        }
+      }
+    },
+    "tow2b": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "wing2b",
+          "id": "3419f3c1e29542f1d059e2873a29abf74080546905db9afd36b40ecd7127ecfd",
+          "size": 37450588
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/tow2b-walk.cpp",
+            "id": "f9db080b44c194928e7b50f80720224a6cd019271331c9398f28cd7406db61ee"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/tow2b-walk.out",
+            "id": "9a17bce870c2fdadf8a8a82d1e552ae0b2b2e2d717bbccc4cd694be6aac68fcd"
+          },
+          "args": [
+            "cells",
+            "102",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/tow2b-check.cpp",
+            "id": "c3103293185f4874ecf4402a15fa312c901573cd4fbc84293a4a4ab500ee3c26"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/tow2b-check.out",
+            "id": "9ffe324297b6e5b998bb4d0f66f57a867320ac69c6d398f07d4dedd0bd16d6fd"
+          },
+          "args": [
+            "cells",
+            "102",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "tow2b",
+          "id": "a9aa9efd9766a2f543b0e3e2788d285c3ba665eaeb888e08351b203a1f5e6428",
+          "size": 18864504
+        }
+      }
+    },
+    "atrium3": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "atop3b",
+          "id": "1855483f1bb6457f4b3c6ac11f1f375aee07d2e022ede5496597664d334a4dcd",
+          "size": 10367268
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/atrium3-walk.cpp",
+            "id": "2d90db89b9dc1ce4b36f958d6e6e77208b23dbb654f46e5b153c49e72c337203"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/atrium3-walk.out",
+            "id": "427acfce69434d31a44f104acb278a89ff07eb3dd736d7c5a9da5e8d12e19059"
+          },
+          "args": [
+            "cells",
+            "87",
+            "320",
+            "0",
+            "-",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/atrium3-check.cpp",
+            "id": "ea320dd456918f737e8624acaf3ac794134fd162b7c645cd8196a4af345f1072"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/atrium3-check.out",
+            "id": "35b28cdb7700a1338e72fba122784b9a7d120fbdda2f2e5529db4a2e3b6419a3"
+          },
+          "args": [
+            "cells",
+            "87",
+            "320",
+            "0",
+            "-",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {}
+    },
+    "roof2": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "tow2b",
+          "id": "a9aa9efd9766a2f543b0e3e2788d285c3ba665eaeb888e08351b203a1f5e6428",
+          "size": 18864504
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/lamina/units/roof2-walk.cpp",
+            "id": "092c037b7be11085427d4ea7a994e6c9f81a898ca0ec0d60fccf2ed0f081e136"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/roof2-walk.out",
+            "id": "28e2e2bda0b5815920850025f3c504eb59de4033f01a8f4a88e9f43f905718aa"
+          },
+          "args": [
+            "cells",
+            "101",
+            "320",
+            "0",
+            "-",
+            "-",
+            "guide"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/lamina/units/roof2-check.cpp",
+            "id": "3eaa4e4695b8ffe94b224da92caa6429a9e040f2e6ae7e4d7d9a58e4f1a98dbf"
+          },
+          "ledger": {
+            "file": "derivations/lamina/units/roof2-check.out",
+            "id": "ca1348712fa6fbb534294ed8d08d0248f561b55232b657ef0b1955fc30c38811"
+          },
+          "args": [
+            "cells",
+            "101",
+            "320",
+            "0",
+            "-",
+            "-",
+            "guide"
+          ]
+        }
+      },
+      "outputs": {}
+    }
+  },
+  "import": {
+    "@2x2": "prism2",
+    "@3alpha": "helix3"
+  }
+}

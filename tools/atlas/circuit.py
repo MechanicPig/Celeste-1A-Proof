@@ -5,7 +5,8 @@ from .store import require,raw,manifests
 from .validate import check_index
 
 SOCKET={"escapement5":6,"dovetail5":10,"casement6":8}
-GROUPS={**SOCKET}
+OPEN={"prism2":6,"helix3":7,"shatter3b":6,"skylift4":1,"lamina":21,"gable4":33}
+GROUPS={**SOCKET,**OPEN}
 
 
 def inventory(sections,deep,expected):
@@ -42,11 +43,16 @@ def inventory(sections,deep,expected):
 
 
 def check(deep=False):
-    from . import dove
+    from . import dove,exchange,receiver
     groups=networks()
     counts=inventory(groups,deep,GROUPS)
+    first=exchange.opening(groups,deep)
+    entry=receiver.verify(groups,manifests())
     socket=dove.check(groups,manifests())
     ledger=doc("data/ledger.json")
     require(socket["legs"]==ledger["joint"] and socket["minimum"]==ledger["bill"]["fiveK"],
             "physical and chapter ledger disagree")
-    return {"jobs/programs/packed":counts,"5-K6":socket}
+    require(first["earliest5"]==ledger["bill"]["first5"] and
+            first["earliest5"]+socket["minimum"]==ledger["bill"]["firstK"],
+            "opening and chapter ledger disagree")
+    return {"jobs/programs/packed":counts,"1-5":first,"rise":entry,"5-K6":socket}

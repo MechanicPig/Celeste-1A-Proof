@@ -28,6 +28,8 @@
 <a id="first"></a>
 ## 1　章首 → 5
 
+[从第一层、窄井和乘客包到 627 的推导与全部复算命令](opening.md)
+
 1. **房 1**。[运行 28 个任务](../packages/iris1.json) · [逐层对应](../tools/atlas/iris.py) · [从末层重建余数式](../tools/atlas/lip.py)。[Iris 的末层](../derivations/iris1/README.md) 并不为空。若在 79 读内出门，最后起冲只能落在很窄的两种脚位。脚位 54 被吸回 56，脚位 53 则与连续脚位下界 53.500509 及取整冲突。两种理由缺一不可。因此至少 80+40=120。见[逐步外包](../derivations/iris1/COVER.md)、[程序](../derivations/iris1/MODEL.md) 和[原表](../derivations/iris1/certificate.json)。
 2. **房 2、3**。取进入 2 到进入 3 的实付为 a。[Prism 的上切入口](../derivations/prism2/README.md) 和 [Lamina](../derivations/lamina/PROOF.md) 从 99 根分别检查 `roof2` 到 101、`pass2` 到 108。普通交接 a≥142，重建或退回至少 150 或 149。若 a≤148，第二份检查排除特定旧乘速等资源，于是可用 50 根的 `signed3`，拒绝 91；否则退到 75 根 `atrium3`，只拒绝 87。后房还要与重建 138、折返 148 取小。合计至少 min(142+132,149+128)=274，而不是 142+128。见[原表的 tables、levels](../derivations/lamina/certificate.json)。
 3. **房 4、3b**。[Gable](../derivations/gable4/MOVING.md) 给出直过活动下界 75。按 [Vane](../derivations/vane3b/TRANSFER.md) 的最后写速日期分类：75…76 可带入的正墙额至多 1336/6，对应 3b≥78；77…80 上限 1430/6，对应 ≥76；更晚 ≥73。直通取 min(75+78,77+76,81+73)+80=233，再与重建 235、返程 236 比。参看[程序](../derivations/vane3b/MODEL.md) 与[三档数表](../derivations/vane3b/certificate.json)。**115+118 只能用来表示第一档的相加，118 不能独立套给全部历史。**

@@ -1,0 +1,426 @@
+{
+  "name": "prism2",
+  "witness": "9fbbe6d5f3a2ce31fed1ce353646c84a7c88050ec9b2b5f51336f0d7bfd9ae96",
+  "jobs": {
+    "restart": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/prism2/units/restart-pull.cpp",
+            "id": "fa1daa097ddef31bf58b23477a0da147c319c80397ff0e77af0fefe69a2f596f",
+            "pad": {
+              "180": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/restart-pull.out",
+            "id": "f248ac28acd96f97f284b5eff389d0deac231bb6fa4a0825a7da6984513049a4"
+          },
+          "args": [
+            "cells",
+            "83",
+            "64",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/prism2/units/restart-push.cpp",
+            "id": "e759708072e0e4e1912c665df963c734fac8645828ef8edaa635347d4b5a8252"
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/restart-push.out",
+            "id": "84f2a4413de30747444f8bab19c284a6968e861dbe47de196305f650c65ac875"
+          },
+          "args": [
+            "cells",
+            "83",
+            "64",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "restart",
+          "id": "f18e4c8388d95251d22fdb63456987c14f67d4027576801db5bcb985dc061565",
+          "size": 332,
+          "both": true
+        },
+        "dye": {
+          "key": "restart",
+          "id": "261a5cb2f64bed440c296c56a5a337eaca30d960e2b98e3ea52f55c5ad9f5e48",
+          "size": 12243900
+        }
+      }
+    },
+    "base": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/prism2/units/base-pull.cpp",
+            "id": "e3c7300ad3ad5c7d70a641b68a73b13c0447abd84876f407b021d7973b7e9d55",
+            "pad": {
+              "190": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/base-pull.out",
+            "id": "0385c856a9a9f6b77d988149fd7939fa925ba227011661e537c953edbadeb930"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/prism2/units/base-push.cpp",
+            "id": "82e6d9fb0531092d4af2af3c8a7cf30dd55172e23b63c3e659ca1b143f2f9907"
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/base-push.out",
+            "id": "bd062af8c5ad6cb2f6384bd87e27ce38b4f01c04d35abad4c0b230b62cb88242"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "base",
+          "id": "057c302826a9c8049badb6ba9e9f2b89d8e3d34e33eefcb6a5475b225fd8a22b",
+          "size": 72538268,
+          "both": true
+        },
+        "dye": {
+          "key": "base",
+          "id": "887249826384bbcff78f0e00fee414861d55011de40841c99252a32e10b46908",
+          "size": 30807157
+        }
+      }
+    },
+    "x1": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "base",
+          "id": "057c302826a9c8049badb6ba9e9f2b89d8e3d34e33eefcb6a5475b225fd8a22b",
+          "size": 72538268,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/prism2/units/x1-pull.cpp",
+            "id": "63fed6ed37cdbf3039564c7cfc308f97960fe3570836d570cd9c4b09ac75d3df",
+            "pad": {
+              "194": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/x1-pull.out",
+            "id": "a2e705091cc5bd02fce7c96e83f611f9ae0ed9998056550198e3b78d003c85c0"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/prism2/units/x1-push.cpp",
+            "id": "a805d535fe9acb05efc09aaeb3e744ff6f208484ebc423f9db6eaac2f5ffab5a"
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/x1-push.out",
+            "id": "5673f8b6c63766fbceab98a8f5db9f6e8fcd5e25e424b843e51aa51f911da700"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "x1",
+          "id": "b8a8743b70704016156175c2a02d35c398b002c5423c48754eb9fcea17364a18",
+          "size": 42658020,
+          "both": true
+        },
+        "dye": {
+          "key": "x1",
+          "id": "4b9570a4397691eded0f6d16c5ae03292fd2f2089bf87beb0241862dc037f444",
+          "size": 26816296
+        }
+      }
+    },
+    "x2": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "x1",
+          "id": "b8a8743b70704016156175c2a02d35c398b002c5423c48754eb9fcea17364a18",
+          "size": 42658020,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/prism2/units/x2-pull.cpp",
+            "id": "e06e8a2c0b6e69c18112eea585ee0ab611991435999bbbaefe6b732e19814ae4",
+            "pad": {
+              "194": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/x2-pull.out",
+            "id": "2ce5aa010f4bc7b4505b637770aa10bebd85eb10119b3e036ecb2e496e364771"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/prism2/units/x2-push.cpp",
+            "id": "f68a0e89b9f8e7fe16aafb5ae57e07e92ca1b82e0f36863b66731e57468054eb"
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/x2-push.out",
+            "id": "96952a83dc52f3e675555856e6d7937a87f064dd5d5b4809841098c54ce2f1c4"
+          },
+          "args": [
+            "cells",
+            "108",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "x2",
+          "id": "613852b0f777317dea39d918ff6e6aa4561045ef7ae135195cdb34b2adefa737",
+          "size": 27928844,
+          "both": true
+        },
+        "dye": {
+          "key": "x2",
+          "id": "038b4f9672495a8d9e098c4cf3683d39268f16adf439c1b1e6b7576b20ce03e7",
+          "size": 50827723
+        },
+        "slice": {
+          "key": "x2",
+          "id": "16ac3138b8f4864c3027f20d1c7d2dc7823d1991f62ebba38fa06dbbbcda32a2",
+          "size": 27835816,
+          "prefix": 98,
+          "both": true
+        }
+      }
+    },
+    "s0": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "x2",
+          "id": "16ac3138b8f4864c3027f20d1c7d2dc7823d1991f62ebba38fa06dbbbcda32a2",
+          "size": 27835816,
+          "prefix": 98,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/prism2/units/s0-pull.cpp",
+            "id": "9840441e4c461b35b0f1666cb5108498a4f708f06cee602c08a654fc77f0a841",
+            "pad": {
+              "218": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/s0-pull.out",
+            "id": "b5714e933d32410c5eee9e8f37d7992e27b4ee2de2580eb4082ac9b321328e80"
+          },
+          "args": [
+            "cells",
+            "98",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/prism2/units/s0-push.cpp",
+            "id": "5622c870ebfd40fb68da8e0abc9230f1ef6a07392791b6235385996c6dbc45d7"
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/s0-push.out",
+            "id": "97de35b0ae1862d720997abaaa7796a78a47721db1e8f61007fdc07ab277cbd5"
+          },
+          "args": [
+            "cells",
+            "98",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "s0",
+          "id": "4bbad2b47fe95c5535ea9160aac1a7f963205469926018d4c9ffcc1520e8b591",
+          "size": 4501432,
+          "both": true
+        },
+        "dye": {
+          "key": "s0",
+          "id": "0b993a429f5d252c236b92ae8bb45564affafd34240c550c59828f071733dab4",
+          "size": 64249343
+        }
+      }
+    },
+    "s1": {
+      "inputs": {
+        "cells": {
+          "file": "tables/96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1.grid",
+          "id": "96d3590fca430461a5be18e7fcc7d891ccf94ee9972f4d8e8187d4c2517975f1"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "s0",
+          "id": "4bbad2b47fe95c5535ea9160aac1a7f963205469926018d4c9ffcc1520e8b591",
+          "size": 4501432,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/prism2/units/s1-pull.cpp",
+            "id": "1710e794fea28b411135bd61e91f407f3f1b86fe71b7fe06c9d982afe24e96cb",
+            "pad": {
+              "217": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/s1-pull.out",
+            "id": "08c57001ae6e83f723ed2d2ae9d26d68c86774d402bf94682cd4aea77dcb10e1"
+          },
+          "args": [
+            "cells",
+            "98",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/prism2/units/s1-push.cpp",
+            "id": "e31aa950e6c9d2442a1744e2934f1497523d9fe0d71bbb00f577e60655c00408"
+          },
+          "ledger": {
+            "file": "derivations/prism2/units/s1-push.out",
+            "id": "2df00f45448812e3d6919b61d46c2f2f449c4203c0dee93e4643e5ac6f95d0e6"
+          },
+          "args": [
+            "cells",
+            "98",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "s1",
+          "id": "c920ec5c2bfb61779b1b5226a0fe92bfbc0bf42b69c4759cf5c14f293cccbc6a",
+          "size": 3495432,
+          "both": true
+        },
+        "dye": {
+          "key": "s1",
+          "id": "3172bd2b5ee9dfc5a95825082d5b5d34d3643b950c2833d09ada844feacfd912",
+          "size": 19626384
+        }
+      }
+    }
+  }
+}

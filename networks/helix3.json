@@ -1,0 +1,497 @@
+{
+  "name": "helix3",
+  "witness": "b18832be2ff89b99ccea6b22311182c48cc159bc5c93363b32b6988a7d45d73a",
+  "jobs": {
+    "reset": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/helix3/units/reset-pull.cpp",
+            "id": "58d88e9aad1eb805a976a1c10eaa4ea4341ed8da71dfe9425acd0781020b793b",
+            "pad": {
+              "180": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/reset-pull.out",
+            "id": "1b29b542b3259b5ec381848a855a224888e446d160a3f17d1af1d7e33a89c8e1"
+          },
+          "args": [
+            "cells",
+            "71",
+            "64",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/helix3/units/reset-push.cpp",
+            "id": "fc6b30e391c7c39f55abf6a571acdb0bc4ed1ba61016db0d26da9d3b392afe0e"
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/reset-push.out",
+            "id": "cc9d402b37ba2ddf5b3eb1b29368075a387fe55d9cc52bc092d622823d184d7c"
+          },
+          "args": [
+            "cells",
+            "71",
+            "64",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "reset",
+          "id": "d72511e843bf5a2e44e8bd1da20c2626311d1d6679424f717807a1db731d62f5",
+          "size": 284,
+          "both": true
+        },
+        "dye": {
+          "key": "reset",
+          "id": "d6361030097a2a7c6d05204bd0833854aa32309fe45e0782d57e1c2872217a3c",
+          "size": 4733578
+        }
+      }
+    },
+    "alpha": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/helix3/units/alpha-pull.cpp",
+            "id": "e2a15a4e6722b2a68170a3a2da65672f6040c4506d5219da181970e42b0530d3",
+            "pad": {
+              "214": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/alpha-pull.out",
+            "id": "f04323dbfe0f98426e474c60efbd3183ed717a743e7accf95c0864e819c8bdfc"
+          },
+          "args": [
+            "cells",
+            "97",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/helix3/units/alpha-push.cpp",
+            "id": "4b583f8ee5bc3b3a3b9bbdcbb05897c7eee33746622705c60eaef3d5b9f943d9"
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/alpha-push.out",
+            "id": "0c47d7e3d0cc83124ded1a0ea1a044d4c2c9caabaf9db251f585d1709796ffbb"
+          },
+          "args": [
+            "cells",
+            "97",
+            "320",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "alpha",
+          "id": "9187fc32804549c824b957228e7219cee833704507e8bf3efc69f5b914c74edd",
+          "size": 97132280,
+          "both": true
+        },
+        "dye": {
+          "key": "alpha",
+          "id": "00354c88455f8017fefc553f30ca44efa925db2a1e6acfd39c46fe71cf162abc",
+          "size": 45113736
+        },
+        "slice": {
+          "key": "alpha",
+          "id": "3119bde7140e1f974e3721d6007f91a6586595b107aa314481a5e47091bc0691",
+          "size": 96821664,
+          "prefix": 89,
+          "both": true
+        }
+      }
+    },
+    "b89": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "alpha",
+          "id": "3119bde7140e1f974e3721d6007f91a6586595b107aa314481a5e47091bc0691",
+          "size": 96821664,
+          "prefix": 89,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/helix3/units/b89-pull.cpp",
+            "id": "3c45b576d034bbbbc8840c9c9d28dd4bef1119aee1ac039e8faa271e06e5ec97",
+            "pad": {
+              "218": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/b89-pull.out",
+            "id": "ba83860807a3841d9aa1b2660179d97df0cc7fe7b5e8364e1e6945447e27c574"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/helix3/units/b89-push.cpp",
+            "id": "8af54bd213c2a7363bab3254ce8006302a956d581aba31bd134223ebbb5275ed"
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/b89-push.out",
+            "id": "40e14775c3ee57e6884feddbe727d9ddb86f1afdbc566401de32c51f6f1bcaef"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "b89",
+          "id": "77c3dc44bcea50656c12cda5e9256d6665b4147b66b85709e04f941a5ec46ee0",
+          "size": 25240148,
+          "both": true
+        },
+        "dye": {
+          "key": "b89",
+          "id": "fb5c9f23e65626e2e7e8bcd00448f72a620781dda9d7a227f22b7756dc99c7c6",
+          "size": 56349896
+        }
+      }
+    },
+    "c89": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "b89",
+          "id": "77c3dc44bcea50656c12cda5e9256d6665b4147b66b85709e04f941a5ec46ee0",
+          "size": 25240148,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/helix3/units/c89-pull.cpp",
+            "id": "f3a1fdf05be4df33fc716258a091759992e656f8ed9162a0cd4e0536f23692b2",
+            "pad": {
+              "222": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/c89-pull.out",
+            "id": "b8c29cccaccd9fcb8bc62a53e9d38df7a02eab63dd91dbacd6be3547c0edef35"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/helix3/units/c89-push.cpp",
+            "id": "0be8d2a281a0acbb72dbc145e662e8ab5327640ea4a3fa1ff479f076f898de83"
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/c89-push.out",
+            "id": "02fb2dcec8414e1c26e823af6be2222b212216fbdef85529e7f6031833593f4a"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "c89",
+          "id": "6c13633a476706011cae3811bbfcbbfffa855b91b9130bbbb1bc84e975dc064d",
+          "size": 5033616,
+          "both": true
+        },
+        "dye": {
+          "key": "c89",
+          "id": "82e777fb6fae89593ce80d386f33dc4eefaedbeff4f695296aeedb6d10d19113",
+          "size": 53039181
+        }
+      }
+    },
+    "d89": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "c89",
+          "id": "6c13633a476706011cae3811bbfcbbfffa855b91b9130bbbb1bc84e975dc064d",
+          "size": 5033616,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/helix3/units/d89-pull.cpp",
+            "id": "7acd187d49fd56502ecb7557e123d1b7232cf1afcb06a404396638ae305e2d7d",
+            "pad": {
+              "232": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/d89-pull.out",
+            "id": "63a0f5190964a3f9337d6bf69793e23b8081ccc350957150a718da230e21b9a8"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/helix3/units/d89-push.cpp",
+            "id": "aeac564a7a91b7689412f9ab5f5ab99b4cf8750dadcf88364305814c6c6fd83f"
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/d89-push.out",
+            "id": "505236c38862573cd3e84eb330a61a3e4ae436c06929dcfe4c6069539f8f7db0"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "d89",
+          "id": "ee5daafd99d2d6ce6bdd13a0b5adfe7a498102566dd8c7f04f026b3b8dddceed",
+          "size": 2534124,
+          "both": true
+        },
+        "dye": {
+          "key": "d89",
+          "id": "1914e2a59b7b110d180d9c8d9f4e8735b615ebfdee3d9aaf3666373a53b3c6da",
+          "size": 14155706
+        }
+      }
+    },
+    "h89": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "d89",
+          "id": "ee5daafd99d2d6ce6bdd13a0b5adfe7a498102566dd8c7f04f026b3b8dddceed",
+          "size": 2534124,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/helix3/units/h89-pull.cpp",
+            "id": "8e997722fae9ce85cd569a02c06ee8acd6ea48c077d98178dd17c709b330d7a3",
+            "pad": {
+              "233": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/h89-pull.out",
+            "id": "23b595c6c12537397bdadaff9a6a06d8e3a1a9f3bc99d78aa2fb5ab5d3935de1"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/helix3/units/h89-push.cpp",
+            "id": "369d8fd82294faa1f671c4b54fbfd7506c0e8df9cd2357d4f51a654e928c55f0"
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/h89-push.out",
+            "id": "57f9f4f2a939839ad063bf351877732b00db5423ed7c073e008a422b0ac5f06e"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "h89",
+          "id": "8127235d58ec76d5fb140d2347f18d27fb218e8901cd71d50ecef3be3f3cd228",
+          "size": 1198528,
+          "both": true
+        },
+        "dye": {
+          "key": "h89",
+          "id": "1fd2cbb484a98cad1e8a46e51fd44521c376b098b3e76783a85a47b5003dc9a4",
+          "size": 8999029
+        }
+      }
+    },
+    "i89": {
+      "inputs": {
+        "cells": {
+          "file": "tables/04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b.grid",
+          "id": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "h89",
+          "id": "8127235d58ec76d5fb140d2347f18d27fb218e8901cd71d50ecef3be3f3cd228",
+          "size": 1198528,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/helix3/units/i89-pull.cpp",
+            "id": "5bc99246d5713ead4427b17c6fedf6b20d55c3a55ef389188b21c560608dc348",
+            "pad": {
+              "237": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/i89-pull.out",
+            "id": "42f687600e4e82a54fa91803d301ff2f32daab26aaa315928fca861e7b8aa95a"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/helix3/units/i89-push.cpp",
+            "id": "e609a35b08ce4650dad19130ccdff9b6417bb36b2b00d94ae800c2f86e427788"
+          },
+          "ledger": {
+            "file": "derivations/helix3/units/i89-push.out",
+            "id": "9fde2a92e1c07bc2885f80e5a2cc787a525f3f6182bd9e00c1bdf0769528fedc"
+          },
+          "args": [
+            "cells",
+            "89",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "i89",
+          "id": "a53fbb538e0eb147d0b2d2a37ae998744c490bb2c97354571d182c74c6645f18",
+          "size": 1083884,
+          "both": true
+        },
+        "dye": {
+          "key": "i89",
+          "id": "1a8e93f40cabba28ac9105e11e436583d9c1ac65b5eed68adbff6d07e6a2a0a0",
+          "size": 3666663
+        }
+      }
+    }
+  }
+}

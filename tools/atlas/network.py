@@ -143,6 +143,9 @@ def run_one(group,key,j,store):
         from .dove import prefix, riders, negative
     if group=="casement6":
         from .quotes import rerun
+    if group=="gable4":
+        from .packets import inspect
+        from .critical import negative as gable_probe
     begin=time.monotonic()
     print("Flow",group,key,flush=True)
     with tempfile.TemporaryDirectory(prefix="receiver-") as tmp:
@@ -172,6 +175,10 @@ def run_one(group,key,j,store):
                     if group=="dovetail5" and "through" in r:
                         prefix(work,f,r)
                     save_frontier(store,r,f)
+                    if group=="gable4":
+                        inspect(key,name,f)
+            if group=="gable4" and key in ("chart","five") and role=="audit":
+                gable_probe(key,exe,work,prog)
             if group=="dovetail5":
                 if role=="audit" and "riders" in j["outputs"]:
                     riders(work,key)
