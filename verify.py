@@ -14,6 +14,7 @@ from tools.atlas.circuit import check as circuits
 from tools.atlas.sources import check as sources
 from tools.atlas.timebase import check as timebase
 from tools.atlas.west9 import check as first_west
+from tools.atlas.detours import check as detours
 
 
 def main():
@@ -39,6 +40,7 @@ def main():
     print("Towpath:", validate(), "front checks:", check_sweeps(), flush=True)
     west = first_west()
     print("First-west certificate:", west)
+    print("Cassette/revisit terms:", detours(), flush=True)
     print(f"Conditional lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); frozen west-first >= {z['west']}.")
     print(f"With the 9b west gate cover: west-first >= {west['west']} "

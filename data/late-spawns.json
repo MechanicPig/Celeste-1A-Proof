@@ -1,0 +1,214 @@
+{
+  "anchor": "f89528ce48a6fc00dd3f2573d33867888a11653f9975b4ef6b042ddeebb61edf",
+  "map": "ace1892261c03aa766f45aaa38cb2cd60a8823c34eda673f5b2ed8ab31c890ab",
+  "rooms": {
+    "10": {
+      "platforms": [
+        [
+          "jumpThru",
+          3576,
+          -2208,
+          24,
+          0,
+          []
+        ],
+        [
+          "zipMover",
+          3480,
+          -2216,
+          48,
+          16,
+          [
+            [
+              3480,
+              -2264
+            ]
+          ]
+        ],
+        [
+          "crumbleBlock",
+          3576,
+          -2352,
+          24,
+          0,
+          []
+        ],
+        [
+          "jumpThru",
+          3488,
+          -2360,
+          32,
+          0,
+          []
+        ]
+      ],
+      "spawns": [
+        [
+          3592,
+          -2208
+        ],
+        [
+          3360,
+          -2232
+        ],
+        [
+          3592,
+          -2400
+        ],
+        [
+          3400,
+          -2368
+        ]
+      ],
+      "triggers": [],
+      "types": [
+        "crumbleBlock",
+        "jumpThru",
+        "spikesLeft",
+        "spikesRight",
+        "wire",
+        "zipMover"
+      ]
+    },
+    "10a": {
+      "spawns": [
+        [
+          3824,
+          -2216
+        ]
+      ],
+      "triggers": [
+        "cameraOffsetTrigger"
+      ],
+      "types": [
+        "jumpThru",
+        "refill",
+        "spikesRight",
+        "spikesUp"
+      ]
+    },
+    "11": {
+      "spawns": [
+        [
+          3400,
+          -2432
+        ],
+        [
+          3720,
+          -2432
+        ],
+        [
+          3568,
+          -2432
+        ]
+      ],
+      "triggers": [
+        "cameraTargetTrigger"
+      ],
+      "types": [
+        "crumbleBlock",
+        "jumpThru",
+        "lightbeam",
+        "spikesDown",
+        "spikesLeft",
+        "spikesRight",
+        "spikesUp",
+        "spring",
+        "strawberry",
+        "zipMover"
+      ]
+    },
+    "11z": {
+      "launch": [
+        [
+          3264,
+          -2608,
+          [
+            [
+              3112,
+              -2560
+            ],
+            [
+              3328,
+              -2504
+            ]
+          ]
+        ]
+      ],
+      "spawns": [
+        [
+          3344,
+          -2480
+        ]
+      ],
+      "triggers": [],
+      "types": [
+        "cassette",
+        "cassetteBlock",
+        "crumbleBlock",
+        "jumpThru",
+        "zipMover"
+      ]
+    },
+    "12": {
+      "spawns": [
+        [
+          3440,
+          -2696
+        ],
+        [
+          3816,
+          -2720
+        ],
+        [
+          3440,
+          -2856
+        ]
+      ],
+      "triggers": [],
+      "types": [
+        "fakeWall",
+        "fallingBlock",
+        "jumpThru",
+        "spikesLeft",
+        "spikesUp"
+      ]
+    },
+    "12a": {
+      "spawns": [
+        [
+          3832,
+          -2720
+        ]
+      ],
+      "triggers": [
+        "cameraTargetTrigger"
+      ],
+      "types": [
+        "jumpThru",
+        "spikesUp",
+        "spring",
+        "wire",
+        "zipMover"
+      ]
+    },
+    "end": {
+      "spawns": [
+        [
+          3896,
+          -3048
+        ]
+      ],
+      "triggers": [
+        "eventTrigger",
+        "goldenBerryCollectTrigger"
+      ],
+      "types": [
+        "bonfire",
+        "jumpThru",
+        "memorial",
+        "memorialTextController"
+      ]
+    }
+  }
+}
