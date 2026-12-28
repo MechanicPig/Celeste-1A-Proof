@@ -10,6 +10,7 @@ from tools.atlas.chain import check as studies
 from tools.atlas.ports import check as ports
 from tools.atlas.proofs import check as archive
 from tools.atlas.validate import check as portfolios
+from tools.atlas.circuit import check as circuits
 
 
 def main():
@@ -25,6 +26,8 @@ def main():
     print("Study chain:", studies(), flush=True)
     print("Study theorems (source check):", archive(None), flush=True)
     print("Physics receipts:", portfolios(args.tables), flush=True)
+    joined = circuits(args.tables)
+    print("Transfers:", joined, flush=True)
     laws = check_files(args.lean)
     print("Lean:", {k:len(v) for k,v in laws.items()},
           "kernel checked" if args.lean else "source check only", flush=True)
@@ -32,7 +35,7 @@ def main():
     print(f"Conditional lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); west-first >= {z['west']}.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {z['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See reproduce.py and audit.py.")
+    print("This command checks the evidence, not a full C++ rerun. See reproduce.py, audit.py and flow.py.")
 
 
 if __name__ == "__main__":

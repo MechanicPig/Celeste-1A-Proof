@@ -1,0 +1,52 @@
+"""Dependency checks for multi-program receipts. No external inputs."""
+from .chain import doc,certificate
+from .network import networks,order,pathkey
+from .store import require,raw,manifests
+from .validate import check_index
+
+SOCKET={"escapement5":6,"dovetail5":10,"casement6":8}
+GROUPS={**SOCKET}
+
+
+def inventory(sections,deep,expected):
+    studies=doc("data/studies.json")
+    require(set(expected)==set(sections),"missing or extra network")
+    seen={}
+    units=jobs=0
+    for group,limit in expected.items():
+        item=sections[group]
+        require(group==item["name"] and item["witness"]==studies[group]["original"],
+                "archive identity "+group)
+        for owner,tag in item.get("import",{}).items():
+            if owner.startswith("@"):
+                require(tag in expected,"missing root")
+            else:
+                require(tag==studies[owner]["original"],"wrong root "+owner)
+        nodes=item["jobs"]
+        require(len(nodes)==limit and order(nodes,list(nodes))==list(nodes),"lost stage")
+        for name,j in nodes.items():
+            jobs+=1
+            programs=j["programs"]
+            require("source" in programs and not set(j["inputs"]) & set(j["parents"]),
+                    "double input")
+            for ref in j["inputs"].values():
+                check_index(ref,deep,seen)
+            for ref in j["outputs"].values():
+                pathkey(ref)
+                require(ref["key"]==name and ref.get("after","source") in programs and
+                        (not ref.get("both") or "audit" in programs),"unavailable output")
+            for task in programs.values():
+                units+=1
+                require(raw(task["kernel"]) and raw(task["ledger"]),"empty program")
+    return jobs,units,len(seen)
+
+
+def check(deep=False):
+    from . import dove
+    groups=networks()
+    counts=inventory(groups,deep,GROUPS)
+    socket=dove.check(groups,manifests())
+    ledger=doc("data/ledger.json")
+    require(socket["legs"]==ledger["joint"] and socket["minimum"]==ledger["bill"]["fiveK"],
+            "physical and chapter ledger disagree")
+    return {"jobs/programs/packed":counts,"5-K6":socket}

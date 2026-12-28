@@ -16,6 +16,7 @@
 先读 **[九项逐笔推导](book/sources.md)**：627 + 319 + (396 + 379) + 209 + 210 + 179 + 305 + 47 = 2671。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
 
 - [从开口和障碍重建 38 室、180 边及 11 东西分区](book/geometry.md)。[9、9b 的主要时间条件](book/shaft.md)另有从 252 列开始的反向核查。
+- [5 → K₆ 的 319](book/socket.md)：从最早乘客日、两类上切分别算到板尾，含 [24 项交接计算](book/flow.md)及故意删格、改价对照。
 - [97 条中段规则](book/rates.md)逐条链接到各期论证。固定门图、相机和基础步后，**48 条足以、47 条不够**保持抽象费用 775；给出了可逐边复核的充分证书和 51 条必要性反例。
 - [研究档案](derivations/README.md)按模块给出前置引理、控制器公式、原始分组和数表。历史总价、试验和撤回结论不按现价使用。
 - [复算范围](book/replication.md)区分数表重计、Lean 编译、[逐项物理计算](book/controllers.md)和仍须人工证明的步骤。**不能把有原程序原文的每一项都当成本库已有从头复跑入口。**
@@ -52,6 +53,7 @@ python -m tools.atlas.proofs --workers 3   # 另编译历史核验单元
 要重跑 C++ 物理证明，在 Linux x86-64（含 WSL）、支持 x86-64-v3 的 CPU、带 OpenMP 的 g++ 15.2、prlimit 上执行。单项临时使用数 GB 内存，建议 16 GB 以上。并发度可用 `--lanes` 调整。先看同一程序不同输入的短对照：
 
 ~~~sh
+python3 flow.py                          # 列出多级交接图
 python3 audit.py                         # 列出上游可独立运行的组
 python3 audit.py archway10 low ladder     # 低口与独立对照
 python3 audit.py mull --all               # 末房 47 的全井计算与对照

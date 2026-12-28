@@ -37,9 +37,11 @@
 <a id="socket"></a>
 ## 2　5 → 6 → K₆
 
+[从触发、投影、报价到板尾不等式的完整复算](socket.md) · [图执行命令](flow.md)
+
 K₆ 是 6a 西区的最后一次合格低穿，依据是[过口](../derivations/linchpin6/SEAM.md)与[切面判据](../derivations/linchpin6/RAY.md)，不是在快路线里挑一个常出现的位置。[Dovetail](../derivations/dovetail5/PROOF.md) 把从 5 到 6 的上切分为可带纯上攻击 A 和其它 W（此处的 W 不是 9b 的西先）。前者至少 157，后者至少 153。
 
-从 6 起，[Linchpin](../derivations/linchpin6/CHECK.md) 给出宽入口 170 和直接两臂的基础覆盖。[Casement](../derivations/casement6/README.md) 从第 51、69、42 读三处，沿有向边验证日期与未来最低代价。A 到 121、W 到 125 各剩 34 项待查；不是模拟器都没碰到出口。[板尾引理](../derivations/casement6/CUT.md) 排除剩余项：前三步仍有板支撑，不能提前领重力，要求至少 4 像素而最多约 3.76。因而可计 122+40、126+40。取同一臂的和：
+从 6 起，[Linchpin](../derivations/linchpin6/CHECK.md) 给出宽入口 170 和直接两臂的基础覆盖。[Casement](../derivations/casement6/README.md) 从第 51、69、42 读三处，沿有向边验证日期与未来最低代价。A 到 121、W 到 125 各剩 34 项待查；不是模拟器都没碰到出口。[板尾引理](../derivations/casement6/CUT.md) 排除剩余项：末三步的首读仍有板支撑，不能提前领重力，要求至少 4 像素而最多约 3.76。因而可计 122+40、126+40。取同一臂的和：
 
 > min(157+162, 153+166, 153+170) = 319；首次 K₆ ≥946。
 

@@ -1,0 +1,411 @@
+{
+  "name": "escapement5",
+  "witness": "bdb670c420141e8587ee3a292007ae66365cd2bc7dea00ee1c653ad637ff8c66",
+  "jobs": {
+    "listen": {
+      "inputs": {
+        "cells": {
+          "file": "tables/94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872.grid",
+          "id": "94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/escapement5/units/listen-pull.cpp",
+            "id": "d09ddc3d855c6747da2c49ccc681db002010448add9bf4ad3ae9a79fa9ca11f4",
+            "pad": {
+              "202": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/listen-pull.out",
+            "id": "2d077edd0f98d325d82e50046ef818b0535731d25c570b44a177a0ef0e58704d"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/escapement5/units/listen-push.cpp",
+            "id": "9d4e3c74d8b8c95360fe92785a50d9266d4478caedd9b7025a3e976ea08baca3"
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/listen-push.out",
+            "id": "ff910bb241800dce0e499a1debe58450134cc9a9151947afe0b123de26d872e6"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "listen",
+          "id": "e43239dd1a55b3c62f465d54b745f83c2e6586b048804c1d0dbe295ad03af2fc",
+          "size": 310424,
+          "both": true
+        },
+        "dye": {
+          "key": "listen",
+          "id": "3402206258757bae9381372e97030d61f3ac5187c8c9d616cd2a109be363e8cc",
+          "size": 586061
+        }
+      }
+    },
+    "home": {
+      "inputs": {
+        "cells": {
+          "file": "tables/94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872.grid",
+          "id": "94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/escapement5/units/home-pull.cpp",
+            "id": "9fae4ea7b82a5ac4330a489a99f55ef95d6bc8c385bb14102c57c1f8f3118be1",
+            "pad": {
+              "202": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/home-pull.out",
+            "id": "465fff979a85862cfece7b577233aeeed995f3f9213d14b4a178ef369fcb9047"
+          },
+          "args": [
+            "cells",
+            "18",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/escapement5/units/home-push.cpp",
+            "id": "7a3eac91ca7ed1a5569cb87b1f0f76fe0ed17197a3d6b27f1113e36ca468e47e"
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/home-push.out",
+            "id": "3c9919a410f73a7e6f663242a4045bb329fea7f676b3761e1919e914be7c5ca5"
+          },
+          "args": [
+            "cells",
+            "18",
+            "320",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "home",
+          "id": "5e4bdaf70eced0e760b230e369b53f460d32aac41fe1a7a360cee20b4c4fbd7f",
+          "size": 19720,
+          "both": true
+        },
+        "dye": {
+          "key": "home",
+          "id": "c3d8ea0763a53d0456198e0b261ad7add7c1ecb602ee2aa8522e16c8432828c1",
+          "size": 160706
+        }
+      }
+    },
+    "port": {
+      "inputs": {
+        "cells": {
+          "file": "tables/94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872.grid",
+          "id": "94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "listen",
+          "id": "e43239dd1a55b3c62f465d54b745f83c2e6586b048804c1d0dbe295ad03af2fc",
+          "size": 310424,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/escapement5/units/port-pull.cpp",
+            "id": "93915082e9631c076f059c967c1f137c15ee1d220ef5ab9b982f1a20bdce42d9",
+            "pad": {
+              "214": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/port-pull.out",
+            "id": "ec86d4db71ecae0222a637c6ef8c82f76d4b39cfdcfece3bdaa69187f3d8c59d"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/escapement5/units/port-push.cpp",
+            "id": "faa59ff2c89df5c1fb11b55d712f3f27ca74d75b647d4ca374a516fb095f6e8e"
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/port-push.out",
+            "id": "5d0f10646c27aac736884ea44fb08e1b9bd9d7320edacb6b702ea8d4d8eae539"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "port",
+          "id": "1cd3f6c2ab945644aeb979cc3201ead5b00c86204913d27ca343a604005b3033",
+          "size": 152968,
+          "both": true
+        },
+        "dye": {
+          "key": "port",
+          "id": "3b3dfc74c197192edc138bebc73dbb69e869a41691c7ccfc4404f4a75e8f0e13",
+          "size": 5029588
+        }
+      }
+    },
+    "reserve": {
+      "inputs": {
+        "cells": {
+          "file": "tables/94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872.grid",
+          "id": "94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "port",
+          "id": "1cd3f6c2ab945644aeb979cc3201ead5b00c86204913d27ca343a604005b3033",
+          "size": 152968,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/escapement5/units/reserve-pull.cpp",
+            "id": "056ec74e35d06c16016eb4633b86b8671a6aeb19d1c4c1a7d4927032f9b7aa04",
+            "pad": {
+              "214": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/reserve-pull.out",
+            "id": "daed0f4431c840a21f64212f64937f5868377a6c48958b41dcbb04de1e3d04c0"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/escapement5/units/reserve-push.cpp",
+            "id": "accbec96e30005c712cc10488280e2ca4c4dfbc1b4f260e65d68b4a898975f5f"
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/reserve-push.out",
+            "id": "743a666bbb4cd1bb6b3d4be7a579fa62542404fdc04073102b90e2bbbbcf5e7e"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "reserve",
+          "id": "6ec408bfded27b3c6fa6841d585902213d43f0599be0341597d640c3a5ac9fb0",
+          "size": 131888,
+          "both": true
+        },
+        "dye": {
+          "key": "reserve",
+          "id": "762432d2ac6bcb044792e3de3497fd0cf066505750e90f126874f464b52696ae",
+          "size": 2768877
+        }
+      }
+    },
+    "anchor": {
+      "inputs": {
+        "cells": {
+          "file": "tables/94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872.grid",
+          "id": "94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872"
+        }
+      },
+      "parents": {
+        "guide": {
+          "key": "port",
+          "id": "1cd3f6c2ab945644aeb979cc3201ead5b00c86204913d27ca343a604005b3033",
+          "size": 152968,
+          "both": true
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/escapement5/units/anchor-pull.cpp",
+            "id": "f0fb04f00a040300767bfeec9047e47ae25d294c9c697365ecd0eed9ab6fafa0",
+            "pad": {
+              "214": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/anchor-pull.out",
+            "id": "d4080d9024846e23ddc49248a4826dd64ee5437886caf8463185b492325ede48"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "0",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/escapement5/units/anchor-push.cpp",
+            "id": "014b87a960b2199adccc25bbbba492c1c7762db0bdec3c68f31944db80350e35"
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/anchor-push.out",
+            "id": "8d480df2c96d82bd6ddb2e9923b72f6fb4581f9d5ec4aaa7988acf8479ad5747"
+          },
+          "args": [
+            "cells",
+            "23",
+            "320",
+            "bank",
+            "guide",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "anchor",
+          "id": "c910cb15203a240f1ecf6899e35c4cc6ec21374d1f3857151a606a2c2bf2477a",
+          "size": 114968,
+          "both": true
+        },
+        "dye": {
+          "key": "anchor",
+          "id": "a80cff21ed5f943a44d19f734664d3fb202c2306c5c95b7e1211f847c0ef8f8d",
+          "size": 2494658
+        }
+      }
+    },
+    "winter94": {
+      "inputs": {
+        "cells": {
+          "file": "tables/fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7.grid",
+          "id": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+        }
+      },
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/escapement5/units/winter94-pull.cpp",
+            "id": "120a397dbb5c384fc1c7ba36528f1ee96c8a168f3070c732e1704449116cca4e",
+            "pad": {
+              "202": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/winter94-pull.out",
+            "id": "15305a563bf64a60ea4879e69dc2c41b1b58800f050bda5c0e572de421d803e3"
+          },
+          "args": [
+            "cells",
+            "59",
+            "320",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/escapement5/units/winter94-push.cpp",
+            "id": "218009a7baf9140b398d9ceed30bb248af63ad99626ac1f91e119375074d999e"
+          },
+          "ledger": {
+            "file": "derivations/escapement5/units/winter94-push.out",
+            "id": "644577ba75f1b3b05b9c6dbb94d9867a1d924a4752224955b5303cb86115fd03"
+          },
+          "args": [
+            "cells",
+            "59",
+            "320",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "winter94",
+          "id": "207917dc40abfe615add0b459890d82014421c5255629382e2063e11391e5290",
+          "size": 236,
+          "both": true
+        },
+        "dye": {
+          "key": "winter94",
+          "id": "ceb51ee479c2d373517cb1e9a2a4f39255d25b13bfa128fafdacbcd0bd0eadd1",
+          "size": 1453015
+        }
+      }
+    }
+  }
+}

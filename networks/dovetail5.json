@@ -1,0 +1,590 @@
+{
+  "name": "dovetail5",
+  "witness": "feb2b26c97d265a4b158e3cacee6df8de6c899d47c29c6f82adba8ee74c13c22",
+  "jobs": {
+    "launchD": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/launchD-source.cpp",
+            "id": "738c89b88e98df75ee7c5cdaa654fab82f44122b631d79a7589f9dbda2b8c935"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/launchD-source.out",
+            "id": "99ca198117b14b862a4be7077dfb259eb70299d7e867ecdb842ad6616bf8947f"
+          },
+          "args": [
+            "cells",
+            "43",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-",
+            "riders"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/launchD-audit.cpp",
+            "id": "b85e9b62f8d43d8612fa5031701fd034a7374c5c3d49313a8ecb428c6a912a62"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/launchD-audit.out",
+            "id": "7fd3775d49fe5fef93bb79c393f7aae42a0d886456ee59fc4a3a3b9cd13ba377"
+          },
+          "args": [
+            "cells",
+            "43",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-",
+            "shadow"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7.grid",
+          "id": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "riders": {
+          "key": "launchD",
+          "size": 24020416,
+          "id": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+        },
+        "early": {
+          "key": "launchD",
+          "size": 12684928,
+          "id": "d030b462f7379414b750054f0f710af02e049c91d7067203818f571b9b9982b8",
+          "through": 34
+        }
+      }
+    },
+    "smallD": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/smallD-source.cpp",
+            "id": "59a36c04f375976c95f91ff549a065d0b7af996300012c07f305838b4208392e"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/smallD-source.out",
+            "id": "98b94e09751dce0f9499b7baa0ab4659d1cb55c76ebaf0df39bc130b1a7da9d1"
+          },
+          "args": [
+            "cells",
+            "17",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-",
+            "riders"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/smallD-audit.cpp",
+            "id": "1f8caa1d90703ff0aa3013495905a8e4db799c753574675a62440278a200726f"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/smallD-audit.out",
+            "id": "34d3dbde7eec658c8cc8f703498c5456d12f6d8ba0e1097dd337561be1222d64"
+          },
+          "args": [
+            "cells",
+            "17",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-",
+            "shadow"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7.grid",
+          "id": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "riders": {
+          "key": "smallD",
+          "size": 81728,
+          "id": "22ec6cb51841ffcd03fb9eb0f35edebd58845bc2725533063cd6824b3a7b96bd"
+        }
+      }
+    },
+    "guard": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/guard-source.cpp",
+            "id": "c38a0d5443798312b3127cd28a417c8d689df0d9ce57b148edc3d63dc7acecef"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/guard-source.out",
+            "id": "dc93b3c02efe356af7987fc13cbb778670474215380a80053eefde41cd7f9122"
+          },
+          "args": [
+            "cells",
+            "81",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/guard-audit.cpp",
+            "id": "4450d2bff4e9b868404047bffbd201df903d3a94f2fea5ada697eae7cb9a1d17"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/guard-audit.out",
+            "id": "4f67d99aa08e2a41205682c9e81aa74fdb4eeb865fc45e4a84a3b7d85419ee9e"
+          },
+          "args": [
+            "cells",
+            "81",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7.grid",
+          "id": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+        }
+      },
+      "parents": {},
+      "outputs": {}
+    },
+    "rebuild": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/rebuild-source.cpp",
+            "id": "8c4ef9ba4478ce492899abdb3f9871eca8a9d15a28c31a51953dbea9200b51f0"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/rebuild-source.out",
+            "id": "fef513244068d1489c397551ef72aea35549d60274c9fe71b5faf4f97cb34f18"
+          },
+          "args": [
+            "cells",
+            "55",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/rebuild-audit.cpp",
+            "id": "646d573cde3682e23a5a0486905db9008064c06517cabb5f4b9263a6daebf634"
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/rebuild-audit.out",
+            "id": "1ddc93d01319499198904e804b0d5650a0c7689dc009f5d50ffcfafe2639ab21"
+          },
+          "args": [
+            "cells",
+            "55",
+            "320",
+            "0",
+            "-",
+            "-",
+            "-"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7.grid",
+          "id": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+        }
+      },
+      "parents": {},
+      "outputs": {}
+    },
+    "hot0": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/hot0.cpp",
+            "id": "a8badda24d1e7ccf90f205a7d1d363a025912d5b33b6024fa30fc67fdeaddd4a",
+            "pad": {
+              "169": 4,
+              "427": 12,
+              "465": 4,
+              "531": 4,
+              "602": 4,
+              "712": 16
+            }
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/hot0.out",
+            "id": "de758a32d288369b7f80b1a1b202a9baf25c1edb17910fa61c06e4b14f1fdd9e"
+          },
+          "args": [
+            "cells",
+            "due",
+            "feed",
+            "19",
+            "25",
+            "116",
+            "0",
+            "0",
+            "1",
+            "test",
+            "-"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d.grid",
+          "id": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d"
+        },
+        "due": {
+          "file": "tables/17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9.grid",
+          "id": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9"
+        },
+        "test": {
+          "file": "tables/1b60bbeae46a257f1a7040ef3527db7df473bbfe1a74722d5720903d69a1054a.lx",
+          "id": "1b60bbeae46a257f1a7040ef3527db7df473bbfe1a74722d5720903d69a1054a",
+          "lens": 97,
+          "stamps": 3402672,
+          "size": 13611076,
+          "compressed": "cb52ca517a884049ba88faa692f2fce4308d7cd163877b15c10b0a6eedce6e13"
+        }
+      },
+      "parents": {
+        "feed": {
+          "key": "launchD",
+          "size": 12684928,
+          "id": "d030b462f7379414b750054f0f710af02e049c91d7067203818f571b9b9982b8",
+          "through": 34
+        }
+      },
+      "outputs": {}
+    },
+    "hot1": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/hot1.cpp",
+            "id": "91fdfee4d15e7059834a8beca8eefc1f126e4a61ba52e43f7e6d91511246ff16",
+            "pad": {
+              "169": 4,
+              "427": 12,
+              "465": 4,
+              "531": 4,
+              "602": 4,
+              "712": 16
+            }
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/hot1.out",
+            "id": "e5c8157c2ab222a4a851b8ac40e93f15bc1e49186b91c9f5376d39d9c0918e2c"
+          },
+          "args": [
+            "cells",
+            "due",
+            "feed",
+            "19",
+            "25",
+            "116",
+            "0",
+            "0",
+            "1",
+            "test",
+            "keep"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d.grid",
+          "id": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d"
+        },
+        "due": {
+          "file": "tables/17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9.grid",
+          "id": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9"
+        },
+        "test": {
+          "file": "tables/fe3f9d81140014a672a20862029aa9b19c9760042ff5209357b74f9c2f5b3916.lx",
+          "id": "fe3f9d81140014a672a20862029aa9b19c9760042ff5209357b74f9c2f5b3916",
+          "lens": 97,
+          "stamps": 1876012,
+          "size": 7504436,
+          "compressed": "118f79e511b63d49a0e4ae9cf1df68d9e2d042ceed955f2433a263804f2f7009"
+        },
+        "keep": {
+          "file": "tables/1b60bbeae46a257f1a7040ef3527db7df473bbfe1a74722d5720903d69a1054a.lx",
+          "id": "1b60bbeae46a257f1a7040ef3527db7df473bbfe1a74722d5720903d69a1054a",
+          "lens": 97,
+          "stamps": 3402672,
+          "size": 13611076,
+          "compressed": "cb52ca517a884049ba88faa692f2fce4308d7cd163877b15c10b0a6eedce6e13"
+        }
+      },
+      "parents": {
+        "feed": {
+          "key": "launchD",
+          "size": 12684928,
+          "id": "d030b462f7379414b750054f0f710af02e049c91d7067203818f571b9b9982b8",
+          "through": 34
+        }
+      },
+      "outputs": {}
+    },
+    "wall": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/wall.cpp",
+            "id": "6d2213609d9d33f34ddc8bcc7782410ea2490d370a40c9a573b84c18504e96ee",
+            "pad": {
+              "169": 4,
+              "427": 12,
+              "465": 4,
+              "531": 4,
+              "603": 4,
+              "713": 16
+            }
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/wall.out",
+            "id": "618e84253ad7ed44a35488890dd3b6411601020c0d29cf0bfd47017227c69391"
+          },
+          "args": [
+            "cells",
+            "due",
+            "feed",
+            "19",
+            "25",
+            "116",
+            "0",
+            "0",
+            "1",
+            "-",
+            "keep"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d.grid",
+          "id": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d"
+        },
+        "due": {
+          "file": "tables/17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9.grid",
+          "id": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9"
+        },
+        "keep": {
+          "file": "tables/fe3f9d81140014a672a20862029aa9b19c9760042ff5209357b74f9c2f5b3916.lx",
+          "id": "fe3f9d81140014a672a20862029aa9b19c9760042ff5209357b74f9c2f5b3916",
+          "lens": 97,
+          "stamps": 1876012,
+          "size": 7504436,
+          "compressed": "118f79e511b63d49a0e4ae9cf1df68d9e2d042ceed955f2433a263804f2f7009"
+        }
+      },
+      "parents": {
+        "feed": {
+          "key": "launchD",
+          "size": 12684928,
+          "id": "d030b462f7379414b750054f0f710af02e049c91d7067203818f571b9b9982b8",
+          "through": 34
+        }
+      },
+      "outputs": {}
+    },
+    "tail": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/tail.cpp",
+            "id": "a8badda24d1e7ccf90f205a7d1d363a025912d5b33b6024fa30fc67fdeaddd4a",
+            "pad": {
+              "169": 4,
+              "427": 12,
+              "465": 4,
+              "531": 4,
+              "602": 4,
+              "712": 16
+            }
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/tail.out",
+            "id": "c2de75c559910f0ff080800b35e7f3aa146fafc5a93cc80c6ad8c7cb8e3e9536"
+          },
+          "args": [
+            "cells",
+            "due",
+            "feed",
+            "26",
+            "43",
+            "116",
+            "0",
+            "0",
+            "1",
+            "-",
+            "-"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d.grid",
+          "id": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d"
+        },
+        "due": {
+          "file": "tables/17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9.grid",
+          "id": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9"
+        }
+      },
+      "parents": {
+        "feed": {
+          "key": "launchD",
+          "size": 24020416,
+          "id": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+        }
+      },
+      "outputs": {}
+    },
+    "infant": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/infant.cpp",
+            "id": "a8badda24d1e7ccf90f205a7d1d363a025912d5b33b6024fa30fc67fdeaddd4a",
+            "pad": {
+              "169": 4,
+              "427": 12,
+              "465": 4,
+              "531": 4,
+              "602": 4,
+              "712": 16
+            }
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/infant.out",
+            "id": "f70425cf10296696ada4d3a6377ecf7a1a4676b54ac3c03306cc8ba1d45ba142"
+          },
+          "args": [
+            "cells",
+            "due",
+            "feed",
+            "15",
+            "16",
+            "90",
+            "0",
+            "0",
+            "1",
+            "-",
+            "-"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d.grid",
+          "id": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d"
+        },
+        "due": {
+          "file": "tables/17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9.grid",
+          "id": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9"
+        }
+      },
+      "parents": {
+        "feed": {
+          "key": "smallD",
+          "size": 81728,
+          "id": "22ec6cb51841ffcd03fb9eb0f35edebd58845bc2725533063cd6824b3a7b96bd"
+        }
+      },
+      "outputs": {}
+    },
+    "counter": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/dovetail5/units/counter.cpp",
+            "id": "acd867ed5aa3215b6d70ba196f0ad6b38136dd471fb97082a4f7b92429ad987a",
+            "pad": {
+              "169": 4,
+              "427": 12,
+              "465": 4,
+              "531": 4,
+              "602": 4,
+              "712": 16
+            }
+          },
+          "ledger": {
+            "file": "derivations/dovetail5/units/counter.out",
+            "id": "91bba097556f67ccd8b40f428f75c15b01ceef721fd82bfe05eea3be692ab49b"
+          },
+          "args": [
+            "cells",
+            "due",
+            "feed",
+            "19",
+            "25",
+            "116",
+            "0",
+            "0",
+            "1",
+            "-",
+            "keep"
+          ]
+        }
+      },
+      "inputs": {
+        "cells": {
+          "file": "tables/bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d.grid",
+          "id": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d"
+        },
+        "due": {
+          "file": "tables/17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9.grid",
+          "id": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9"
+        },
+        "keep": {
+          "file": "tables/fe3f9d81140014a672a20862029aa9b19c9760042ff5209357b74f9c2f5b3916.lx",
+          "id": "fe3f9d81140014a672a20862029aa9b19c9760042ff5209357b74f9c2f5b3916",
+          "lens": 97,
+          "stamps": 1876012,
+          "size": 7504436,
+          "compressed": "118f79e511b63d49a0e4ae9cf1df68d9e2d042ceed955f2433a263804f2f7009"
+        }
+      },
+      "parents": {
+        "feed": {
+          "key": "launchD",
+          "size": 12684928,
+          "id": "d030b462f7379414b750054f0f710af02e049c91d7067203818f571b9b9982b8",
+          "through": 34
+        }
+      },
+      "outputs": {}
+    }
+  }
+}
