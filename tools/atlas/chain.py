@@ -172,9 +172,15 @@ def hill():
         require(t["passes"][-1]["first"]==0 and t["passes"][-1]["keep"]==0,
                 "unpaid end")
         lower.append(t["args"][0]+1)
-    # A restart/re-entry cannot yield a cheaper terminal either.
-    require(min(lower+[59,65,74])==history["tube"]["ordinary"],"end price")
-    return min(lower)
+    # Link the save/re-entry proof to its actual normal root and
+    # terminal layer, not to a bare 59 or a clean gameplay sample.
+    from .crest import extras, refunds
+    from .network import networks
+    from .store import manifests
+    _,spawn=extras(networks()["passage"],manifests()["mull"]["tasks"])
+    due=min(*lower,*refunds(spawn))
+    require(due==history["tube"]["ordinary"],"end price")
+    return due
 
 
 def check():

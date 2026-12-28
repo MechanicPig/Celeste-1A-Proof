@@ -11,7 +11,7 @@ CABLE={"viaduct8":21,"gondola8":23}
 CROSS={"wafer8":4}
 LOCKS={"arbor6":26,"watershed6":41,"strake6a":66}
 BASE6={"ridge6c":6,"portico6":8,"vault6":6,"quarry6":2,"chicane6c":1,"foundry6":28}
-GROUPS={**SOCKET,**OPEN,**RIDGE,**CABLE,**CROSS,**LOCKS,**BASE6}
+GROUPS={**SOCKET,**OPEN,**RIDGE,**CABLE,**CROSS,**LOCKS,**BASE6,"passage":2}
 
 
 def inventory(sections,deep,expected):
@@ -48,7 +48,7 @@ def inventory(sections,deep,expected):
 
 
 def check(deep=False):
-    from . import dove,exchange,receiver,return12,upper8,support8,crystal10,bell11,toll6,north6,ferry6
+    from . import dove,exchange,receiver,return12,upper8,support8,crystal10,bell11,toll6,north6,ferry6,crest
     groups=networks()
     counts=inventory(groups,deep,GROUPS)
     first=exchange.opening(groups,deep)
@@ -69,6 +69,8 @@ def check(deep=False):
     tower=bell11.check(manifests())
     ridge=return12.check(groups,manifests())
     return12.chapters(ledger,min(ridge["prices"]))
+    summit=crest.check(groups,manifests())
+    require(summit["due"]==47,"terminal bill")
     return {"jobs/programs/packed":counts,"1-5":first,"rise":entry,
             "5-K6":socket,"K6-feed":north,"C":ferries,"K6-7":lock,"7-9":bridge,"bypass":fares,"10a":east,
-            "11:E":tower,"12-end":ridge}
+            "11:E":tower,"12-end":ridge,"end":summit}

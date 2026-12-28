@@ -39,6 +39,7 @@ python3 audit.py archway10 low ladder
 python3 -m tools.atlas.spool10
 python3 -m tools.atlas.frozen11
 python3 audit.py mull --all
+python3 flow.py passage --all
 python3 audit.py needle12a --all
 python3 reproduce.py unaskedQ j3
 python3 reproduce.py --all
@@ -61,7 +62,7 @@ python3 reproduce.py --all
 |[vernier11](../packages/vernier11.json)|25|分时接力和重建控制器，回访另看[新分账](tower.md)和 `frozen11`，`ordered`、`XA`、`XB` 都按各自时窗交接|
 |[oriel12](../packages/oriel12.json)|44|12 区上游的 112 种日期交接及静态分支；前房另见 [Slalom](chamber.md)|
 |[needle12a](../packages/needle12a.json)|42|后房冷、热、初动和回落。使用已有的入口域，另查[分支交接](chamber.md)|
-|[mull](../packages/mull.json)|5|普通末房的四组全井拒绝及一个带轨迹数值的保留对照。不重放原生录像，也不将固定木板结论偷换为所有入口|
+|[mull](../packages/mull.json)|5|普通末房的四组全井拒绝及一个带轨迹数值的保留对照。另见[扩大攻击和重建两项](crest.md)，属于 flow。不是重放原生录像，也不将固定木板结论偷换为所有入口|
 
 另见[如何复核 69、43、12、36 和 41](shaft.md)，包括来自不同章节的同一高度表和完整发车日期。精确到程序和输出文件的路径可从[计算目录](controllers.md)按任务名查。
 

@@ -103,6 +103,8 @@ K₆ 是 6a 西区的最后一次合格低穿，依据是[过口](../derivations
 <a id="hill"></a>
 ## 8　end → 登记
 
+[从井口到登记的逐步推导与复算](crest.md)包括 17 列几何、竖车旧升力到期、存速近远组和三种中断。历史描述中有一处输入比实际运行更宽：另做的 `extended` 用同一程序给所有上攻根开两向退款及延期登台，末档仍清零。
+
 这里引用 [Mull **第 2 节**](../derivations/mull/README.md)，不是第 1 节的固定木板起点。由 [Passage 的最后竖井](../derivations/passage/README.md)、[未携带的升力](../derivations/liftgate/MODEL.md) 和 [Arch](../derivations/arch/README.md)，普通上切 X=3892…3908 共 17 列。上冲攻击用 `hot`。其它状态按距离分组：无存速或距相应墙 ≤3，用 `pure15`、`pure23` 分别多送平攻或待乘标记；距墙 4…6 的余组用 `gap6`。左右两墙各四个存速寿命，故前两组各 17+2×4×4=49 根，远组 2×3×4=24 根。轨迹前几读能否留在管内、速度上限为何不同，须查 Mull 的近、远两段。
 
 [四个拒绝和一个正对照](../packages/mull.json) 中，四项都查到第 46 读，最末一轮的 `first` 和 `keep` 都为 0；根数和每一行入口由 [validate.py](../tools/atlas/validate.py) 另行构造。正对照不拿来排除任何路径。加上重进、重试和绕门的 59、65、74，普通入口尾程至少 47。这不表示从最早进 end 的历史也能接上 47。

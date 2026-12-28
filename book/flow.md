@@ -16,6 +16,8 @@ python3 flow.py casement6 specW          # 默认连同所需祖先一起跑
 python3 flow.py casement6 --all          # 连同不在上述路径上的任务
 ~~~
 
+[末房](crest.md)先运行 `python3 audit.py mull --all`，再运行 `python3 flow.py passage --all`，后者只含加宽上攻和重建两项，不重复前者的五项。
+
 [章首 → 5](opening.md)的顺序为 `audit.py iris1`，再按节末所列顺序执行六个 `flow.py` 组。`prism2` 和 `helix3` 的投影交给 `lamina`，`shatter3b` 的两张不同期限的表交给 `gable4`；`skylift4` 在此只重建需要的重生根。不要漏掉任一上游组。
 
 [5 → K₆](socket.md)的完整顺序为 [escapement5](../networks/escapement5.json)、[dovetail5](../networks/dovetail5.json)、[casement6](../networks/casement6.json)。在同一固定版本运行。每个 `--all` **只覆盖指定组**，并不过界续算，不覆盖 `audit.py` 里的基础任务。完整的物理核查还要在[入口列表](controllers.md)里跑相应前件。某道题输出非空有时是预期的，不能忽略后继或只数通过的命令。

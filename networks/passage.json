@@ -1,0 +1,67 @@
+{
+  "name": "passage",
+  "witness": "98ed7351b111825349a29a73ab462045fd89df9b0c10eb5011be3595a37227f7",
+  "jobs": {
+    "spawn": {
+      "inputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/passage/units/spawn.cpp",
+            "id": "1b3cb35af543e01732ae011e5aadf7db4c839c56440e70010bd509d35d63932e"
+          },
+          "ledger": {
+            "file": "derivations/passage/units/spawn.out",
+            "id": "d2c7eff741007cd507ed50a51dadc701c101282d2e27b5a41c83c85ac85b7545"
+          },
+          "args": [
+            "30",
+            "5",
+            "-4",
+            "0",
+            "1"
+          ],
+          "flags": [
+            "-ffp-contract=off",
+            "-march=x86-64-v3"
+          ]
+        }
+      },
+      "outputs": {}
+    },
+    "extended": {
+      "inputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/mull/checks/hot.cpp",
+            "id": "ada1e72675b303ee214ac440d05b559ab9848c599760d620c38b6238366ea2f8"
+          },
+          "ledger": {
+            "file": "derivations/passage/units/extended.out",
+            "id": "8efb188ecebe9e5fe6df3e902cef6291b5a4b7a5fd33d9882a4bfbcece0206c3"
+          },
+          "args": [
+            "46",
+            "8",
+            "-2",
+            "0",
+            "1"
+          ],
+          "flags": [
+            "-ffp-contract=off",
+            "-march=x86-64-v3"
+          ]
+        }
+      },
+      "outputs": {}
+    }
+  },
+  "logic": {
+    "base": "ada1e72675b303ee214ac440d05b559ab9848c599760d620c38b6238366ea2f8",
+    "reported": "1b3cb35af543e01732ae011e5aadf7db4c839c56440e70010bd509d35d63932e",
+    "archive": "071051f4f2088bdbf528d4f04ee009fbfde4904cf21f898297fa6971c6b29d94"
+  }
+}

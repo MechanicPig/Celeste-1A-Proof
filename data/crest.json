@@ -1,0 +1,146 @@
+{
+  "obstacles": {
+    "start": [
+      476,
+      -404
+    ],
+    "width": 35,
+    "rows": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      132120576,
+      1071644672,
+      4293918720,
+      34359214142,
+      34359731199,
+      34359731199,
+      34359731199,
+      34359731199,
+      34359706623
+    ]
+  },
+  "predecessors": {
+    "11": [
+      "cameraTargetTrigger",
+      "crumbleBlock",
+      "jumpThru",
+      "lightbeam",
+      "spikesDown",
+      "spikesLeft",
+      "spikesRight",
+      "spikesUp",
+      "spring",
+      "strawberry",
+      "zipMover"
+    ],
+    "12": [
+      "fakeWall",
+      "fallingBlock",
+      "jumpThru",
+      "spikesLeft",
+      "spikesUp"
+    ],
+    "12z": [
+      "jumpThru",
+      "refill",
+      "spikesUp",
+      "strawberry",
+      "wire"
+    ],
+    "12a": [
+      "cameraTargetTrigger",
+      "jumpThru",
+      "spikesUp",
+      "spring",
+      "wire",
+      "zipMover"
+    ]
+  },
+  "goal": [
+    [
+      "eventTrigger",
+      4080,
+      -3088,
+      64,
+      32,
+      "end_city"
+    ],
+    [
+      "goldenBerryCollectTrigger",
+      3928,
+      -3208,
+      96,
+      168,
+      ""
+    ],
+    [
+      "jumpThru",
+      3888,
+      -3048,
+      24,
+      0,
+      ""
+    ]
+  ],
+  "types": [
+    "bonfire",
+    "jumpThru",
+    "memorial",
+    "memorialTextController"
+  ],
+  "spawn": [
+    [
+      3896,
+      -3048
+    ]
+  ],
+  "boards": [
+    [
+      3872,
+      -2736,
+      8
+    ],
+    [
+      3920,
+      -2976,
+      16
+    ],
+    [
+      3968,
+      -2976,
+      32
+    ],
+    [
+      4016,
+      -2984,
+      16
+    ],
+    [
+      4080,
+      -2992,
+      32
+    ],
+    [
+      4080,
+      -2944,
+      40
+    ]
+  ]
+}
