@@ -134,11 +134,15 @@ def chamber():
     # First sensor date and suffix horizon from two different tables;
     # rebate is a reconstruction, not a new fresh start.
     quote={"early":53,"rare":58,"last":61,"late":68,"again":53+26,
-           "newborn":min(110,84+26),"root":0,"rebate":26}
+           "newborn":min(110,84+26),"attic":0,"rebate":26}
+    require(all(jobs[name]["summary"]["terminal"]==0 for name in quote),
+            "a colour hint is not a refusal")
     direct=min(d+jobs[name]["n"]+1 for name,d in quote.items())
-    turns=[28+80+31,80+86,142]
-    require([direct,turns[1],turns[2]]==v["rewind"] and
-            turns[0]>=direct,"11:E projection")
+    # Reuse only 59 of the earlier 86. See bell11.back: this no longer
+    # needs any of the 86-day moving tables of Cleft.
+    turns=[28+80+31,80+59,3*37+31]
+    require(min(turns)==direct and v["rewind"]==[139,166,142],
+            "11:E projection")
     return min([direct,*turns])+40
 
 

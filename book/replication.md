@@ -37,6 +37,7 @@ python3 audit.py
 python3 audit.py archway10
 python3 audit.py archway10 low ladder
 python3 -m tools.atlas.spool10
+python3 -m tools.atlas.frozen11
 python3 audit.py mull --all
 python3 audit.py needle12a --all
 python3 reproduce.py unaskedQ j3
@@ -57,7 +58,7 @@ python3 reproduce.py --all
 |[harbor9](../packages/harbor9.json)|64|传递、重建和晚段入口。`extend → g10` 给特定入口至少 42；41 是检查截止，不是实测售价|
 |[archway10](../packages/archway10.json)|12|低口、梯子对照、重建、9 级直接链。水晶计时、120,421,484 项坐标检查见[西井](crystal.md)。另跑 `spool10` 才重建较宽三种入口的 411 行|
 |[harp11](../packages/harp11.json)|11|原始 11:E 时间界及 `XA/XB` 两份首次感应全包|
-|[vernier11](../packages/vernier11.json)|25|分时接力和重建控制器，`ordered`、`XA`、`XB` 都按各自时窗交接|
+|[vernier11](../packages/vernier11.json)|25|分时接力和重建控制器，回访另看[新分账](tower.md)和 `frozen11`，`ordered`、`XA`、`XB` 都按各自时窗交接|
 |[oriel12](../packages/oriel12.json)|44|12 区上游的 112 种日期交接及静态分支；前房另见 [Slalom](chamber.md)|
 |[needle12a](../packages/needle12a.json)|42|后房冷、热、初动和回落。使用已有的入口域，另查[分支交接](chamber.md)|
 |[mull](../packages/mull.json)|5|普通末房的四组全井拒绝及一个带轨迹数值的保留对照。不重放原生录像，也不将固定木板结论偷换为所有入口|

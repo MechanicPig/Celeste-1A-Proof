@@ -85,9 +85,9 @@ K₆ 是 6a 西区的最后一次合格低穿，依据是[过口](../derivations
 <a id="east"></a>
 ## 6　11 东 → 首次 12
 
-[Harp 的感应交接](../derivations/harp11/MOTOR.md) 和 [Vernier 的支配条件](../derivations/vernier11/CHECK.md) 不是把进度不同的车按位置合并。按最早感应日送尽可能长的余期，再对组内所有姿态做拒绝。正常四段分别是 53+85+1、58+80+1、61+77+1、68+70+1，迟到用 110+29+1；无感应拒绝至 138。重建用 26+53+59+1 或 26+84+29+1，无感应为 26+112+1。末尾的 1 是拒绝截止的下一读，不是多算一读。
+[按感应日期、动静场和回门复算 179](tower.md)。[Harp 的感应交接](../derivations/harp11/MOTOR.md) 和 [Vernier 的支配条件](../derivations/vernier11/CHECK.md) 不是把进度不同的车按位置合并。按最早感应日送尽可能长的余期，再对组内所有姿态做拒绝。正常四段分别是 53+85+1、58+80+1、61+77+1、68+70+1，迟到用 110+29+1；无感应拒绝至 138。重建用 26+53+59+1 或 26+84+29+1，无感应为 26+112+1。末尾的 1 是拒绝截止的下一读，不是多算一读。
 
-[离开再回](../derivations/vernier11/README.md) 比较 28+80+31、80+86 和更多相机的宽价。故身体合计不小于 139，再付 40 得 179。[Harp 输出](../packages/harp11.json) → [Vernier 重放](../packages/vernier11.json) 按[逐日代码](../tools/atlas/transfer.py)核对，不把晚日获得的消失权卖给更早的下界。可逐项核对 [first、runs.cases、rewind](../derivations/vernier11/certificate.json)。
+[离开再回](../derivations/vernier11/README.md) 比较 28+80+31、80+59 和更多相机的宽价（不再要求旧 86）。故身体合计不小于 139，再付 40 得 179。[Harp 输出](../packages/harp11.json) → [Vernier 重放](../packages/vernier11.json) 按[逐日代码](../tools/atlas/transfer.py)核对，不把晚日获得的消失权卖给更早的下界。可逐项核对 [first、runs.cases、rewind](../derivations/vernier11/certificate.json)。
 
 <a id="pair"></a>
 ## 7　12 → 首次 end
