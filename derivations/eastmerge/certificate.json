@@ -1,0 +1,4728 @@
+{
+ "assets": [
+  "abf9a577009a322c72f6b97464063a5da1d78295fe981326166d004b89df5b8d",
+  "05775eda830168871087ce7eaa5c652031c0c7a8017a842a0036e492dd590e6f",
+  "addb1faa99305a13730504205d6c65e9b233f2e5a3e990632d89573b3990f4bf",
+  "fd9d2345ccf1f688e13e92a4533b4e167c0244f46f306f5d722ad2a0b1afa11a",
+  "1118104b54b31f896e7e9266b6f65c1b4bda05f7b8efb5a4f2808cae27aecaed",
+  "8f2ee41353da404127325fa73cebb9243aff2f2bb089178a348b451440255ec2",
+  "0ada625e0683fa299e0e810a2829f207a0af72c7a931a8726ca125f2af40600b",
+  "2132b417030352be9386279970c3f083502de363b4cdb5a7284c0be9cd842cad",
+  "6b73be9fb483d1acc44fe6283328eb43e283f91d2368d42dfdf21229af6d8cb9",
+  "1f9fef5471cbc5944b7fd999e73fb50980137a8e6d8ef040617afa999283ba05",
+  "2f7fac15a1acc06eb208b87d25fd4de8e74b7454b1fa63737a9a1f618fb5581f",
+  "cba4fb57ce5cc1c0307f1f74a5716530f7c9d05542de6fe150a0148644afc220"
+ ],
+ "controls": {
+  "inputsFrom9b": [
+   {
+    "omitted": "input example",
+    "count": 15
+   },
+   {
+    "omitted": "input example",
+    "count": 36
+   },
+   {
+    "omitted": "input example",
+    "count": 39
+   }
+  ],
+  "atDoor": [
+   {
+    "early": 2072,
+    "late": 2548,
+    "delta": 476,
+    "different": {
+     "StrawberryCollectResetTimer": [
+      -25.999779,
+      -32.599678
+     ],
+     "beforeDashSpeed": [
+      [
+       -43.333176,
+       0.0002117157
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "fastJump": [
+      true,
+      false
+     ],
+     "forceMoveX": [
+      0,
+      1
+     ],
+     "framesAlive": [
+      1450,
+      1846
+     ],
+     "hairFlashTimer": [
+      0.12,
+      -0.013333593
+     ],
+     "playFootstepOnLand": [
+      -2.4500022,
+      -0.65000147
+     ],
+     "wallBoostDir": [
+      -1,
+      1
+     ],
+     "wallSpeedRetained": [
+      622.3336,
+      33.333397
+     ]
+    },
+    "world": [
+     "a8f9d76f1aeb53b4",
+     "c30c94dcbfd36be4"
+    ],
+    "player": [
+     "eb7ac8e8ff6046a3",
+     "0da436fd6dcb0b72"
+    ]
+   },
+   {
+    "early": 2438,
+    "late": 2548,
+    "delta": 110,
+    "different": {
+     "StrawberryCollectResetTimer": [
+      -32.099686,
+      -32.599678
+     ],
+     "framesAlive": [
+      1816,
+      1846
+     ]
+    },
+    "world": [
+     "a8f9d76f1aeb53b4",
+     "c30c94dcbfd36be4"
+    ],
+    "player": [
+     "4f28b954e6b7daa2",
+     "0da436fd6dcb0b72"
+    ]
+   }
+  ],
+  "visits": [
+   [
+    [
+     "9b",
+     1968
+    ],
+    [
+     "10a",
+     2072
+    ]
+   ],
+   [
+    [
+     "9b",
+     1968
+    ],
+    [
+     "10a",
+     2438
+    ]
+   ],
+   [
+    [
+     "9b",
+     1968
+    ],
+    [
+     "10",
+     2126
+    ],
+    [
+     "9b",
+     2205
+    ],
+    [
+     "10a",
+     2548
+    ]
+   ]
+  ],
+  "mark": [
+   2887,
+   3253,
+   3363
+  ],
+  "afterPaid": 815,
+  "rawRows": 875,
+  "events": [
+   [
+    204,
+    "room",
+    "11"
+   ],
+   [
+    244,
+    "entered",
+    "11"
+   ],
+   [
+    405,
+    "room",
+    "12"
+   ],
+   [
+    445,
+    "entered",
+    "12"
+   ],
+   [
+    592,
+    "room",
+    "12a"
+   ],
+   [
+    632,
+    "entered",
+    "12a"
+   ],
+   [
+    773,
+    "room",
+    "end"
+   ],
+   [
+    813,
+    "entered",
+    "end"
+   ],
+   [
+    839,
+    "trigger",
+    "goldenBerryCollectTrigger"
+   ],
+   [
+    875,
+    "cutscene",
+    "end_city"
+   ]
+  ],
+  "tracks": {
+   "Celeste.Refill@10a#6": 243,
+   "Celeste.CrumblePlatform@11#29": 240,
+   "Celeste.ZipMover@11#17": 240,
+   "Celeste.ZipMover@11#41": 240,
+   "Celeste.FallingBlock@12#6": 226,
+   "Celeste.FallingBlock@12#9": 226,
+   "Celeste.FallingBlock@12#21": 226,
+   "Celeste.ZipMover@12a#1": 220,
+   "Celeste.ZipMover@12a#6": 220
+  },
+  "projectedFilmSHA": "9a0bd9fd1f6912d6119f5646605b05f183851d6a84463f37b030f9983e9646f6"
+ },
+ "negative": {
+  "history": {
+   "Input.Jump.bufferCounter": [
+    -0.5700014,
+    0.08
+   ],
+   "MInput.Previous": [
+    [
+     "Jump"
+    ],
+    []
+   ]
+  },
+  "heldNext": [
+   3146,
+   3815,
+   -2198.75,
+   0,
+   -105,
+   "Normal",
+   1,
+   0
+  ],
+  "freshNext": [
+   3146,
+   3817.8333,
+   -2199.6667,
+   170,
+   -160,
+   "Normal",
+   1,
+   0
+  ],
+  "neutral3": [
+   [
+    3148,
+    3815,
+    -2202.9167,
+    0,
+    -105,
+    "Normal",
+    1,
+    0
+   ],
+   [
+    3149,
+    3815,
+    -2202.25,
+    0,
+    -105,
+    "Normal",
+    1,
+    0
+   ]
+  ]
+ },
+ "code": {
+  "assets": {
+   "Player": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+   "Actor": "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+   "Platform": "9359d985f737804b06dc233f59d81f854b812fb9b07685d691ef72a456984b1e",
+   "Spikes": "96e594472477244c285875a25a8cf7fff513a8c74fcd059550bc301512428ed0",
+   "JumpthruPlatform": "1cdbaf7be4adf864e5022023748245f9f51bdd077fc6f5196826d15565587576",
+   "Session": "08f6065362ed44c084ab5339d7362d6fe30100deb95ca1b1d397ebfb39ce8487",
+   "ChangeRespawnTrigger": "49664bfd7fe8aa2f85235e16e07cc6d292eb92b029ea2fc89c188e1f97d79afd",
+   "Refill": "9f3f368b4198fd595cff3cccb15d6ee90772f68b185f5517256392854795bf5b",
+   "CrumblePlatform": "39a880a827edcaaf3f3aa31a498f86b79cf9dab0a2848f8533b1633f131e3bf0",
+   "FallingBlock": "02969858f3af3d61c6dc875e4a14e7e749431814553dc8c4216ae37362ca5bdf",
+   "Checkpoint": "2c0a3dc5447534e42b6aaf66b50f65f49bd80d79e6c547af4a235504db0bd8e5",
+   "ZipMover": "c5f751d87a34054144fac3b9cb7d3593632872faae40331f384fc06e44c50874",
+   "Strawberry": "93399f22c361e88929f96cf37d97eb9ceac01e7e08c8c69e8d99922c095b9d5b",
+   "CS01_Ending": "bd3075192f3aa562367c2c8e91a507768e120645cc86db5978f5400f15cc936e",
+   "Monocle/Scene": "f904003621c5eff0b95257b9c0ff0b8f8810075d4ef48bbf76484900db66c0bd",
+   "Monocle/EntityList": "73dc5a322a02ec4fdc8728c5070702f69dcc961dcad21b37c79ecf26dd512bcc",
+   "Everest/Player": "93193bbcc0f05af7fa207517c9be2133368d0acccaf0dd51b2af44792316b13e"
+  },
+  "flagReaders": {
+   ".GetLevelFlag(": {
+    "BadelineOldsite": "f95521d20dd3fb1762de33792bae2a9a7477db550b027ed807f7041484a7ca51",
+    "BirdNPC": "734194519d41278e97339050d9a777faa5cb0a2fce781181f9c345fc66beabd8",
+    "IntroCrusher": "9d703ddbdf0ef863672fb001936420c865955caebfc982e027b7085f314e90e7",
+    "NPC05_Badeline": "73af059fc442cc7f9f376bd0cbaf259fa37b8c409629f1cb01c5d657cc82bf61",
+    "Everest/IntroCrusher": "58d174ef3d3d0eac55d5c48ff4da68588724a4ff8354020ae8081b6891d4bef2"
+   },
+   ".AutoSave()": {
+    "Checkpoint": "2c0a3dc5447534e42b6aaf66b50f65f49bd80d79e6c547af4a235504db0bd8e5",
+    "CS10_Ending": "2caa7de58fc4ed07afbd3e58f1226e20fcd6f4997e59612000e02ca7d5d35a5a"
+   },
+   ".LevelFlags.": {
+    "Commands": "2778831b08154a998a05139e4c1148674f9ef7f85fde703f562b40e3fc9f6199",
+    "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+    "ReturnMapHint": "bc1eb373a2989dfa0d2f92c80469d6f1fca4dfd1c0fe55c72ea06ced499cec5e",
+    "Everest/ReturnMapHint": "14dd605c2718736cb20143196d5b96fc7942ef1d382c77d0b9eff38ff53ac61f"
+   },
+   ".FurthestSeenLevel": {
+    "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084"
+   }
+  },
+  "inventory": {
+   "10a": {
+    "cameraOffsetTrigger": 2,
+    "jumpThru": 3,
+    "refill": 1,
+    "spikesRight": 1,
+    "spikesUp": 11
+   },
+   "11": {
+    "cameraTargetTrigger": 1,
+    "crumbleBlock": 1,
+    "jumpThru": 2,
+    "lightbeam": 1,
+    "spikesDown": 1,
+    "spikesLeft": 1,
+    "spikesRight": 3,
+    "spikesUp": 10,
+    "spring": 1,
+    "strawberry": 1,
+    "zipMover": 2
+   },
+   "12": {
+    "fakeWall": 1,
+    "fallingBlock": 3,
+    "jumpThru": 3,
+    "spikesLeft": 2,
+    "spikesUp": 13
+   },
+   "12a": {
+    "cameraTargetTrigger": 1,
+    "jumpThru": 6,
+    "spikesUp": 2,
+    "spring": 1,
+    "wire": 2,
+    "zipMover": 2
+   },
+   "12z": {
+    "jumpThru": 1,
+    "refill": 5,
+    "spikesUp": 4,
+    "strawberry": 1,
+    "wire": 1
+   },
+   "end": {
+    "bonfire": 1,
+    "eventTrigger": 1,
+    "goldenBerryCollectTrigger": 1,
+    "jumpThru": 1,
+    "memorial": 1,
+    "memorialTextController": 1
+   }
+  }
+ },
+ "guard": {
+  "lastEast": {
+   "keep": [
+    "10a",
+    "11:E",
+    "12",
+    "12a",
+    "12z",
+    "end"
+   ],
+   "incoming": [
+    [
+     "9b",
+     "10a"
+    ]
+   ],
+   "injectedWesternEntrance": 39
+  },
+  "roomCone": [
+   "10a",
+   "11:E",
+   "12",
+   "12a",
+   "12z",
+   "end"
+  ],
+  "viaRooms": {
+   "7z": 16,
+   "5a": 21,
+   "7a": 10,
+   "8b": 9,
+   "1": 19,
+   "9b": 6,
+   "4": 19,
+   "s0": 17,
+   "8z": 14,
+   "12": 2,
+   "7": 12,
+   "10": 7,
+   "2": 19,
+   "6": 19,
+   "6a": 18,
+   "6zb": 19,
+   "9z": 11,
+   "6b": 16,
+   "8": 11,
+   "3b": 19,
+   "8zb": 12,
+   "10a": 5,
+   "6c": 14,
+   "12z": 4,
+   "9c": 8,
+   "12a": 2,
+   "7zb": 18,
+   "6z": 20,
+   "10z": 9,
+   "end": 2,
+   "s1": 19,
+   "5": 19,
+   "11:W": 7,
+   "11z": 9,
+   "9": 7,
+   "11:E": 4,
+   "10zb": 11,
+   "5z": 21,
+   "3": 19
+  },
+  "excludedMinimum": {
+   "preEast11Long": 392,
+   "preEast11Short": 364,
+   "reenter11": 420,
+   "outsideAfter12": 381
+  },
+  "deadline": 363,
+  "lateCutoff": 2523
+ },
+ "chute": [
+  {
+   "height": 11,
+   "moving": 7,
+   "lastMax": 25,
+   "firstMin": 27,
+   "firstMax": 29,
+   "attack": 0.1833331137895584,
+   "postU": 48
+  },
+  {
+   "height": 6,
+   "moving": 8,
+   "lastMax": 29,
+   "firstMin": 31,
+   "firstMax": 33,
+   "attack": 0.1666664183139801,
+   "postU": 49
+  }
+ ],
+ "summary": {
+  "pairs": 68,
+  "minEarly": 2072,
+  "maxEarly": 2087,
+  "minLate": 2523,
+  "maxLate": 2537,
+  "minSaved": 437,
+  "maxSaved": 462,
+  "deadline": 363
+ },
+ "contract": {
+  "common": {
+   "Speed": [
+    0,
+    -105
+   ],
+   "CameraAnchor": [
+    1656,
+    -1114
+   ],
+   "CameraAnchorIgnoreX": true,
+   "CameraAnchorIgnoreY": false,
+   "CameraAnchorLerp": [
+    0,
+    0
+   ],
+   "ForceCameraUpdate": false,
+   "Dashes": 1,
+   "Stamina": 110,
+   "StrawberriesBlocked": false,
+   "DummyAutoAnimate": true,
+   "ForceStrongWindHair": [
+    0,
+    0
+   ],
+   "FlipInReflection": false,
+   "JustRespawned": false,
+   "EnforceLevelBounds": true,
+   "onGround": false,
+   "wasOnGround": false,
+   "moveX": 0,
+   "climbTriggerDir": 0,
+   "holdCannotDuck": false,
+   "windMovedUp": false,
+   "idleTimer": 0,
+   "StrawberryCollectIndex": 0,
+   "jumpGraceTimer": 0,
+   "AutoJump": true,
+   "AutoJumpTimer": 0,
+   "varJumpSpeed": -105,
+   "varJumpTimer": 0.2,
+   "forceMoveXTimer": 0,
+   "hopWaitX": 0,
+   "hopWaitXSpeed": -100,
+   "lastAim": [
+    0,
+    -1
+   ],
+   "dashCooldownTimer": 0.2,
+   "dashRefillCooldownTimer": -1.937151e-07,
+   "DashDir": [
+    0,
+    -1
+   ],
+   "wallSlideTimer": 1.2,
+   "wallSlideDir": 0,
+   "climbNoMoveTimer": 0.0833333,
+   "carryOffset": [
+    0,
+    0
+   ],
+   "deadOffset": [
+    0,
+    0
+   ],
+   "introEase": 0,
+   "wallSpeedRetentionTimer": 0,
+   "wallBoostTimer": 0,
+   "maxFall": 160,
+   "wasTired": false,
+   "dashStartedOnGround": true,
+   "lastClimbMove": 0,
+   "noWindTimer": -5.5134296e-07,
+   "dreamDashCanEndTimer": 0,
+   "climbHopSolidPosition": [
+    3240,
+    -1805
+   ],
+   "minHoldTimer": 0,
+   "calledDashEvents": true,
+   "lastDashes": 0,
+   "startHairCount": 4,
+   "launched": false,
+   "launchedTimer": 0,
+   "dashTrailTimer": -0.003333494,
+   "dashTrailCounter": 0,
+   "canCurveDash": true,
+   "lowFrictionStopTimer": -2.682209e-07,
+   "hiccupTimer": 0,
+   "MuffleLanding": false,
+   "gliderBoostDir": [
+    0,
+    -1
+   ],
+   "explodeLaunchBoostTimer": 0,
+   "explodeLaunchBoostSpeed": 0,
+   "demoDashed": false,
+   "normalLightOffset": [
+    0,
+    -8
+   ],
+   "duckingLightOffset": [
+    0,
+    -3
+   ],
+   "startHairCalled": true,
+   "windDirection": [
+    0,
+    0
+   ],
+   "windTimeout": 0,
+   "windHairTimer": 0,
+   "IntroType": "Transition",
+   "DefaultSpriteMode": "Madeline",
+   "wallBoosting": false,
+   "wasDashB": false,
+   "boostTarget": [
+    0,
+    0
+   ],
+   "boostRed": false,
+   "hitSquashNoMoveTimer": 0,
+   "summitLaunchTargetX": 0,
+   "summitLaunchParticleTimer": 0,
+   "dreamJump": false,
+   "starFlyTimer": 0,
+   "starFlyTransforming": false,
+   "starFlySpeedLerp": 0,
+   "starFlyLastDir": [
+    0,
+    0
+   ],
+   "cassetteFlyLerp": 0,
+   "attractTo": [
+    0,
+    0
+   ],
+   "DummyMoving": false,
+   "DummyGravity": true,
+   "DummyFriction": true,
+   "DummyMaxspeed": true,
+   "IntroWalkDirection": "0",
+   "Dead": false,
+   "OnSafeGround": false,
+   "StartedDashing": false,
+   "TreatNaive": false,
+   "movementCounter": [
+    0,
+    0
+   ],
+   "IgnoreJumpThrus": false,
+   "AllowPushing": true,
+   "LiftSpeedGraceTime": 0.16,
+   "currentLiftSpeed": [
+    0,
+    0
+   ],
+   "lastLiftSpeed": [
+    0,
+    0
+   ],
+   "liftSpeedTimer": -0.006666977,
+   "Active": true,
+   "Visible": true,
+   "Collidable": true,
+   "tag": 16,
+   "depth": 0,
+   "actualDepth": -4.9999999873762135e-06,
+   "StateMachine.State": 0,
+   "MInput.Current": [],
+   "MInput.Previous": [],
+   "MInput.Stick": [
+    0,
+    0
+   ],
+   "MInput.PreviousStick": [
+    0,
+    0
+   ],
+   "Input.LastAim": [
+    0,
+    -1
+   ],
+   "Input.Jump.bufferCounter": 0,
+   "Input.Jump.consumed": false,
+   "Input.Dash.bufferCounter": 0,
+   "Input.Dash.consumed": false,
+   "Input.CrouchDash.bufferCounter": 0,
+   "Input.CrouchDash.consumed": false,
+   "Input.Grab.bufferCounter": 0,
+   "Input.Grab.consumed": false,
+   "Engine.FreezeTimer": 0,
+   "Engine.TimeRate": 1,
+   "Engine.TimeRateB": 1
+  },
+  "labelFields": [
+   "Facing",
+   "Position",
+   "PreviousPosition",
+   "dashAttackTimer",
+   "gliderBoostTimer",
+   "highestAirY",
+   "wasDucking"
+  ],
+  "reviewed": [
+   "StrawberryCollectResetTimer",
+   "beforeDashSpeed",
+   "fastJump",
+   "flash",
+   "forceMoveX",
+   "framesAlive",
+   "hairFlashTimer",
+   "playFootstepOnLand",
+   "wallBoostDir",
+   "wallSpeedRetained"
+  ],
+  "maxX": 3836
+ },
+ "words": {
+  "east": {
+   "3815": [],
+   "3814": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3812": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3813": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3816": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3817": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3819": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3818": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3820": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3822": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3821": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3823": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3825": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3824": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3826": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3828": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3827": {
+    "omitted": "input example",
+    "count": 2
+   }
+  },
+  "west": {
+   "3828": [],
+   "3827": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3826": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3825": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3824": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3822": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3823": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3821": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3819": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3820": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3818": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3816": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3817": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3815": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3813": {
+    "omitted": "input example",
+    "count": 1
+   },
+   "3814": {
+    "omitted": "input example",
+    "count": 2
+   },
+   "3812": {
+    "omitted": "input example",
+    "count": 1
+   }
+  }
+ },
+ "table": [
+  {
+   "x": 3812,
+   "face": "R",
+   "demo": false,
+   "early": 2074,
+   "late": 2536,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.033112,
+     -32.39968
+    ],
+    "beforeDashSpeed": [
+     [
+      -76.66657,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1452,
+     1834
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4833355,
+     -0.45000097
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "279bd6952e842816",
+    "ae601c091639286c"
+   ]
+  },
+  {
+   "x": 3812,
+   "face": "R",
+   "demo": true,
+   "early": 2075,
+   "late": 2537,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.049778,
+     -32.416348
+    ],
+    "beforeDashSpeed": [
+     [
+      -76.66657,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1453,
+     1835
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5000021,
+     -0.46666768
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "1b94f2cfd46ceff9",
+    "bb9935d1af4024b9"
+   ]
+  },
+  {
+   "x": 3812,
+   "face": "L",
+   "demo": false,
+   "early": 2074,
+   "late": 2536,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.033112,
+     -32.39968
+    ],
+    "beforeDashSpeed": [
+     [
+      -76.66657,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1452,
+     1834
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4833355,
+     -0.45000097
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "678204a56d5f416e",
+    "7c1fe91d3499a45f"
+   ]
+  },
+  {
+   "x": 3812,
+   "face": "L",
+   "demo": true,
+   "early": 2075,
+   "late": 2537,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.049778,
+     -32.416348
+    ],
+    "beforeDashSpeed": [
+     [
+      -76.66657,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1453,
+     1835
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5000021,
+     -0.46666768
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "16d2797ab8de56df",
+    "a4eb48afe42d5d81"
+   ]
+  },
+  {
+   "x": 3813,
+   "face": "R",
+   "demo": false,
+   "early": 2074,
+   "late": 2535,
+   "delta": 461,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.033112,
+     -32.383015
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1452,
+     1833
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4833355,
+     -0.43333426
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "8b1001b12b4d666d",
+    "b358030433377b5a"
+   ]
+  },
+  {
+   "x": 3813,
+   "face": "R",
+   "demo": true,
+   "early": 2075,
+   "late": 2536,
+   "delta": 461,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.049778,
+     -32.39968
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1453,
+     1834
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5000021,
+     -0.45000097
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "2583c9e6d5abe190",
+    "0182ac4d94db1d19"
+   ]
+  },
+  {
+   "x": 3813,
+   "face": "L",
+   "demo": false,
+   "early": 2074,
+   "late": 2535,
+   "delta": 461,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.033112,
+     -32.383015
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1452,
+     1833
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4833355,
+     -0.43333426
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "08f403773789404d",
+    "90ec2ebc2b09f272"
+   ]
+  },
+  {
+   "x": 3813,
+   "face": "L",
+   "demo": true,
+   "early": 2075,
+   "late": 2536,
+   "delta": 461,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.049778,
+     -32.39968
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1453,
+     1834
+    ],
+    "hairFlashTimer": [
+     0.103333294,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5000021,
+     -0.45000097
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "ed1b5969462e44ed",
+    "2cf135f8ffeb321a"
+   ]
+  },
+  {
+   "x": 3814,
+   "face": "R",
+   "demo": false,
+   "early": 2073,
+   "late": 2535,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.016445,
+     -32.383015
+    ],
+    "beforeDashSpeed": [
+     [
+      -59.999874,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1451,
+     1833
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4666688,
+     -0.43333426
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "8dcf1374b533d852",
+    "a5a64782663b1974"
+   ]
+  },
+  {
+   "x": 3814,
+   "face": "R",
+   "demo": true,
+   "early": 2074,
+   "late": 2536,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.033112,
+     -32.39968
+    ],
+    "beforeDashSpeed": [
+     [
+      -59.999874,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1452,
+     1834
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4833355,
+     -0.45000097
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "489ecb13c7336a8a",
+    "5350208fb0615b1b"
+   ]
+  },
+  {
+   "x": 3814,
+   "face": "L",
+   "demo": false,
+   "early": 2073,
+   "late": 2535,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.016445,
+     -32.383015
+    ],
+    "beforeDashSpeed": [
+     [
+      -59.999874,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1451,
+     1833
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4666688,
+     -0.43333426
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "4d8927f21f5036c3",
+    "8d2712ce512afd70"
+   ]
+  },
+  {
+   "x": 3814,
+   "face": "L",
+   "demo": true,
+   "early": 2074,
+   "late": 2536,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.033112,
+     -32.39968
+    ],
+    "beforeDashSpeed": [
+     [
+      -59.999874,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1452,
+     1834
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4833355,
+     -0.45000097
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "14a6004f9b7dda8f",
+    "a911abf734b2eb26"
+   ]
+  },
+  {
+   "x": 3815,
+   "face": "R",
+   "demo": false,
+   "early": 2072,
+   "late": 2534,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -25.999779,
+     -32.36635
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "fastJump": [
+     true,
+     false
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1450,
+     1832
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4500022,
+     -0.41666755
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "eb7ac8e8ff6046a3",
+    "b920edfce3b4ab83"
+   ]
+  },
+  {
+   "x": 3815,
+   "face": "R",
+   "demo": true,
+   "early": 2073,
+   "late": 2535,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.016445,
+     -32.383015
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "fastJump": [
+     true,
+     false
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1451,
+     1833
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4666688,
+     -0.43333426
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "efaf0750a3e7ab59",
+    "6bd47fe180b3429e"
+   ]
+  },
+  {
+   "x": 3815,
+   "face": "L",
+   "demo": false,
+   "early": 2072,
+   "late": 2534,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -25.999779,
+     -32.36635
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "fastJump": [
+     true,
+     false
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1450,
+     1832
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4500022,
+     -0.41666755
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "e93d96f422132c96",
+    "20d44ee2c46405f8"
+   ]
+  },
+  {
+   "x": 3815,
+   "face": "L",
+   "demo": true,
+   "early": 2073,
+   "late": 2535,
+   "delta": 462,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.016445,
+     -32.383015
+    ],
+    "beforeDashSpeed": [
+     [
+      -43.333176,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "fastJump": [
+     true,
+     false
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1451,
+     1833
+    ],
+    "hairFlashTimer": [
+     0.12,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.4666688,
+     -0.43333426
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "dbccc5d090c4232c",
+    "100a8dda909a1897"
+   ]
+  },
+  {
+   "x": 3816,
+   "face": "R",
+   "demo": false,
+   "early": 2078,
+   "late": 2533,
+   "delta": 455,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.099777,
+     -32.34968
+    ],
+    "beforeDashSpeed": [
+     [
+      56.667015,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1456,
+     1831
+    ],
+    "hairFlashTimer": [
+     0.036666505,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.550002,
+     -0.40000084
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "8c94fca6af9b8e36",
+    "139dc8dd090e43de"
+   ]
+  },
+  {
+   "x": 3816,
+   "face": "R",
+   "demo": true,
+   "early": 2079,
+   "late": 2534,
+   "delta": 455,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.116444,
+     -32.36635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.667015,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1457,
+     1832
+    ],
+    "hairFlashTimer": [
+     0.036666505,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5666687,
+     -0.41666755
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "5bf62dca61d51e5c",
+    "1779e822c80f1ca7"
+   ]
+  },
+  {
+   "x": 3816,
+   "face": "L",
+   "demo": false,
+   "early": 2078,
+   "late": 2533,
+   "delta": 455,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.099777,
+     -32.34968
+    ],
+    "beforeDashSpeed": [
+     [
+      56.667015,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1456,
+     1831
+    ],
+    "hairFlashTimer": [
+     0.036666505,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.550002,
+     -0.40000084
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "f36f527d1ee7f0f8",
+    "2341e4fe9bc71473"
+   ]
+  },
+  {
+   "x": 3816,
+   "face": "L",
+   "demo": true,
+   "early": 2079,
+   "late": 2534,
+   "delta": 455,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.116444,
+     -32.36635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.667015,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1457,
+     1832
+    ],
+    "hairFlashTimer": [
+     0.036666505,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5666687,
+     -0.41666755
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "51c1b16546962984",
+    "f115aa4b653962a5"
+   ]
+  },
+  {
+   "x": 3817,
+   "face": "R",
+   "demo": false,
+   "early": 2079,
+   "late": 2533,
+   "delta": 454,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.116444,
+     -32.34968
+    ],
+    "beforeDashSpeed": [
+     [
+      73.33371,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1457,
+     1831
+    ],
+    "hairFlashTimer": [
+     0.019999806,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5666687,
+     -0.40000084
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "12aff027bef88305",
+    "dccabde7ce0a3a37"
+   ]
+  },
+  {
+   "x": 3817,
+   "face": "R",
+   "demo": true,
+   "early": 2080,
+   "late": 2534,
+   "delta": 454,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.13311,
+     -32.36635
+    ],
+    "beforeDashSpeed": [
+     [
+      73.33371,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1458,
+     1832
+    ],
+    "hairFlashTimer": [
+     0.019999806,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5833354,
+     -0.41666755
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "1444036d55f1640b",
+    "7d00b33f24610319"
+   ]
+  },
+  {
+   "x": 3817,
+   "face": "L",
+   "demo": false,
+   "early": 2079,
+   "late": 2533,
+   "delta": 454,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.116444,
+     -32.34968
+    ],
+    "beforeDashSpeed": [
+     [
+      73.33371,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1457,
+     1831
+    ],
+    "hairFlashTimer": [
+     0.019999806,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5666687,
+     -0.40000084
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "9d24ecdc89814516",
+    "3bc36427c2c14e70"
+   ]
+  },
+  {
+   "x": 3817,
+   "face": "L",
+   "demo": true,
+   "early": 2080,
+   "late": 2534,
+   "delta": 454,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.13311,
+     -32.36635
+    ],
+    "beforeDashSpeed": [
+     [
+      73.33371,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1458,
+     1832
+    ],
+    "hairFlashTimer": [
+     0.019999806,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5833354,
+     -0.41666755
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "4909b3a51a9f0af9",
+    "85a7fae560d5932f"
+   ]
+  },
+  {
+   "x": 3818,
+   "face": "R",
+   "demo": false,
+   "early": 2080,
+   "late": 2532,
+   "delta": 452,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.13311,
+     -32.333015
+    ],
+    "beforeDashSpeed": [
+     [
+      56.66701,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1458,
+     1830
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5833354,
+     -0.38333413
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "7ac20377dd476dc1",
+    "6efa2c52d3e990e6"
+   ]
+  },
+  {
+   "x": 3818,
+   "face": "R",
+   "demo": true,
+   "early": 2081,
+   "late": 2533,
+   "delta": 452,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.149776,
+     -32.34968
+    ],
+    "beforeDashSpeed": [
+     [
+      56.66701,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1459,
+     1831
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.600002,
+     -0.40000084
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "a819d2da28c7304f",
+    "d1f327ad1017addd"
+   ]
+  },
+  {
+   "x": 3818,
+   "face": "L",
+   "demo": false,
+   "early": 2080,
+   "late": 2532,
+   "delta": 452,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.13311,
+     -32.333015
+    ],
+    "beforeDashSpeed": [
+     [
+      56.66701,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1458,
+     1830
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5833354,
+     -0.38333413
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "b69e2c9d65cfa48e",
+    "60e51005b70ca2b4"
+   ]
+  },
+  {
+   "x": 3818,
+   "face": "L",
+   "demo": true,
+   "early": 2081,
+   "late": 2533,
+   "delta": 452,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.149776,
+     -32.34968
+    ],
+    "beforeDashSpeed": [
+     [
+      56.66701,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1459,
+     1831
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.600002,
+     -0.40000084
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "f011d92525a8634e",
+    "474c8c65925716c1"
+   ]
+  },
+  {
+   "x": 3819,
+   "face": "R",
+   "demo": false,
+   "early": 2080,
+   "late": 2531,
+   "delta": 451,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.13311,
+     -32.31635
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1458,
+     1829
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5833354,
+     -0.36666742
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "8e8aed0fdadf5f59",
+    "9bb8ae7311002634"
+   ]
+  },
+  {
+   "x": 3819,
+   "face": "R",
+   "demo": true,
+   "early": 2081,
+   "late": 2532,
+   "delta": 451,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.149776,
+     -32.333015
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1459,
+     1830
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.600002,
+     -0.38333413
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "709cf9037bd7e580",
+    "070a01b0189e7ad8"
+   ]
+  },
+  {
+   "x": 3819,
+   "face": "L",
+   "demo": false,
+   "early": 2080,
+   "late": 2531,
+   "delta": 451,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.13311,
+     -32.31635
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1458,
+     1829
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.5833354,
+     -0.36666742
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "49faf5b0a8c884ee",
+    "f97387fc9147dbdd"
+   ]
+  },
+  {
+   "x": 3819,
+   "face": "L",
+   "demo": true,
+   "early": 2081,
+   "late": 2532,
+   "delta": 451,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.149776,
+     -32.333015
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1459,
+     1830
+    ],
+    "hairFlashTimer": [
+     0.0033331066,
+     -0.013333593
+    ],
+    "playFootstepOnLand": [
+     -2.600002,
+     -0.38333413
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "b2934c8d8db3f028",
+    "c35326ba3ce2b8b0"
+   ]
+  },
+  {
+   "x": 3820,
+   "face": "R",
+   "demo": false,
+   "early": 2081,
+   "late": 2531,
+   "delta": 450,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.149776,
+     -32.31635
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1459,
+     1829
+    ],
+    "playFootstepOnLand": [
+     -2.600002,
+     -0.36666742
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "86c636c94ed28810",
+    "becdfd26c2e2999a"
+   ]
+  },
+  {
+   "x": 3820,
+   "face": "R",
+   "demo": true,
+   "early": 2082,
+   "late": 2532,
+   "delta": 450,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.166443,
+     -32.333015
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1460,
+     1830
+    ],
+    "playFootstepOnLand": [
+     -2.6166687,
+     -0.38333413
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "2229e3c8a6d35ac9",
+    "6db7fea063dee83e"
+   ]
+  },
+  {
+   "x": 3820,
+   "face": "L",
+   "demo": false,
+   "early": 2081,
+   "late": 2531,
+   "delta": 450,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.149776,
+     -32.31635
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1459,
+     1829
+    ],
+    "playFootstepOnLand": [
+     -2.600002,
+     -0.36666742
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "618466d95c40189a",
+    "6fcd4878fa3c1ddb"
+   ]
+  },
+  {
+   "x": 3820,
+   "face": "L",
+   "demo": true,
+   "early": 2082,
+   "late": 2532,
+   "delta": 450,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.166443,
+     -32.333015
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -56.6666,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1460,
+     1830
+    ],
+    "playFootstepOnLand": [
+     -2.6166687,
+     -0.38333413
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "0a361c4464118833",
+    "67490cca4d01fc06"
+   ]
+  },
+  {
+   "x": 3821,
+   "face": "R",
+   "demo": false,
+   "early": 2082,
+   "late": 2530,
+   "delta": 448,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.166443,
+     -32.299683
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1460,
+     1828
+    ],
+    "playFootstepOnLand": [
+     -2.6166687,
+     -0.3500007
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "3a6df3e0617966a5",
+    "69c51d047c3b88a2"
+   ]
+  },
+  {
+   "x": 3821,
+   "face": "R",
+   "demo": true,
+   "early": 2083,
+   "late": 2531,
+   "delta": 448,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.18311,
+     -32.31635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1461,
+     1829
+    ],
+    "playFootstepOnLand": [
+     -2.6333354,
+     -0.36666742
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "aad6eadfc7eff0de",
+    "5959fb888319f019"
+   ]
+  },
+  {
+   "x": 3821,
+   "face": "L",
+   "demo": false,
+   "early": 2082,
+   "late": 2530,
+   "delta": 448,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.166443,
+     -32.299683
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1460,
+     1828
+    ],
+    "playFootstepOnLand": [
+     -2.6166687,
+     -0.3500007
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "7ce73311604b8d16",
+    "e7094ab382591955"
+   ]
+  },
+  {
+   "x": 3821,
+   "face": "L",
+   "demo": true,
+   "early": 2083,
+   "late": 2531,
+   "delta": 448,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.18311,
+     -32.31635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1461,
+     1829
+    ],
+    "playFootstepOnLand": [
+     -2.6333354,
+     -0.36666742
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "f11f1628160a08ce",
+    "0a9d5c2d5d0c3151"
+   ]
+  },
+  {
+   "x": 3822,
+   "face": "R",
+   "demo": false,
+   "early": 2082,
+   "late": 2529,
+   "delta": 447,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.166443,
+     -32.283016
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1460,
+     1827
+    ],
+    "playFootstepOnLand": [
+     -2.6166687,
+     -0.333334
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "41bc1a356cda1332",
+    "c4984430b70068b6"
+   ]
+  },
+  {
+   "x": 3822,
+   "face": "R",
+   "demo": true,
+   "early": 2083,
+   "late": 2530,
+   "delta": 447,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.18311,
+     -32.299683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1461,
+     1828
+    ],
+    "playFootstepOnLand": [
+     -2.6333354,
+     -0.3500007
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "e7f96fcaa9e66c09",
+    "52c8e48b26ef6cd6"
+   ]
+  },
+  {
+   "x": 3822,
+   "face": "L",
+   "demo": false,
+   "early": 2082,
+   "late": 2529,
+   "delta": 447,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.166443,
+     -32.283016
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1460,
+     1827
+    ],
+    "playFootstepOnLand": [
+     -2.6166687,
+     -0.333334
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "2531a3845a10348f",
+    "ac73f3c92d6174b4"
+   ]
+  },
+  {
+   "x": 3822,
+   "face": "L",
+   "demo": true,
+   "early": 2083,
+   "late": 2530,
+   "delta": 447,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.18311,
+     -32.299683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -90,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1461,
+     1828
+    ],
+    "playFootstepOnLand": [
+     -2.6333354,
+     -0.3500007
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "a1b8236f54ef28fc",
+    "a0af08410b9feeea"
+   ]
+  },
+  {
+   "x": 3823,
+   "face": "R",
+   "demo": false,
+   "early": 2083,
+   "late": 2529,
+   "delta": 446,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.18311,
+     -32.283016
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1461,
+     1827
+    ],
+    "playFootstepOnLand": [
+     -2.6333354,
+     -0.333334
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "a5632ee93346657e",
+    "42419bbffd4f949e"
+   ]
+  },
+  {
+   "x": 3823,
+   "face": "R",
+   "demo": true,
+   "early": 2084,
+   "late": 2530,
+   "delta": 446,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.199776,
+     -32.299683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1462,
+     1828
+    ],
+    "playFootstepOnLand": [
+     -2.650002,
+     -0.3500007
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "f8544fabc690ac26",
+    "40cec43e4b296d97"
+   ]
+  },
+  {
+   "x": 3823,
+   "face": "L",
+   "demo": false,
+   "early": 2083,
+   "late": 2529,
+   "delta": 446,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.18311,
+     -32.283016
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1461,
+     1827
+    ],
+    "playFootstepOnLand": [
+     -2.6333354,
+     -0.333334
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "ba71c2c3a754baf2",
+    "d817a1e473519d8b"
+   ]
+  },
+  {
+   "x": 3823,
+   "face": "L",
+   "demo": true,
+   "early": 2084,
+   "late": 2530,
+   "delta": 446,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.199776,
+     -32.299683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1462,
+     1828
+    ],
+    "playFootstepOnLand": [
+     -2.650002,
+     -0.3500007
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "bdbd514f47bc9c29",
+    "253af20dcb3c7835"
+   ]
+  },
+  {
+   "x": 3824,
+   "face": "R",
+   "demo": false,
+   "early": 2084,
+   "late": 2528,
+   "delta": 444,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.199776,
+     -32.26635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -83.333496,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1462,
+     1826
+    ],
+    "playFootstepOnLand": [
+     -2.650002,
+     -0.3166673
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "9b8b3216f66828a9",
+    "066c59d7d85b1393"
+   ]
+  },
+  {
+   "x": 3824,
+   "face": "R",
+   "demo": true,
+   "early": 2085,
+   "late": 2529,
+   "delta": 444,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.216442,
+     -32.283016
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -83.333496,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1463,
+     1827
+    ],
+    "playFootstepOnLand": [
+     -2.6666687,
+     -0.333334
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "fe6d04019ab8a3ac",
+    "f6eeb32611c09ea5"
+   ]
+  },
+  {
+   "x": 3824,
+   "face": "L",
+   "demo": false,
+   "early": 2084,
+   "late": 2528,
+   "delta": 444,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.199776,
+     -32.26635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -83.333496,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1462,
+     1826
+    ],
+    "playFootstepOnLand": [
+     -2.650002,
+     -0.3166673
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "06a08ffb8ba6999a",
+    "f1fb1cee4753bd58"
+   ]
+  },
+  {
+   "x": 3824,
+   "face": "L",
+   "demo": true,
+   "early": 2085,
+   "late": 2529,
+   "delta": 444,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.216442,
+     -32.283016
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -83.333496,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1463,
+     1827
+    ],
+    "playFootstepOnLand": [
+     -2.6666687,
+     -0.333334
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "10d100e982520272",
+    "ef2e5a914a804f2f"
+   ]
+  },
+  {
+   "x": 3825,
+   "face": "R",
+   "demo": false,
+   "early": 2084,
+   "late": 2527,
+   "delta": 443,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.199776,
+     -32.249683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1462,
+     1825
+    ],
+    "playFootstepOnLand": [
+     -2.650002,
+     -0.30000058
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "fb4c105ff0d1e0ca",
+    "aca6f2f8fa88377b"
+   ]
+  },
+  {
+   "x": 3825,
+   "face": "R",
+   "demo": true,
+   "early": 2085,
+   "late": 2528,
+   "delta": 443,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.216442,
+     -32.26635
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1463,
+     1826
+    ],
+    "playFootstepOnLand": [
+     -2.6666687,
+     -0.3166673
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "4cb3e19f43239329",
+    "1f2d8a76d8c97ed5"
+   ]
+  },
+  {
+   "x": 3825,
+   "face": "L",
+   "demo": false,
+   "early": 2084,
+   "late": 2527,
+   "delta": 443,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.199776,
+     -32.249683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1462,
+     1825
+    ],
+    "playFootstepOnLand": [
+     -2.650002,
+     -0.30000058
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "8ed210e2d6849a7d",
+    "b2d8c93ffeea9e36"
+   ]
+  },
+  {
+   "x": 3825,
+   "face": "L",
+   "demo": true,
+   "early": 2085,
+   "late": 2528,
+   "delta": 443,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.216442,
+     -32.26635
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -66.666794,
+      0
+     ]
+    ],
+    "flash": [
+     false,
+     true
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1463,
+     1826
+    ],
+    "playFootstepOnLand": [
+     -2.6666687,
+     -0.3166673
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "daccaab54bb05ac6",
+    "044960550976ab3d"
+   ]
+  },
+  {
+   "x": 3826,
+   "face": "R",
+   "demo": false,
+   "early": 2085,
+   "late": 2526,
+   "delta": 441,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.216442,
+     -32.233017
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -50.000095,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1463,
+     1824
+    ],
+    "playFootstepOnLand": [
+     -2.6666687,
+     -0.28333387
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "4aabc7bd41c0bc33",
+    "54623f219c6e3a0f"
+   ]
+  },
+  {
+   "x": 3826,
+   "face": "R",
+   "demo": true,
+   "early": 2086,
+   "late": 2527,
+   "delta": 441,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.233109,
+     -32.249683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -50.000095,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1464,
+     1825
+    ],
+    "playFootstepOnLand": [
+     -2.6833353,
+     -0.30000058
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "4e32ca26d38919f4",
+    "e67d5439110fbe95"
+   ]
+  },
+  {
+   "x": 3826,
+   "face": "L",
+   "demo": false,
+   "early": 2085,
+   "late": 2526,
+   "delta": 441,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.216442,
+     -32.233017
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -50.000095,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1463,
+     1824
+    ],
+    "playFootstepOnLand": [
+     -2.6666687,
+     -0.28333387
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "2b28b9e5e54c1089",
+    "417287634c02d279"
+   ]
+  },
+  {
+   "x": 3826,
+   "face": "L",
+   "demo": true,
+   "early": 2086,
+   "late": 2527,
+   "delta": 441,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.233109,
+     -32.249683
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      -50.000095,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1464,
+     1825
+    ],
+    "playFootstepOnLand": [
+     -2.6833353,
+     -0.30000058
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "bb3c4848de9c9c09",
+    "9836f998f3aa7994"
+   ]
+  },
+  {
+   "x": 3827,
+   "face": "R",
+   "demo": false,
+   "early": 2086,
+   "late": 2525,
+   "delta": 439,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.233109,
+     -32.21635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -33.333397,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1464,
+     1823
+    ],
+    "playFootstepOnLand": [
+     -2.6833353,
+     -0.26666716
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "2fd09e4cc53453f1",
+    "a5e4c693a0ab5f44"
+   ]
+  },
+  {
+   "x": 3827,
+   "face": "R",
+   "demo": true,
+   "early": 2087,
+   "late": 2526,
+   "delta": 439,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.249775,
+     -32.233017
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -33.333397,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1465,
+     1824
+    ],
+    "playFootstepOnLand": [
+     -2.700002,
+     -0.28333387
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "aa8592070fc1c102",
+    "31033be6eb6db889"
+   ]
+  },
+  {
+   "x": 3827,
+   "face": "L",
+   "demo": false,
+   "early": 2086,
+   "late": 2525,
+   "delta": 439,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.233109,
+     -32.21635
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -33.333397,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1464,
+     1823
+    ],
+    "playFootstepOnLand": [
+     -2.6833353,
+     -0.26666716
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "16b2987786ed95c8",
+    "836ff86f06185ae4"
+   ]
+  },
+  {
+   "x": 3827,
+   "face": "L",
+   "demo": true,
+   "early": 2087,
+   "late": 2526,
+   "delta": 439,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.249775,
+     -32.233017
+    ],
+    "beforeDashSpeed": [
+     [
+      56.6666,
+      0.0002117157
+     ],
+     [
+      -33.333397,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1465,
+     1824
+    ],
+    "playFootstepOnLand": [
+     -2.700002,
+     -0.28333387
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "c6401f2af7e1589e",
+    "439ac99f09e80e0d"
+   ]
+  },
+  {
+   "x": 3828,
+   "face": "R",
+   "demo": false,
+   "early": 2086,
+   "late": 2523,
+   "delta": 437,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.233109,
+     -32.183018
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1464,
+     1821
+    ],
+    "hairFlashTimer": [
+     -0.013333593,
+     0.019999806
+    ],
+    "playFootstepOnLand": [
+     -2.6833353,
+     -0.23333375
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "616059c67d0e94d9",
+    "acf505ec40b7ce2f"
+   ]
+  },
+  {
+   "x": 3828,
+   "face": "R",
+   "demo": true,
+   "early": 2087,
+   "late": 2524,
+   "delta": 437,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.249775,
+     -32.199684
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1465,
+     1822
+    ],
+    "hairFlashTimer": [
+     -0.013333593,
+     0.019999806
+    ],
+    "playFootstepOnLand": [
+     -2.700002,
+     -0.25000045
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "e0fefe354448dfe7",
+    "ea1ecc76e21c7bd7"
+   ]
+  },
+  {
+   "x": 3828,
+   "face": "L",
+   "demo": false,
+   "early": 2086,
+   "late": 2523,
+   "delta": 437,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.233109,
+     -32.183018
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1464,
+     1821
+    ],
+    "hairFlashTimer": [
+     -0.013333593,
+     0.019999806
+    ],
+    "playFootstepOnLand": [
+     -2.6833353,
+     -0.23333375
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "b187c8997918c18d",
+    "2793b2e6c5ecdfa5"
+   ]
+  },
+  {
+   "x": 3828,
+   "face": "L",
+   "demo": true,
+   "early": 2087,
+   "late": 2524,
+   "delta": 437,
+   "different": {
+    "StrawberryCollectResetTimer": [
+     -26.249775,
+     -32.199684
+    ],
+    "beforeDashSpeed": [
+     [
+      90,
+      0.0002117157
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "flash": [
+     true,
+     false
+    ],
+    "forceMoveX": [
+     0,
+     1
+    ],
+    "framesAlive": [
+     1465,
+     1822
+    ],
+    "hairFlashTimer": [
+     -0.013333593,
+     0.019999806
+    ],
+    "playFootstepOnLand": [
+     -2.700002,
+     -0.25000045
+    ],
+    "wallBoostDir": [
+     -1,
+     1
+    ],
+    "wallSpeedRetained": [
+     622.3336,
+     21.666708
+    ]
+   },
+   "world": [
+    "a8f9d76f1aeb53b4",
+    "c30c94dcbfd36be4"
+   ],
+   "player": [
+    "84a87a62024d4692",
+    "9733742cb1a412de"
+   ]
+  }
+ ],
+ "liveAdvanced": false
+}

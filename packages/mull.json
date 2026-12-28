@@ -1,0 +1,152 @@
+{
+  "name": "mull",
+  "witness": "37d1bfd90a536c5c7b98de13f823fcef203d743f965126a9434f957bea3009c2",
+  "tasks": {
+    "hot": {
+      "kernel": {
+        "file": "derivations/mull/checks/hot.cpp",
+        "id": "ada1e72675b303ee214ac440d05b559ab9848c599760d620c38b6238366ea2f8"
+      },
+      "ledger": {
+        "file": "derivations/mull/checks/hot.pass",
+        "id": "ed7132f5af23edf65b39352d741c6554e84652f71fbe02053e25d267a00a4c4c"
+      },
+      "inputs": {},
+      "outputs": {},
+      "args": [
+        "46",
+        "6",
+        "0",
+        "0",
+        "1"
+      ],
+      "flags": [
+        "-ffp-contract=off",
+        "-march=x86-64-v3"
+      ],
+      "days": 46,
+      "role": "end",
+      "stdin": {
+        "file": "derivations/mull/checks/hot.grid",
+        "id": "7728e1aeb19f174aad43f9c219de7a7d3c12622cf54f76d9491f75281696b13e"
+      }
+    },
+    "pure15": {
+      "kernel": {
+        "file": "derivations/mull/checks/pure15.cpp",
+        "id": "981c256a9dfa3e450069a957c90fbef1dfd5693f78914ad814a85a0318f4090b"
+      },
+      "ledger": {
+        "file": "derivations/mull/checks/pure15.pass",
+        "id": "25fd2173677ffdcf8276044a3ffdf850645f7408b621cf835f616b5aae02fee7"
+      },
+      "inputs": {},
+      "outputs": {},
+      "args": [
+        "46",
+        "6",
+        "0",
+        "0",
+        "1"
+      ],
+      "flags": [
+        "-ffp-contract=off",
+        "-march=x86-64-v3"
+      ],
+      "days": 46,
+      "role": "end",
+      "stdin": {
+        "file": "derivations/mull/checks/pure15.grid",
+        "id": "79bc4f359181bbdc17705ac7137e7c125d915da6f229475220675ad2564d9ad8"
+      }
+    },
+    "pure23": {
+      "kernel": {
+        "file": "derivations/mull/checks/pure23.cpp",
+        "id": "981c256a9dfa3e450069a957c90fbef1dfd5693f78914ad814a85a0318f4090b"
+      },
+      "ledger": {
+        "file": "derivations/mull/checks/pure23.pass",
+        "id": "8e9ae298193182336defe90fc41f4baa1c037c4e810b2870e8a96c5b5d6ee711"
+      },
+      "inputs": {},
+      "outputs": {},
+      "args": [
+        "46",
+        "6",
+        "0",
+        "0",
+        "1"
+      ],
+      "flags": [
+        "-ffp-contract=off",
+        "-march=x86-64-v3"
+      ],
+      "days": 46,
+      "role": "end",
+      "stdin": {
+        "file": "derivations/mull/checks/pure23.grid",
+        "id": "78444dff25de12a01da4597d2d88c2e58229a011629e22a3e5c3ed0295c0180b"
+      }
+    },
+    "gap6": {
+      "kernel": {
+        "file": "derivations/mull/checks/gap6.cpp",
+        "id": "7d4314e96796b399c954687973f92c4cf7318a7e701a904df85068dd4150285a"
+      },
+      "ledger": {
+        "file": "derivations/mull/checks/gap6.pass",
+        "id": "ca3ebca604873fe2645b80cbaf4dd1d165282749f5b0487cfb4661d9b08f07ed"
+      },
+      "inputs": {},
+      "outputs": {},
+      "args": [
+        "46",
+        "7",
+        "0",
+        "0",
+        "1"
+      ],
+      "flags": [
+        "-ffp-contract=off",
+        "-march=x86-64-v3"
+      ],
+      "days": 46,
+      "role": "end",
+      "stdin": {
+        "file": "derivations/mull/checks/gap6.grid",
+        "id": "bc4dc45b9fdb31e49279fe2e3d93100fca86ea1ebed0e7ba06c4ba13af0fc3ed"
+      }
+    },
+    "positive": {
+      "kernel": {
+        "file": "derivations/mull/checks/positive.cpp",
+        "id": "fc041230b2fb60ee7a2dec47d6afe2c9af8789d56bcef7061d8e1ebb583a58a1"
+      },
+      "ledger": {
+        "file": "derivations/mull/checks/positive.pass",
+        "id": "2816be63bb87c6b5e2e854fc028dbb2482606fb1b19ee9e7d4bc9f9f37c04329"
+      },
+      "inputs": {},
+      "outputs": {},
+      "args": [
+        "53",
+        "3",
+        "0",
+        "0",
+        "1"
+      ],
+      "flags": [
+        "-ffp-contract=off",
+        "-march=x86-64-v3"
+      ],
+      "days": 53,
+      "role": "control",
+      "stdin": {
+        "file": "derivations/mull/checks/positive.grid",
+        "id": "aac1cd78b932e9df0bbce4a3a6cd1d292fe27a9297bd6cacd53db31fd64febca"
+      }
+    }
+  },
+  "description": {}
+}

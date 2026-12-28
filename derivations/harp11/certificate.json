@@ -1,0 +1,2109 @@
+{
+ "parents": {
+  "cleft11": "7cbad009bc37aadff7f5ab5cad6281ac51f09c1f8217411c5f936b4405ca16e6",
+  "lock12": "737e693946c6e65763dc5369d7dbb990bb5b6679b46b8ee98bbd112c1f09787e",
+  "spout": "bde0ab2bac9a0f5d439af6e4b5121a6c8eeca523d003200b7f4b3821e34e8624",
+  "fulcrum11": "d4e89d276b05d55b96eb73ec477da049774e36fcd3e350fb31e34597e6fb7664",
+  "abutment": "28175547de38bf08b340168aded7ddc25287e2b1eae302716d5839f56ffac65d",
+  "channel6": "44aa203dedaab53bd07c861ed0342670413e9c151d4cf92204e7e3582a66a42f",
+  "iris1": "cbf724e08915c5b33ef2131284f85b6c5ff5d6af2f793f823cb9b3a1cd931879",
+  "delta12": "148cc2087f2f493dc98179d1a875ceb4a21714a8f6d2d6722114ca40de6d7278",
+  "gantry12a": "d5dd4d1240e8f28e0937a1c571db4363b1cf089c3caf43bf7c3cb8b0ec5b851e",
+  "flintlock": "170c3872399bf962db40c3d366d9ad517088171bafe07de6bf689edac5b80633"
+ },
+ "engine": {
+  "sources": {
+   "Player": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   "Actor": "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+   "Solid": "8434def14d7dfcc50808d1637718b42a300229e7be2e022eaaee0fcdf70cb644",
+   "Platform": "9359d985f737804b06dc233f59d81f854b812fb9b07685d691ef72a456984b1e",
+   "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+   "MapData": "635586e14b5916426a6bb60551cbdb010698cb728f9147f279ffe0cd4e64c552",
+   "JumpThru": "ba636d098654cf3f834ae86914314505249bacb6065c93623f8a4753d9ab3780",
+   "CrumblePlatform": "39a880a827edcaaf3f3aa31a498f86b79cf9dab0a2848f8533b1633f131e3bf0",
+   "DashBlock": "b60cb9892dd1ae8fa8c6f53aca74ded8f0c9b6878d18a0516ca941c02e36a626",
+   "Spikes": "96e594472477244c285875a25a8cf7fff513a8c74fcd059550bc301512428ed0",
+   "StaticMover": "014d8728636da2754207f914521fd48794fe1dca369a6efdbde90676e89a23c2",
+   "ZipMover": "c5f751d87a34054144fac3b9cb7d3593632872faae40331f384fc06e44c50874",
+   "TalkComponent": "0fdb3121b0693e5adc86977ba0996c4c3259695502bd9af35f862bac4a836db2",
+   "NPC": "07d1462a89680b29fc1ec51816ec5d043869f6876f78f7c853228950d7c5d45c",
+   "NPC01_Theo": "30de0ff468e25b610e214ccd5c1b7b28158a632f30ecea8f88b330aba891ad0f",
+   "LevelLoader": "34d9d1273e36b1d48216b6a30b9c7c346633c9af0b92a55e187d2652418ac8bd",
+   "HeartGem": "a6d56fece979bd70b33dccb0e691ed558767273d8561945021730a4547b23635",
+   "ForsakenCitySatellite": "aeeccbebc8399084d9d17cdaab0054ad96fac9ef4b94451ebb45c6494a9a87d0",
+   "Spring": "7c32310864514c2db1e6650b7881f0c404912d11de7c8c901d92af4efdf90d2c",
+   "Session": "08f6065362ed44c084ab5339d7362d6fe30100deb95ca1b1d397ebfb39ce8487",
+   "AreaData": "eb58dad3d8331a262b1e4caaac27b8047bd22e1008a7925264420b894a7a153b",
+   "LevelExit": "842c37ec0b49e11e50396e64829258d338b092e8f724701de182aa340a8c1056",
+   "Input": "4dc1369141186ffd311c0e4ba2e6e630b1cdb2f0653c4f05a96efa9393e2f66d",
+   "SolidTiles": "b7b707b124c725f080734437d6c268e2404a2c55e33c75d2b4e24b5ebce88842",
+   "LedgeBlocker": "c289eb8969b782bc174bcc410a806de856770ee5b0fba049d70286c59b48de31",
+   "../Monocle/Calc": "c8e46dbdd6e7204e188fae23392ee28e2f18b9971077758076db8db2aa8b0fae",
+   "../Monocle/StateMachine": "eaa9b2cc64c8f7b3caa2b3450888d21c967959e0cc89923a74661eea5906dff1",
+   "../Monocle/Engine": "6af1d89017e94d86c20d60d81eed22a8b0ee9a3f6a4aaf442967afe1421db47a",
+   "../Monocle/Entity": "16e5aa25ba9e0449b34fdae4cc7e74884a35bc8dde10e84258c17c5cff5d3a62",
+   "../Monocle/ComponentList": "df0eec9a6e50024e03ddf09f98ec71b70217c0b16adde7f830cbaac2e4e3f222",
+   "../Monocle/Coroutine": "62d51aa6ee320af60b75966706df057c1a68e173af867b819252d01c92923d70",
+   "../Monocle/EntityList": "73dc5a322a02ec4fdc8728c5070702f69dcc961dcad21b37c79ecf26dd512bcc"
+  },
+  "occurrences": {
+   "../Monocle/EntityList": [
+    [
+     106
+    ],
+    [
+     26
+    ]
+   ],
+   "../Monocle/Coroutine": [
+    [
+     38
+    ],
+    [
+     40
+    ],
+    [
+     57
+    ]
+   ],
+   "ZipMover": [
+    [
+     342
+    ],
+    [
+     350
+    ],
+    [
+     365
+    ],
+    [
+     371,
+     386
+    ],
+    [
+     132
+    ]
+   ],
+   "Player": [
+    [
+     1121,
+     5168,
+     5660,
+     6067,
+     6124,
+     6165
+    ],
+    [
+     3029
+    ],
+    [
+     3037
+    ],
+    [
+     175,
+     3220
+    ],
+    [
+     1667
+    ],
+    [
+     1680
+    ],
+    [
+     3758,
+     3901,
+     3963
+    ],
+    [
+     2454,
+     2498,
+     2586,
+     6264
+    ],
+    [
+     2627
+    ],
+    [
+     293
+    ],
+    [
+     2455,
+     2499,
+     2587,
+     2628,
+     3617,
+     3954,
+     3959,
+     3969,
+     4107
+    ],
+    [
+     3795,
+     5721
+    ]
+   ],
+   "Solid": [
+    [
+     158,
+     209
+    ],
+    [
+     187,
+     232
+    ],
+    [
+     184,
+     198,
+     229,
+     243
+    ]
+   ],
+   "Actor": [
+    [
+     20
+    ],
+    [
+     163,
+     248,
+     264
+    ],
+    [
+     172
+    ]
+   ],
+   "CrumblePlatform": [
+    [
+     147
+    ],
+    [
+     159
+    ],
+    [
+     166
+    ]
+   ]
+  }
+ },
+ "grid": {
+  "objects": [
+   [
+    "spikesUp",
+    3472,
+    -2440,
+    8,
+    0
+   ],
+   [
+    "spikesUp",
+    3480,
+    -2448,
+    32,
+    0
+   ],
+   [
+    "spikesUp",
+    3512,
+    -2480,
+    32,
+    0
+   ],
+   [
+    "spikesUp",
+    3544,
+    -2472,
+    16,
+    0
+   ],
+   [
+    "strawberry",
+    3616,
+    -2464,
+    0,
+    0
+   ],
+   [
+    "jumpThru",
+    3704,
+    -2432,
+    24,
+    0
+   ],
+   [
+    "spring",
+    3672,
+    -2456,
+    0,
+    0
+   ],
+   [
+    "zipMover",
+    3736,
+    -2560,
+    16,
+    32
+   ],
+   [
+    "spikesUp",
+    3736,
+    -2560,
+    16,
+    0
+   ],
+   [
+    "spikesUp",
+    3672,
+    -2520,
+    56,
+    0
+   ],
+   [
+    "spikesUp",
+    3728,
+    -2512,
+    24,
+    0
+   ],
+   [
+    "spikesUp",
+    3592,
+    -2584,
+    56,
+    0
+   ],
+   [
+    "crumbleBlock",
+    3656,
+    -2616,
+    40,
+    0
+   ],
+   [
+    "spikesUp",
+    3568,
+    -2592,
+    24,
+    0
+   ],
+   [
+    "spikesUp",
+    3648,
+    -2560,
+    8,
+    0
+   ],
+   [
+    "spikesDown",
+    3704,
+    -2664,
+    32,
+    0
+   ],
+   [
+    "spikesRight",
+    3456,
+    -2584,
+    0,
+    40
+   ],
+   [
+    "spikesRight",
+    3432,
+    -2544,
+    0,
+    40
+   ],
+   [
+    "spikesLeft",
+    3512,
+    -2480,
+    0,
+    24
+   ]
+  ],
+  "grid": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323",
+  "raster": 197728,
+  "rects": [
+   [
+    20,
+    243,
+    2579,
+    2583
+   ],
+   [
+    141,
+    163,
+    2584,
+    2615
+   ],
+   [
+    221,
+    243,
+    2396,
+    2583
+   ],
+   [
+    0,
+    19,
+    2580,
+    2680
+   ],
+   [
+    45,
+    59,
+    2619,
+    2680
+   ],
+   [
+    341,
+    348,
+    2396,
+    2680
+   ]
+  ],
+  "sweep": 2210,
+  "lip": [
+   3660,
+   3661,
+   3662,
+   3663,
+   3664,
+   3665,
+   3666,
+   3667,
+   3668
+  ]
+ },
+ "chronology": {
+  "tick": "4473933/268435456",
+  "decrement": [
+   0.10000000149011612,
+   0.08333329856395721,
+   0.0666666030883789,
+   0.0499999038875103,
+   0.03333320468664169,
+   0.016666505485773087,
+   -1.9371509552001953e-07
+  ],
+  "stop": 30,
+  "phase": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    0,
+    0,
+    0
+   ],
+   [
+    7,
+    0,
+    0,
+    0
+   ],
+   [
+    8,
+    0,
+    0,
+    0
+   ],
+   [
+    9,
+    1,
+    0,
+    8
+   ],
+   [
+    10,
+    2,
+    0,
+    18
+   ],
+   [
+    11,
+    3,
+    1,
+    29
+   ],
+   [
+    12,
+    4,
+    1,
+    39
+   ],
+   [
+    13,
+    5,
+    2,
+    49
+   ],
+   [
+    14,
+    6,
+    3,
+    59
+   ],
+   [
+    15,
+    7,
+    4,
+    69
+   ],
+   [
+    16,
+    8,
+    6,
+    79
+   ],
+   [
+    17,
+    9,
+    7,
+    89
+   ],
+   [
+    18,
+    10,
+    9,
+    98
+   ],
+   [
+    19,
+    11,
+    10,
+    107
+   ],
+   [
+    20,
+    12,
+    12,
+    116
+   ],
+   [
+    21,
+    13,
+    14,
+    125
+   ],
+   [
+    22,
+    14,
+    16,
+    130
+   ],
+   [
+    23,
+    15,
+    19,
+    130
+   ],
+   [
+    24,
+    16,
+    21,
+    130
+   ],
+   [
+    25,
+    17,
+    24,
+    130
+   ],
+   [
+    26,
+    18,
+    26,
+    130
+   ],
+   [
+    27,
+    19,
+    29,
+    130
+   ],
+   [
+    28,
+    20,
+    32,
+    130
+   ],
+   [
+    29,
+    21,
+    35,
+    130
+   ],
+   [
+    30,
+    22,
+    38,
+    130
+   ],
+   [
+    31,
+    23,
+    41,
+    130
+   ],
+   [
+    32,
+    24,
+    44,
+    130
+   ],
+   [
+    33,
+    25,
+    47,
+    130
+   ],
+   [
+    34,
+    26,
+    51,
+    130
+   ],
+   [
+    35,
+    27,
+    54,
+    130
+   ],
+   [
+    36,
+    28,
+    57,
+    130
+   ],
+   [
+    37,
+    29,
+    61,
+    130
+   ],
+   [
+    38,
+    30,
+    64,
+    130
+   ],
+   [
+    39,
+    30,
+    64,
+    0
+   ],
+   [
+    40,
+    30,
+    64,
+    0
+   ],
+   [
+    41,
+    30,
+    64,
+    0
+   ],
+   [
+    42,
+    30,
+    64,
+    0
+   ],
+   [
+    43,
+    30,
+    64,
+    0
+   ],
+   [
+    44,
+    30,
+    64,
+    0
+   ],
+   [
+    45,
+    30,
+    64,
+    0
+   ],
+   [
+    46,
+    30,
+    64,
+    0
+   ],
+   [
+    47,
+    30,
+    64,
+    0
+   ],
+   [
+    48,
+    30,
+    64,
+    0
+   ],
+   [
+    49,
+    30,
+    64,
+    0
+   ],
+   [
+    50,
+    30,
+    64,
+    0
+   ],
+   [
+    51,
+    30,
+    64,
+    0
+   ],
+   [
+    52,
+    30,
+    64,
+    0
+   ],
+   [
+    53,
+    30,
+    64,
+    0
+   ],
+   [
+    54,
+    30,
+    64,
+    0
+   ],
+   [
+    55,
+    30,
+    64,
+    0
+   ],
+   [
+    56,
+    30,
+    64,
+    0
+   ],
+   [
+    57,
+    30,
+    64,
+    0
+   ],
+   [
+    58,
+    30,
+    64,
+    0
+   ],
+   [
+    59,
+    30,
+    64,
+    0
+   ],
+   [
+    60,
+    30,
+    64,
+    0
+   ],
+   [
+    61,
+    30,
+    64,
+    0
+   ],
+   [
+    62,
+    30,
+    64,
+    0
+   ],
+   [
+    63,
+    30,
+    64,
+    0
+   ],
+   [
+    64,
+    30,
+    64,
+    0
+   ],
+   [
+    65,
+    30,
+    64,
+    0
+   ],
+   [
+    66,
+    30,
+    64,
+    0
+   ],
+   [
+    67,
+    30,
+    64,
+    0
+   ],
+   [
+    68,
+    30,
+    64,
+    0
+   ],
+   [
+    69,
+    30,
+    64,
+    0
+   ],
+   [
+    70,
+    30,
+    64,
+    0
+   ],
+   [
+    71,
+    30,
+    64,
+    0
+   ],
+   [
+    72,
+    30,
+    64,
+    0
+   ],
+   [
+    73,
+    30,
+    64,
+    0
+   ],
+   [
+    74,
+    30,
+    64,
+    0
+   ],
+   [
+    75,
+    30,
+    64,
+    0
+   ],
+   [
+    76,
+    30,
+    64,
+    0
+   ],
+   [
+    77,
+    30,
+    64,
+    0
+   ]
+  ],
+  "prior": [
+   1,
+   3,
+   6,
+   8,
+   10
+  ],
+  "unit": [
+   4392,
+   9276,
+   14652,
+   20520,
+   26880,
+   33732,
+   41076,
+   48912,
+   57240,
+   66060,
+   75372,
+   85176,
+   95472,
+   106260,
+   117540,
+   129312,
+   141576,
+   154332
+  ],
+  "guard": 2886
+ },
+ "claims": {
+  "S0": {
+   "stage": "S0",
+   "n": 128,
+   "mode": 64,
+   "source": "5812de7e36054555ffeb595931f1de30ebe34b7306082f4c11b27b6cf7ed2a8b",
+   "output": "bbf26a4df110c0aee4bc81550279a1fc3d56d4bca46097c86c26b2ec4e2de29e",
+   "using": {
+    "S0": [
+     59987736,
+     "ba0a591b297ae975992d392b9ddba7274866cbadd07356c6f8eee7bc7e9f9f8e",
+     "08fd69e8001aa6f74f072de4e0902322dc36c7f22deafc3a829a3ace3289c7ff"
+    ]
+   },
+   "audit": {
+    "Cleared": 1343209647,
+    "red": 767097659,
+    "tainted": 57664434,
+    "support": 14996806,
+    "terminal": 18384
+   },
+   "first": [
+    1,
+    28,
+    51,
+    54,
+    83,
+    100,
+    54,
+    28,
+    48,
+    66
+   ],
+   "peak": 2998566
+  },
+  "S1": {
+   "stage": "S1",
+   "n": 128,
+   "mode": 49216,
+   "source": "5812de7e36054555ffeb595931f1de30ebe34b7306082f4c11b27b6cf7ed2a8b",
+   "output": "77a3dc0480973f95ebdf5c7483003d09e390e39b45aeab0aaaabd84486513441",
+   "using": {
+    "S1": [
+     39508836,
+     "08756914ac1856745058fbf0e18fa34b412464325694e14719a80388ec7a831f",
+     "d5ea9d0e3c8dffe1b0ad83644ec9e9620e26192d2a196f46cab42cd1b7f490f7"
+    ],
+    "S0": [
+     59987736,
+     "ba0a591b297ae975992d392b9ddba7274866cbadd07356c6f8eee7bc7e9f9f8e",
+     "08fd69e8001aa6f74f072de4e0902322dc36c7f22deafc3a829a3ace3289c7ff"
+    ]
+   },
+   "audit": {
+    "Cleared": 660452756,
+    "red": 212718620,
+    "tainted": 20037842,
+    "support": 9877081,
+    "terminal": 4756
+   },
+   "first": [
+    1,
+    28,
+    51,
+    54,
+    83,
+    106,
+    54,
+    28,
+    48,
+    66
+   ],
+   "peak": 1663345
+  },
+  "S2": {
+   "stage": "S2",
+   "n": 128,
+   "mode": 65,
+   "source": "aa06fbd27b49c25b0f11fa55f37233cccc2f05a031203b7cfc74d06e78b3acf4",
+   "output": "bc02fdb9182b605b96c4db38a4a71fbcc74d8d5a411ef4a68712b7cc5bb4dfc1",
+   "using": {
+    "S2": [
+     3626404,
+     "a5b95dc4f78348b780c8ba4f19581efcc98a13e03fd9e1b14c0b483949cec347",
+     "688a8bf44ba89ca9a5394ef08318f5df59e4d92024d6f03b2a0ca14239416afe"
+    ],
+    "S1": [
+     39508836,
+     "08756914ac1856745058fbf0e18fa34b412464325694e14719a80388ec7a831f",
+     "d5ea9d0e3c8dffe1b0ad83644ec9e9620e26192d2a196f46cab42cd1b7f490f7"
+    ]
+   },
+   "audit": {
+    "Cleared": 1148037444,
+    "red": 1085580311,
+    "tainted": 130421259,
+    "support": 906473,
+    "terminal": 158
+   },
+   "first": [
+    1,
+    29,
+    52,
+    56,
+    88,
+    110,
+    56,
+    29,
+    49,
+    68
+   ],
+   "peak": 3573171
+  },
+  "S3": {
+   "stage": "S3",
+   "n": 128,
+   "mode": 72,
+   "source": "9fe3981ee83358ada0b28723b1d304bbc7b87ef6fb59a48de032f10869586656",
+   "output": "5db8a525d1da43b6656433627d8c79798a944c1f1b5fc4b3ced12d42153e1e32",
+   "using": {
+    "S2": [
+     3626404,
+     "a5b95dc4f78348b780c8ba4f19581efcc98a13e03fd9e1b14c0b483949cec347",
+     "688a8bf44ba89ca9a5394ef08318f5df59e4d92024d6f03b2a0ca14239416afe"
+    ]
+   },
+   "audit": {
+    "Cleared": 60914432,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    29,
+    0,
+    56,
+    89,
+    0,
+    56,
+    29,
+    0,
+    68
+   ],
+   "peak": 329760
+  },
+  "B0": {
+   "stage": "B0",
+   "n": 102,
+   "mode": 64,
+   "source": "a04164071f25c5353380787f388699aae822af2693e67461ba3621175d822f8c",
+   "output": "65e83aeb31cf910a04a14f8b2f1d2caf8da9b919b96f97b41c3bc3f50dfa4969",
+   "using": {},
+   "audit": {
+    "Cleared": 170278402,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    28,
+    53,
+    57,
+    0,
+    0,
+    57,
+    31,
+    50,
+    68
+   ],
+   "peak": 427201
+  },
+  "XA": {
+   "stage": "XA",
+   "n": 109,
+   "mode": 64,
+   "source": "44ddef6c8e336777bb75eb9c84c7359f9733fe67e34b5cf69a4d6bc230c33c45",
+   "output": "15e6c99ee8cf87974860563ec074b74b3d7aca16739c431ff313fee8fc5de9ac",
+   "using": {
+    "XA": [
+     20482980,
+     "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+     "aaad25b152bb4bd8f66a95a61c76f7c428a6476aa368d45585c1ae2a18c67049"
+    ]
+   },
+   "audit": {
+    "Cleared": 1362997652,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    28,
+    51,
+    54,
+    83,
+    0,
+    54,
+    28,
+    48,
+    66
+   ],
+   "peak": 3790098
+  },
+  "XB": {
+   "stage": "XB",
+   "n": 83,
+   "mode": 64,
+   "source": "55151280b733794576cfa909aefd613aeb2069a690727dd9bcd55afa518f8dfb",
+   "output": "778a95d0349ab36eca39c64dcec3c58dab51aa6b20c720d1b3805bfa440ecdc6",
+   "using": {
+    "XB": [
+     7623720,
+     "dce3a374ef69ab8df1a38637671399651575d90394bc87c7343ea686ee125d95",
+     "79258d06461757f99d8da7d1b6fe3f8baa123e0879be031304f942ebc551347e"
+    ]
+   },
+   "audit": {
+    "Cleared": 330603203,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    28,
+    53,
+    57,
+    0,
+    0,
+    57,
+    31,
+    50,
+    68
+   ],
+   "peak": 1283080
+  },
+  "H0": {
+   "stage": "H0",
+   "n": 77,
+   "mode": 49216,
+   "source": "3249a2cd794759ee4fdd0ada3dfec6f9b00d29bb57eccf455645da49f08ea763",
+   "output": "3c932f123b0f69d23e601f41b1d4756eaf6cbb17a37a22f68eae78d7e257d928",
+   "using": {
+    "XA": [
+     20482980,
+     "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+     "aaad25b152bb4bd8f66a95a61c76f7c428a6476aa368d45585c1ae2a18c67049"
+    ]
+   },
+   "audit": {
+    "Cleared": 806009169,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    1,
+    1,
+    29,
+    52,
+    0,
+    29,
+    34,
+    1,
+    28
+   ],
+   "peak": 4869594
+  },
+  "H1": {
+   "stage": "H1",
+   "n": 71,
+   "mode": 49216,
+   "source": "0ff166e35d0f1401c93cf771e08702f1f4c633410438b24c3f74d634ac216954",
+   "output": "ecc695346369fa5a8a005c672bc635b816741fd0ed69216d262baa5367b2628a",
+   "using": {
+    "XA": [
+     20482980,
+     "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+     "aaad25b152bb4bd8f66a95a61c76f7c428a6476aa368d45585c1ae2a18c67049"
+    ]
+   },
+   "audit": {
+    "Cleared": 1558544663,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    1,
+    1,
+    19,
+    36,
+    54,
+    19,
+    1,
+    1,
+    19
+   ],
+   "peak": 6936978
+  },
+  "H2": {
+   "stage": "H2",
+   "n": 65,
+   "mode": 64,
+   "source": "0ef47826ee93e483c3ce7346df9591f6a5518fa4a8c9dd14bb5add6b165de411",
+   "output": "927cd0f6bc4193e432211ccd612067729c00f328ad58927fd81f53877eb84bc0",
+   "using": {
+    "XA": [
+     20482980,
+     "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+     "aaad25b152bb4bd8f66a95a61c76f7c428a6476aa368d45585c1ae2a18c67049"
+    ]
+   },
+   "audit": {
+    "Cleared": 775167761,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    1,
+    1,
+    17,
+    36,
+    53,
+    17,
+    1,
+    1,
+    17
+   ],
+   "peak": 2448844
+  },
+  "HB": {
+   "stage": "HB",
+   "n": 49,
+   "mode": 64,
+   "source": "bbbaaae3afa745681ce8dd1759879b5d8257bc7e4a47c22ab5263154fe1072af",
+   "output": "924dd4bda3b817660a8b0448917b5cada5e2916a81a356b4a2f21aa99fa1f747",
+   "using": {
+    "XB": [
+     7623720,
+     "dce3a374ef69ab8df1a38637671399651575d90394bc87c7343ea686ee125d95",
+     "79258d06461757f99d8da7d1b6fe3f8baa123e0879be031304f942ebc551347e"
+    ]
+   },
+   "audit": {
+    "Cleared": 215140495,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "first": [
+    1,
+    1,
+    1,
+    17,
+    0,
+    0,
+    17,
+    1,
+    1,
+    17
+   ],
+   "peak": 1402995
+  }
+ },
+ "volume": {
+  "S0": {
+   "count": 14996806,
+   "x116": 8386,
+   "lastNonempty": 127
+  },
+  "S1": {
+   "count": 9877081,
+   "x116": 3136,
+   "lastNonempty": 127
+  },
+  "S2": {
+   "count": 906473,
+   "x116": 1,
+   "lastNonempty": 127
+  },
+  "XA": {
+   "count": 341383,
+   "first": 51,
+   "last": 109,
+   "charge": 57,
+   "cuts": {
+    "H0": [
+     2408,
+     3732,
+     2559,
+     1208,
+     0
+    ],
+    "H1": [
+     12201,
+     3747,
+     2560,
+     1680,
+     2715
+    ],
+    "H2": [
+     326774,
+     3748,
+     2560,
+     1680,
+     73991
+    ]
+   }
+  },
+  "XB": {
+   "count": 127062,
+   "first": 53,
+   "last": 83,
+   "charge": 60,
+   "cuts": {
+    "HB": [
+     127062,
+     3748,
+     2560,
+     1680,
+     29605
+    ]
+   }
+  }
+ },
+ "official": [
+  [
+   "1",
+   "2",
+   120,
+   120,
+   0
+  ],
+  [
+   "2",
+   "4",
+   266,
+   287,
+   21
+  ],
+  [
+   "4",
+   "3b",
+   105,
+   122,
+   17
+  ],
+  [
+   "3b",
+   "5",
+   113,
+   128,
+   15
+  ],
+  [
+   "5",
+   "6",
+   134,
+   161,
+   27
+  ],
+  [
+   "6",
+   "7",
+   481,
+   620,
+   139
+  ],
+  [
+   "7",
+   "9",
+   330,
+   399,
+   69
+  ],
+  [
+   "9",
+   "10a",
+   177,
+   235,
+   58
+  ],
+  [
+   "10a",
+   "11",
+   199,
+   226,
+   27
+  ],
+  [
+   "11",
+   "12",
+   142,
+   186,
+   44
+  ],
+  [
+   "12",
+   "end",
+   237,
+   350,
+   113
+  ],
+  [
+   "end",
+   "registered",
+   47,
+   53,
+   6
+  ]
+ ],
+ "scripts": {
+  "Harp.lean": "415724f63d6677b79cdf55efd1ea6b401dea85c22f7b81fe4f8ec641ca81392f",
+  "harp_arm.py": "96339ff11266db3d378d5fa9c3a75dbaa528331b2eeb3b800d080a7f71ef850d",
+  "harp_axis.py": "4cd216324d141722db864015a8caf9964c6e01bd334d8ccd8b3e4de9e7d3c0fb",
+  "harp_base.py": "d5d8f425ca3777181c4520497d6a7d802c5b1562b69a4852e185460d6613dba3",
+  "harp_blind.py": "d0c9dfd4040a11c01809598b85916180ce93d6b755468371949a91097a6ee0b5",
+  "harp_gate.py": "7eb7c0ac4c8a0450d07d083dc3f9cfc4fcc1de41214af257c172b80ee04c08d6",
+  "harp_gear.py": "3fb97a142c189e0218e71d15069add174671e375fe373d988224575482ad971d",
+  "harp_high.py": "4d1378eb19dbd95ff93e653229d0dc161597b27df8096aea21aaa96fd8a7b4be",
+  "harp_jamb.py": "98417e35c54a1e65c30ef14df4ea1a3c5e7c19b3d09edaacf002b404f733d8ff",
+  "harp_lift.py": "5349edd88dede2f1114208c83de07b8bbde76327ac355327245c4430e4ac21ea",
+  "harp_live.py": "a5ee19557f0d820b75304572d7535e203d4f190c0ed8ce4a19b7d1ebfa211ec4",
+  "harp_map.py": "8d1ef89c1d1e72a4b9c661498c29c9e463fd8f17441ae4b707c8019971f3043b",
+  "harp_nodes.py": "81c503fb4862ddd52b264a25117a9cefd1b29138c09b778f6a9bbbb774de94b3",
+  "harp_pair.py": "d45b212f4aa9102eba35cd4af9840a79b22eeaf341377ebebf9150636e7b827c",
+  "harp_probe.py": "ec779305891040c50766bd8817441361968dc8c175747222908bc03134f684d8",
+  "harp_red.py": "bcea4860eba1a87ef7cb349cc03c892240fa85c6d686b8d8ea59ae85c00cfc85",
+  "harp_start.py": "a80e82709b843aaa56e3c0a92c7e82627f39e1e6eefd6cc50edbc810e3c4b7fc",
+  "harp_strong.py": "15e33d818a9698775a94d654d329258f7c74e0c5a8b3bf730fc1471f168ebaff",
+  "harp_sync.py": "adcaf948c3392d8ef8a86dd89e8e1c9b9b858960be79355197ff34e0a22daba9",
+  "harp_test.py": "76775bb06f33fe8fce7e006607ebafc2f8303a35cd49d449edbef761aec2bbac",
+  "harp_weir.py": "5e6a3f38d570e80c79a612504187d6c4971ba93292ca7ab2c85a53ac0e02ebae",
+  "Plumb.lean": "1f97b1ed2b046cf8b170b8f36b7bc32bc949ceaec1e3973349ba30ed87b519d2",
+  "verify_harp.py": "aec2860ce6f5b6abe66e8a4d5d05f573c6ff27b6c8b13447bee44edc0fb331e4"
+ },
+ "tests": {
+  "suite": {
+   "wire": "c7f3c2543b31380265d9e10748df41813411868918c84ad5799579d66024c393",
+   "st": 3389,
+   "base": 2298,
+   "end": 2887,
+   "campaign": "3a94f4e68eeb814f4f79ea24b3d86ac2986d702eb850f61dfcbd5cd8a7a081fd",
+   "ride": {
+    "omitted": "input example",
+    "count": 9
+   },
+   "cycles": [
+    [
+     84,
+     [
+      3730,
+      -2560
+     ],
+     0,
+     0,
+     0,
+     0,
+     160
+    ],
+    [
+     85,
+     [
+      3732,
+      -2557
+     ],
+     0,
+     0,
+     0,
+     0,
+     160
+    ],
+    [
+     86,
+     [
+      3732,
+      -2557
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     87,
+     [
+      3732,
+      -2556
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     88,
+     [
+      3732,
+      -2556
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     89,
+     [
+      3732,
+      -2555
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     90,
+     [
+      3732,
+      -2555
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     91,
+     [
+      3732,
+      -2554
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     92,
+     [
+      3732,
+      -2554
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     93,
+     [
+      3732,
+      -2553
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     94,
+     [
+      3732,
+      -2553
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     95,
+     [
+      3732,
+      -2553
+     ],
+     1,
+     0,
+     0,
+     0,
+     -105
+    ],
+    [
+     96,
+     [
+      3732,
+      -2554
+     ],
+     1,
+     0,
+     1,
+     -26.2353,
+     -105
+    ],
+    [
+     97,
+     [
+      3732,
+      -2554
+     ],
+     1,
+     0,
+     1,
+     0,
+     -131.2353
+    ],
+    [
+     98,
+     [
+      3732,
+      -2555
+     ],
+     1,
+     0,
+     2,
+     -46.933502,
+     -131.2353
+    ],
+    [
+     99,
+     [
+      3732,
+      -2556
+     ],
+     1,
+     0,
+     3,
+     -57.0995,
+     -151.9335
+    ]
+   ],
+   "expand": 10993,
+   "survive": [
+    9043,
+    1950
+   ],
+   "pairs": 1005,
+   "hot": 295,
+   "other": {},
+   "edges": "b3f9d44ef44930d505c1186c4add0960e02470e358d281f80af21c9080417512",
+   "evidence": {
+    "(0, 19)": [
+     3683,
+     -2465
+    ],
+    "(0, 28)": [
+     3673,
+     -2493
+    ],
+    "(0, 63)": [
+     3697,
+     -2594
+    ],
+    "(0, 82)": [
+     3691,
+     -2616
+    ],
+    "(0, 101)": [
+     3593,
+     -2637
+    ],
+    "(0, 120)": [
+     3502,
+     -2608
+    ],
+    "(1, 19)": [
+     3683,
+     -2465
+    ],
+    "(1, 28)": [
+     3673,
+     -2493
+    ],
+    "(1, 63)": [
+     3698,
+     -2588
+    ],
+    "(1, 82)": [
+     3727,
+     -2565
+    ],
+    "(1, 101)": [
+     3732,
+     -2559
+    ],
+    "(1, 120)": [
+     3732,
+     -2607
+    ]
+   }
+  },
+  "pressure": {
+   "physical": {
+    "start": 2475,
+    "path": {
+     "omitted": "input example",
+     "count": 13
+    },
+    "data": "2dfb7739c9ae20fd9a06a69fb50af33a98697743e2cbd092c552925343e3890a",
+    "strong": 14,
+    "frames": [
+     [
+      107,
+      [
+       3731,
+       -2526
+      ],
+      90,
+      160,
+      "Normal",
+      1,
+      0
+     ],
+     [
+      108,
+      [
+       3732,
+       -2525
+      ],
+      0,
+      32,
+      "Climb",
+      1,
+      0
+     ],
+     [
+      117,
+      [
+       3732,
+       -2525
+      ],
+      0,
+      0,
+      "Climb",
+      1,
+      0
+     ],
+     [
+      118,
+      [
+       3732,
+       -2526
+      ],
+      0,
+      0,
+      "Climb",
+      1,
+      1
+     ],
+     [
+      119,
+      [
+       3732,
+       -2526
+      ],
+      0,
+      0,
+      "Climb",
+      1,
+      1
+     ],
+     [
+      130,
+      [
+       3732,
+       -2544
+      ],
+      0,
+      0,
+      "Climb",
+      1,
+      19
+     ],
+     [
+      131,
+      [
+       3732,
+       -2546
+      ],
+      0,
+      0,
+      "Climb",
+      1,
+      21
+     ],
+     [
+      132,
+      [
+       3732,
+       -2546
+      ],
+      0,
+      0,
+      "Dash",
+      0,
+      24
+     ],
+     [
+      133,
+      [
+       3732,
+       -2550
+      ],
+      0,
+      -240,
+      "Dash",
+      0,
+      26
+     ],
+     [
+      134,
+      [
+       3729,
+       -2555
+      ],
+      -170,
+      -290,
+      "Normal",
+      0,
+      29
+     ],
+     [
+      148,
+      [
+       3698,
+       -2622
+      ],
+      -109.33319,
+      -290,
+      "Normal",
+      0,
+      64
+     ],
+     [
+      149,
+      [
+       3696,
+       -2627
+      ],
+      -104.99985,
+      -274.99997,
+      "Normal",
+      0,
+      64
+     ]
+    ]
+   },
+   "driver": {
+    "now": [
+     "tested 149 miss 0 terminal 0",
+     [],
+     "d2c47ae8148d1b12e8f921b22b544662c7e30049e5b7ce7027cc375ce43f6f16",
+     "9e0bd24858fcd78b8219fa269c4f37f4095f29f476599877eb87a35a44e94ca0"
+    ],
+    "early": [
+     "tested 149 miss 1 terminal 0",
+     [
+      119
+     ],
+     "c12b3cdd71d187fcb28abae9318b85f061344fb668d1a3d9b648b6b7bd756fa3",
+     "597c995a699cb2c4ab4a686d0240e97514054261b5a08c8a0f8c5d0facfe1461"
+    ],
+    "colder": [
+     "tested 149 miss 1 terminal 0",
+     [
+      134
+     ],
+     "78c00ced73b4ef84eb5d43f9ff3028337dda6f0af0078cf9c8046d45533dd295",
+     "b3aeabb8ff3b5001a6bd56f67d12dbb75fdc1e1b8f38aa0dbdba0501aa581882"
+    ]
+   }
+  },
+  "steps": {
+   "warm": {
+    "receipts": {
+     "64": [
+      1005,
+      0,
+      0
+     ],
+     "49216": [
+      1005,
+      0,
+      0
+     ]
+    },
+    "src": "d2c47ae8148d1b12e8f921b22b544662c7e30049e5b7ce7027cc375ce43f6f16",
+    "probes": "b3f9d44ef44930d505c1186c4add0960e02470e358d281f80af21c9080417512"
+   },
+   "static": {
+    "receipts": {
+     "64": [
+      710,
+      0,
+      0
+     ],
+     "49216": [
+      710,
+      0,
+      0
+     ]
+    },
+    "src": "1dba702fe9bea1dad8d66f43392660f55d24ad4bb98d2161c3da07b2af897b8a",
+    "probes": "b3f9d44ef44930d505c1186c4add0960e02470e358d281f80af21c9080417512"
+   }
+  },
+  "adversary": [
+   {
+    "guard": false,
+    "ceilings": [
+     [
+      0,
+      2614,
+      2614
+     ],
+     [
+      1,
+      306,
+      306
+     ],
+     [
+      2,
+      2614,
+      2614
+     ]
+    ],
+    "sha": "16e844bb8dff09c5b98adbc6c22f191a281e009b780d422bc2246b61fc810c93"
+   },
+   {
+    "guard": true,
+    "ceilings": [
+     [
+      0,
+      2374,
+      0
+     ],
+     [
+      1,
+      306,
+      306
+     ],
+     [
+      2,
+      2374,
+      306
+     ]
+    ],
+    "sha": "862be8ada011e75c2e64fbb36b8d2a68a8262a9121a5540999ffbb09162bde24"
+   }
+  ],
+  "negative": {
+   "broken": {
+    "day": 116,
+    "x": 44,
+    "y": 58,
+    "tag": 8
+   },
+   "reason": "failed clearance 128 1 1",
+   "through": 127
+  }
+ },
+ "canary": {
+  "aligned-colder.out": "b3aeabb8ff3b5001a6bd56f67d12dbb75fdc1e1b8f38aa0dbdba0501aa581882",
+  "aligned-early.out": "597c995a699cb2c4ab4a686d0240e97514054261b5a08c8a0f8c5d0facfe1461",
+  "aligned-now.out": "9e0bd24858fcd78b8219fa269c4f37f4095f29f476599877eb87a35a44e94ca0",
+  "aligned.input": "2dfb7739c9ae20fd9a06a69fb50af33a98697743e2cbd092c552925343e3890a",
+  "aligned.json": "e8c4aa2a83c6a8756d73ec1de6507afa36803969db4f1225dd83f63373ffd8e6",
+  "direct-early.out": "9e0bd24858fcd78b8219fa269c4f37f4095f29f476599877eb87a35a44e94ca0",
+  "direct-now.out": "9e0bd24858fcd78b8219fa269c4f37f4095f29f476599877eb87a35a44e94ca0",
+  "input": "b3f9d44ef44930d505c1186c4add0960e02470e358d281f80af21c9080417512",
+  "names.json": "603dbc9ef82590021f327a58a1f1e1425e87f31e5e409ebd34d5d42c2f04dcaa",
+  "proof.json": "797b08c925e4a646aa2b3bcb9ab16287b91060a25b70a2af88caf28c63771603",
+  "strong.input": "954dfa0af3de33a62df2134c9235ef79022e7da21303e45aed16bb56cfb69f65",
+  "strong.json": "514b8c1132b0ec662c9f2124c30d240a7e06620518b1df68092234cb94a56986"
+ },
+ "logic": [
+  "'Harp.follows' does not depend on any axioms",
+  "'Harp.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.simulate' does not depend on any axioms",
+  "'Harp.atMostMin' depends on axioms: [propext, Quot.sound]",
+  "'Harp.schedule' depends on axioms: [propext, Quot.sound]",
+  "'Harp.later' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.first' depends on axioms: [propext, Quot.sound]",
+  "'Harp.noReturnThreat' depends on axioms: [propext, Quot.sound]",
+  "'Harp.finalCold' depends on axioms: [propext, Quot.sound]",
+  "'Harp.finalWarm' depends on axioms: [propext, Quot.sound]",
+  "'Harp.finalWarmLoose' depends on axioms: [propext, Quot.sound]",
+  "'Harp.coldRidge' depends on axioms: [propext, Quot.sound]",
+  "'Harp.warmRidge' depends on axioms: [propext, Quot.sound]",
+  "'Harp.afterSensor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.armCeiling' depends on axioms: [propext, Quot.sound]",
+  "'Harp.horizon' depends on axioms: [propext, Quot.sound]",
+  "'Harp.line' depends on axioms: [propext, Quot.sound]",
+  "'Harp.span' depends on axioms: [propext, Quot.sound]",
+  "'Harp.activationA' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.activationB' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.zones' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.priceA' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.priceB' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.twoEdges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Harp.manyEdges' depends on axioms: [propext, Quot.sound]",
+  "'Harp.core' depends on axioms: [propext, Quot.sound]",
+  "'Harp.aggregate' depends on axioms: [propext, Quot.sound]",
+  "'Harp.west' depends on axioms: [propext, Quot.sound]",
+  "'Harp.eastCheck' does not depend on any axioms",
+  "'Harp.westCheck' does not depend on any axioms",
+  "'Harp.clockCheck' does not depend on any axioms"
+ ],
+ "prices": [
+  129,
+  129,
+  129,
+  129,
+  129,
+  129
+ ],
+ "loops": [
+  129,
+  166,
+  142
+ ],
+ "door": 169,
+ "common": 237,
+ "core": 453,
+ "arms": [
+  [
+   829,
+   925,
+   1030,
+   1028,
+   1050,
+   1229,
+   1032
+  ],
+  [
+   911,
+   1007,
+   1112,
+   964,
+   986,
+   1165,
+   968
+  ]
+ ],
+ "prior": {
+  "first6": 738,
+  "toK": 157,
+  "mid": 811,
+  "first9": 1549,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1726,
+   1712
+  ],
+  "after9": [
+   802,
+   884
+  ],
+  "lower": 2351,
+  "west": 2433,
+  "ms": 39967,
+  "westMs": 41361,
+  "upper": 2887,
+  "gap": 536,
+  "optimal": false
+ },
+ "bill": {
+  "first6": 738,
+  "toK": 157,
+  "mid": 811,
+  "first9": 1549,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1726,
+   1712
+  ],
+  "upper": 2887,
+  "optimal": false,
+  "after9": [
+   829,
+   911
+  ],
+  "lower": 2378,
+  "west": 2460,
+  "ms": 40426,
+  "westMs": 41820,
+  "gap": 509
+ },
+ "gameAdvanced": false
+}

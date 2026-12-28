@@ -1,0 +1,1780 @@
+{
+ "parents": {
+  "dovetail5": "feb2b26c97d265a4b158e3cacee6df8de6c899d47c29c6f82adba8ee74c13c22",
+  "linchpin6": "1323642e4867069fe2060e1b4edddd56a1294a11e297742410ef6ab4a206babb",
+  "vernier11": "164b35f41043d54d8798e6c3e60a7b5b20942f81627913d40c51937a6eb18b1e",
+  "siphon": "c98f59f8f905e9a6cfb3fb66e50ac8eeab9982f97fadee966a3acc2e9f76b36d",
+  "channel6": "44aa203dedaab53bd07c861ed0342670413e9c151d4cf92204e7e3582a66a42f",
+  "foundry6": "72ae7e50ede3c651f7e1101c6f94786fbc7c2d09cbf8bb9821f9990f97981a68",
+  "beam3": "6e400c126634299742b5d9268977910a6160433be05f7ed865a90a3de8ea4cb8",
+  "viaduct": "8f3eb06634dca74c8c43f094fb4d83f17af46c396b57836f2651fee1c3975e76",
+  "archway10": "0fbe70959d1ba83231c9cd1e2f0ba36bae9e024cd033462f886ac18f622f49af",
+  "Player.cs": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+  "Actor.cs": "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+  "LedgeBlocker.cs": "c289eb8969b782bc174bcc410a806de856770ee5b0fba049d70286c59b48de31",
+  "Level.cs": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+  "Spikes.cs": "96e594472477244c285875a25a8cf7fff513a8c74fcd059550bc301512428ed0"
+ },
+ "files": {
+  "Bits.lean": "85dca7ab60e8000a9d1f488094a6bca358afa679c309d7ddcd600fa64ebf2ac7",
+  "cabank.py": "541eb3ef89ebc2957beccb2d7b6258654b9a4476df6c04069e4a64a1bee69330",
+  "cabid.py": "dd07e3759d19fca2ae599e0983964caf9e3b7096a2445fbbc749e65357b7b812",
+  "cacharge.py": "276aacd21be50e1dfdd11822ea69e18fc843552f1edd2c57113665dcf9b7910f",
+  "caclearing.py": "8974ef58338cd54c57939da8376dd5a0cab3e485301b85a1d06a8684a6a86324",
+  "cadive.py": "692d94885442a0f0eaa18828a0988c1cb4bd4b2104b5ce97a343c232f2d7efba",
+  "caextra.py": "d942f66a01f96b44150798b7afcb9676be830ba8f97e492b92f66bc8a45ba994",
+  "cameo.py": "125396e0295afe1eb0e808a08d2918a44043bd792119c3ef8cf2630431384c1a",
+  "canyon.py": "aaac107a547b47755dcd4d4fbebf4a9aeda750572efed5c48795cc4c9ec3d64a",
+  "caplate.py": "fdd6dc2aad2d4777ce801e0185c9780b94e4cb0ca2c7636332b72d0eed13fd6b",
+  "caprice.py": "a834ec13a86aa225009229b1772a63dccc331448a18307242e995580fdadcba3",
+  "caproof.py": "308105d477a21859d7072bfd8e2b8ea66f76fcebf25749809189891c2f310da6",
+  "casebill.py": "d61ceda8c120b89f3398ec07388927a5a51d1657e598f71060f4aa276b1e2f6d",
+  "Casement.lean": "3cde8e8cf6b8527c9a203e36d6f663ab52d6743f74fc16ca1bd591b7e9010ab1",
+  "casement.py": "f8257489272fc39665b1a1f5dbcabe107dd6707ca58521263e9c6817f343d38b",
+  "cashistory.py": "87efa07bf21d7e2bab69f69254a490b2f060c74a059ad94df0c5ed8594395692",
+  "casouq.py": "2a7c1ab947770b84ed73ffc784a91a152594c8e0136f88b17cb4162f8af83c64",
+  "caspeed.py": "f3701558e9397715afb35dc34e8f574c15ff659fda70992fa2eaad4283d25aac",
+  "casplits.py": "b6d0e95dc14ab89adabeedb317cefb77de83c5c6d7d821b38af542e26f3652c1",
+  "castable.py": "d662f6efcfb5e281836e8e397c2ca0792dd45c5bb53d868e1d699e8aabaa8ee5",
+  "castle.py": "c5b9ca9fdc155c9bcf831766289e12863d8b833bb187b601626b71d8053c117e",
+  "catap.py": "882147effdb938bd855230276ed562888fa69b47469c44be4af1db5157dbb556",
+  "catariff.py": "14f7d628a869e9158b5f8ac858d8dbf0a1edb64e54acd943d8d331501f3ca1b2",
+  "cavel.py": "67326704ba6806ea27771fd0cc72279a6862ee4a2c9d395c8b802a2ea250527e",
+  "checks/awake-101.out": "95a293f8305530b8a3f0a792543f2fd264c7ea830abc988700ae558bf2d3a427",
+  "checks/awake-108.out": "a4dc49a8159e98d9be3a8cc579a96a5ac7029963e3701ec24c413f701fda5537",
+  "checks/awake-114.out": "1145985c20204512928f39e9a92359461bea665ecfa1e34964867b72b3c11f76",
+  "checks/awake-120.out": "f363d986b37f92b65b7960b07cf4c2cec0f2a29782ed96aca9db6050b26bd541",
+  "checks/awake-125.out": "601c4a0095fe386487f6acb6bb9ed67d334c4867d1000f2206a500466333cff4",
+  "checks/awake-18.out": "5aa85c5c752ad56d0758df2ff418b742b71c8e08738e2711dfac6caf9e7f2c1d",
+  "checks/awake-31.out": "91c9f32744c3ed12d40ef2fe5cb7b1957840e012ad863a7f6d6e1c11c265a163",
+  "checks/awake-42.out": "8b628a6c116a0ca2a67fbd61b82b25db9d94b022b4227447c8eceec4c11211d5",
+  "checks/awake-51.out": "d82aab207e765ea535effd24df6fe10f871c2a080f26bb6ab9f9acc0af045df2",
+  "checks/awake-60.out": "0375cbc5769580519b821de44f5b2b539c4f0710badc8f189ab4e5bdd4f3ddd9",
+  "checks/awake-69.out": "d3d024625c744138afdc72346341fc233411960482232feab84b1ead0cf46314",
+  "checks/awake-78.out": "4d6e86dc2d4c2db277a086da535a31f0f027dff7f8606970d7a7452e57b41e31",
+  "checks/awake-86.out": "8a39f55bcbe45f8400628be6a092ea24be6acf9c49dc69a94d55208d2235d838",
+  "checks/awake-94.out": "106860d4ae32e3663cf452e36c03c7ad24a0754386c0b8127aa9cfa326afa5f3",
+  "checks/awake.cpp": "2e3ce2a41816b2564beb0d6e02c343f1e8ed110a05250acbacd2f61715ddb984",
+  "checks/awake.entry.json": "4497a267163144703cda6b72de52738df324980efa4ec538c66c76345803a95d",
+  "checks/awake.gz": "9f092812891c19325fdbe0a221ad8412623470072f4393e1dd7e40e1efb0a341",
+  "checks/awake.out": "d6499e6a329ca4a7161bed2ef11644399f24a5770d2b1e2d4f7afc5bb9c2bdb5",
+  "checks/hotA.clock": "d0e8edf4cf094f7004d2a0bd6af968a3af650ac7269292ee8d9a8bd218b73cf5",
+  "checks/hotA.cpp": "549d33a4080cd580e135aaf3fbb1d019059ae0f794bc79bb899ea58797213ba6",
+  "checks/hotA.out": "17ea2b60635594b0a343e87b063d05dd42f4df061adc5e98848ab7f0d7fb0740",
+  "checks/hotA.quotes.gz": "97d9dbd5e9d31db6838386d8c838e9656154eb97947e72dc74c17d48c9daac0f",
+  "checks/hotW.clock": "d9e220c1c9234ba8b081d6608b66475df6d7623aacae23c44f510e75fcabe9ee",
+  "checks/hotW.cpp": "80a0e9f304b39b1b4d6afacc47b340f6ee7518e44163ae082b3d2f094a18223b",
+  "checks/hotW.out": "2687630e2028d6842c2ffe59269955a1b6a4d839fdc692a0c1ad9288deaf7500",
+  "checks/hotW.quotes.gz": "be38d9e42a591848a537d108401472355f8c711f4332cf0a21081255e26fbed9",
+  "checks/night-101.out": "6f4060e2936c6a798a61c8b08666af114f8822f271403e74abe5dcafd40ff7b2",
+  "checks/night-108.out": "db35ca9f136c59768e5cc8a42fd572da71f4a6ad1cda5413da9e7a45e3bc23e5",
+  "checks/night-114.out": "6267f457a87fe5b6945d99afddf54ef01e0a183c5e11bc462c76b1a8bd98447d",
+  "checks/night-120.out": "966f6c00ec87d6d24487f65f2ac3da6600c6b97d916a6eaeefa7404cfee4f80b",
+  "checks/night-125.out": "91f53aee057f24b6d8a62b1206d258bd3ed2f2c654cb104fc65c5f7db0717890",
+  "checks/night-129.out": "551707ab70deacff2a9f2412632cb9a8eb36c25b6afefae6686ec8772995cb3d",
+  "checks/night-18.out": "6c36d5583677d03a9977bc82f3c84d35c3988a7bcbd0019e7aa671ee8c128704",
+  "checks/night-31.out": "2dff31c71045f99842da0412168d412e661b92b40179ddbcb50b56d25ec15212",
+  "checks/night-42.out": "944bd3206fb2fbf16ca0e45add6948a09db138bd4b36f37e9856b73b755d500d",
+  "checks/night-51.out": "e20c6127cb6b88047ae84b8f1cd8e7a64abca707c13921f0900f775cdccfbb96",
+  "checks/night-60.out": "6dd5aed3da9b2d65d5f8afee0189fa68ed969d381599dcc73f5cafdb99a58086",
+  "checks/night-69.out": "3390fbb8f89cf432e44b507ac632f7bf2ae2ea0f904e6b0c760dd6f643c91549",
+  "checks/night-78.out": "e4236ccc03d58604a5c09dc9c42d5117ed9d2afe27655210a44663032fc40295",
+  "checks/night-86.out": "c837399289aa44ad3a093214f168577a0ea9c17bb60df5a00e13f091e70a8232",
+  "checks/night-94.out": "526b7e6325fa421e262600fd57e2b71d589f820cc1520e3f8aaeb8638bccc63d",
+  "checks/night.cpp": "604531c3961f2f9ea4daa77cb9b3b2a60cde9afe00b033e9d3c6a27e67400881",
+  "checks/night.entry.json": "532453707efc0ec19b720f51b40532da68ec8fa29d3d27cbf16f3d48eb6e4ba9",
+  "checks/night.gz": "bd04f6ac6e9b0b783d7a2a2c885f6f472cf0304771d9c3f86b6c28426fc328f9",
+  "checks/night.out": "2384d6714327b7a9a467af42bf866731cefa6ef2dae400d6277583afc8326265",
+  "checks/rateA.clock": "86b6b605a7536c50aec2cbe3fe5b4101d72f7be3728c25c8cc89bcd4ca3f5bc0",
+  "checks/rateA.cpp": "1415cafcea35408c5fe419bc9aa9058fad144c7bf920e8ae1aec02162d614d9f",
+  "checks/rateA.out": "3bbb0e8fa1d73d3448cb29b9ca9f5217aba8bdebc06c87dea8be144a79f2d1a7",
+  "checks/rateA.quotes.gz": "0206832039648c18ff33f70a30eb63248282b35864df6edc4ada16e4f436c35e",
+  "checks/rateW.clock": "22be14e6f8c39bb5a93ad2055ea4e8aa3ffd6772058c3b8c0003e6b02aaf4186",
+  "checks/rateW.cpp": "3cdaa276e3d3a70159778371e672469aeffb3b6d7f8388b5efa8d2e954cfb79e",
+  "checks/rateW.out": "870863a178972649ca45157ec7886665eceeda97e81648f3c38d92c11bdac2e3",
+  "checks/rateW.quotes.gz": "d64cb9a13a7074c50b48f5177f86f8cb694fb1b1428e8b590eee7316848f8b54",
+  "checks/sead.entry.json": "ac4808a1859f4ae4f54bbe47d0a6c5c35ca906d5617eed5eb7f6d8159347a651",
+  "checks/sead.gz": "e57e73effaf610b9181cd0e4221b8e0a54fd1def985f5076115691e98bd80b56",
+  "checks/specA.clock": "2f2d582afd20a6dd883d728930cfdeea1998db37e5651b7e5d4ac1bc9cc5c957",
+  "checks/specA.cpp": "212db479f4a6ceee964cfe9fc6f2b1b16ccfee8ca16ad9f97cebcb35c8664836",
+  "checks/specA.out": "b2a515cc79526e36f463d9a99e236096c8d1cf1582b81f0f84dc7a135aee68da",
+  "checks/specA.quotes.gz": "4c71141d007a05f20822a8103c7f9bcc22efb6415d7303bf6ebefd17b6fc1c02",
+  "checks/specW.clock": "42e1dbe5bec60f51dc4e82056b6b17cd0d7f626a06924749d19be475acadf2f7",
+  "checks/specW.cpp": "3c1e106fee01a993195a3b45f3058650663b5e9de2cd5e3586dc1407a8e44deb",
+  "checks/specW.out": "92aa0e6226171c7be445eed3c125502170ba457a9054a234fda5b95bd34515d4",
+  "checks/specW.quotes.gz": "c1ee7ce2140d7cc80708a7630b758cd3831aa9a233fb513ea4c1a734f3c3b5e5",
+  "checks/wharves.entry.json": "68866148dc63b720b5681495543b6f3270c16f7a0b62568a4c350a6ec49e01fd",
+  "checks/wharves.gz": "386b8f376022bf2bc87c0bee93bcc22219a4999dac846913a63229b2b6895a28",
+  "CUT.md": "4843a2255b3a6de79f8cb00b5fa9a7d26b51f1e2fbf68b1c7d48b1bc00c74ca3",
+  "lean-1798359554770409000.log": "52b2f53e3489d37af9ea9f056b3b0a010ef3c4bd4f33bd8612513be1dc4d02a3",
+  "README.md": "39c0920ff2255e76df64311a43cb3aa9ec5471eb44061850893a1069aec55577",
+  "trial/Aresetcheck.log": "2d49f791b37685460ba09b58c42c72919355f286ce4f72d85f9bc8c5e3b3d568",
+  "trial/Asecond.log": "8da5495a9065e9a51c7566005eabbb0ac7a82c6c7becde1eb3241384b4dcc39e",
+  "trial/blindA.log": "5658cd5c2f949386042db9c6e1f324b8b335ed9cd72526978d82beca11b0163c",
+  "trial/blindW.log": "4e8b01c1156b9f229828c25911ede1998442256651d200a5e51be569798dedc8",
+  "trial/bookA.log": "5201b4e5b74ae09873d991afd2502385075408f4bd2848bcb82526702489ab2e",
+  "trial/bookW.log": "d510ad200db8769ec71411a26fd3e3bc2223455489a4c30f1aec73e7ebb8867e",
+  "trial/extraA0.log": "1de55b3f89dffac8ba9bab0666c0d399d576cf9f90a78be7082995466177a64a",
+  "trial/extraW0.log": "0c36dd491648a79822d6065283c3077319f8e26c5047f24056965844a4195eda",
+  "trial/fineA.log": "d549bb1c5b7c163a4a21b2df96e25f40d1f449a067d8a66bb517e98c23d43ab1",
+  "trial/fineW.log": "86d500c6b6f4872f6407fa0d295137bd059a7f09c3123b1f4b86eb93f304dd6e",
+  "trial/firstA.log": "4b3d1e53615cd733c5889b6b883d6353abf3a0133334e1cc30ea91d0adf45bbd",
+  "trial/firstW.log": "4b3d1e53615cd733c5889b6b883d6353abf3a0133334e1cc30ea91d0adf45bbd",
+  "trial/lipA0.log": "ce9692ce094afba9907e130184e50cfb4d6f4f58cbaa9f1ae3db74dbb3ebdaba",
+  "trial/lipA1.log": "a62e4a7855c0ed0909d2f76a73101120db79cd0cb1190a2ee67a927844e589ee",
+  "trial/lipW0.log": "efa64bf4af517257a7d11d27dc8c1a604c8d14d5ee2c0e3b1bc6ef3940ed6c1c",
+  "trial/negCase.log": "004920389639715cf03d634c9a5fa44d1413ab76441019511989dfade7335781",
+  "trial/priceA.log": "d0752ec3edebf9a94e01db3bbd237db3c36a3945c72793e3bfb7a876da681c0b",
+  "trial/priceW.log": "4be8b17fd1ea1e1a89e1abfcb23e6f7423feda7bb1828c3a5f8af92e16760897",
+  "trial/segA.log": "29eba4383f51056a428d40d82afd44d5bb4692359f6b3aaf994fcea599fd130f",
+  "trial/segW.log": "bd9b1786d86a200fe23ae7f6a11d7aa07a148cb248224b12d9e18922bfd0d7ba",
+  "trial/Wresetcheck.log": "f743d2b5d969e65fe13d3768c5ff3751ea76f1ca3fa0bfc30ee6a3791f2987a1",
+  "trial/Wsecond.log": "5f2ff4e3832d0da5624bc20e169450e21beeff56df87e3c01041c2d6a2868275",
+  "verify_casement.py": "09ea9ceec381c9e0ebd372b4f157f584429ca0d5239781f182b891c580c4323f"
+ },
+ "prior": {
+  "first6": 780,
+  "toK": 160,
+  "mid": 903,
+  "first9": 1687,
+  "segment": [
+   203,
+   163
+  ],
+  "fork": [
+   1890,
+   1850
+  ],
+  "upper": 2887,
+  "optimal": false,
+  "after9": [
+   936,
+   968
+  ],
+  "lower": 2623,
+  "west": 2655,
+  "ms": 44591,
+  "westMs": 45135,
+  "gap": 264,
+  "first3": 262,
+  "first4": 394,
+  "first3b": 509,
+  "first5": 627,
+  "firstK": 944,
+  "fiveK": 317,
+  "K9": 743,
+  "jointBonus": 4
+ },
+ "joint": [
+  [
+   157,
+   162
+  ],
+  [
+   153,
+   166
+  ],
+  [
+   153,
+   170
+  ]
+ ],
+ "bill": {
+  "first6": 780,
+  "toK": 162,
+  "mid": 905,
+  "first9": 1689,
+  "segment": [
+   203,
+   163
+  ],
+  "fork": [
+   1892,
+   1852
+  ],
+  "upper": 2887,
+  "optimal": false,
+  "after9": [
+   936,
+   968
+  ],
+  "lower": 2625,
+  "west": 2657,
+  "ms": 44625,
+  "westMs": 45169,
+  "gap": 262,
+  "first3": 262,
+  "first4": 394,
+  "first3b": 509,
+  "first5": 627,
+  "firstK": 946,
+  "fiveK": 319,
+  "K9": 743,
+  "jointBonus": 4
+ },
+ "arms": [
+  [
+   936,
+   939,
+   1044,
+   1098,
+   1050,
+   1229,
+   1032
+  ],
+  [
+   981,
+   1007,
+   1112,
+   1034,
+   986,
+   1165,
+   968
+  ]
+ ],
+ "official": [
+  [
+   "1",
+   "2",
+   120,
+   120,
+   0
+  ],
+  [
+   "2",
+   "4",
+   274,
+   287,
+   13
+  ],
+  [
+   "4",
+   "5",
+   233,
+   250,
+   17
+  ],
+  [
+   "5",
+   "7",
+   698,
+   781,
+   83
+  ],
+  [
+   "7",
+   "9",
+   364,
+   399,
+   35
+  ],
+  [
+   "9",
+   "10a",
+   203,
+   235,
+   32
+  ],
+  [
+   "10a",
+   "11",
+   210,
+   226,
+   16
+  ],
+  [
+   "11",
+   "12",
+   179,
+   186,
+   7
+  ],
+  [
+   "12",
+   "end",
+   297,
+   350,
+   53
+  ],
+  [
+   "end",
+   "registered",
+   47,
+   53,
+   6
+  ]
+ ],
+ "recorded": "ccc38646551e81f431479eced52a14a3553987b88c043a93ed386fa7122ae110",
+ "gameAdvanced": false,
+ "geometry": {
+  "grid": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+  "labels": {
+   "6": [
+    7,
+    [
+     [
+      1408,
+      -1040,
+      "spikesUp"
+     ],
+     [
+      1424,
+      -1032,
+      "spikesUp"
+     ],
+     [
+      1472,
+      -1048,
+      "spikesUp"
+     ],
+     [
+      1520,
+      -1056,
+      "spikesUp"
+     ],
+     [
+      1456,
+      -1160,
+      "spikesUp"
+     ],
+     [
+      1488,
+      -1168,
+      "spikesUp"
+     ],
+     [
+      1376,
+      -1152,
+      "spikesUp"
+     ]
+    ],
+    "23700ad7a223521e9013d720a275352560f8d43e6ad395e798a1667047999060"
+   ],
+   "6a": [
+    2,
+    [
+     [
+      1664,
+      -1080,
+      "spikesUp"
+     ],
+     [
+      1736,
+      -1216,
+      "spikesRight"
+     ]
+    ],
+    "bae6dbc37607a264bea3f74932054e6e70e7268e48978afeae4c7c4c27243624"
+   ]
+  },
+  "snap": {
+   "6": [
+    1300,
+    1347,
+    1120
+   ],
+   "6a": [
+    1620,
+    1643,
+    1637,
+    1667,
+    1128
+   ]
+  }
+ },
+ "dynamics": {
+  "step": [
+   4473933,
+   268435456
+  ],
+  "maxError": [
+   1,
+   10000
+  ],
+  "acc": 15.000029563903809,
+  "rises": 67464,
+  "late": 60008,
+  "cap": 225303,
+  "unpaid": 270306,
+  "clock": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ "lean": [
+  "'Casement.merged' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Casement.carried' depends on axioms: [propext, Quot.sound]",
+  "'Casement.invoice' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Casement.noColour' depends on axioms: [propext, Quot.sound]",
+  "'Casement.window' depends on axioms: [propext, Quot.sound]",
+  "'Casement.pureWindow' depends on axioms: [propext, Quot.sound]",
+  "'Casement.plate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Casement.noPlate' depends on axioms: [propext, Quot.sound]",
+  "'Casement.atMostEight' depends on axioms: [propext, Quot.sound]",
+  "'Casement.reducedRise' depends on axioms: [propext, Quot.sound]",
+  "'Casement.nineFloats' depends on axioms: [propext, Quot.sound]",
+  "'Casement.twoEnds' depends on axioms: [propext, Quot.sound]",
+  "'Casement.floorDay' depends on axioms: [propext, Quot.sound]",
+  "'Casement.lastThree' depends on axioms: [propext, Quot.sound]",
+  "'Casement.needFive' depends on axioms: [propext, Quot.sound]",
+  "'Casement.noCut' depends on axioms: [propext, Quot.sound]",
+  "'Casement.lostIfGrant' does not depend on any axioms",
+  "'Casement.ticketA' depends on axioms: [propext, Quot.sound]",
+  "'Casement.ticketW' depends on axioms: [propext, Quot.sound]",
+  "'Casement.joint' depends on axioms: [propext, Quot.sound]",
+  "'Casement.prefixBill' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Casement.chapter' depends on axioms: [propext, Quot.sound]",
+  "'Casement.west' depends on axioms: [propext, Quot.sound]",
+  "'Casement.price' does not depend on any axioms"
+ ],
+ "prices": [
+  {
+   "origin": {
+    "q": "awake",
+    "n": 125,
+    "m": 320,
+    "src": "e8264ab6aff358211b393d8266d8168028ac9a866f7039ba9d4a90b69d3a962a",
+    "code": "2e3ce2a41816b2564beb0d6e02c343f1e8ed110a05250acbacd2f61715ddb984",
+    "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+    "prior": "sead",
+    "masks": {
+     "awake": [
+      "9f092812891c19325fdbe0a221ad8412623470072f4393e1dd7e40e1efb0a341",
+      "2b4110ca9135cbb048559988a53c44644e214033cec4a89b93379181d592d8d2",
+      3541641
+     ],
+     "sead": [
+      "e57e73effaf610b9181cd0e4221b8e0a54fd1def985f5076115691e98bd80b56",
+      "b12bf45beaa7b1ace5a9ba5e15fdd63fd0fbdb8abdb68b90c39932632917b519",
+      5141961
+     ]
+    },
+    "summary": {
+     "Cleared": 1371932515,
+     "red": 341342007,
+     "tainted": 41572950,
+     "support": 3541641,
+     "terminal": 86773
+    },
+    "report": "d6499e6a329ca4a7161bed2ef11644399f24a5770d2b1e2d4f7afc5bb9c2bdb5",
+    "peak": 3685083,
+    "options": "A!8~125.15.5.40%1",
+    "roots": 17,
+    "layers": 155377623,
+    "stages": [
+     {
+      "lo": 1,
+      "hi": 18,
+      "source": null,
+      "to": "f94459ece42bb9bd3b52d4ed649ead4b56c03d269788ddf0560b56e9c9d4168f",
+      "first": 17,
+      "last": 130381,
+      "counts": {
+       "Cleared": 3256297,
+       "red": 0,
+       "tainted": 0,
+       "support": 99033,
+       "terminal": 0
+      },
+      "receipt": "5aa85c5c752ad56d0758df2ff418b742b71c8e08738e2711dfac6caf9e7f2c1d"
+     },
+     {
+      "lo": 19,
+      "hi": 31,
+      "source": "f94459ece42bb9bd3b52d4ed649ead4b56c03d269788ddf0560b56e9c9d4168f",
+      "to": "d5b656d75a1bcc75cecff2effe85d265977bfb4d89c146b47e758118ba4ad55b",
+      "first": 130381,
+      "last": 1617516,
+      "counts": {
+       "Cleared": 82578809,
+       "red": 74370,
+       "tainted": 15801,
+       "support": 1076562,
+       "terminal": 0
+      },
+      "receipt": "91c9f32744c3ed12d40ef2fe5cb7b1957840e012ad863a7f6d6e1c11c265a163"
+     },
+     {
+      "lo": 32,
+      "hi": 42,
+      "source": "d5b656d75a1bcc75cecff2effe85d265977bfb4d89c146b47e758118ba4ad55b",
+      "to": "30b2dcce52f2a75b43b52f038f0490c18e2f98f5162220d84fb36e3547dd18e1",
+      "first": 1617516,
+      "last": 3230033,
+      "counts": {
+       "Cleared": 268130082,
+       "red": 6941779,
+       "tainted": 694470,
+       "support": 980528,
+       "terminal": 0
+      },
+      "receipt": "8b628a6c116a0ca2a67fbd61b82b25db9d94b022b4227447c8eceec4c11211d5"
+     },
+     {
+      "lo": 43,
+      "hi": 51,
+      "source": "30b2dcce52f2a75b43b52f038f0490c18e2f98f5162220d84fb36e3547dd18e1",
+      "to": "5e62b89c46bd17fae6901f8c9b86ab064104735624ca02bba6ddf81c9c0bbc17",
+      "first": 3230033,
+      "last": 3571761,
+      "counts": {
+       "Cleared": 292851006,
+       "red": 33521547,
+       "tainted": 3162585,
+       "support": 562570,
+       "terminal": 0
+      },
+      "receipt": "d82aab207e765ea535effd24df6fe10f871c2a080f26bb6ab9f9acc0af045df2"
+     },
+     {
+      "lo": 52,
+      "hi": 60,
+      "source": "5e62b89c46bd17fae6901f8c9b86ab064104735624ca02bba6ddf81c9c0bbc17",
+      "to": "f4aaf9a8a7f53fe8d7046620ce99117fa03e3a517e7cf6203f8cc0a0e9d9fdc8",
+      "first": 3571761,
+      "last": 3246708,
+      "counts": {
+       "Cleared": 288366207,
+       "red": 53824917,
+       "tainted": 5742472,
+       "support": 464310,
+       "terminal": 0
+      },
+      "receipt": "0375cbc5769580519b821de44f5b2b539c4f0710badc8f189ab4e5bdd4f3ddd9"
+     },
+     {
+      "lo": 61,
+      "hi": 69,
+      "source": "f4aaf9a8a7f53fe8d7046620ce99117fa03e3a517e7cf6203f8cc0a0e9d9fdc8",
+      "to": "91ccfcf3541f9c74b8c759e6493fd16296af5bc95e308fbd4acf2e179a330dce",
+      "first": 3246708,
+      "last": 1377788,
+      "counts": {
+       "Cleared": 187927016,
+       "red": 80965438,
+       "tainted": 9957146,
+       "support": 126608,
+       "terminal": 0
+      },
+      "receipt": "d3d024625c744138afdc72346341fc233411960482232feab84b1ead0cf46314"
+     },
+     {
+      "lo": 70,
+      "hi": 78,
+      "source": "91ccfcf3541f9c74b8c759e6493fd16296af5bc95e308fbd4acf2e179a330dce",
+      "to": "e85e933601dfe32b8d68d8f8688bf2ca4c9809d0605019eadcc1c993b378ab93",
+      "first": 1377788,
+      "last": 946781,
+      "counts": {
+       "Cleared": 64898389,
+       "red": 35779441,
+       "tainted": 4873149,
+       "support": 56197,
+       "terminal": 0
+      },
+      "receipt": "4d6e86dc2d4c2db277a086da535a31f0f027dff7f8606970d7a7452e57b41e31"
+     },
+     {
+      "lo": 79,
+      "hi": 86,
+      "source": "e85e933601dfe32b8d68d8f8688bf2ca4c9809d0605019eadcc1c993b378ab93",
+      "to": "c7187576700079586bad445464b2ca14083ba631965a4c6d456c414427ce3b65",
+      "first": 946781,
+      "last": 683891,
+      "counts": {
+       "Cleared": 59343779,
+       "red": 45190640,
+       "tainted": 5377444,
+       "support": 23195,
+       "terminal": 0
+      },
+      "receipt": "8a39f55bcbe45f8400628be6a092ea24be6acf9c49dc69a94d55208d2235d838"
+     },
+     {
+      "lo": 87,
+      "hi": 94,
+      "source": "c7187576700079586bad445464b2ca14083ba631965a4c6d456c414427ce3b65",
+      "to": "410d18788dcca135aaee5f72c23f860d2ff1d737c75a8faf9484954da58f7680",
+      "first": 683891,
+      "last": 545886,
+      "counts": {
+       "Cleared": 32827739,
+       "red": 22795128,
+       "tainted": 3085581,
+       "support": 16592,
+       "terminal": 0
+      },
+      "receipt": "106860d4ae32e3663cf452e36c03c7ad24a0754386c0b8127aa9cfa326afa5f3"
+     },
+     {
+      "lo": 95,
+      "hi": 101,
+      "source": "410d18788dcca135aaee5f72c23f860d2ff1d737c75a8faf9484954da58f7680",
+      "to": "cfc25776adca81020ddda13c6773addcab52cbf654729e9319087b4a2a2fa07e",
+      "first": 545886,
+      "last": 425469,
+      "counts": {
+       "Cleared": 22296506,
+       "red": 14469741,
+       "tainted": 2135528,
+       "support": 23698,
+       "terminal": 0
+      },
+      "receipt": "95a293f8305530b8a3f0a792543f2fd264c7ea830abc988700ae558bf2d3a427"
+     },
+     {
+      "lo": 102,
+      "hi": 108,
+      "source": "cfc25776adca81020ddda13c6773addcab52cbf654729e9319087b4a2a2fa07e",
+      "to": "a0bb44063951f23dee1e7e3c2b79f399f0f0751cc075c8aa71bc28270a778cef",
+      "first": 425469,
+      "last": 388113,
+      "counts": {
+       "Cleared": 19468400,
+       "red": 13466144,
+       "tainted": 1887885,
+       "support": 28206,
+       "terminal": 0
+      },
+      "receipt": "a4dc49a8159e98d9be3a8cc579a96a5ac7029963e3701ec24c413f701fda5537"
+     },
+     {
+      "lo": 109,
+      "hi": 114,
+      "source": "a0bb44063951f23dee1e7e3c2b79f399f0f0751cc075c8aa71bc28270a778cef",
+      "to": "c67954304b740be3d51cc4d4a18983324a4b063456431b15ea47f2f265182ac2",
+      "first": 388113,
+      "last": 450100,
+      "counts": {
+       "Cleared": 18838653,
+       "red": 13621898,
+       "tainted": 1872606,
+       "support": 27277,
+       "terminal": 0
+      },
+      "receipt": "1145985c20204512928f39e9a92359461bea665ecfa1e34964867b72b3c11f76"
+     },
+     {
+      "lo": 115,
+      "hi": 120,
+      "source": "c67954304b740be3d51cc4d4a18983324a4b063456431b15ea47f2f265182ac2",
+      "to": "cbfc59532840723e989d103da6bca954b4066acf83e0faef9e3dc1645d1b87c0",
+      "first": 450100,
+      "last": 442463,
+      "counts": {
+       "Cleared": 20730257,
+       "red": 14813271,
+       "tainted": 1861977,
+       "support": 38483,
+       "terminal": 126
+      },
+      "receipt": "f363d986b37f92b65b7960b07cf4c2cec0f2a29782ed96aca9db6050b26bd541"
+     },
+     {
+      "lo": 121,
+      "hi": 125,
+      "source": "cbfc59532840723e989d103da6bca954b4066acf83e0faef9e3dc1645d1b87c0",
+      "to": null,
+      "first": 442463,
+      "last": 0,
+      "counts": {
+       "Cleared": 10419375,
+       "red": 5877693,
+       "tainted": 906306,
+       "support": 18382,
+       "terminal": 86647
+      },
+      "receipt": "601c4a0095fe386487f6acb6bb9ed67d334c4867d1000f2206a500466333cff4"
+     }
+    ]
+   },
+   "quotes": {
+    "rateA": {
+     "k": "rateA",
+     "t": 51,
+     "options": "awake:123",
+     "n": 123,
+     "m": 320,
+     "origin": "b1b48f3a872b8e684fdcf60c76f24a99e71df53b2c398da4081ffd54fa09c31b",
+     "prior": "ae10eb93941efe77b1566f6b6be0615a95c4a378ec5c56b4210db2278c93ef85",
+     "costs": "955f166d04923810c1daf1ee2e3380ec7b28da3aca0aa391737a18e53aee3505",
+     "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+     "source": "1415cafcea35408c5fe419bc9aa9058fad144c7bf920e8ae1aec02162d614d9f",
+     "rates": [
+      [
+       119,
+       1634232
+      ],
+      [
+       120,
+       254152
+      ],
+      [
+       121,
+       244841
+      ],
+      [
+       122,
+       195215
+      ],
+      [
+       123,
+       135288
+      ],
+      [
+       124,
+       725828
+      ]
+     ],
+     "public": 532721,
+     "report": "3bbb0e8fa1d73d3448cb29b9ca9f5217aba8bdebc06c87dea8be144a79f2d1a7",
+     "counter": [
+      "Price 54683944 absent 11958407",
+      "Cleared 473513042 red 57685974003 tainted 7054286662 support 532721 terminal 28394"
+     ]
+    },
+    "hotA": {
+     "k": "hotA",
+     "t": 69,
+     "options": "rateA:121:12.720.3.3.1540.92.1",
+     "n": 121,
+     "m": 320,
+     "origin": "6af56a23b200803e152cc25cdb9242be351f6d7b09323798fb6ad8be5e49bcf4",
+     "prior": "9b509a9e1b8febbc2245f9f4b65e51f9e4e2aaa6ecedfad16e861fb9f19de334",
+     "costs": "82656bf15acccb7c4cdc14b483fe46091f3543b3dc9dd0fed323966d5ce6a190",
+     "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+     "source": "549d33a4080cd580e135aaf3fbb1d019059ae0f794bc79bb899ea58797213ba6",
+     "rates": [
+      [
+       120,
+       20356
+      ],
+      [
+       121,
+       12441
+      ],
+      [
+       122,
+       254258
+      ]
+     ],
+     "public": 29566,
+     "report": "17ea2b60635594b0a343e87b063d05dd42f4df061adc5e98848ab7f0d7fb0740",
+     "counter": [
+      "Price 12592620 absent 5976559",
+      "Cleared 73062393 red 8873857427 tainted 1563666520 support 29566 terminal 4333"
+     ]
+    },
+    "specA": {
+     "k": "specA",
+     "t": 42,
+     "options": "hotA:121:12.720.3.3.1540.95.1.1.16",
+     "n": 121,
+     "m": 320,
+     "origin": "2fa8fc9a23cc2a3367cf52fd621f4fd4d7af15e619d460212917ac5b2857335f",
+     "prior": "413628ebf69e520059d37b012006637f9f09fe13379a1d95e748fd3edaa78158",
+     "costs": "9bf2b1b6103cab5a6853cb353e9cef1b0ba8d80fd6f6453a04abb5f71cc936f9",
+     "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+     "source": "212db479f4a6ceee964cfe9fc6f2b1b16ccfee8ca16ad9f97cebcb35c8664836",
+     "rates": [
+      [
+       121,
+       22158
+      ],
+      [
+       122,
+       2923198
+      ]
+     ],
+     "public": 27666,
+     "report": "b2a515cc79526e36f463d9a99e236096c8d1cf1582b81f0f84dc7a135aee68da",
+     "counter": [
+      "Price 67422854 absent 62218712",
+      "Cleared 590322678 red 72009757464 tainted 8583479066 support 27666 terminal 34"
+     ]
+    }
+   },
+   "plate": {
+    "n": 121,
+    "pre": 2945356,
+    "compatible": 22158,
+    "envelope": [
+     null,
+     [
+      1671,
+      1676,
+      1125,
+      1125,
+      [
+       0
+      ]
+     ],
+     [
+      1668,
+      1671,
+      1126,
+      1127,
+      [
+       0
+      ]
+     ],
+     [
+      1663,
+      1666,
+      1128,
+      1128,
+      [
+       0
+      ]
+     ],
+     [
+      1658,
+      1661,
+      1128,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1653,
+      1656,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1648,
+      1651,
+      1129,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      1644,
+      1646,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      1639,
+      1641,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      1634,
+      1636,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1628,
+      1631,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1623,
+      1625,
+      1128,
+      1129,
+      [
+       0,
+       23
+      ]
+     ],
+     [
+      1620,
+      1620,
+      1128,
+      1130,
+      [
+       2
+      ]
+     ],
+     [
+      1620,
+      1620,
+      1128,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1609,
+      1610,
+      1131,
+      1134,
+      [
+       0
+      ]
+     ]
+    ],
+    "measured": [
+     [
+      1,
+      6,
+      1671,
+      1676,
+      1125,
+      1125,
+      [
+       0
+      ]
+     ],
+     [
+      2,
+      8,
+      1668,
+      1671,
+      1126,
+      1127,
+      [
+       0
+      ]
+     ],
+     [
+      3,
+      4,
+      1663,
+      1666,
+      1128,
+      1128,
+      [
+       0
+      ]
+     ],
+     [
+      4,
+      12,
+      1658,
+      1661,
+      1128,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      5,
+      8,
+      1653,
+      1656,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      6,
+      8,
+      1648,
+      1651,
+      1129,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      7,
+      5,
+      1644,
+      1646,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      8,
+      4,
+      1639,
+      1641,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      9,
+      6,
+      1634,
+      1636,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      10,
+      5,
+      1628,
+      1631,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      11,
+      4,
+      1623,
+      1625,
+      1128,
+      1129,
+      [
+       0,
+       23
+      ]
+     ],
+     [
+      12,
+      3,
+      1620,
+      1620,
+      1128,
+      1130,
+      [
+       2
+      ]
+     ],
+     [
+      13,
+      3,
+      1620,
+      1620,
+      1128,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      14,
+      8,
+      1609,
+      1610,
+      1131,
+      1134,
+      [
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "origin": {
+    "q": "night",
+    "n": 129,
+    "m": 320,
+    "src": "a00c2567bcf5f13efe82c626d33cb28c3a020834b3d97b899811bbc5476e547e",
+    "code": "604531c3961f2f9ea4daa77cb9b3b2a60cde9afe00b033e9d3c6a27e67400881",
+    "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+    "prior": "wharves",
+    "masks": {
+     "night": [
+      "bd04f6ac6e9b0b783d7a2a2c885f6f472cf0304771d9c3f86b6c28426fc328f9",
+      "e7624f038de86081e2fec6b6d6a80e650ba56d4ef67fe104441a5d5af1c2667d",
+      2539848
+     ],
+     "wharves": [
+      "386b8f376022bf2bc87c0bee93bcc22219a4999dac846913a63229b2b6895a28",
+      "fb77fc23770bc0a3c6c9317963682040be6b6370abfbde84c4cf6c496cf2059c",
+      2643455
+     ]
+    },
+    "summary": {
+     "Cleared": 963858400,
+     "red": 195412570,
+     "tainted": 32149941,
+     "support": 2539848,
+     "terminal": 491993
+    },
+    "report": "2384d6714327b7a9a467af42bf866731cefa6ef2dae400d6277583afc8326265",
+    "peak": 3403793,
+    "options": "W!11~129.15.3.38%1",
+    "roots": 34,
+    "layers": 130847732,
+    "stages": [
+     {
+      "lo": 1,
+      "hi": 18,
+      "source": null,
+      "to": "d27f63e661798ffbdefb1e3110c494b71db289a2ba6bffbb180e4d008d860701",
+      "first": 34,
+      "last": 149702,
+      "counts": {
+       "Cleared": 8316717,
+       "red": 0,
+       "tainted": 0,
+       "support": 81282,
+       "terminal": 0
+      },
+      "receipt": "6c36d5583677d03a9977bc82f3c84d35c3988a7bcbd0019e7aa671ee8c128704"
+     },
+     {
+      "lo": 19,
+      "hi": 31,
+      "source": "d27f63e661798ffbdefb1e3110c494b71db289a2ba6bffbb180e4d008d860701",
+      "to": "00fca7ebd1e91c6001d47e130a5725382af97bbec8c6ed1c50cf02c162489ffd",
+      "first": 149702,
+      "last": 604310,
+      "counts": {
+       "Cleared": 48630926,
+       "red": 120,
+       "tainted": 27,
+       "support": 742436,
+       "terminal": 0
+      },
+      "receipt": "2dff31c71045f99842da0412168d412e661b92b40179ddbcb50b56d25ec15212"
+     },
+     {
+      "lo": 32,
+      "hi": 42,
+      "source": "00fca7ebd1e91c6001d47e130a5725382af97bbec8c6ed1c50cf02c162489ffd",
+      "to": "bd6dd174a876f4b6fce82acaa74a1587ef85bdaa271d30a873a78aa823b85682",
+      "first": 604310,
+      "last": 605611,
+      "counts": {
+       "Cleared": 81314619,
+       "red": 302445,
+       "tainted": 17998,
+       "support": 746198,
+       "terminal": 0
+      },
+      "receipt": "944bd3206fb2fbf16ca0e45add6948a09db138bd4b36f37e9856b73b755d500d"
+     },
+     {
+      "lo": 43,
+      "hi": 51,
+      "source": "bd6dd174a876f4b6fce82acaa74a1587ef85bdaa271d30a873a78aa823b85682",
+      "to": "8395d33a360df40be9d5c5f4670770380ee0766035019b4e4b13a5998272fec9",
+      "first": 605611,
+      "last": 754543,
+      "counts": {
+       "Cleared": 64889596,
+       "red": 1768112,
+       "tainted": 114442,
+       "support": 360028,
+       "terminal": 0
+      },
+      "receipt": "e20c6127cb6b88047ae84b8f1cd8e7a64abca707c13921f0900f775cdccfbb96"
+     },
+     {
+      "lo": 52,
+      "hi": 60,
+      "source": "8395d33a360df40be9d5c5f4670770380ee0766035019b4e4b13a5998272fec9",
+      "to": "9bf68122343137063cedeea73450ddd5dad9ee16682867660a0e019371921e5b",
+      "first": 754543,
+      "last": 1495555,
+      "counts": {
+       "Cleared": 100787861,
+       "red": 1625412,
+       "tainted": 132026,
+       "support": 379612,
+       "terminal": 0
+      },
+      "receipt": "6dd5aed3da9b2d65d5f8afee0189fa68ed969d381599dcc73f5cafdb99a58086"
+     },
+     {
+      "lo": 61,
+      "hi": 69,
+      "source": "9bf68122343137063cedeea73450ddd5dad9ee16682867660a0e019371921e5b",
+      "to": "d9719591ee720401eeae00f6f7efea098dab15df647fcfba6888b144b36dbb86",
+      "first": 1495555,
+      "last": 2532862,
+      "counts": {
+       "Cleared": 139128152,
+       "red": 9289746,
+       "tainted": 1246935,
+       "support": 111119,
+       "terminal": 0
+      },
+      "receipt": "3390fbb8f89cf432e44b507ac632f7bf2ae2ea0f904e6b0c760dd6f643c91549"
+     },
+     {
+      "lo": 70,
+      "hi": 78,
+      "source": "d9719591ee720401eeae00f6f7efea098dab15df647fcfba6888b144b36dbb86",
+      "to": "b06998538e642d9eb3a184243af3e7fc45d2eb336d42f7fba3b29ab8cd283e95",
+      "first": 2532862,
+      "last": 2482445,
+      "counts": {
+       "Cleared": 162580283,
+       "red": 32998230,
+       "tainted": 4750389,
+       "support": 18162,
+       "terminal": 0
+      },
+      "receipt": "e4236ccc03d58604a5c09dc9c42d5117ed9d2afe27655210a44663032fc40295"
+     },
+     {
+      "lo": 79,
+      "hi": 86,
+      "source": "b06998538e642d9eb3a184243af3e7fc45d2eb336d42f7fba3b29ab8cd283e95",
+      "to": "34225785209c30e8f8b3490a6031c0be5b65ce92099fe7f8743f9072bb47b549",
+      "first": 2482445,
+      "last": 1595664,
+      "counts": {
+       "Cleared": 108898419,
+       "red": 48520805,
+       "tainted": 7684726,
+       "support": 11639,
+       "terminal": 0
+      },
+      "receipt": "c837399289aa44ad3a093214f168577a0ea9c17bb60df5a00e13f091e70a8232"
+     },
+     {
+      "lo": 87,
+      "hi": 94,
+      "source": "34225785209c30e8f8b3490a6031c0be5b65ce92099fe7f8743f9072bb47b549",
+      "to": "d5cdeceb82be7b380ff4467a7eb952154be0650009cc159e01385430cefbcd94",
+      "first": 1595664,
+      "last": 800612,
+      "counts": {
+       "Cleared": 50535549,
+       "red": 25620991,
+       "tainted": 4488272,
+       "support": 5508,
+       "terminal": 0
+      },
+      "receipt": "526b7e6325fa421e262600fd57e2b71d589f820cc1520e3f8aaeb8638bccc63d"
+     },
+     {
+      "lo": 95,
+      "hi": 101,
+      "source": "d5cdeceb82be7b380ff4467a7eb952154be0650009cc159e01385430cefbcd94",
+      "to": "b095ab1f0f8186c1fad0f52c553172fc07ccc0b0290138734e49c79c1f8d9cb3",
+      "first": 800612,
+      "last": 1141349,
+      "counts": {
+       "Cleared": 35631893,
+       "red": 16403410,
+       "tainted": 2876968,
+       "support": 8485,
+       "terminal": 0
+      },
+      "receipt": "6f4060e2936c6a798a61c8b08666af114f8822f271403e74abe5dcafd40ff7b2"
+     },
+     {
+      "lo": 102,
+      "hi": 108,
+      "source": "b095ab1f0f8186c1fad0f52c553172fc07ccc0b0290138734e49c79c1f8d9cb3",
+      "to": "1a035a69791b0edadca3ec7ef5970bd717b636bc7cbf704a05ac00e00f1a96ab",
+      "first": 1141349,
+      "last": 1304477,
+      "counts": {
+       "Cleared": 46072785,
+       "red": 20724019,
+       "tainted": 4011132,
+       "support": 14650,
+       "terminal": 0
+      },
+      "receipt": "db35ca9f136c59768e5cc8a42fd572da71f4a6ad1cda5413da9e7a45e3bc23e5"
+     },
+     {
+      "lo": 109,
+      "hi": 114,
+      "source": "1a035a69791b0edadca3ec7ef5970bd717b636bc7cbf704a05ac00e00f1a96ab",
+      "to": "33b990c53afa6544eb43c5b374aac88b297aa50534b5f9368f18b42f1aa14001",
+      "first": 1304477,
+      "last": 975415,
+      "counts": {
+       "Cleared": 35933887,
+       "red": 14250904,
+       "tainted": 2981790,
+       "support": 12649,
+       "terminal": 0
+      },
+      "receipt": "6267f457a87fe5b6945d99afddf54ef01e0a183c5e11bc462c76b1a8bd98447d"
+     },
+     {
+      "lo": 115,
+      "hi": 120,
+      "source": "33b990c53afa6544eb43c5b374aac88b297aa50534b5f9368f18b42f1aa14001",
+      "to": "b4e0c7244e465b25fa6c46ac1079adf88af32239e76f52ba520d8ec3417f372a",
+      "first": 975415,
+      "last": 601191,
+      "counts": {
+       "Cleared": 27290544,
+       "red": 12588511,
+       "tainted": 2031203,
+       "support": 19763,
+       "terminal": 0
+      },
+      "receipt": "966f6c00ec87d6d24487f65f2ac3da6600c6b97d916a6eaeefa7404cfee4f80b"
+     },
+     {
+      "lo": 121,
+      "hi": 125,
+      "source": "b4e0c7244e465b25fa6c46ac1079adf88af32239e76f52ba520d8ec3417f372a",
+      "to": "c4ef5c563c6fe1fc6d0431e428fcd440ff00a68c5030fba348c4d92859068e75",
+      "first": 601191,
+      "last": 1244842,
+      "counts": {
+       "Cleared": 33393720,
+       "red": 8294407,
+       "tainted": 1243371,
+       "support": 18636,
+       "terminal": 4665
+      },
+      "receipt": "91f53aee057f24b6d8a62b1206d258bd3ed2f2c654cb104fc65c5f7db0717890"
+     },
+     {
+      "lo": 126,
+      "hi": 129,
+      "source": "c4ef5c563c6fe1fc6d0431e428fcd440ff00a68c5030fba348c4d92859068e75",
+      "to": null,
+      "first": 1244842,
+      "last": 0,
+      "counts": {
+       "Cleared": 20453449,
+       "red": 3025458,
+       "tainted": 570662,
+       "support": 9681,
+       "terminal": 487328
+      },
+      "receipt": "551707ab70deacff2a9f2412632cb9a8eb36c25b6afefae6686ec8772995cb3d"
+     }
+    ]
+   },
+   "quotes": {
+    "rateW": {
+     "k": "rateW",
+     "t": 51,
+     "options": "night:127",
+     "n": 127,
+     "m": 320,
+     "origin": "20196db6a2f8a200083b41304575630feca3acaaae7a6681c8eed3e05502adcd",
+     "prior": "a9277a30c1f6102985a4c63ead66682fc20e49c4d4a9300fcbd6461029a7e0ca",
+     "costs": "7fcbfb7b046a3f997f54e49378a72c0161edcdfa2daf1c6ba0e4eb3d52a87d39",
+     "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+     "source": "3cdaa276e3d3a70159778371e672469aeffb3b6d7f8388b5efa8d2e954cfb79e",
+     "rates": [
+      [
+       124,
+       597286
+      ],
+      [
+       125,
+       33086
+      ],
+      [
+       126,
+       18010
+      ],
+      [
+       127,
+       15748
+      ],
+      [
+       128,
+       84092
+      ]
+     ],
+     "public": 468307,
+     "report": "870863a178972649ca45157ec7886665eceeda97e81648f3c38d92c11bdac2e3",
+     "counter": [
+      "Price 82858758 absent 25367980",
+      "Cleared 573891483 red 72404813067 tainted 10563689098 support 468307 terminal 112757"
+     ]
+    },
+    "hotW": {
+     "k": "hotW",
+     "t": 69,
+     "options": "rateW:125:12.720.3.3.1540.92.1",
+     "n": 125,
+     "m": 320,
+     "origin": "a22dad072534a5f8519c781408ef37aa229ac9b5307d2d537bc8a01025f11a69",
+     "prior": "eedecb6df65beda062e51f17fc0b6133107dbcdf1873cf3dd02a58142e3a3b1d",
+     "costs": "ad3beba6e029ae27859ff72dcfb2174dfd9936e6a35a0c375146db1c0b0b92f4",
+     "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+     "source": "80a0e9f304b39b1b4d6afacc47b340f6ee7518e44163ae082b3d2f094a18223b",
+     "rates": [
+      [
+       124,
+       67838
+      ],
+      [
+       126,
+       1259635
+      ]
+     ],
+     "public": 21664,
+     "report": "2687630e2028d6842c2ffe59269955a1b6a4d839fdc692a0c1ad9288deaf7500",
+     "counter": [
+      "Price 7993857 absent 2851738",
+      "Cleared 49269577 red 6173195890 tainted 1167754390 support 21664 terminal 4981"
+     ]
+    },
+    "specW": {
+     "k": "specW",
+     "t": 42,
+     "options": "hotW:125:12.720.3.3.1540.95.1.1.16",
+     "n": 125,
+     "m": 320,
+     "origin": "7a40e616144fe86c57c1a681687e8cd68d8abc2f9a0e7d5cdae418d87cfa30cc",
+     "prior": "f8597b9302f49ba3924627639e3dfe794c7800cba6f155af8eb2ee6caa85dcb9",
+     "costs": "89636eb4a52527b7d75e71bec7e5a93cef495cb3964bf0dd7ecb97e1e6591c6f",
+     "world": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a",
+     "source": "3c1e106fee01a993195a3b45f3058650663b5e9de2cd5e3586dc1407a8e44deb",
+     "rates": [
+      [
+       125,
+       74
+      ],
+      [
+       126,
+       590483
+      ]
+     ],
+     "public": 3696,
+     "report": "92aa0e6226171c7be445eed3c125502170ba457a9054a234fda5b95bd34515d4",
+     "counter": [
+      "Price 40394935 absent 39873652",
+      "Cleared 346571492 red 43666935483 tainted 5163967352 support 3696 terminal 34"
+     ]
+    }
+   },
+   "plate": {
+    "n": 125,
+    "pre": 590557,
+    "compatible": 74,
+    "envelope": [
+     null,
+     [
+      1671,
+      1676,
+      1125,
+      1125,
+      [
+       0
+      ]
+     ],
+     [
+      1668,
+      1671,
+      1126,
+      1127,
+      [
+       0
+      ]
+     ],
+     [
+      1663,
+      1666,
+      1128,
+      1128,
+      [
+       0
+      ]
+     ],
+     [
+      1658,
+      1661,
+      1128,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1653,
+      1656,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1648,
+      1651,
+      1129,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      1644,
+      1646,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      1639,
+      1641,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      1634,
+      1636,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1628,
+      1631,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1623,
+      1625,
+      1128,
+      1129,
+      [
+       0,
+       23
+      ]
+     ],
+     [
+      1620,
+      1620,
+      1128,
+      1130,
+      [
+       2
+      ]
+     ],
+     [
+      1620,
+      1620,
+      1128,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      1609,
+      1610,
+      1131,
+      1134,
+      [
+       0
+      ]
+     ]
+    ],
+    "measured": [
+     [
+      1,
+      6,
+      1671,
+      1676,
+      1125,
+      1125,
+      [
+       0
+      ]
+     ],
+     [
+      2,
+      8,
+      1668,
+      1671,
+      1126,
+      1127,
+      [
+       0
+      ]
+     ],
+     [
+      3,
+      4,
+      1663,
+      1666,
+      1128,
+      1128,
+      [
+       0
+      ]
+     ],
+     [
+      4,
+      12,
+      1658,
+      1661,
+      1128,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      5,
+      6,
+      1654,
+      1656,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      6,
+      7,
+      1649,
+      1651,
+      1129,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      7,
+      5,
+      1644,
+      1646,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      8,
+      4,
+      1639,
+      1641,
+      1130,
+      1131,
+      [
+       0
+      ]
+     ],
+     [
+      9,
+      6,
+      1634,
+      1636,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      10,
+      4,
+      1629,
+      1631,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      11,
+      3,
+      1624,
+      1625,
+      1128,
+      1129,
+      [
+       0,
+       23
+      ]
+     ],
+     [
+      12,
+      3,
+      1620,
+      1620,
+      1128,
+      1130,
+      [
+       2
+      ]
+     ],
+     [
+      13,
+      2,
+      1620,
+      1620,
+      1129,
+      1130,
+      [
+       0
+      ]
+     ],
+     [
+      14,
+      6,
+      1609,
+      1610,
+      1132,
+      1134,
+      [
+       0
+      ]
+     ]
+    ]
+   }
+  }
+ ],
+ "faults": {
+  "label": "hotW",
+  "price": [
+   124,
+   126
+  ],
+  "source": 32,
+  "rejected": [
+   "failed clearance 124 126 36",
+   "failed clearance 125 126 65"
+  ]
+ }
+}

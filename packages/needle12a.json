@@ -1,0 +1,1183 @@
+{
+  "name": "needle12a",
+  "witness": "0ac452fe1402632100e72f210e2c877212843ebedd82fc5435acd672e9f9428d",
+  "tasks": {
+    "a01": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/a01.cpp",
+        "id": "a8d99961db0958885511a0c64b2fe8ea5f1b58b4fd6f69364d4cadc2df7a2afb"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/a01.out",
+        "id": "e1f83351cc4f7d902f64760af270241a47cb4966f19408cc1e01d00be9395c4a"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "a07": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/a07.cpp",
+        "id": "e4768e95144767beb6a9e6802f7c9f9b5ab00a150634b89e99d0ce451eb19f7b"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/a07.out",
+        "id": "4d48089e10858c03d4843450f77d3f8468153a099f662ffc43c4161a26ef5832"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "a10": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/a10.cpp",
+        "id": "f82c554a4127d95ba06e7850b37008200b652add22619233a757e086c9db0e91"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/a10.out",
+        "id": "83f3b624d91321949b210664ac930f29d55cee3353a9cad1625e98f4ed4601a3"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "a12": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/a12.cpp",
+        "id": "03cdab2ea20aba56ab5b7ffceeed6b2afe08c058db15923ae31483e5e71c64b2"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/a12.out",
+        "id": "3bcdbb0514445e476830b71a362772ac0fe29b7453d6040efd6cac0d56aba770"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "a15": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/a15.cpp",
+        "id": "c217511a95f3ad0feb5335ede5a7996e23caaa6880ab6ad99baa0d48a9eb3d1e"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/a15.out",
+        "id": "3ae82ff32a58e2166c19d4422e9bd02d3749746a9af3988d62f38e35fd084685"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "a19": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/a19.cpp",
+        "id": "468af254b05b7b174c01bdbe3960bc379d3eed63f3c8f015fc388493932cb06c"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/a19.out",
+        "id": "02583d82d4a74cc24b065be5e10059eadb6e934bedb5ef26b18232609d310e2e"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "alarm": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/alarm.cpp",
+        "id": "684029df772654a8ccfa2da0628744a5931e278f175d02395b9b147f0933023c"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/alarm.out",
+        "id": "f838ffa1b601e741d4b1966c8aa71b77f11583076f86d5b83706d8a551b6a029"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "68",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 68,
+      "role": "closed"
+    },
+    "c01": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c01.cpp",
+        "id": "b406d83a70df0525b4a5e7c169719a73940f0b3f9eadd89b314a88e365ac6e52"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c01.out",
+        "id": "e97fcfdf2354b336f8ae326835235713ea699b1251ce04ca4c2127d1c5e8aae3"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "c05": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c05.cpp",
+        "id": "4e17419d1ea9c31d29e0340e8b91c66db64c562011b03b84056cce10a0c482e4"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c05.out",
+        "id": "393e9606c24c0dfa6abdf115913ef9bc7ce4642d696b3063a446b6975f70c379"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "c08": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c08.cpp",
+        "id": "9a5350d0ba048fdadc6c412e2827f7a7a8cb886813ac434afd6bbe6963009775"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c08.out",
+        "id": "60c4b34a450643da2951692cea9334376613da45428f16e2e667114d43889291"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "c11": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c11.cpp",
+        "id": "4816bf9f22474dd9e30bd4d7b514714ca456c0e13a30c617d1bc6a1533281180"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c11.out",
+        "id": "461cb0b6bd9309247ebc2eab6916571be0304d7944bfb946eeffdb1860c4a922"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "c14": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c14.cpp",
+        "id": "5d176f019cde9017b4d459ab769f2f7afee05e9d0b846b49ecf3bcfc7a1d7afb"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c14.out",
+        "id": "b88d52a061e5c12d92ae3b9498fb1150b7f242908c398b1d40f6ff00d0553f35"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "c16": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c16.cpp",
+        "id": "8fe50ed20c31affeaa819968a37841de06c960f17c309175b16d85c9ce41e6c6"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c16.out",
+        "id": "781c35a9cbf27b8b024d7a880496a9e5324ce2b347d272b4b7cf53e43a496ded"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "c19": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c19.cpp",
+        "id": "0d15f512f9a5d0c5b6e737dfacb472aaf7915080e5378f12ac46cc6f741d8ff3"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c19.out",
+        "id": "bcc18706e9de0deab7986959b063cd8ac5d445d753a7726cae0dc8f9a563feba"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "c22": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/c22.cpp",
+        "id": "39d6dfd3185964d65fae7addb6efd912068b9e07b41decef6819e152b1316ca0"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/c22.out",
+        "id": "a164dedda2ace29bb5667d7ecab63a3c168678524daecf81a489b0e5166bcef1"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "leaning": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/leaning.cpp",
+        "id": "a1ddba2a61482f7a9ef46e11419fa74aa84a71b89537d88f3a5ee2f9438b4525"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/leaning.out",
+        "id": "08f7ac3345bc67862da7cf6acb2f43e3f5853cd0289b6751015bb5ebf49cc590"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "65",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 65,
+      "role": "closed"
+    },
+    "n01": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/n01.cpp",
+        "id": "0e7e06ba47ba5cebd9a3efad06b50c1418d73fa62c55efbdb9dd0920c151cb7f"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/n01.out",
+        "id": "63dd1b7235db7744398cc9d863be10681964e10f2e60d9d8a99fb92dd828210d"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "n10": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/n10.cpp",
+        "id": "f5dcf3be3a070c5f61682d6ab1efe4ee2762537cecf52ac9dff94c1bd3a9eb1d"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/n10.out",
+        "id": "b9683d9f9937f029d0a6202a5404ae4a968d4f2e874a337431cc41995d2ecc61"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "n13": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/n13.cpp",
+        "id": "6465eaa247f298c63897d702c089f094a8c5cc99f5fc5722886fcbdfc9aeef12"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/n13.out",
+        "id": "0d229fbba09c5a194bf8e2b202b862df9dcb14f9e64b51cb591c84b4953b3137"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "n16": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/n16.cpp",
+        "id": "a6fa1402f85600c8538b4cb4e9747391a69117b09f42bab9fcc53345ef42afd6"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/n16.out",
+        "id": "dc71a903becce8509de9ead40dbb1a5c639736cc68b1c94d5684ed5776132a36"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "n19": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/n19.cpp",
+        "id": "971117bee676bc4fc6e6553681a2459ff25d56079c79e88d9bddad8557c763a9"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/n19.out",
+        "id": "0e950663f70be91f5105236d757f5753a5461764ecd65fcdc5b99f4f3eb8b034"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "n22": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/n22.cpp",
+        "id": "fa1171203ac198fa633bea4b948599dfcef6191f7e96029163f576ca0637b62f"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/n22.out",
+        "id": "48c0875abae7c2834ee87d6145a8278a6a56f757e468fa6faeab455eddced646"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "purse": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/purse.cpp",
+        "id": "0e74d200e3736fadbe8a3f8a604c8c6a8077a4dcd5046aed3cd7333b8a06cb19"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/purse.out",
+        "id": "c5e55055bf90c7c35c633a364f247770e6f13c3b076a23098412556ad3ab657d"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "60",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 60,
+      "role": "closed"
+    },
+    "ridgeAge": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/ridgeAge.cpp",
+        "id": "8285b22542edf6428fc80037a5ce27c8fe34c43c0c0c70423c9a548c4c8dbe2d"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/ridgeAge.out",
+        "id": "91f5c3e386d5450f56930195774d3e9d2c4894f339ba28deec460abe26130ea5"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "35",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 35,
+      "role": "closed"
+    },
+    "ridgeEmpty": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/ridgeEmpty.cpp",
+        "id": "94e6f23f4a5b0bdc7445f4e00927a0fc0d43312c28e35a9e4785f10adad4bb04"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/ridgeEmpty.out",
+        "id": "4d8cf1bb2cc4aa3ed7f9166ef3de750c82b117ef24f5609e4d4d810445b8be3e"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "36",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 36,
+      "role": "closed"
+    },
+    "ridgeFresh": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/ridgeFresh.cpp",
+        "id": "1a8af00663f03fa58dec6e6a05376b878e9816003e235a09bb9dc3bb3e1b26d9"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/ridgeFresh.out",
+        "id": "36eb54d576469f486454a316b0a4fcd51269c2550c3436982bf92bb1a2f43088"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "35",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 35,
+      "role": "closed"
+    },
+    "ridgeQ": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/ridgeQ.cpp",
+        "id": "5f288b7b1c2aabc863484d454477496f36dde4f9bf39cec1bc7cdf35ea49d95a"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/ridgeQ.out",
+        "id": "013c1ff44e2497230c642dfab255d81f26d17238c3d8bef2b0044c2327a2104d"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "37",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 37,
+      "role": "closed"
+    },
+    "shadow": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shadow.cpp",
+        "id": "7136380b457292c6ab4038a0a5c8965a8c9bac52666c3cbfddeeb3f1225700e9"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shadow.out",
+        "id": "16198708283b7348298027f1718b85e49ef6b83b8318f16f25ba8c032af48056"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "shaft1": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shaft1.cpp",
+        "id": "0cc25ee6636e5755b52a388e04b4d94ce7d22acd0d38d732d310427623e2c811"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shaft1.out",
+        "id": "87964ed86fb287b627981e4f0e60cead725915b4b8800e8164738024ff76db3d"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "61",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 61,
+      "role": "closed"
+    },
+    "shaft3": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shaft3.cpp",
+        "id": "3ec47a1d3076d2111065ab95ec116a3f2fc86e8c5325c4c80259b5dc470cf0cb"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shaft3.out",
+        "id": "c20eed111061cc6e3421c32196498b57567d5db3e4910d71d158bfefeeacbe20"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "63",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 63,
+      "role": "closed"
+    },
+    "shaft5": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shaft5.cpp",
+        "id": "d032f61b8128162c3494315287a285f379c527b021a7ba0dec131b5bc214db61"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shaft5.out",
+        "id": "f943f25cc4f1966f41e6886c828ba7a34bc1265bb4ee36358e1a517b25a4c32c"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "64",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 64,
+      "role": "closed"
+    },
+    "shaft6": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shaft6.cpp",
+        "id": "74d746b5b44151728181eabf8cebfc2a1f34b42b8f33798e1792d9e30cbf99bc"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shaft6.out",
+        "id": "c61da2e44483376cc4eda1b9f7888146c050e747d08bd2ca98bd703885917bfd"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "65",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 65,
+      "role": "closed"
+    },
+    "shaft7": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shaft7.cpp",
+        "id": "065f58b2c05d08a585c55af25f2445f5a1027193722ac6b32c3eb49571b74a2a"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shaft7.out",
+        "id": "6f73ea564781791a96405136a1487da3ae1e0f9342baef516f211a76845a62f3"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "66",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 66,
+      "role": "closed"
+    },
+    "shaft8": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shaft8.cpp",
+        "id": "ff89491ee9882f11e7bc009f815e1fb77fa9d47a577ca61ca8ca4a1e92581156"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shaft8.out",
+        "id": "62b883d62becc41eec7a43f9f22872a110caf6c5fd22410eae084a61560b9cde"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "67",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 67,
+      "role": "closed"
+    },
+    "shaft9": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/shaft9.cpp",
+        "id": "18d070407aacba1ecfc61f89a10d31affd7a832fc2ece623ab6b5d90ad61eb62"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/shaft9.out",
+        "id": "c52644c2a8121aa10004555eabdfd389c6b7a6fd850ef242fe537a05892893c6"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "69",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 69,
+      "role": "closed"
+    },
+    "stale": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/stale.cpp",
+        "id": "4881f3b5c414afe6b8bfb25b82f3d26ed25c90e3d6a9dc2e6abf2dd8cecf91e9"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/stale.out",
+        "id": "7ea1532bcbcc4b73d1205e6cbc9400882e1e30774933da5f559f1ada9557e492"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "69",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 69,
+      "role": "closed"
+    },
+    "u01": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/u01.cpp",
+        "id": "8bb413385451d4c79fc14a0571c148451e44109e8ec0b768a8d565e3c8d086ea"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/u01.out",
+        "id": "2605948d8620b9f229099146e6709b7ccc6ec393735ae581c90d46159a3a66bd"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "u07": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/u07.cpp",
+        "id": "3ecf6308a7a270b692019f88e37947a7f94905929c41b967f336abba43ade181"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/u07.out",
+        "id": "7ef831e0c4598cdb983471bc8325075cc8e9d93e4b527bf4488157e8f479385e"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "u10": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/u10.cpp",
+        "id": "dd486f3bc2cfd2693fefdd1bb2d9ba64c8172edfdce7d3eb4a41c6755bfa2885"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/u10.out",
+        "id": "7eae131f3dacd4ba82cb83d94515289eeaccde5b15c33bc24401c05e9fb643fe"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "u12": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/u12.cpp",
+        "id": "98b26b8604de31e44adcdb61decfbbf8ccd6027cf38468ebe071ecc43c6c1dd1"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/u12.out",
+        "id": "2f7f08da550cc5843842bee1fde532fee0e2ff11a10de149e0bf7c57e5a3f5fd"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "u15": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/u15.cpp",
+        "id": "2b56032d2a967a1aef0313f70d45a36763fec35afa731141fb02f4eec815697f"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/u15.out",
+        "id": "6a870015a94243b010db53431b8b78c26de8e582794e71312f1d5b094d2d2cfd"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    },
+    "u19": {
+      "kernel": {
+        "file": "derivations/needle12a/checks/u19.cpp",
+        "id": "62e481347a8439a644535d0d723d596ad06a90600f080932af919c922cb0bc5c"
+      },
+      "ledger": {
+        "file": "derivations/needle12a/checks/u19.out",
+        "id": "48b0365f3254f3916791f3fad534932c9902da3f3192ed1baa2caaabb1ad94c6"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed"
+    }
+  },
+  "description": {}
+}

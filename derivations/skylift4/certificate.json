@@ -1,0 +1,534 @@
+{
+ "parents": {
+  "shatter3b": "238639acb4e5c4c4ef2e50c3951344f521d645ee1ef5fceaadbf0f0bfc76d23c",
+  "stride": "f57da5f1c6dc61ea46b825dad24d94cbe3e84c0118683be0043f6b788473de53",
+  "beam3": "6e400c126634299742b5d9268977910a6160433be05f7ed865a90a3de8ea4cb8",
+  "reed": "76fe213301af999d0cebb75a246bac32a1eb6b9bcd06ea37cc98e89d97013db2",
+  "helix3": "b18832be2ff89b99ccea6b22311182c48cc159bc5c93363b32b6988a7d45d73a",
+  "tumbler": "5178eeba9a9960572d9f7c1a2cdf681825cc4e18f4cac667637aa922f4db419e",
+  "baton": "58bb98862f04d44aa838b39cc020ee84568234bb733e7de30979b0efc71f0416",
+  "landmarks": "3e3bec9b3c9d24f4e9018c83ee3b2234333a4b417bc267e44eeebc46f5ee60d9"
+ },
+ "files": {
+  "crane.py": "01639c6b7d8dcc12d81b9cafd9582e61e742124c9a7d358aa8d7d98d4e5d0d40",
+  "signal.cc": "9dc52fee709630ae96be0b7029efe359f1243cfd84b9b00bf2bee74d9b87047d",
+  "signal4.py": "f676dd88a7571abd3901f1ee0aced1cea4d258fdcf5d3af919019c14f671a896",
+  "amber.py": "8f750154e21f691912ad595bb1d32ce2a58ab23ece26cf0fba775031156183e7",
+  "escrow.py": "bcf2147d51a728d2ae880c90c8f63b36980d10b80cc13caef0b3779564a7abd4",
+  "thrust.py": "b4cde4d26d10b14f7936822d7f21f98efda1dcf137c1bfea23b5085a6b916189",
+  "grapple.py": "38fab3ea4528a5fb7f485f4dc7fe0eca6d4bf099e4fd6af7fd4e0e24d3c8911c",
+  "line.py": "6cd29d53a4b173866a27cb3f7e6bbaae02a808a90b9d20f401b0c76c4b9028cd",
+  "shuttle.py": "bad398b2beb97867d2aa47f8db667867c4f9c387fb9ac117e5f17c85927a1956",
+  "clasp.py": "303e4b1418f34a5d62ea9aab5c9216edba1fe5c6acd9ca6d04c18d8bfb638e29",
+  "geometry.py": "eac01a8883f7b1c3c1f21efda36c62fca201e9ec50b7d3ba9449d70318049153",
+  "film.py": "2e508e40b6d29d9e18fca7209a31197c2747d292d8a824fbcbc0e4e867bade58",
+  "boots.py": "065d993de39dcabce6bdbd6cb9e69bc1f4f309a5e8c05107547b38bd01e63fdb",
+  "flock.py": "b546557ace54dc9272117740e49203bb7d1c4a2295e19283cf0aa73ed0a7d29d",
+  "motioncheck.py": "5f115c2f5660da16bf454cdeb7add89ef07cd69f8f138b199b043e6706595d9d",
+  "verify_sky.py": "70668192cff393628fb104fa704d0e5b2e0f962e6aed7754e3b848670ec62582",
+  "transport.py": "d45a5add584e8107204db1c82062a1ed87151341df71bd61e2561989ab3a6046",
+  "fresh.py": "543df647eb8dbe426796af33922c1b6c581d2cc9c9adf8ad2a24de06212ee7c7",
+  "rails.py": "dbc56052578240fc1398dee6db2492e99551d4e41d06b1e2bbe3b3938c6dfce0",
+  "threshold.cc": "7353f00197b02a2bc635bd3aab694979878e503ad4578f98a705941a07c38302",
+  "ahead.cc": "74f852175ad6423d70ed8373560ce16f6b857e379fe23e7ff762e0efc7e55f43",
+  "judge.py": "b22a8096389b7d27b4b2f492378084ac1a30458d7f48b40b5b3dcc7cd31dc821",
+  "downstream.py": "fcc233ebfb0449b876c4cd4c802e4ae042cc238f3f4592fce8fc5711c6a6f785",
+  "lanes.py": "f9d54799f8aab6a94a53045d1974db0187c2168fbfe44fb1e0d4d37f99e5745d",
+  "sail.py": "7e473966c35ea7f0f0242542ede733a35f5ef72f0b32314e36b913980f950780",
+  "vertical.json": "72be8818bfb137c1bc0f3396bac8f7516414eb2242ef6b16067325da100132eb",
+  "rates.json": "8d525a0cb5c07a53214f5a984744749b0b7299288e16bf6b1cacfbba1b6f84b1",
+  "sail.json": "76cfbfd2b0d6a1a1f43df3c71cd7bee8553c77782c442ea82349051fd09fd6f0",
+  "Barrier.lean": "c9274421e47379a4d8923614f63aa430cd272c0e887f8f3ee93eef9d77b35dfd",
+  "Skylift.lean": "553d560ac1f8b1a762cca8d59fa2c819ee63b70aa6c46a71aef8169fc0176992",
+  "boots.json": "25faff0a9872bcaf50bab13b03546d2497b0ba037e47e10a34b04418f01e54e7",
+  "extra.json": "e01bd07751e6b96718236507869e55b687b618ce03a5b139398322f73ac3d792",
+  "signals.rows": "5bcb9ad8b1461c8a553a2305372e26b8b1c5963fad75ba8d765868def4a464a3",
+  "signals.json": "1da3e0c2599ea0b394b91cffa60184c85bb81f882f3beac3c64a0e8d809511c5",
+  "local-import-first.txt": "767395c9fdbe8c3ccb2323633b4e9a43b978eb99e066710483d5005605da598c",
+  "flock-first.txt": "e54415ef368988a5d553329d82e4a31806de50589b33c1d8d6d9ed6fbb93acc6",
+  "flock-after.txt": "8ca4e9e896352811fe938eaf5c342b0cb15f2ecc1f67156fd31680e41f000947",
+  "tolls.json": "898103ba22053e1d0cac29576f042ebb9091454b5fbadac3361dee73fda6f24f",
+  "flights.json": "efd76dad4d4c035866435a84f28963a68bd2fd0afa6b5bd52467ab791e7bfd48"
+ },
+ "logic": {
+  "room": {
+   "slots": [
+    [
+     16,
+     112,
+     3,
+     32
+    ],
+    [
+     221,
+     32,
+     3,
+     32
+    ],
+    [
+     69,
+     96,
+     3,
+     32
+    ],
+    [
+     80,
+     109,
+     16,
+     3
+    ],
+    [
+     24,
+     160,
+     32,
+     5
+    ],
+    [
+     80,
+     72,
+     16,
+     5
+    ],
+    [
+     112,
+     80,
+     24,
+     16
+    ]
+   ],
+   "grid": "d0af5e14442f88bf222ae285c513cd496cba461541f9cef810075f81d633b9b5",
+   "receiver": [
+    764,
+    788,
+    -391,
+    -357,
+    1890
+   ],
+   "poses": 79450,
+   "drop": 140,
+   "slat": 1025,
+   "blocked": 0,
+   "align": 492,
+   "duck": [],
+   "down": 750,
+   "point": 36,
+   "incoming": 2322
+  },
+  "lean": [
+   "'Skylift.inlet' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.stay1' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Skylift.noReturn' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.early' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.reserve' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.first' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.lateral' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.swing' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.impact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Skylift.receipt' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Skylift.simulate' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.debounce' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.amount' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.joint' depends on axioms: [propext, Quot.sound]",
+   "'Skylift.all' depends on axioms: [propext, Quot.sound]"
+  ]
+ },
+ "closure": {
+  "pins": {
+   "renew.out": "ec259433ea70caafdacbf36abf81a499548ded12b90483bef3543dfba8bba709",
+   "renew.gz": "d0ad04d43dc4beaa89fb337b0032331309d76413be5fcf7ee9230c15bb6bcf0e",
+   "renew.bin": "ac9ab7fef49ac432f1e4b9b43d3df89ca06dd53c244676fa5d47a8725dcc5eb9",
+   "renew.entry.json": "46f1ad64542df23f221fd17322d578f3b4be8b0bcd41548d73fa8a4863b57de4",
+   "renew.checked.json": "68f527bf7ecb1cdcfcfb0af07ee0bcf727ccba0ee42b2f548257e97e379bea40",
+   "stone.out": "0d3a04fbeae4cd8653d824900a1532290c2af59d48bb5f73a54862a5a6bcbbbd",
+   "stone.gz": "4bcfd3385726164c1c31c3dd501740b6a436244afa1faf918edd16fc937eff0f",
+   "stone.bin": "1a2389927cca0ede36ac5f08c683ba69d02f3add3367cbb7f28b05de9587c0bf",
+   "stone.entry.json": "aea3e53173b8d1d32a9e1b64cb40a86596c0cf8ce3a4803f27da3b3bd1dee880",
+   "stone.checked.json": "1d5b328a424d39539a4add6fd5d9f14dd74ef2c20e9e3f00f1f082b1a327b427",
+   "amber.out": "23d1fc97ea54b1bc359ebc47adbd7e0fde2ff19d5e1946537a929725fa5daece",
+   "amber.gz": "5f1cd4d2c6b9d571793ad927ade7dd158ba64770bda3f36d6b5dd6985fa1c011",
+   "amber.bin": "72c7406d36df274f4858fafdfd13ac75ad5d9c9efde9d2c3f33dffe1fcec1f71",
+   "amber.entry.json": "600ffa53417c9a3f2c4b931b5c8a4cc3aeaffe7e7e1f7311dc159e32f4f0bac7",
+   "amber.checked.json": "0a13f78f1b8f4dda0406c8e62c360cdd57c86be8523feba60308ed0660d6d4db",
+   "coal.out": "d26b98a8eb3064b193cce1ea205eaaeac22bb09f1f00f154fad20684d1e32477",
+   "coal.gz": "d41379a1436e3ba54bd2bc18520007adb82f0878ea0333ce2c2e0f26cb68ff3b",
+   "coal.bin": "d029d8861893b33204f2d07be340548d536af8685492b92a7e7cb3eb7bdf3ef1",
+   "coal.entry.json": "9a88aef4a4c7d0d29e957147f2ca70c03dba60f644b44b8d204fc3a6d990793c",
+   "coal.checked.json": "7d5c371fa057e63f709da6cb88fe945f6fd6e1d9c0708fcb780789ce2a2a6b53",
+   "bronze.out": "55840ed103d6fe7a92b3044045f018c45fdffd11da027035c3bd8180af7144c5",
+   "bronze.gz": "fcb30eaad8709f6c4add9ec150fa1a6a4c3638f466182ab4748071ef9acc1aa0",
+   "bronze.bin": "39d90c28b57fb7594314cbff1e59a38912eca1accccccea90c1e87967d540b55",
+   "bronze.entry.json": "7037bcd5e2b29842e4e97b9460fdff6b2a27f3256f68f181064f9f3b0b91fab3",
+   "bronze.checked.json": "a67a2ed739f3d471c81f03f60113cead5b4e31afd78f63f42b6e98475cbdfeac",
+   "rail.out": "de8f14b3cbcfae518e9f2d135adee7069e6e05c03a36575c3a28d811650e2193",
+   "rail.gz": "61b34e9c56ae70726de8272d41b2ce7199b0441286931e675ca07f97fd780615",
+   "rail.bin": "1ab9a45f7b7fc4a73d3a0005df1f74d220722f904595ce3f20dcdf14c17e9973",
+   "rail.entry.json": "51f9168b73fdd6d96929aed8773c2be26a4b7bb18aaf0df164be70c540b61330",
+   "rail.checked.json": "d70f86c00fb421542a1be9c685a0bbe019b177cf41e53f3bd3b6d33c4bbb6216",
+   "clasp.out": "8cc78df91b62de604dd49b8bfa584ec50fa0bdac89fc308c51d683b8ced4170a",
+   "clasp.gz": "26a2dcd42c57f6eceb0253e5f66e24c41e9f23243b0a5c1b50a3f8ffc9c92c03",
+   "clasp.bin": "67c6b46e7f0099985f5afd86af80599d078ee960311b8d2925d02920f6fb9065",
+   "clasp.entry.json": "489d3cdff864e53d564a3264204f3fb98249a41827e38d9cb6518022a1689592",
+   "clasp.checked.json": "0dda975f1114837227dc39bd8c7fb1535e0882236a99fc8926ba0ca1718ae0df"
+  },
+  "data": {
+   "renew": {
+    "entry": {
+     "scenario": [
+      "4R",
+      55,
+      320
+     ],
+     "production": "e09fe96521de187b237e2397d1ffba74c864972b068edd008fcd0741ee02d8e4",
+     "review": "694bcbb4f90450b650b9f0eb0f5078f7121c9faef6780d3c7fdaaddcccf9709b",
+     "program": "f17305ff049d5f8997a7c13053f5da9b7f017aa10b404bb6919f18e4b990a50f",
+     "incoming": null,
+     "producer": "ec259433ea70caafdacbf36abf81a499548ded12b90483bef3543dfba8bba709",
+     "bits": "d0ad04d43dc4beaa89fb337b0032331309d76413be5fcf7ee9230c15bb6bcf0e",
+     "plain": "99fa5907a0f7090785fa9907fbddfe1a45b0fc3565ebd997a5c31615b0734bca",
+     "projection": "ac9ab7fef49ac432f1e4b9b43d3df89ca06dd53c244676fa5d47a8725dcc5eb9",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       1,
+       0
+      ],
+      "slots": 0,
+      "peak": 1380221,
+      "count": [
+       17100997,
+       19050669,
+       18501544
+      ],
+      "fields": "bc0bc65933c16c8eac27b007fdd18b0bcdc72082e3a2d1d8babb14d394696cca",
+      "sizes": "079bdf8f50fa3798c3a30d49bca5688f26907e6567b1d6fa37925c31924a9dcf"
+     }
+    },
+    "checked": {
+     "hash": "c496f42203184a68587781170c96890985cef59f9bd6da92c7df15eaaae6a799",
+     "checks": [
+      229541101,
+      229541101,
+      0
+     ]
+    }
+   },
+   "stone": {
+    "entry": {
+     "scenario": [
+      "4D",
+      72,
+      320
+     ],
+     "production": "4e3b8af4b6e4e0c3a1d44beb8d94a7d04f04928ddaad84a848052c02aaa9de03",
+     "review": "7ee116768817f186d88f0bbdebbcaf35e893972f2d96536ad4b21fa55b0133ca",
+     "program": "5dbdca8c96e1b0ce7c9724186b139ce7bb35915f18ad06028ff4b9d2f1cbbc3d",
+     "incoming": null,
+     "producer": "0d3a04fbeae4cd8653d824900a1532290c2af59d48bb5f73a54862a5a6bcbbbd",
+     "bits": "4bcfd3385726164c1c31c3dd501740b6a436244afa1faf918edd16fc937eff0f",
+     "plain": "6fe149acd33ab419bc8d1ce5868fa4ddef8879545c6ca0e1a1820d83e59d5650",
+     "projection": "1a2389927cca0ede36ac5f08c683ba69d02f3add3367cbb7f28b05de9587c0bf",
+     "data": {
+      "first": 60,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 2965841,
+      "peak": 3157908,
+      "count": [
+       64217284,
+       70273245,
+       69309314
+      ],
+      "fields": "e32837bfee3257880ac1232dce7298805c4689a033acc709f470666bbee87a7c",
+      "sizes": "9f437b8ad7d7c6b81116c58b14c496350150ae30cd2b57d3e0fa4889cd215659"
+     }
+    },
+    "checked": {
+     "hash": "a990d483429691d25c1a16e8137931f27f76696c5e49f050f95ba354bd7ca339",
+     "checks": [
+      951230781,
+      861926699,
+      2870
+     ]
+    }
+   },
+   "amber": {
+    "entry": {
+     "scenario": [
+      "4D",
+      72,
+      320
+     ],
+     "production": "4a2053391c502cf9c5fa86912bc45158d5ed0d67134573513ef6d7bba39560ea",
+     "review": "134d6aa95e8dcb375ed4e6c75b1107f9bcf2d510925fb007bdee3c1dcee67da4",
+     "program": "abd5528bbbcefd2a7e1cdf1d0837239ab08b9597fdfdfd199e2419a07b24daea",
+     "incoming": "1a2389927cca0ede36ac5f08c683ba69d02f3add3367cbb7f28b05de9587c0bf",
+     "producer": "23d1fc97ea54b1bc359ebc47adbd7e0fde2ff19d5e1946537a929725fa5daece",
+     "bits": "5f1cd4d2c6b9d571793ad927ade7dd158ba64770bda3f36d6b5dd6985fa1c011",
+     "plain": "9748802fda01ebacb42a05e1ce0bf8f1f0b4cd9cb4cfeceaf5f90cc8f21d68ef",
+     "projection": "72c7406d36df274f4858fafdfd13ac75ad5d9c9efde9d2c3f33dffe1fcec1f71",
+     "data": {
+      "first": 61,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 1921953,
+      "peak": 425483,
+      "count": [
+       13365786,
+       11412353,
+       15403582
+      ],
+      "fields": "7ae5a2cf7a9925c19adca09fb2b7641bc536701b954d755bcf70b3b132666d06",
+      "sizes": "8f702ffdb3332960029119a8589fb2419830076bef2d76b7830e7bd1eddda95c"
+     }
+    },
+    "checked": {
+     "hash": "fbec686c7044cf68d087897522d9c355c05c8b829ce4e19d7943f08097c30949",
+     "checks": [
+      132446280,
+      56975029,
+      3677
+     ]
+    }
+   },
+   "coal": {
+    "entry": {
+     "scenario": [
+      "4D",
+      72,
+      320
+     ],
+     "production": "0b25101f69fb61d5b798722cb9f85bb449353c1f0491d23b1cacaa4bbdb6f628",
+     "review": "e68862d97cd9c5980ca5b268b17a10508c284dad629a0546205e4f61e257f4b0",
+     "program": "f7299d6fff7e131dcc28f1f25c9c701181e7fc8df085847d4513573d1fdb0ee5",
+     "incoming": "72c7406d36df274f4858fafdfd13ac75ad5d9c9efde9d2c3f33dffe1fcec1f71",
+     "producer": "d26b98a8eb3064b193cce1ea205eaaeac22bb09f1f00f154fad20684d1e32477",
+     "bits": "d41379a1436e3ba54bd2bc18520007adb82f0878ea0333ce2c2e0f26cb68ff3b",
+     "plain": "011dea1ae7b6b167ffc943454fcb928ae6639e414e0bdff3714a40d3913fb193",
+     "projection": "d029d8861893b33204f2d07be340548d536af8685492b92a7e7cb3eb7bdf3ef1",
+     "data": {
+      "first": 62,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 1028925,
+      "peak": 953173,
+      "count": [
+       26849564,
+       17351835,
+       29813263
+      ],
+      "fields": "bdd874ae246ac51a2b16ff90f9ecf80ae4ad4ad8dd90b126de066f15af5b5c83",
+      "sizes": "9d0ba631ac5280a5277f1ec463c5283f69e6d28b6872168a7d539b979df7f46d"
+     }
+    },
+    "checked": {
+     "hash": "eaa7eafaf0f9db81fd0ea41fd4ab13be71826a207c665991dc30c6fdf07472fd",
+     "checks": [
+      206129627,
+      106573408,
+      17
+     ]
+    }
+   },
+   "bronze": {
+    "entry": {
+     "scenario": [
+      "4D",
+      72,
+      320
+     ],
+     "production": "6dd04e297de8cfef8317d20919ea208b4f2c870fd59c59e5114bfd2705e00334",
+     "review": "afd1150b5298d89dda5aec90167f5d6f4eb67e6a0aaec7b174b12dfa81fe860b",
+     "program": "dbfb5467d59825aad78938a2aa90768d9a1713103ca1e91226b72e4e670d2f5a",
+     "incoming": "d029d8861893b33204f2d07be340548d536af8685492b92a7e7cb3eb7bdf3ef1",
+     "producer": "55840ed103d6fe7a92b3044045f018c45fdffd11da027035c3bd8180af7144c5",
+     "bits": "fcb30eaad8709f6c4add9ec150fa1a6a4c3638f466182ab4748071ef9acc1aa0",
+     "plain": "2f6dabb4c216996fe8ab325a89efaadad95524122e6464a9a9882d4f21ab846d",
+     "projection": "39d90c28b57fb7594314cbff1e59a38912eca1accccccea90c1e87967d540b55",
+     "data": {
+      "first": 63,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 857807,
+      "peak": 1133053,
+      "count": [
+       27884577,
+       18421096,
+       33165849
+      ],
+      "fields": "6475b85531058eae06f486c261493a006f4eec807ed05d7e1ba9c6890b872154",
+      "sizes": "875627915a6c9ebbe4b4dac939f8908803a56c7860d88d1d41374a2e5b3bd9e3"
+     }
+    },
+    "checked": {
+     "hash": "4e1143eacf8fd94ac03815003283178e3d60bc458c0b1c59866cdb0153900156",
+     "checks": [
+      215537335,
+      103682535,
+      16
+     ]
+    }
+   },
+   "rail": {
+    "entry": {
+     "scenario": [
+      "4D",
+      72,
+      320
+     ],
+     "production": "b386a77dddcc82c0dea54ba3af344615ebc842975e6d41c1a0814069aad37f16",
+     "review": "ef31ea5f3a8e0a2e5de2ad363ce3e5d24f41db50a467ed35d1880e54ba69f015",
+     "program": "83e5e00ec7d7a92a4630427162570dd5670c733879429393a33d3a6c3a4643ad",
+     "incoming": "39d90c28b57fb7594314cbff1e59a38912eca1accccccea90c1e87967d540b55",
+     "producer": "de8f14b3cbcfae518e9f2d135adee7069e6e05c03a36575c3a28d811650e2193",
+     "bits": "61b34e9c56ae70726de8272d41b2ce7199b0441286931e675ca07f97fd780615",
+     "plain": "57ada8c5a033e20fc046ae342700be06f7102a00ff16602fa46feae8f0c1a91b",
+     "projection": "1ab9a45f7b7fc4a73d3a0005df1f74d220722f904595ce3f20dcdf14c17e9973",
+     "data": {
+      "first": 64,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 768546,
+      "peak": 2289565,
+      "count": [
+       40180469,
+       32071726,
+       45555703
+      ],
+      "fields": "aefb555de9c0b35c4f50732337419b4ba57d507bca1646e2cf6db42d1db2beb8",
+      "sizes": "e03d6ae3ea7f6780c294147d17e01ee2d94a3017c8b2fa3a2f63e8d78ac613af"
+     }
+    },
+    "checked": {
+     "hash": "131ae9f0b48dfae6157690ee138a3e3a0d7426388de068b925dada05b6547863",
+     "checks": [
+      329861474,
+      149109433,
+      15
+     ]
+    }
+   },
+   "clasp": {
+    "entry": {
+     "scenario": [
+      "4D",
+      72,
+      320
+     ],
+     "production": "efb9e2d2ec37a09793fc95387fbbfc7ab87efcc6fbd693fc311efbbd3c9e3fef",
+     "review": "a147d89c79d5e589bf03627a4cf14ce86de826bc6ef7c94759d8064a036c8846",
+     "program": "eb40e59d912d36fefdc2ea4b6e0fc2ce87e81c5a866ce80ff1281f7f4c79f329",
+     "incoming": "1ab9a45f7b7fc4a73d3a0005df1f74d220722f904595ce3f20dcdf14c17e9973",
+     "producer": "8cc78df91b62de604dd49b8bfa584ec50fa0bdac89fc308c51d683b8ced4170a",
+     "bits": "26a2dcd42c57f6eceb0253e5f66e24c41e9f23243b0a5c1b50a3f8ffc9c92c03",
+     "plain": "70ba0755515eeadf0ef369cf36a17d5659b8bf0aeb23c480cd1a68cbf54138d8",
+     "projection": "67c6b46e7f0099985f5afd86af80599d078ee960311b8d2925d02920f6fb9065",
+     "data": {
+      "first": 65,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 457237,
+      "peak": 2291189,
+      "count": [
+       45505740,
+       33695003,
+       49841253
+      ],
+      "fields": "bb08bb2a74142792cd1663afcbf4751b76ab6f698344e70d3c70befcca31bf4a",
+      "sizes": "444a2774eb72d18f61fdc7f9f2130622488e5ae105f334c0ffa6d8c941c6bdbd"
+     }
+    },
+    "checked": {
+     "hash": "8057ef9f03623d1abb439ad1969180e830d29acca29c09f988d2b603c6dc7875",
+     "checks": [
+      341846333,
+      194528090,
+      8
+     ]
+    }
+   }
+  },
+  "first": [
+   0,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65
+  ],
+  "survivors": [
+   0,
+   2965841,
+   1921953,
+   1028925,
+   857807,
+   768546,
+   457237
+  ],
+  "checks": [
+   2406592931,
+   1702336295,
+   6603
+  ]
+ },
+ "bill": {
+  "items": [
+   120,
+   266,
+   105,
+   113,
+   128
+  ],
+  "four": [
+   105,
+   122,
+   111
+  ],
+  "first4": 386,
+  "first5": 604,
+  "first6": 732,
+  "mid": 708,
+  "first9": 1440,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1617,
+   1603
+  ],
+  "after9": [
+   755,
+   791
+  ],
+  "lower": 2195,
+  "west": 2231,
+  "upper": 2887,
+  "ms": 37315,
+  "westMs": 37927,
+  "gap": 692,
+  "optimal": false
+ },
+ "liveGameAdvanced": false,
+ "scope": "First 4 to first 3b. Vertical price is not a concrete suffix."
+}

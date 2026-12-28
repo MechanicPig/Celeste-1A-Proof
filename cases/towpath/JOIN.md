@@ -1,6 +1,6 @@
 # 不是同速就合并：两种跨门反证
 
-[原状态外包](../../book/assumptions.md) · [售方](src/focusC.cc) · [回查](../../tools/towpath.py) · [目标条件](src/fund2.cc) · [前向检查](certificate.json) · [条件定理](../../lean/Towpath.lean)
+[原状态外包](../../derivations/iris1/COVER.md) · [售方](src/focusC.cc) · [回查](../../tools/towpath.py) · [目标条件](src/fund2.cc) · [前向检查](certificate.json) · [条件定理](../../lean/Towpath.lean)
 
 ## 真实路径是各次计算共用的证人
 

@@ -11,12 +11,20 @@
 
 最新案例 [Towpath](cases/towpath/README.md) 把 9→10a 的下界从 203 提至 209。后房需要同时满足一组速度、位置和动作时龄；前房不能同时提供。原本同价的回返也另外检查。**不是提速了六帧，而是下界多证明了六帧。**
 
+## 查一笔费用的证据
+
+先读 **[九项逐笔推导](book/sources.md)**：627 + 319 + (396 + 379) + 209 + 210 + 179 + 305 + 47 = 2671。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
+
+- [97 条中段规则](book/rates.md)逐条链接到各期论证。固定门图、相机和基础步后，**48 条足以、47 条不够**保持抽象费用 775；给出了可逐边复核的充分证书和 51 条必要性反例。
+- [研究档案](derivations/README.md)按模块给出前置引理、控制器公式、原始分组和数表。历史总价、试验和撤回结论不按现价使用。
+- [复算范围](book/replication.md)区分数表重计、Lean 编译、独立物理复跑和仍须人工证明的步骤。**不能把有原程序原文的每一项都当成本库已有从头复跑入口。**
+
 ## 阅读顺序
 
 1. [命题与计时](book/problem.md)：什么叫一次有效结果，为什么 2887 不是按 60 除。
 2. [合并原则](book/method.md)：什么时候可删慢前缀，什么时候只能取区间外包。一个拼接会死的反例。
 3. [整章推导](book/prices.md)：三段付费，如何同时覆盖回环与先西后东。核心式是 **946 + 775 + min(950,989)**。
-4. [前件与欠账](book/assumptions.md)：可重算的检查、人工对应、导入的旧结论以及撤回项。
+4. [前件与欠账](book/assumptions.md)：可重算的检查、人工对应、历史数表与撤回项。
 5. [完整案例](cases/towpath/CHECK.md)：从一个警报开始，追查哪个输入真的必须到达那一格。
 
 Lean 检查的是条件命题，**没有**把游戏引擎全部形式化。这里不是“已证明 49.079 最优”的仓库，也不依靠阅读现成速通输入给出下界。
@@ -37,20 +45,25 @@ python -m unittest discover -s tests -v
 ~~~sh
 python verify.py --lean
 # 或 --lean /path/to/lean
+python -m tools.atlas.proofs --workers 3   # 另编译历史核验单元
 ~~~
 
 要重跑 C++ 物理证明，在 Linux x86-64（含 WSL）、支持 x86-64-v3 的 CPU、带 OpenMP 的 g++ 15.2、prlimit 上执行。单项临时使用数 GB 内存，建议 16 GB 以上。并发度可用 `--lanes` 调整。先看同一程序不同输入的短对照：
 
 ~~~sh
+python3 audit.py                         # 列出上游可独立运行的组
+python3 audit.py archway10 low ladder     # 低口与独立对照
+python3 audit.py mull --all               # 末房 47 的全井计算与对照
 python3 reproduce.py unaskedQ j3
 python3 reproduce.py --list
 python3 reproduce.py --all
 ~~~
 
-对照末端应为 **182 次报警 → 0**。跑这两项只验证相同末层输入差异，不能替代验证上游。全部包括 64 项主计算和 7 项对照；任一项可按名字独立运行，输出逐层比较，交接包计重不计序。详见[档案说明](cases/towpath/CHECK.md)。
+Towpath 的 unaskedQ、j3 对照末端应为 **182 次报警 → 0**。跑这两项只验证相同末层输入差异，不能替代验证上游。全部包括 64 项主计算和 7 项对照；任一项可按名字独立运行，输出逐层比较，交接包计重不计序。详见[档案说明](cases/towpath/CHECK.md)。
 
 ## 目录
 
+- `derivations/`、`packages/`、`tables/`：历史论证、上游计算清单和独立复核数据。
 - `book/`：按论证依赖书写，不按试验时间罗列。
 - `data/`：脱敏实机摘要、门图、条件价和有限图。
 - `lean/`：可单独核验的组合证明和 Towpath 抽象定理。

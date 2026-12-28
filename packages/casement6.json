@@ -1,0 +1,577 @@
+{
+  "name": "casement6",
+  "witness": "794df706d7667ec99ca28e12375d8e88dda073b561a7851c248cee13a82a37c3",
+  "tasks": {
+    "awake": {
+      "kernel": {
+        "file": "derivations/casement6/checks/awake.cpp",
+        "id": "2e3ce2a41816b2564beb0d6e02c343f1e8ed110a05250acbacd2f61715ddb984"
+      },
+      "ledger": {
+        "file": "derivations/casement6/checks/awake.out",
+        "id": "d6499e6a329ca4a7161bed2ef11644399f24a5770d2b1e2d4f7afc5bb9c2bdb5"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/2b4110ca9135cbb048559988a53c44644e214033cec4a89b93379181d592d8d2.lx",
+          "id": "2b4110ca9135cbb048559988a53c44644e214033cec4a89b93379181d592d8d2",
+          "lens": 125,
+          "stamps": 3541641,
+          "size": 14167064,
+          "compressed": "e77143781485d0766948dc86a33aad7df7d05ed1774e328ad9bc95edc4aa1b4d"
+        },
+        "keep": {
+          "file": "tables/b12bf45beaa7b1ace5a9ba5e15fdd63fd0fbdb8abdb68b90c39932632917b519.lx",
+          "id": "b12bf45beaa7b1ace5a9ba5e15fdd63fd0fbdb8abdb68b90c39932632917b519",
+          "lens": 125,
+          "stamps": 5141961,
+          "size": 20568344,
+          "compressed": "ec16c8f667e7ee049737750eabeb4236d190bacc26df1b4f200f9432068c9d08"
+        },
+        "g": {
+          "file": "tables/94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a.grid",
+          "id": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "125",
+        "320",
+        "0",
+        "test",
+        "keep",
+        "1",
+        "125",
+        "a",
+        "b"
+      ],
+      "flags": [],
+      "requires": [
+        "linchpin6/sead"
+      ],
+      "days": 125,
+      "role": "colour",
+      "split": [
+        {
+          "lo": 1,
+          "hi": 18,
+          "source": null,
+          "to": "f94459ece42bb9bd3b52d4ed649ead4b56c03d269788ddf0560b56e9c9d4168f",
+          "first": 17,
+          "last": 130381,
+          "counts": {
+            "Cleared": 3256297,
+            "red": 0,
+            "tainted": 0,
+            "support": 99033,
+            "terminal": 0
+          },
+          "receipt": "5aa85c5c752ad56d0758df2ff418b742b71c8e08738e2711dfac6caf9e7f2c1d"
+        },
+        {
+          "lo": 19,
+          "hi": 31,
+          "source": "f94459ece42bb9bd3b52d4ed649ead4b56c03d269788ddf0560b56e9c9d4168f",
+          "to": "d5b656d75a1bcc75cecff2effe85d265977bfb4d89c146b47e758118ba4ad55b",
+          "first": 130381,
+          "last": 1617516,
+          "counts": {
+            "Cleared": 82578809,
+            "red": 74370,
+            "tainted": 15801,
+            "support": 1076562,
+            "terminal": 0
+          },
+          "receipt": "91c9f32744c3ed12d40ef2fe5cb7b1957840e012ad863a7f6d6e1c11c265a163"
+        },
+        {
+          "lo": 32,
+          "hi": 42,
+          "source": "d5b656d75a1bcc75cecff2effe85d265977bfb4d89c146b47e758118ba4ad55b",
+          "to": "30b2dcce52f2a75b43b52f038f0490c18e2f98f5162220d84fb36e3547dd18e1",
+          "first": 1617516,
+          "last": 3230033,
+          "counts": {
+            "Cleared": 268130082,
+            "red": 6941779,
+            "tainted": 694470,
+            "support": 980528,
+            "terminal": 0
+          },
+          "receipt": "8b628a6c116a0ca2a67fbd61b82b25db9d94b022b4227447c8eceec4c11211d5"
+        },
+        {
+          "lo": 43,
+          "hi": 51,
+          "source": "30b2dcce52f2a75b43b52f038f0490c18e2f98f5162220d84fb36e3547dd18e1",
+          "to": "5e62b89c46bd17fae6901f8c9b86ab064104735624ca02bba6ddf81c9c0bbc17",
+          "first": 3230033,
+          "last": 3571761,
+          "counts": {
+            "Cleared": 292851006,
+            "red": 33521547,
+            "tainted": 3162585,
+            "support": 562570,
+            "terminal": 0
+          },
+          "receipt": "d82aab207e765ea535effd24df6fe10f871c2a080f26bb6ab9f9acc0af045df2"
+        },
+        {
+          "lo": 52,
+          "hi": 60,
+          "source": "5e62b89c46bd17fae6901f8c9b86ab064104735624ca02bba6ddf81c9c0bbc17",
+          "to": "f4aaf9a8a7f53fe8d7046620ce99117fa03e3a517e7cf6203f8cc0a0e9d9fdc8",
+          "first": 3571761,
+          "last": 3246708,
+          "counts": {
+            "Cleared": 288366207,
+            "red": 53824917,
+            "tainted": 5742472,
+            "support": 464310,
+            "terminal": 0
+          },
+          "receipt": "0375cbc5769580519b821de44f5b2b539c4f0710badc8f189ab4e5bdd4f3ddd9"
+        },
+        {
+          "lo": 61,
+          "hi": 69,
+          "source": "f4aaf9a8a7f53fe8d7046620ce99117fa03e3a517e7cf6203f8cc0a0e9d9fdc8",
+          "to": "91ccfcf3541f9c74b8c759e6493fd16296af5bc95e308fbd4acf2e179a330dce",
+          "first": 3246708,
+          "last": 1377788,
+          "counts": {
+            "Cleared": 187927016,
+            "red": 80965438,
+            "tainted": 9957146,
+            "support": 126608,
+            "terminal": 0
+          },
+          "receipt": "d3d024625c744138afdc72346341fc233411960482232feab84b1ead0cf46314"
+        },
+        {
+          "lo": 70,
+          "hi": 78,
+          "source": "91ccfcf3541f9c74b8c759e6493fd16296af5bc95e308fbd4acf2e179a330dce",
+          "to": "e85e933601dfe32b8d68d8f8688bf2ca4c9809d0605019eadcc1c993b378ab93",
+          "first": 1377788,
+          "last": 946781,
+          "counts": {
+            "Cleared": 64898389,
+            "red": 35779441,
+            "tainted": 4873149,
+            "support": 56197,
+            "terminal": 0
+          },
+          "receipt": "4d6e86dc2d4c2db277a086da535a31f0f027dff7f8606970d7a7452e57b41e31"
+        },
+        {
+          "lo": 79,
+          "hi": 86,
+          "source": "e85e933601dfe32b8d68d8f8688bf2ca4c9809d0605019eadcc1c993b378ab93",
+          "to": "c7187576700079586bad445464b2ca14083ba631965a4c6d456c414427ce3b65",
+          "first": 946781,
+          "last": 683891,
+          "counts": {
+            "Cleared": 59343779,
+            "red": 45190640,
+            "tainted": 5377444,
+            "support": 23195,
+            "terminal": 0
+          },
+          "receipt": "8a39f55bcbe45f8400628be6a092ea24be6acf9c49dc69a94d55208d2235d838"
+        },
+        {
+          "lo": 87,
+          "hi": 94,
+          "source": "c7187576700079586bad445464b2ca14083ba631965a4c6d456c414427ce3b65",
+          "to": "410d18788dcca135aaee5f72c23f860d2ff1d737c75a8faf9484954da58f7680",
+          "first": 683891,
+          "last": 545886,
+          "counts": {
+            "Cleared": 32827739,
+            "red": 22795128,
+            "tainted": 3085581,
+            "support": 16592,
+            "terminal": 0
+          },
+          "receipt": "106860d4ae32e3663cf452e36c03c7ad24a0754386c0b8127aa9cfa326afa5f3"
+        },
+        {
+          "lo": 95,
+          "hi": 101,
+          "source": "410d18788dcca135aaee5f72c23f860d2ff1d737c75a8faf9484954da58f7680",
+          "to": "cfc25776adca81020ddda13c6773addcab52cbf654729e9319087b4a2a2fa07e",
+          "first": 545886,
+          "last": 425469,
+          "counts": {
+            "Cleared": 22296506,
+            "red": 14469741,
+            "tainted": 2135528,
+            "support": 23698,
+            "terminal": 0
+          },
+          "receipt": "95a293f8305530b8a3f0a792543f2fd264c7ea830abc988700ae558bf2d3a427"
+        },
+        {
+          "lo": 102,
+          "hi": 108,
+          "source": "cfc25776adca81020ddda13c6773addcab52cbf654729e9319087b4a2a2fa07e",
+          "to": "a0bb44063951f23dee1e7e3c2b79f399f0f0751cc075c8aa71bc28270a778cef",
+          "first": 425469,
+          "last": 388113,
+          "counts": {
+            "Cleared": 19468400,
+            "red": 13466144,
+            "tainted": 1887885,
+            "support": 28206,
+            "terminal": 0
+          },
+          "receipt": "a4dc49a8159e98d9be3a8cc579a96a5ac7029963e3701ec24c413f701fda5537"
+        },
+        {
+          "lo": 109,
+          "hi": 114,
+          "source": "a0bb44063951f23dee1e7e3c2b79f399f0f0751cc075c8aa71bc28270a778cef",
+          "to": "c67954304b740be3d51cc4d4a18983324a4b063456431b15ea47f2f265182ac2",
+          "first": 388113,
+          "last": 450100,
+          "counts": {
+            "Cleared": 18838653,
+            "red": 13621898,
+            "tainted": 1872606,
+            "support": 27277,
+            "terminal": 0
+          },
+          "receipt": "1145985c20204512928f39e9a92359461bea665ecfa1e34964867b72b3c11f76"
+        },
+        {
+          "lo": 115,
+          "hi": 120,
+          "source": "c67954304b740be3d51cc4d4a18983324a4b063456431b15ea47f2f265182ac2",
+          "to": "cbfc59532840723e989d103da6bca954b4066acf83e0faef9e3dc1645d1b87c0",
+          "first": 450100,
+          "last": 442463,
+          "counts": {
+            "Cleared": 20730257,
+            "red": 14813271,
+            "tainted": 1861977,
+            "support": 38483,
+            "terminal": 126
+          },
+          "receipt": "f363d986b37f92b65b7960b07cf4c2cec0f2a29782ed96aca9db6050b26bd541"
+        },
+        {
+          "lo": 121,
+          "hi": 125,
+          "source": "cbfc59532840723e989d103da6bca954b4066acf83e0faef9e3dc1645d1b87c0",
+          "to": null,
+          "first": 442463,
+          "last": 0,
+          "counts": {
+            "Cleared": 10419375,
+            "red": 5877693,
+            "tainted": 906306,
+            "support": 18382,
+            "terminal": 86647
+          },
+          "receipt": "601c4a0095fe386487f6acb6bb9ed67d334c4867d1000f2206a500466333cff4"
+        }
+      ]
+    },
+    "night": {
+      "kernel": {
+        "file": "derivations/casement6/checks/night.cpp",
+        "id": "604531c3961f2f9ea4daa77cb9b3b2a60cde9afe00b033e9d3c6a27e67400881"
+      },
+      "ledger": {
+        "file": "derivations/casement6/checks/night.out",
+        "id": "2384d6714327b7a9a467af42bf866731cefa6ef2dae400d6277583afc8326265"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/e7624f038de86081e2fec6b6d6a80e650ba56d4ef67fe104441a5d5af1c2667d.lx",
+          "id": "e7624f038de86081e2fec6b6d6a80e650ba56d4ef67fe104441a5d5af1c2667d",
+          "lens": 129,
+          "stamps": 2539848,
+          "size": 10159908,
+          "compressed": "62fff0f51f0e0dd4bdf964fbb94103bc8603e27f6c0eb8f90ce0ab2a19fed5de"
+        },
+        "keep": {
+          "file": "tables/fb77fc23770bc0a3c6c9317963682040be6b6370abfbde84c4cf6c496cf2059c.lx",
+          "id": "fb77fc23770bc0a3c6c9317963682040be6b6370abfbde84c4cf6c496cf2059c",
+          "lens": 129,
+          "stamps": 2643455,
+          "size": 10574336,
+          "compressed": "51a729adf31d6f556cfa6366024c6733bfaaa255a211951f40c58815a7aa73c6"
+        },
+        "g": {
+          "file": "tables/94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a.grid",
+          "id": "94acc8f3f11aa11488f45779367039181a2ee003da1121c1778c261fb5f5dd1a"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "129",
+        "320",
+        "0",
+        "test",
+        "keep",
+        "1",
+        "129",
+        "a",
+        "b"
+      ],
+      "flags": [],
+      "requires": [
+        "linchpin6/wharves"
+      ],
+      "days": 129,
+      "role": "colour",
+      "split": [
+        {
+          "lo": 1,
+          "hi": 18,
+          "source": null,
+          "to": "d27f63e661798ffbdefb1e3110c494b71db289a2ba6bffbb180e4d008d860701",
+          "first": 34,
+          "last": 149702,
+          "counts": {
+            "Cleared": 8316717,
+            "red": 0,
+            "tainted": 0,
+            "support": 81282,
+            "terminal": 0
+          },
+          "receipt": "6c36d5583677d03a9977bc82f3c84d35c3988a7bcbd0019e7aa671ee8c128704"
+        },
+        {
+          "lo": 19,
+          "hi": 31,
+          "source": "d27f63e661798ffbdefb1e3110c494b71db289a2ba6bffbb180e4d008d860701",
+          "to": "00fca7ebd1e91c6001d47e130a5725382af97bbec8c6ed1c50cf02c162489ffd",
+          "first": 149702,
+          "last": 604310,
+          "counts": {
+            "Cleared": 48630926,
+            "red": 120,
+            "tainted": 27,
+            "support": 742436,
+            "terminal": 0
+          },
+          "receipt": "2dff31c71045f99842da0412168d412e661b92b40179ddbcb50b56d25ec15212"
+        },
+        {
+          "lo": 32,
+          "hi": 42,
+          "source": "00fca7ebd1e91c6001d47e130a5725382af97bbec8c6ed1c50cf02c162489ffd",
+          "to": "bd6dd174a876f4b6fce82acaa74a1587ef85bdaa271d30a873a78aa823b85682",
+          "first": 604310,
+          "last": 605611,
+          "counts": {
+            "Cleared": 81314619,
+            "red": 302445,
+            "tainted": 17998,
+            "support": 746198,
+            "terminal": 0
+          },
+          "receipt": "944bd3206fb2fbf16ca0e45add6948a09db138bd4b36f37e9856b73b755d500d"
+        },
+        {
+          "lo": 43,
+          "hi": 51,
+          "source": "bd6dd174a876f4b6fce82acaa74a1587ef85bdaa271d30a873a78aa823b85682",
+          "to": "8395d33a360df40be9d5c5f4670770380ee0766035019b4e4b13a5998272fec9",
+          "first": 605611,
+          "last": 754543,
+          "counts": {
+            "Cleared": 64889596,
+            "red": 1768112,
+            "tainted": 114442,
+            "support": 360028,
+            "terminal": 0
+          },
+          "receipt": "e20c6127cb6b88047ae84b8f1cd8e7a64abca707c13921f0900f775cdccfbb96"
+        },
+        {
+          "lo": 52,
+          "hi": 60,
+          "source": "8395d33a360df40be9d5c5f4670770380ee0766035019b4e4b13a5998272fec9",
+          "to": "9bf68122343137063cedeea73450ddd5dad9ee16682867660a0e019371921e5b",
+          "first": 754543,
+          "last": 1495555,
+          "counts": {
+            "Cleared": 100787861,
+            "red": 1625412,
+            "tainted": 132026,
+            "support": 379612,
+            "terminal": 0
+          },
+          "receipt": "6dd5aed3da9b2d65d5f8afee0189fa68ed969d381599dcc73f5cafdb99a58086"
+        },
+        {
+          "lo": 61,
+          "hi": 69,
+          "source": "9bf68122343137063cedeea73450ddd5dad9ee16682867660a0e019371921e5b",
+          "to": "d9719591ee720401eeae00f6f7efea098dab15df647fcfba6888b144b36dbb86",
+          "first": 1495555,
+          "last": 2532862,
+          "counts": {
+            "Cleared": 139128152,
+            "red": 9289746,
+            "tainted": 1246935,
+            "support": 111119,
+            "terminal": 0
+          },
+          "receipt": "3390fbb8f89cf432e44b507ac632f7bf2ae2ea0f904e6b0c760dd6f643c91549"
+        },
+        {
+          "lo": 70,
+          "hi": 78,
+          "source": "d9719591ee720401eeae00f6f7efea098dab15df647fcfba6888b144b36dbb86",
+          "to": "b06998538e642d9eb3a184243af3e7fc45d2eb336d42f7fba3b29ab8cd283e95",
+          "first": 2532862,
+          "last": 2482445,
+          "counts": {
+            "Cleared": 162580283,
+            "red": 32998230,
+            "tainted": 4750389,
+            "support": 18162,
+            "terminal": 0
+          },
+          "receipt": "e4236ccc03d58604a5c09dc9c42d5117ed9d2afe27655210a44663032fc40295"
+        },
+        {
+          "lo": 79,
+          "hi": 86,
+          "source": "b06998538e642d9eb3a184243af3e7fc45d2eb336d42f7fba3b29ab8cd283e95",
+          "to": "34225785209c30e8f8b3490a6031c0be5b65ce92099fe7f8743f9072bb47b549",
+          "first": 2482445,
+          "last": 1595664,
+          "counts": {
+            "Cleared": 108898419,
+            "red": 48520805,
+            "tainted": 7684726,
+            "support": 11639,
+            "terminal": 0
+          },
+          "receipt": "c837399289aa44ad3a093214f168577a0ea9c17bb60df5a00e13f091e70a8232"
+        },
+        {
+          "lo": 87,
+          "hi": 94,
+          "source": "34225785209c30e8f8b3490a6031c0be5b65ce92099fe7f8743f9072bb47b549",
+          "to": "d5cdeceb82be7b380ff4467a7eb952154be0650009cc159e01385430cefbcd94",
+          "first": 1595664,
+          "last": 800612,
+          "counts": {
+            "Cleared": 50535549,
+            "red": 25620991,
+            "tainted": 4488272,
+            "support": 5508,
+            "terminal": 0
+          },
+          "receipt": "526b7e6325fa421e262600fd57e2b71d589f820cc1520e3f8aaeb8638bccc63d"
+        },
+        {
+          "lo": 95,
+          "hi": 101,
+          "source": "d5cdeceb82be7b380ff4467a7eb952154be0650009cc159e01385430cefbcd94",
+          "to": "b095ab1f0f8186c1fad0f52c553172fc07ccc0b0290138734e49c79c1f8d9cb3",
+          "first": 800612,
+          "last": 1141349,
+          "counts": {
+            "Cleared": 35631893,
+            "red": 16403410,
+            "tainted": 2876968,
+            "support": 8485,
+            "terminal": 0
+          },
+          "receipt": "6f4060e2936c6a798a61c8b08666af114f8822f271403e74abe5dcafd40ff7b2"
+        },
+        {
+          "lo": 102,
+          "hi": 108,
+          "source": "b095ab1f0f8186c1fad0f52c553172fc07ccc0b0290138734e49c79c1f8d9cb3",
+          "to": "1a035a69791b0edadca3ec7ef5970bd717b636bc7cbf704a05ac00e00f1a96ab",
+          "first": 1141349,
+          "last": 1304477,
+          "counts": {
+            "Cleared": 46072785,
+            "red": 20724019,
+            "tainted": 4011132,
+            "support": 14650,
+            "terminal": 0
+          },
+          "receipt": "db35ca9f136c59768e5cc8a42fd572da71f4a6ad1cda5413da9e7a45e3bc23e5"
+        },
+        {
+          "lo": 109,
+          "hi": 114,
+          "source": "1a035a69791b0edadca3ec7ef5970bd717b636bc7cbf704a05ac00e00f1a96ab",
+          "to": "33b990c53afa6544eb43c5b374aac88b297aa50534b5f9368f18b42f1aa14001",
+          "first": 1304477,
+          "last": 975415,
+          "counts": {
+            "Cleared": 35933887,
+            "red": 14250904,
+            "tainted": 2981790,
+            "support": 12649,
+            "terminal": 0
+          },
+          "receipt": "6267f457a87fe5b6945d99afddf54ef01e0a183c5e11bc462c76b1a8bd98447d"
+        },
+        {
+          "lo": 115,
+          "hi": 120,
+          "source": "33b990c53afa6544eb43c5b374aac88b297aa50534b5f9368f18b42f1aa14001",
+          "to": "b4e0c7244e465b25fa6c46ac1079adf88af32239e76f52ba520d8ec3417f372a",
+          "first": 975415,
+          "last": 601191,
+          "counts": {
+            "Cleared": 27290544,
+            "red": 12588511,
+            "tainted": 2031203,
+            "support": 19763,
+            "terminal": 0
+          },
+          "receipt": "966f6c00ec87d6d24487f65f2ac3da6600c6b97d916a6eaeefa7404cfee4f80b"
+        },
+        {
+          "lo": 121,
+          "hi": 125,
+          "source": "b4e0c7244e465b25fa6c46ac1079adf88af32239e76f52ba520d8ec3417f372a",
+          "to": "c4ef5c563c6fe1fc6d0431e428fcd440ff00a68c5030fba348c4d92859068e75",
+          "first": 601191,
+          "last": 1244842,
+          "counts": {
+            "Cleared": 33393720,
+            "red": 8294407,
+            "tainted": 1243371,
+            "support": 18636,
+            "terminal": 4665
+          },
+          "receipt": "91f53aee057f24b6d8a62b1206d258bd3ed2f2c654cb104fc65c5f7db0717890"
+        },
+        {
+          "lo": 126,
+          "hi": 129,
+          "source": "c4ef5c563c6fe1fc6d0431e428fcd440ff00a68c5030fba348c4d92859068e75",
+          "to": null,
+          "first": 1244842,
+          "last": 0,
+          "counts": {
+            "Cleared": 20453449,
+            "red": 3025458,
+            "tainted": 570662,
+            "support": 9681,
+            "terminal": 487328
+          },
+          "receipt": "551707ab70deacff2a9f2412632cb9a8eb36c25b6afefae6686ec8772995cb3d"
+        }
+      ]
+    }
+  },
+  "description": {}
+}

@@ -1,0 +1,232 @@
+{
+  "name": "ramp8",
+  "witness": "af2743c3cc8e09a31527786925939af81270c409e8cfe7fd413eafc526ba4697",
+  "tasks": {
+    "bankA": {
+      "kernel": {
+        "file": "derivations/ramp8/audit/bankA.cpp",
+        "id": "663ef4903cbc4922fe58afa87e1ab830bf8f3a5ce9f24caa77c748178e897c55"
+      },
+      "ledger": {
+        "file": "derivations/ramp8/audit/bankA.out",
+        "id": "955c721f4560a7f889fd51400ab4e000b7f6fc1182ee7623aac9a38957c10d78"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/43ad6bab8df39be97bdfa4c8f522f85a78a94bee6da1f430d240fd4a6f727fe6.lx",
+          "id": "43ad6bab8df39be97bdfa4c8f522f85a78a94bee6da1f430d240fd4a6f727fe6",
+          "lens": 81,
+          "stamps": 260647,
+          "size": 1042912,
+          "compressed": "0f2775e81a076e773674fae5720bbe9a640b3714d3e41d80d37dbacb9bc710e1"
+        },
+        "keep": {
+          "file": "tables/9a3155ca01971c1b67dd90466a9d2c98e71beee8bec0643ac0c1d607f41170b1.lx",
+          "id": "9a3155ca01971c1b67dd90466a9d2c98e71beee8bec0643ac0c1d607f41170b1",
+          "lens": 81,
+          "stamps": 15701914,
+          "size": 62807980,
+          "compressed": "2559b44d265508e29e3f5772da4feb76d9ec8de0cc3814c4e0f3b6c68ce9a123"
+        },
+        "g": {
+          "file": "tables/b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d.grid",
+          "id": "b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "81",
+        "64",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "stoneA"
+      ],
+      "days": 81,
+      "role": "colour"
+    },
+    "bridgeA": {
+      "kernel": {
+        "file": "derivations/ramp8/audit/bridgeA.cpp",
+        "id": "6682b8476eb15e04f9b8fed9d9e80520db26c8aa7d9f186eb73b3c1c11a5425a"
+      },
+      "ledger": {
+        "file": "derivations/ramp8/audit/bridgeA.out",
+        "id": "06c46f3f8925ee4d7519ea7bf008bb8080bb93b104e5c0bc539a18411f17ed86"
+      },
+      "inputs": {
+        "keep": {
+          "file": "tables/43ad6bab8df39be97bdfa4c8f522f85a78a94bee6da1f430d240fd4a6f727fe6.lx",
+          "id": "43ad6bab8df39be97bdfa4c8f522f85a78a94bee6da1f430d240fd4a6f727fe6",
+          "lens": 81,
+          "stamps": 260647,
+          "size": 1042912,
+          "compressed": "0f2775e81a076e773674fae5720bbe9a640b3714d3e41d80d37dbacb9bc710e1"
+        },
+        "g": {
+          "file": "tables/b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d.grid",
+          "id": "b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "81",
+        "64",
+        "0",
+        "-",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "bankA"
+      ],
+      "days": 81,
+      "role": "closed"
+    },
+    "bridgeW": {
+      "kernel": {
+        "file": "derivations/ramp8/audit/bridgeW.cpp",
+        "id": "20abf97e4fbe2a53d30e3dd62c0458fa4934450df4fe218615f39dfaa192f019"
+      },
+      "ledger": {
+        "file": "derivations/ramp8/audit/bridgeW.out",
+        "id": "eafe563cbc19bbc6795e9092151e436051b7f29a21b5bb6b6e606a3659097e85"
+      },
+      "inputs": {
+        "keep": {
+          "file": "tables/1d99affff5f2c24ec7a105ff674051c64432a1ae6027d3ebf1c00061b3514b29.lx",
+          "id": "1d99affff5f2c24ec7a105ff674051c64432a1ae6027d3ebf1c00061b3514b29",
+          "lens": 81,
+          "stamps": 14243002,
+          "size": 56972332,
+          "compressed": "582fc4d5b59ba65e7143e90b859d6c24688e5ac9c825a61f04b2338e2274f766"
+        },
+        "g": {
+          "file": "tables/b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d.grid",
+          "id": "b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "81",
+        "64",
+        "0",
+        "-",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "stoneW"
+      ],
+      "days": 81,
+      "role": "closed"
+    },
+    "stoneA": {
+      "kernel": {
+        "file": "derivations/ramp8/audit/stoneA.cpp",
+        "id": "04e11d82ba30ad744d2a5c32b20803df27f91831d670ba931a8a063755c48224"
+      },
+      "ledger": {
+        "file": "derivations/ramp8/audit/stoneA.out",
+        "id": "f5904e75522bf74edbc95030c6aeaefe17f3eea5cc0d0c9d48f018805a49db76"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/9a3155ca01971c1b67dd90466a9d2c98e71beee8bec0643ac0c1d607f41170b1.lx",
+          "id": "9a3155ca01971c1b67dd90466a9d2c98e71beee8bec0643ac0c1d607f41170b1",
+          "lens": 81,
+          "stamps": 15701914,
+          "size": 62807980,
+          "compressed": "2559b44d265508e29e3f5772da4feb76d9ec8de0cc3814c4e0f3b6c68ce9a123"
+        },
+        "g": {
+          "file": "tables/b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d.grid",
+          "id": "b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "81",
+        "64",
+        "0",
+        "test",
+        "-"
+      ],
+      "flags": [],
+      "days": 81,
+      "role": "colour"
+    },
+    "stoneN": {
+      "kernel": {
+        "file": "derivations/ramp8/audit/stoneN.cpp",
+        "id": "73831eed3c2679874dfdde05044b00ac09ccb8ed1b506dd10e056f1ba005c284"
+      },
+      "ledger": {
+        "file": "derivations/ramp8/audit/stoneN.out",
+        "id": "757393f96594c4125cbb75e720882c7439583f3e9cfe40125325ea998adeeb76"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d.grid",
+          "id": "b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "55",
+        "64",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 55,
+      "role": "closed"
+    },
+    "stoneW": {
+      "kernel": {
+        "file": "derivations/ramp8/audit/stoneW.cpp",
+        "id": "85fa4159e6bc1aa9957648709327be5954a547146cbff505537266f94d25e441"
+      },
+      "ledger": {
+        "file": "derivations/ramp8/audit/stoneW.out",
+        "id": "3b5a28f5949194bcd0a8f3f5c1bbc6537a39835d29083ff17af4300fcbfde2fa"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/1d99affff5f2c24ec7a105ff674051c64432a1ae6027d3ebf1c00061b3514b29.lx",
+          "id": "1d99affff5f2c24ec7a105ff674051c64432a1ae6027d3ebf1c00061b3514b29",
+          "lens": 81,
+          "stamps": 14243002,
+          "size": 56972332,
+          "compressed": "582fc4d5b59ba65e7143e90b859d6c24688e5ac9c825a61f04b2338e2274f766"
+        },
+        "g": {
+          "file": "tables/b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d.grid",
+          "id": "b82601140b40a14d25b7fd1c0679b0840236738800f9a4d379ff59b0d653f56d"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "81",
+        "64",
+        "0",
+        "test",
+        "-"
+      ],
+      "flags": [],
+      "days": 81,
+      "role": "colour"
+    }
+  },
+  "description": {}
+}

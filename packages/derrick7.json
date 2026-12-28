@@ -1,0 +1,580 @@
+{
+  "name": "derrick7",
+  "witness": "82edb77ebff3e412cfe9c0bb6dab533dcb69570a784e87b76046a9ace287e049",
+  "tasks": {
+    "doorA": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/doorA.cpp",
+        "id": "cab11956b7541efc8b219a58efbdc8f74d598d626ea4ed50c50baab18da75a08"
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/doorA.out",
+        "id": "d47094c055e9b2cd635049da9e1b82af69411b531a50c52b0ce654123bdc35f4"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/fe2bb2525ad36988a23c8b0b0bcbe3f087c3bcd37b8d796163acdb154fc1d92c.grid",
+          "id": "fe2bb2525ad36988a23c8b0b0bcbe3f087c3bcd37b8d796163acdb154fc1d92c"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "37",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 37,
+      "role": "closed"
+    },
+    "doorN": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/doorN.cpp",
+        "id": "8eb0c429096737c9e3b79bee3f251f2dd58fbd6342b1b951799ecb3fa93faad0"
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/doorN.out",
+        "id": "5b960df1496fee62832a6a361fd5b0c9644a32ff4b6444c6cf87c0f44c0d6890"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/fe2bb2525ad36988a23c8b0b0bcbe3f087c3bcd37b8d796163acdb154fc1d92c.grid",
+          "id": "fe2bb2525ad36988a23c8b0b0bcbe3f087c3bcd37b8d796163acdb154fc1d92c"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "11",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 11,
+      "role": "closed"
+    },
+    "doorW": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/doorW.cpp",
+        "id": "6a5969d42aaff3d0bdae7510ddcefc622ca66acb19e5e10ef3c79d8e9030ff21"
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/doorW.out",
+        "id": "a947ae78627288d494e3936512928be010a9a5f43e85c82e4ee5b0ed0275aa20"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/fe2bb2525ad36988a23c8b0b0bcbe3f087c3bcd37b8d796163acdb154fc1d92c.grid",
+          "id": "fe2bb2525ad36988a23c8b0b0bcbe3f087c3bcd37b8d796163acdb154fc1d92c"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "37",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 37,
+      "role": "closed"
+    },
+    "fresh": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/fresh.cpp",
+        "id": "dff5abd01b6f6cf84e489a570e6d731cfc8a6e4dc1c6312278f8db2634f5a1e3",
+        "pad": {
+          "822": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/fresh.out",
+        "id": "ff257117347721cc9f216e38be79e0a17e34ffc4f5068427fb5cd4f940bfaf16"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "63",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 63,
+      "role": "closed"
+    },
+    "phaseA": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/phaseA.cpp",
+        "id": "28bc56024f12967fcdc2df1cf46be95ad19675efc88a0d015f874167a4e1917a",
+        "pad": {
+          "827": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/phaseA.out",
+        "id": "652ca9d9e99d33bc0f7d799bc6a5ad547a9733f3a5e3ffcc554acc7225dfcedc"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/688d35fe35828b0e0dcb795ad97531773e3394d0d5c0756e265bb2eea4f8ce31.lx",
+          "id": "688d35fe35828b0e0dcb795ad97531773e3394d0d5c0756e265bb2eea4f8ce31",
+          "lens": 89,
+          "stamps": 383583,
+          "size": 1534688,
+          "compressed": "fa2181cd9ae7981f34fc499a4376df52d3b4ae932b35e034d49d2435353af086"
+        },
+        "keep": {
+          "file": "tables/04b9e7f4687442bb23d6fd2106046214dcd55c29afcb01e472964dc1857fbcaa.lx",
+          "id": "04b9e7f4687442bb23d6fd2106046214dcd55c29afcb01e472964dc1857fbcaa",
+          "lens": 89,
+          "stamps": 2792391,
+          "size": 11169920,
+          "compressed": "04867abb881496a1d563068f653b01670feb8bcffd8942592ca1e0eec72857d6"
+        },
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "89",
+        "67",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "primeA"
+      ],
+      "days": 89,
+      "role": "colour"
+    },
+    "phaseW": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/phaseW.cpp",
+        "id": "fd3f04ecc7f7f37e1b0037c7a85504d288b5864e4eb3add7dfa537afc5c96f65",
+        "pad": {
+          "827": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/phaseW.out",
+        "id": "863abd024573d581d4f26d2f049aa15b17dd8fa0d396cb9c00abd3547d98a80a"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/7b625c36b186a543cbdd7b9a49fe4da512526e2d3f7fcc27830c598ad5d74578.lx",
+          "id": "7b625c36b186a543cbdd7b9a49fe4da512526e2d3f7fcc27830c598ad5d74578",
+          "lens": 89,
+          "stamps": 384737,
+          "size": 1539304,
+          "compressed": "97cab8e12949f4c7cd17596929c6204bebeb49a7518cf78d396f8421e1931d6c"
+        },
+        "keep": {
+          "file": "tables/80fe14dd42fa5736d6e427a826f8e772b6b644a2f61c0bfa6fcea423a6c04b85.lx",
+          "id": "80fe14dd42fa5736d6e427a826f8e772b6b644a2f61c0bfa6fcea423a6c04b85",
+          "lens": 89,
+          "stamps": 1272639,
+          "size": 5090912,
+          "compressed": "8d64e30345f5bce8f3f45593f0eb8035f4fef851a43efa6fbc63d3c65eaac2fa"
+        },
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "89",
+        "67",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "primeW"
+      ],
+      "days": 89,
+      "role": "colour"
+    },
+    "pivotA": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/pivotA.cpp",
+        "id": "b9cf4b3ce2d0c780fda6d5084025510616cf0918e70f76eb508935eb4f68dfd0",
+        "pad": {
+          "829": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/pivotA.out",
+        "id": "5cb6b53452144fa22cf6df517e0f0d4179700284e45a5253724bfe6f256284e2"
+      },
+      "inputs": {
+        "keep": {
+          "file": "tables/688d35fe35828b0e0dcb795ad97531773e3394d0d5c0756e265bb2eea4f8ce31.lx",
+          "id": "688d35fe35828b0e0dcb795ad97531773e3394d0d5c0756e265bb2eea4f8ce31",
+          "lens": 89,
+          "stamps": 383583,
+          "size": 1534688,
+          "compressed": "fa2181cd9ae7981f34fc499a4376df52d3b4ae932b35e034d49d2435353af086"
+        },
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "89",
+        "67",
+        "0",
+        "-",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "phaseA"
+      ],
+      "days": 89,
+      "role": "closed"
+    },
+    "pivotW": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/pivotW.cpp",
+        "id": "df52abe3a26276f92d1c04ae655085b4633df4b2bbc096ae3a1a53a89cb1a138",
+        "pad": {
+          "829": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/pivotW.out",
+        "id": "11ab9d9ca6ca38ac72e4c232e4e3dc9db320f97893b4646d4cfd9cb150bac724"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/c99610b736619419c9ba4f13587dd4283257bd2fca75e1ad393021bd41722843.lx",
+          "id": "c99610b736619419c9ba4f13587dd4283257bd2fca75e1ad393021bd41722843",
+          "lens": 89,
+          "stamps": 249688,
+          "size": 999108,
+          "compressed": "45f85103fe90b780502c14d4f154b6d83a51c83b758f551a30209687b9489385"
+        },
+        "keep": {
+          "file": "tables/7b625c36b186a543cbdd7b9a49fe4da512526e2d3f7fcc27830c598ad5d74578.lx",
+          "id": "7b625c36b186a543cbdd7b9a49fe4da512526e2d3f7fcc27830c598ad5d74578",
+          "lens": 89,
+          "stamps": 384737,
+          "size": 1539304,
+          "compressed": "97cab8e12949f4c7cd17596929c6204bebeb49a7518cf78d396f8421e1931d6c"
+        },
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "89",
+        "67",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "phaseW"
+      ],
+      "days": 89,
+      "role": "colour"
+    },
+    "primeA": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/primeA.cpp",
+        "id": "9556a6bf2305e0624b2c715f70c21195108df075312f4be0e4c215e5ef0d826a",
+        "pad": {
+          "819": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/primeA.out",
+        "id": "f587eb36fc7951790856b659445961853fbc93632f12a57bf61532028696670c"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/04b9e7f4687442bb23d6fd2106046214dcd55c29afcb01e472964dc1857fbcaa.lx",
+          "id": "04b9e7f4687442bb23d6fd2106046214dcd55c29afcb01e472964dc1857fbcaa",
+          "lens": 89,
+          "stamps": 2792391,
+          "size": 11169920,
+          "compressed": "04867abb881496a1d563068f653b01670feb8bcffd8942592ca1e0eec72857d6"
+        },
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "89",
+        "67",
+        "0",
+        "test",
+        "-"
+      ],
+      "flags": [],
+      "days": 89,
+      "role": "colour"
+    },
+    "primeW": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/primeW.cpp",
+        "id": "533c2fbc575b0de1fb808a653f4382440b808fe5f857457dadb8040290270af6",
+        "pad": {
+          "819": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/primeW.out",
+        "id": "2a9e7a6d3c6467847f431e91b0dcca908420e511b314e4b3d1322f490aec8cdd"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/80fe14dd42fa5736d6e427a826f8e772b6b644a2f61c0bfa6fcea423a6c04b85.lx",
+          "id": "80fe14dd42fa5736d6e427a826f8e772b6b644a2f61c0bfa6fcea423a6c04b85",
+          "lens": 89,
+          "stamps": 1272639,
+          "size": 5090912,
+          "compressed": "8d64e30345f5bce8f3f45593f0eb8035f4fef851a43efa6fbc63d3c65eaac2fa"
+        },
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "89",
+        "67",
+        "0",
+        "test",
+        "-"
+      ],
+      "flags": [],
+      "days": 89,
+      "role": "colour"
+    },
+    "shutter": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/shutter.cpp",
+        "id": "80f8668bd60ad0d4a513184a8a21548c7e2386058ea283803c1b78eb585b8c85",
+        "pad": {
+          "829": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/shutter.out",
+        "id": "bb7cb54e9be93fb1b5727838c7634b88a2bf2eb243e8401466d62a13c0a809ad"
+      },
+      "inputs": {
+        "keep": {
+          "file": "tables/c99610b736619419c9ba4f13587dd4283257bd2fca75e1ad393021bd41722843.lx",
+          "id": "c99610b736619419c9ba4f13587dd4283257bd2fca75e1ad393021bd41722843",
+          "lens": 89,
+          "stamps": 249688,
+          "size": 999108,
+          "compressed": "45f85103fe90b780502c14d4f154b6d83a51c83b758f551a30209687b9489385"
+        },
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "89",
+        "67",
+        "0",
+        "-",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "pivotW"
+      ],
+      "days": 89,
+      "role": "closed"
+    },
+    "touchA": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/touchA.cpp",
+        "id": "7cdacaa468d11b0ee921d9fee54187d03b838d3b983accf12c214919c465297b",
+        "pad": {
+          "828": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/touchA.out",
+        "id": "41cb2086239dc85dee5111c812c7b82e4666e13331cf21442db8ebb3f374ab77"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "43",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 43,
+      "role": "closed"
+    },
+    "touchW": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/touchW.cpp",
+        "id": "72a1aff384a22cfaf8bebb8e297ee0786a5ddfdb9d289ddb21d3d5baedeeb5cc",
+        "pad": {
+          "828": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/touchW.out",
+        "id": "a349f59595b557325a6f1495d1ac3205ad176f3da28745853b0964b37e1310e0"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103.grid",
+          "id": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "44",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 44,
+      "role": "closed"
+    },
+    "westA": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/westA.cpp",
+        "id": "442ccfb7ffb4b4b11179486e6573a87e7f82962f2cf29a9b3e70c7969c1fe17b"
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/westA.out",
+        "id": "d9c96b9bb8a3eea8bbd10718d88422ca225b3090f632e31ee955e221e497443f"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/c907bd0af3939ae00ad5827b7e0588497050a2beb22bede5e003ac10431687d6.grid",
+          "id": "c907bd0af3939ae00ad5827b7e0588497050a2beb22bede5e003ac10431687d6"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "46",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 46,
+      "role": "closed"
+    },
+    "westN": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/westN.cpp",
+        "id": "e7e40c0d346fba2f92aa6142e4d670ea61153b17c4fb7e32b27bb1720d393551"
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/westN.out",
+        "id": "3c50c723a8e3ac892f2ba77121af9e19249c2b958417f687c81ba8d20715a784"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/c907bd0af3939ae00ad5827b7e0588497050a2beb22bede5e003ac10431687d6.grid",
+          "id": "c907bd0af3939ae00ad5827b7e0588497050a2beb22bede5e003ac10431687d6"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "39",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 39,
+      "role": "closed"
+    },
+    "westW": {
+      "kernel": {
+        "file": "derivations/derrick7/checks/westW.cpp",
+        "id": "355f91bf6ff8bad44adec6b23676363b5209c1d88fe02d487cfef36e8d81e992"
+      },
+      "ledger": {
+        "file": "derivations/derrick7/checks/westW.out",
+        "id": "ebf38d91431c4aa311a80b910f5cc7a24fdd1d10990db2ec9dad916034cfa63f"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/c907bd0af3939ae00ad5827b7e0588497050a2beb22bede5e003ac10431687d6.grid",
+          "id": "c907bd0af3939ae00ad5827b7e0588497050a2beb22bede5e003ac10431687d6"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "46",
+        "67",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 46,
+      "role": "closed"
+    }
+  },
+  "description": {}
+}

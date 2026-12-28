@@ -1,0 +1,1390 @@
+{
+ "parent": "9fbbe6d5f3a2ce31fed1ce353646c84a7c88050ec9b2b5f51336f0d7bfd9ae96",
+ "files": {
+  "phase.py": "6b73ad690da985c56dbb297029228d0a01c1894095f4732f4d7ea3886a732b2e",
+  "evidence.py": "5f2e2b2964e055e50b19fe57deaeae7974aef10540a3434025a9a7cf36920572",
+  "pillars.py": "9ee1cc7eaf58bbb0ffeeec9ee059f141f5f0fd90398c22b476db9aa0f42f0dbf",
+  "epoch.py": "f91d60d75efd450e08a866754001b5a7135d0c126a7d288b463fff4dfcf176a1",
+  "market.py": "fcacbdc90873b7a11773f4436e2be978ccbe719c3a8791b68ebfc188f1fbbb15",
+  "verify_helix.py": "f5bf41698225163578104d668644dff40a84c9e5c8256b5eceb8a9ade2127c4d",
+  "Joint.lean": "96266751a7db5eb260e51f7c41127ca02e7121b8b271e6f07241c367700ecf20",
+  "Helix.lean": "e3b1f878649614a1cfd26a6ed11ed1eae20297f12825b9358c06d22cb2394668",
+  "lean-1797768388841653800.log": "cd492bf3f4940b07edc26afa7785ff89ffc19b316fba81c9c9fd958f90950ee7",
+  "../prism2/cross3.py": "4601e29277c02bc643d25f2c2c07c79e06f715d64f93360134734a246806a3da",
+  "../prism2/garage.py": "25843019ad73d4ce0f90333a8629b69fb6f9cfc8524b4f1c9a0aa2ed12c2e32c",
+  "../prism2/studio.py": "32661369b85de4419794932c31abfa36d4b660c7413356acdd02398d057b0504",
+  "../prism2/airlock.py": "5ffa8dc8fac2ac5489cef4be24ddaf60cfd81d5c48a99c6c864a5e2eafecdb0e",
+  "../prism2/feather.py": "0be14f2f2d88cc1f5a40a28938aa2da0ebded31e31b8efec032db1183f016b67",
+  "../prism2/spool.py": "2c882abfe1853e0367f3326ecb6e1c2886cbc9ca549a0cb60a6bc24bd70965b5",
+  "../prism2/clerestory.py": "10bf8a7dedc9be35ba80b970c6d16a7e9b6f207c3a1d4fd956b3fa3284e23781",
+  "../prism2/cases3.json": "ad6c24c02bd56da05fa6c50672ce7890d3eb12110668c040d1116d2c3e78d439",
+  "../prism2/cases3.rows": "e69f56ffb799b2eba4fc0a30491d218630ddb4f9976812c2221dde6ac67353f0",
+  "../prism2/trio/alpha89.bin": "3119bde7140e1f974e3721d6007f91a6586595b107aa314481a5e47091bc0691",
+  "control.json": "7c36fc13d12b3826ac19a673bc5e2f0afc9f7d1c1dd1ef56171327756b8481ee"
+ },
+ "previous": {
+  "table": {
+   "pins": {
+    "j0.out": "fdac2757665857f968744302b761c79dbb4ebdb97efc8d4f8c237912f63f305b",
+    "j0.gz": "dfe6b42e2b86f667875c14b0f1ee08d26aa29633b2de988ecf0484dc8b2ef409",
+    "j0.bin": "99a4d9f516bb6ba22ad4656fcd9953123a603925b2fcfb083e0300a27d308b1d",
+    "j0.entry.json": "635bcf611aee8d763a51995ee5ae150df647213b23cc238c494283b04a551f6b",
+    "j0.checked.json": "d0bb54d4eab0e631b490213311e6c083edf66af6195268ae6e525d0b3e8a0456",
+    "j1.out": "aa5b212e4ddcf022f19fc9d60250ec1e5bec6fe3f924e4875a45415881833566",
+    "j1.gz": "81c6b33b3a723d3828ce2e719b092c65ad459f486b6564aab2da8f49ed3a8c9b",
+    "j1.bin": "b0b3847dc02eafc0efe42cfcd6d0ad7e02813a848830d2f46ec62dfc9d79ab1e",
+    "j1.entry.json": "3499c56d5cf3d07e20f0d2823b28b6467fb511dbf6e59bf5a6b204f5d3f95052",
+    "j1.checked.json": "c4e277586fc699e84d2dde461b21e47af79d64744ee06cdf6000ed528a50e040"
+   },
+   "data": {
+    "j0": {
+     "entry": {
+      "scenario": [
+       "2D",
+       103,
+       320
+      ],
+      "production": "30278b0ce6b86d6ef12bfec720afa7fe1ed5e48dd2ecb2bc3aa148998f5485f8",
+      "review": "237435bc799c862f0570694c48c88d7c09d6c67a9ad9e8364407c12c7dd644ce",
+      "program": "1364a302cdc09c10c1d8827cdac918ce9040d7c7ea0b9ebea0a2f19a90004963",
+      "incoming": "44fa00efdd0e9ff333b04eca4e8cabf238b821eb7e52bd6319e75a20467ee0b1",
+      "producer": "fdac2757665857f968744302b761c79dbb4ebdb97efc8d4f8c237912f63f305b",
+      "bits": "dfe6b42e2b86f667875c14b0f1ee08d26aa29633b2de988ecf0484dc8b2ef409",
+      "plain": "c6305a2438078668831651d1c0885fd9b8590cb646ff9505e5631d3f7a175c3c",
+      "projection": "99a4d9f516bb6ba22ad4656fcd9953123a603925b2fcfb083e0300a27d308b1d",
+      "data": {
+       "first": 97,
+       "roots": [
+        99,
+        99,
+        66
+       ],
+       "slots": 3879647,
+       "peak": 2771138,
+       "count": [
+        85231053,
+        79958026,
+        83938872
+       ],
+       "fields": "4e0f2d35fa73714d2b3a5a4524a608bbf85ec160805aec487497a090029778a3",
+       "sizes": "e642c42853e3d96a366650f85d00f0f48f5f6ad1296ddd89fb89207929a7ec93"
+      }
+     },
+     "checked": {
+      "hash": "7b28cb7f614da748fb3867b1e30da9b17f49a1774fbf57e2b95020a47fc7043f",
+      "checks": [
+       840723021,
+       348530582,
+       17676
+      ]
+     }
+    },
+    "j1": {
+     "entry": {
+      "scenario": [
+       "2D",
+       103,
+       320
+      ],
+      "production": "9840441e4c461b35b0f1666cb5108498a4f708f06cee602c08a654fc77f0a841",
+      "review": "5622c870ebfd40fb68da8e0abc9230f1ef6a07392791b6235385996c6dbc45d7",
+      "program": "9486f74a6a4e00b4ab91667e3aa37e83514b8f88b1c9ba1456cbdee219690213",
+      "incoming": "99a4d9f516bb6ba22ad4656fcd9953123a603925b2fcfb083e0300a27d308b1d",
+      "producer": "aa5b212e4ddcf022f19fc9d60250ec1e5bec6fe3f924e4875a45415881833566",
+      "bits": "81c6b33b3a723d3828ce2e719b092c65ad459f486b6564aab2da8f49ed3a8c9b",
+      "plain": "928df05e0dde9043773225171b821448d8b81fd1169ae87f77ce807ef484b18e",
+      "projection": "b0b3847dc02eafc0efe42cfcd6d0ad7e02813a848830d2f46ec62dfc9d79ab1e",
+      "data": {
+       "first": 97,
+       "roots": [
+        99,
+        99,
+        66
+       ],
+       "slots": 2433053,
+       "peak": 5983487,
+       "count": [
+        122386119,
+        116482284,
+        121468375
+       ],
+       "fields": "ed971d5f225ccd6bd2bf10b7cd9ca9b001fdcd83f7f8b5f7de98093428828c62",
+       "sizes": "e98746e6878dcf9ebd1c5338985e85cbf7b11a361417772e4c2008381cc79057"
+      }
+     },
+     "checked": {
+      "hash": "b564c2b7c36f491033182cd114a97d963bb89bdbb9fe8317f53f37d46aa668dd",
+      "checks": [
+       1211468863,
+       588152450,
+       22748
+      ]
+     }
+    }
+   },
+   "first": [
+    97,
+    97
+   ],
+   "survivors": [
+    3879647,
+    2433053
+   ],
+   "checks": [
+    2052191884,
+    936683032,
+    40424
+   ]
+  },
+  "stamp": {
+   "label": "b0b3847dc02eafc0efe42cfcd6d0ad7e02813a848830d2f46ec62dfc9d79ab1e",
+   "crop": "44fa00efdd0e9ff333b04eca4e8cabf238b821eb7e52bd6319e75a20467ee0b1",
+   "window": [
+    [
+     76,
+     8105,
+     276,
+     300,
+     50,
+     101,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      73,
+      74
+     ]
+    ],
+    [
+     77,
+     7884,
+     276,
+     300,
+     47,
+     101,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      73,
+      74
+     ]
+    ],
+    [
+     78,
+     7487,
+     276,
+     300,
+     45,
+     100,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      20,
+      21,
+      22,
+      73,
+      74
+     ]
+    ],
+    [
+     79,
+     7056,
+     276,
+     300,
+     42,
+     97,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      19,
+      20,
+      21,
+      22,
+      73
+     ]
+    ],
+    [
+     80,
+     6661,
+     276,
+     300,
+     39,
+     94,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      20,
+      21,
+      22,
+      73
+     ]
+    ],
+    [
+     81,
+     6267,
+     276,
+     300,
+     37,
+     91,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      22
+     ]
+    ],
+    [
+     82,
+     5924,
+     276,
+     300,
+     34,
+     88,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     83,
+     5520,
+     276,
+     300,
+     32,
+     85,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     84,
+     5089,
+     276,
+     300,
+     29,
+     82,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     85,
+     4634,
+     276,
+     300,
+     27,
+     78,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     86,
+     4133,
+     276,
+     300,
+     25,
+     74,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     87,
+     3646,
+     276,
+     300,
+     23,
+     70,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     88,
+     3119,
+     276,
+     300,
+     22,
+     66,
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     89,
+     2660,
+     276,
+     300,
+     20,
+     62,
+     [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     90,
+     2263,
+     276,
+     300,
+     18,
+     58,
+     [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     91,
+     1898,
+     276,
+     300,
+     16,
+     54,
+     [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     92,
+     1563,
+     276,
+     300,
+     14,
+     50,
+     [
+      0,
+      1,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     93,
+     1274,
+     276,
+     300,
+     12,
+     45,
+     [
+      0,
+      1,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     94,
+     1036,
+     276,
+     300,
+     11,
+     40,
+     [
+      0,
+      1,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     95,
+     851,
+     276,
+     300,
+     9,
+     35,
+     [
+      0,
+      1,
+      9,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     96,
+     702,
+     276,
+     300,
+     7,
+     30,
+     [
+      0,
+      1,
+      10,
+      11,
+      12
+     ]
+    ],
+    [
+     97,
+     560,
+     276,
+     300,
+     6,
+     25,
+     [
+      0,
+      1,
+      11,
+      12
+     ]
+    ],
+    [
+     98,
+     443,
+     276,
+     300,
+     6,
+     20,
+     [
+      0,
+      1,
+      12
+     ]
+    ],
+    [
+     99,
+     348,
+     276,
+     300,
+     6,
+     17,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     100,
+     261,
+     276,
+     300,
+     6,
+     14,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     101,
+     174,
+     276,
+     300,
+     6,
+     11,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     102,
+     87,
+     276,
+     300,
+     6,
+     8,
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "early": [
+    [
+     57,
+     101,
+     101
+    ],
+    [
+     58,
+     99,
+     101
+    ],
+    [
+     59,
+     97,
+     101
+    ],
+    [
+     60,
+     96,
+     101
+    ],
+    [
+     61,
+     94,
+     101
+    ]
+   ],
+   "spring": [
+    22,
+    46
+   ]
+  },
+  "geometry": {
+   "map": {
+    "examined": 72881,
+    "opens": 750,
+    "feet": 586,
+    "short": 0,
+    "slat": 625,
+    "rest": [
+     64,
+     750,
+     625,
+     250,
+     375,
+     280,
+     0
+    ],
+    "grid": "04a6e33af463a4a29357c83a8c3523644801c51d96093e13527021d021575c2b"
+   },
+   "tube": 15622,
+   "fast": [
+    1295,
+    1295
+   ],
+   "general": [
+    1681,
+    1681
+   ]
+  }
+ },
+ "admission": {
+  "pins": {
+   "reset.out": "1b29b542b3259b5ec381848a855a224888e446d160a3f17d1af1d7e33a89c8e1",
+   "reset.gz": "c48a1431dac55236d071f555bdbb1d7e0dfbdd0f855546ef623db6b48a3a00e5",
+   "reset.bin": "d72511e843bf5a2e44e8bd1da20c2626311d1d6679424f717807a1db731d62f5",
+   "reset.entry.json": "2f79e56e757770f6309062032069b8cda6522eeecd9e449649101557fbcc4e86",
+   "reset.checked.json": "6a033e30c5de1569058c7bc9cb9ae6ba73aa9cb24c5d35f7e04e55cd8516b56b",
+   "alpha.out": "f04323dbfe0f98426e474c60efbd3183ed717a743e7accf95c0864e819c8bdfc",
+   "alpha.gz": "df1bd9c66a6d92b5854f2ae3ed1931fa1e94c87a86a4f8ea095c198506f0b332",
+   "alpha.bin": "9187fc32804549c824b957228e7219cee833704507e8bf3efc69f5b914c74edd",
+   "alpha.entry.json": "4fff68f1c108cad7483714cdfbf8771864b4c0f3b51e1d7ab9c11dfc5a5e179f",
+   "alpha.checked.json": "79a79bbfc81600c5ee241f03ed47a5aa0bc8a9b4421448e57a2f9323c7bed4b2",
+   "b89.out": "ba83860807a3841d9aa1b2660179d97df0cc7fe7b5e8364e1e6945447e27c574",
+   "b89.gz": "a6afc076ed638414dde882203a16134ea9ec128f6f8a968ea6ec9cd90cdad351",
+   "b89.bin": "77c3dc44bcea50656c12cda5e9256d6665b4147b66b85709e04f941a5ec46ee0",
+   "b89.entry.json": "7b3c8ceb54385d30e9123389328b6def6b21509b16519b0f800b726fca4afae0",
+   "b89.checked.json": "8f242aae064a7e6714d0665e1468081547be49681d04ac6ad0284743b9ffed9b",
+   "c89.out": "b8c29cccaccd9fcb8bc62a53e9d38df7a02eab63dd91dbacd6be3547c0edef35",
+   "c89.gz": "64ca3c4290a3c43b1c458fa5c7bfa9342b097e2080b895122ba03855ab5fa320",
+   "c89.bin": "6c13633a476706011cae3811bbfcbbfffa855b91b9130bbbb1bc84e975dc064d",
+   "c89.entry.json": "09e091aa8cad09daa3067f413bc730b1f409404bc923feb0a56d99678a29b514",
+   "c89.checked.json": "fb5c7abb8de8c2990fcb0e1518ebfc6ffed4d560c6acfc53f518498336ba97c6",
+   "d89.out": "63a0f5190964a3f9337d6bf69793e23b8081ccc350957150a718da230e21b9a8",
+   "d89.gz": "9e52606fed5fbacfade8d9256ada1e32005237ed7e8bfbc62f73c15876bc0d35",
+   "d89.bin": "ee5daafd99d2d6ce6bdd13a0b5adfe7a498102566dd8c7f04f026b3b8dddceed",
+   "d89.entry.json": "cdc50bef21b9f41a35141a5217738007760467ad3fc880004ed825c1a1633895",
+   "d89.checked.json": "c12a19f04818398dffedd670733351b92307a389c0ed279a098efcf7d0735e4b",
+   "h89.out": "23b595c6c12537397bdadaff9a6a06d8e3a1a9f3bc99d78aa2fb5ab5d3935de1",
+   "h89.gz": "c8e2b4b04411b1c67b4d03c5ca8aefc7d1e68446358ebbb9890c420a3111e9c6",
+   "h89.bin": "8127235d58ec76d5fb140d2347f18d27fb218e8901cd71d50ecef3be3f3cd228",
+   "h89.entry.json": "73370b853169edde24a8d90fb78f1b17816b30cabc25955b4622880fea2a34c4",
+   "h89.checked.json": "948fe3eecae5746d1ab4919efa0448c599b79e60caed789f8bcb8b200b1a2de1",
+   "i89.out": "42f687600e4e82a54fa91803d301ff2f32daab26aaa315928fca861e7b8aa95a",
+   "i89.gz": "c0752a9a738a9f89a99dad190b836a0f6c5341ab95b6565884c0f5b1a19a6400",
+   "i89.bin": "a53fbb538e0eb147d0b2d2a37ae998744c490bb2c97354571d182c74c6645f18",
+   "i89.entry.json": "55de82e6bdd8de28d36c7c19f6209669f493e6329972754a167ab33df38dd0d5",
+   "i89.checked.json": "406fdf2db14754b1a905ce488816c8c6c0483937ca3c00869629f997fb50c076"
+  },
+  "data": {
+   "reset": {
+    "entry": {
+     "scenario": [
+      "3R",
+      71,
+      64
+     ],
+     "production": "58d88e9aad1eb805a976a1c10eaa4ea4341ed8da71dfe9425acd0781020b793b",
+     "review": "fc6b30e391c7c39f55abf6a571acdb0bc4ed1ba61016db0d26da9d3b392afe0e",
+     "program": "92182fe3729d5492de783a6e4cb9cde9e3b2bb2e5c854aa3e7e4321f3dc66792",
+     "incoming": null,
+     "producer": "1b29b542b3259b5ec381848a855a224888e446d160a3f17d1af1d7e33a89c8e1",
+     "bits": "c48a1431dac55236d071f555bdbb1d7e0dfbdd0f855546ef623db6b48a3a00e5",
+     "plain": "d6361030097a2a7c6d05204bd0833854aa32309fe45e0782d57e1c2872217a3c",
+     "projection": "d72511e843bf5a2e44e8bd1da20c2626311d1d6679424f717807a1db731d62f5",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       1,
+       0
+      ],
+      "slots": 0,
+      "peak": 619527,
+      "count": [
+       12259680,
+       13237503,
+       12363930
+      ],
+      "fields": "c9924221f3edaf8addab6359c4e642cf5af24e61ec766bcb140b15355681d423",
+      "sizes": "3c90b5acb397f6d616e4d5921f4458ae52c7ff70de6bf83c14e9fcda5d2872a0"
+     }
+    },
+    "checked": {
+     "hash": "cc9d402b37ba2ddf5b3eb1b29368075a387fe55d9cc52bc092d622823d184d7c",
+     "checks": [
+      135747883,
+      135747883,
+      0
+     ]
+    }
+   },
+   "alpha": {
+    "entry": {
+     "scenario": [
+      "3D",
+      97,
+      320
+     ],
+     "production": "e2a15a4e6722b2a68170a3a2da65672f6040c4506d5219da181970e42b0530d3",
+     "review": "4b583f8ee5bc3b3a3b9bbdcbb05897c7eee33746622705c60eaef3d5b9f943d9",
+     "program": "0833a3f3ae38e13a6f7eac528af99d8422527cacf8f3d3920fdcad469e494608",
+     "incoming": null,
+     "producer": "f04323dbfe0f98426e474c60efbd3183ed717a743e7accf95c0864e819c8bdfc",
+     "bits": "df1bd9c66a6d92b5854f2ae3ed1931fa1e94c87a86a4f8ea095c198506f0b332",
+     "plain": "00354c88455f8017fefc553f30ca44efa925db2a1e6acfd39c46fe71cf162abc",
+     "projection": "9187fc32804549c824b957228e7219cee833704507e8bf3efc69f5b914c74edd",
+     "data": {
+      "first": 76,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 24282973,
+      "peak": 3374731,
+      "count": [
+       131569179,
+       107991012,
+       121339371
+      ],
+      "fields": "384f6a3b0280f706b009c58cf24fe8ba65faa49165ab2c8685e013febc6c5eb6",
+      "sizes": "8977dd93b5f1aceb6319eb3abc81b0a92855c0bde3a25209820ca58252fb7cbb"
+     }
+    },
+    "checked": {
+     "hash": "0c47d7e3d0cc83124ded1a0ea1a044d4c2c9caabaf9db251f585d1709796ffbb",
+     "checks": [
+      1217533434,
+      573382298,
+      85136
+     ]
+    }
+   },
+   "b89": {
+    "entry": {
+     "scenario": [
+      "3D",
+      89,
+      320
+     ],
+     "production": "3c45b576d034bbbbc8840c9c9d28dd4bef1119aee1ac039e8faa271e06e5ec97",
+     "review": "8af54bd213c2a7363bab3254ce8006302a956d581aba31bd134223ebbb5275ed",
+     "program": "a3ea419d6e72a8905b44244ddaeafe2346394adb94ad85e102cfa7264341b672",
+     "incoming": "3119bde7140e1f974e3721d6007f91a6586595b107aa314481a5e47091bc0691",
+     "producer": "ba83860807a3841d9aa1b2660179d97df0cc7fe7b5e8364e1e6945447e27c574",
+     "bits": "a6afc076ed638414dde882203a16134ea9ec128f6f8a968ea6ec9cd90cdad351",
+     "plain": "fb5c9f23e65626e2e7e8bcd00448f72a620781dda9d7a227f22b7756dc99c7c6",
+     "projection": "77c3dc44bcea50656c12cda5e9256d6665b4147b66b85709e04f941a5ec46ee0",
+     "data": {
+      "first": 81,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 6309948,
+      "peak": 5496160,
+      "count": [
+       157240378,
+       136545344,
+       157004036
+      ],
+      "fields": "9e2aadb17da83a5e0f2b997602a2a4635b724ed305c3424fa6aa04009da62a19",
+      "sizes": "1c4bc1aecd94d1df9e8ca1c02dcc6e228d6c7a8e0d127637c2d863d1d7fe55f3"
+     }
+    },
+    "checked": {
+     "hash": "40e14775c3ee57e6884feddbe727d9ddb86f1afdbc566401de32c51f6f1bcaef",
+     "checks": [
+      1400139544,
+      1090934404,
+      24013
+     ]
+    }
+   },
+   "c89": {
+    "entry": {
+     "scenario": [
+      "3D",
+      89,
+      320
+     ],
+     "production": "f3a1fdf05be4df33fc716258a091759992e656f8ed9162a0cd4e0536f23692b2",
+     "review": "0be8d2a281a0acbb72dbc145e662e8ab5327640ea4a3fa1ff479f076f898de83",
+     "program": "887b9afb057b85f73d7ccaafa3f52f6b13baac03d60f199428f1d539d78acd8a",
+     "incoming": "77c3dc44bcea50656c12cda5e9256d6665b4147b66b85709e04f941a5ec46ee0",
+     "producer": "b8c29cccaccd9fcb8bc62a53e9d38df7a02eab63dd91dbacd6be3547c0edef35",
+     "bits": "64ca3c4290a3c43b1c458fa5c7bfa9342b097e2080b895122ba03855ab5fa320",
+     "plain": "82e777fb6fae89593ce80d386f33dc4eefaedbeff4f695296aeedb6d10d19113",
+     "projection": "6c13633a476706011cae3811bbfcbbfffa855b91b9130bbbb1bc84e975dc064d",
+     "data": {
+      "first": 84,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 1258315,
+      "peak": 6368655,
+      "count": [
+       146744718,
+       130112387,
+       147446962
+      ],
+      "fields": "a96107e1cf15cfbeb7c97d0691ed657d7d02e3424a9d24cf9ca1e95493d6413e",
+      "sizes": "e4c6cae255f0f1fcab9b64e9795506449cbecddff97c7ff99772376d58595fca"
+     }
+    },
+    "checked": {
+     "hash": "02fb2dcec8414e1c26e823af6be2222b212216fbdef85529e7f6031833593f4a",
+     "checks": [
+      1262742824,
+      1100576623,
+      9061
+     ]
+    }
+   },
+   "d89": {
+    "entry": {
+     "scenario": [
+      "3D",
+      89,
+      320
+     ],
+     "production": "7acd187d49fd56502ecb7557e123d1b7232cf1afcb06a404396638ae305e2d7d",
+     "review": "aeac564a7a91b7689412f9ab5f5ab99b4cf8750dadcf88364305814c6c6fd83f",
+     "program": "2d7e2e0798cab602a63d6f88977a35010c9c58db376012a50ec74b2a98b0f580",
+     "incoming": "6c13633a476706011cae3811bbfcbbfffa855b91b9130bbbb1bc84e975dc064d",
+     "producer": "63a0f5190964a3f9337d6bf69793e23b8081ccc350957150a718da230e21b9a8",
+     "bits": "9e52606fed5fbacfade8d9256ada1e32005237ed7e8bfbc62f73c15876bc0d35",
+     "plain": "1914e2a59b7b110d180d9c8d9f4e8735b615ebfdee3d9aaf3666373a53b3c6da",
+     "projection": "ee5daafd99d2d6ce6bdd13a0b5adfe7a498102566dd8c7f04f026b3b8dddceed",
+     "data": {
+      "first": 86,
+      "roots": [
+       75,
+       75,
+       50
+      ],
+      "slots": 633442,
+      "peak": 1527744,
+      "count": [
+       38183730,
+       35032135,
+       40020334
+      ],
+      "fields": "a22863897887d26bcbbe5c6dc1818f8a7ef0f615e830e64ea33c52581b18ea74",
+      "sizes": "13b962285d17d03ec4b260237161936b1fbb1360b14be418f3e05fe0a5b104eb"
+     }
+    },
+    "checked": {
+     "hash": "505236c38862573cd3e84eb330a61a3e4ae436c06929dcfe4c6069539f8f7db0",
+     "checks": [
+      303173756,
+      193976820,
+      10362
+     ]
+    }
+   },
+   "h89": {
+    "entry": {
+     "scenario": [
+      "3D",
+      89,
+      320
+     ],
+     "production": "8e997722fae9ce85cd569a02c06ee8acd6ea48c077d98178dd17c709b330d7a3",
+     "review": "369d8fd82294faa1f671c4b54fbfd7506c0e8df9cd2357d4f51a654e928c55f0",
+     "program": "2ee77c2f0307b384f3b9d34712afd8fd118e485d9b18396e0c19954fc7a8ae7f",
+     "incoming": "ee5daafd99d2d6ce6bdd13a0b5adfe7a498102566dd8c7f04f026b3b8dddceed",
+     "producer": "23b595c6c12537397bdadaff9a6a06d8e3a1a9f3bc99d78aa2fb5ab5d3935de1",
+     "bits": "c8e2b4b04411b1c67b4d03c5ca8aefc7d1e68446358ebbb9890c420a3111e9c6",
+     "plain": "1fd2cbb484a98cad1e8a46e51fd44521c376b098b3e76783a85a47b5003dc9a4",
+     "projection": "8127235d58ec76d5fb140d2347f18d27fb218e8901cd71d50ecef3be3f3cd228",
+     "data": {
+      "first": 87,
+      "roots": [
+       50,
+       50,
+       25
+      ],
+      "slots": 299543,
+      "peak": 1092615,
+      "count": [
+       24702271,
+       17176289,
+       30104215
+      ],
+      "fields": "d3983062b4428fd1179fda10bb3193b6594efae3124250af54e05694c45c4ebe",
+      "sizes": "4aa81cb1409fff9a8c4e532c06b8f853824e91a57f59c466c587f53702c57a68"
+     }
+    },
+    "checked": {
+     "hash": "57f9f4f2a939839ad063bf351877732b00db5423ed7c073e008a422b0ac5f06e",
+     "checks": [
+      160166663,
+      120178930,
+      1496
+     ]
+    }
+   },
+   "i89": {
+    "entry": {
+     "scenario": [
+      "3D",
+      89,
+      320
+     ],
+     "production": "5bc99246d5713ead4427b17c6fedf6b20d55c3a55ef389188b21c560608dc348",
+     "review": "e609a35b08ce4650dad19130ccdff9b6417bb36b2b00d94ae800c2f86e427788",
+     "program": "426aadd9ba4245d4a9a97a0a56263e62e8f12eca692756d87f3c4d0e13eea176",
+     "incoming": "8127235d58ec76d5fb140d2347f18d27fb218e8901cd71d50ecef3be3f3cd228",
+     "producer": "42f687600e4e82a54fa91803d301ff2f32daab26aaa315928fca861e7b8aa95a",
+     "bits": "c0752a9a738a9f89a99dad190b836a0f6c5341ab95b6565884c0f5b1a19a6400",
+     "plain": "1a8e93f40cabba28ac9105e11e436583d9c1ac65b5eed68adbff6d07e6a2a0a0",
+     "projection": "a53fbb538e0eb147d0b2d2a37ae998744c490bb2c97354571d182c74c6645f18",
+     "data": {
+      "first": 88,
+      "roots": [
+       50,
+       50,
+       25
+      ],
+      "slots": 270882,
+      "peak": 341525,
+      "count": [
+       10214559,
+       7834104,
+       11275134
+      ],
+      "fields": "908d5e84c96ec3381719725c15e1e597813ed30b93f9340374cc64e1f7e3e185",
+      "sizes": "4cb0081da574e20556c12f1ac2cd085ed1fbb0ab84fd443e98e6152abdb76702"
+     }
+    },
+    "checked": {
+     "hash": "9fde2a92e1c07bc2885f80e5a2cc787a525f3f6182bd9e00c1bdf0769528fedc",
+     "checks": [
+      71515462,
+      40903985,
+      888
+     ]
+    }
+   }
+  },
+  "first": [
+   0,
+   76,
+   81,
+   84,
+   86,
+   87,
+   88
+  ],
+  "survivors": [
+   0,
+   24282973,
+   6309948,
+   1258315,
+   633442,
+   299543,
+   270882
+  ],
+  "checks": [
+   4551019566,
+   3255700943,
+   130956
+  ]
+ },
+ "checks": [
+  6603211450,
+  4192383975,
+  171380
+ ],
+ "bill": {
+  "thirdReset": 138,
+  "thirdReturn": 148,
+  "any3": 126,
+  "fast3": 128,
+  "combining": [
+   [
+    138,
+    139,
+    128
+   ],
+   [
+    140,
+    null,
+    126
+   ]
+  ],
+  "items": [
+   120,
+   266,
+   95,
+   105,
+   128
+  ],
+  "first3": 258,
+  "first4": 386,
+  "first6": 714,
+  "mid": 708,
+  "first9": 1422,
+  "lower": 2177,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1599,
+   1585
+  ],
+  "after9": [
+   755,
+   791
+  ],
+  "west": 2213,
+  "upper": 2887,
+  "ms": 37009,
+  "westMs": 37621,
+  "gap": 710,
+  "optimal": false
+ },
+ "control": {
+  "check": {
+   "state": "bdfc967380bb4c786127351952eabce9d02ba152d75e9c86eba15c796d42fad0",
+   "source": [
+    "fd9d2345ccf1f688e13e92a4533b4e167c0244f46f306f5d722ad2a0b1afa11a",
+    "1118104b54b31f896e7e9266b6f65c1b4bda05f7b8efb5a4f2808cae27aecaed",
+    "05775eda830168871087ce7eaa5c652031c0c7a8017a842a0036e492dd590e6f"
+   ],
+   "hash": "e69f56ffb799b2eba4fc0a30491d218630ddb4f9976812c2221dde6ac67353f0",
+   "paths": 4180,
+   "pairs": 885,
+   "springs": 0,
+   "stops": {
+    "done": 49
+   }
+  },
+  "control": [
+   269,
+   367,
+   407,
+   290,
+   397,
+   437
+  ],
+  "real": 885,
+  "widened": 3540,
+  "incoming": [],
+  "output": {
+   "main": "tested 4425 miss 0 terminal 0",
+   "stored": "tested 4425 miss 0 terminal 0",
+   "paired": "tested 4425 miss 0 terminal 0"
+  },
+  "defects": {
+   "plate": {
+    "count": 20,
+    "example": 0,
+    "row": [
+     1,
+     1,
+     42,
+     175,
+     0,
+     0,
+     0,
+     6300,
+     -6300,
+     1800,
+     1800,
+     1800,
+     1800,
+     1266,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     44,
+     173,
+     0,
+     0,
+     0,
+     6300,
+     -6300,
+     1800,
+     1800,
+     3301,
+     300,
+     1480,
+     1480,
+     1480,
+     1480,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "credit": {
+    "count": 18,
+    "example": 0,
+    "row": [
+     1,
+     1,
+     42,
+     175,
+     0,
+     0,
+     0,
+     6300,
+     -6300,
+     1800,
+     1800,
+     1800,
+     1800,
+     1266,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     44,
+     173,
+     0,
+     0,
+     0,
+     6300,
+     -6300,
+     1800,
+     1800,
+     3301,
+     300,
+     1480,
+     1480,
+     1480,
+     1480,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "challenge": "a2a420a1b0c635989f7be82d93fdefd70264b53d69b1ff4c1f70eebcc9cd1dcb"
+ },
+ "lean": [
+  "'Helix.packed' depends on axioms: [propext, Quot.sound]",
+  "'Helix.packedFast' depends on axioms: [propext, Quot.sound]",
+  "'Helix.gap240' depends on axioms: [propext, Quot.sound]",
+  "'Helix.gap180' depends on axioms: [propext, Quot.sound]",
+  "'Helix.cash' depends on axioms: [propext, Quot.sound]",
+  "'Helix.fromCash' depends on axioms: [propext, Quot.sound]",
+  "'Helix.rapidCash' depends on axioms: [propext, Quot.sound]",
+  "'Helix.rapidFree' depends on axioms: [propext, Quot.sound]",
+  "'Helix.cursor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Helix.arrives' depends on axioms: [propext, Quot.sound]",
+  "'Helix.reset' depends on axioms: [propext, Quot.sound]",
+  "'Helix.second' depends on axioms: [propext, Quot.sound]",
+  "'Helix.receipt' depends on axioms: [propext, Quot.sound]",
+  "'Helix.novelty' depends on axioms: [propext, Quot.sound]",
+  "'Helix.passage' depends on axioms: [propext, Quot.sound]",
+  "'Helix.heads' depends on axioms: [propext, Quot.sound]"
+ ],
+ "negative": {
+  "colour leak": 4,
+  "extra bytes": 4,
+  "bits": 4
+ },
+ "liveGameAdvanced": false,
+ "scope": "conditional 2/3 lower bound only; time at first handoff to 4 not proved tight"
+}

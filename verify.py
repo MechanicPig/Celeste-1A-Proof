@@ -6,16 +6,24 @@ from tools.prices import read_ledger, recorded_summary, summarize
 from tools.proofs import check_files
 from tools.validation import validate
 from tools.sweep import check_sweeps
+from tools.atlas.chain import check as studies
+from tools.atlas.proofs import check as archive
+from tools.atlas.validate import check as portfolios
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lean", nargs="?", const="lean", metavar="EXECUTABLE",
                         help="type-check both files using Lean 4.24.0")
+    parser.add_argument("--tables", action="store_true",
+                        help="also decode and compare all upstream grids and lens prefixes")
     args = parser.parse_args()
     recorded_summary()
     print("Door cover:", check_doors(), flush=True)
     z = summarize(read_ledger())
+    print("Study chain:", studies(), flush=True)
+    print("Study theorems (source check):", archive(None), flush=True)
+    print("Physics receipts:", portfolios(args.tables), flush=True)
     laws = check_files(args.lean)
     print("Lean:", {k:len(v) for k,v in laws.items()},
           "kernel checked" if args.lean else "source check only", flush=True)
@@ -23,7 +31,7 @@ def main():
     print(f"Conditional lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); west-first >= {z['west']}.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {z['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See reproduce.py.")
+    print("This command checks the evidence, not a full C++ rerun. See reproduce.py and audit.py.")
 
 
 if __name__ == "__main__":

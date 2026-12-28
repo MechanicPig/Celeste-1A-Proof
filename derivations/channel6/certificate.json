@@ -1,0 +1,1247 @@
+{
+ "parents": {
+  "escapement5": "bdb670c420141e8587ee3a292007ae66365cd2bc7dea00ee1c653ad637ff8c66",
+  "skylift4": "f4d726a92a95e8ce26c75591620b0edb8c53dac1aac39d9addfb873beda08b88",
+  "shatter3b": "238639acb4e5c4c4ef2e50c3951344f521d645ee1ef5fceaadbf0f0bfc76d23c",
+  "stride": "f57da5f1c6dc61ea46b825dad24d94cbe3e84c0118683be0043f6b788473de53",
+  "beam3": "6e400c126634299742b5d9268977910a6160433be05f7ed865a90a3de8ea4cb8",
+  "reed": "76fe213301af999d0cebb75a246bac32a1eb6b9bcd06ea37cc98e89d97013db2",
+  "helix3": "b18832be2ff89b99ccea6b22311182c48cc159bc5c93363b32b6988a7d45d73a",
+  "tumbler": "5178eeba9a9960572d9f7c1a2cdf681825cc4e18f4cac667637aa922f4db419e",
+  "baton": "58bb98862f04d44aa838b39cc020ee84568234bb733e7de30979b0efc71f0416",
+  "landmarks": "3e3bec9b3c9d24f4e9018c83ee3b2234333a4b417bc267e44eeebc46f5ee60d9",
+  "prism2": "9fbbe6d5f3a2ce31fed1ce353646c84a7c88050ec9b2b5f51336f0d7bfd9ae96",
+  "iris1": "cbf724e08915c5b33ef2131284f85b6c5ff5d6af2f793f823cb9b3a1cd931879",
+  "stair5": "0f508f83bb809155caab1ee80b15d85b696a9f65fa7769e910569bd9c0caa94f",
+  "pulley5": "ea6e3605a1f1fbb363939b86ea72c5eec98a4f011e40e80d7977642ff3d8ec8d",
+  "rack5": "a349f0d33c2a8287587e7c41b339c0476a529fea3cf5a934f334fa9582368e92",
+  "winch": "768fce32e7c819dc9ae79949d250f8b853c54a7b5913d75928c809a1c2a84b2b",
+  "abutment": "28175547de38bf08b340168aded7ddc25287e2b1eae302716d5839f56ffac65d",
+  "sieve": "6b6cd28c44806f29c5bee8e09429e77ae38f3bb0f4cce51d350cb41a04469491",
+  "portcullis": "2c11dd92070fc7d7de26cf8e9bc3b9ea2f0c09afce9ca7b95d545e65c8d9e0c1",
+  "portico": "2a8b3fc4c48841bcecd3107559864663d79ff76085bd5cd18605a4d1fa1c503b",
+  "sash": "8a732a3ffd8db9dcdecb2dfdac5453c73242114feb733068ee5dfadc798661db",
+  "keystone": "ee07a44c982b32a0ac6aa6814d0bc69c59ed5c6989de0bbbcdf2480bac9426ed",
+  "isthmus": "c4e1cd001478d4f98f7953d695ba2d3a70af4e54d1a315340394ffb80acfc206",
+  "viaduct": "8f3eb06634dca74c8c43f094fb4d83f17af46c396b57836f2651fee1c3975e76",
+  "spindle": "700c7a6fdc5e6c85e6c4ff1533e42a8f789af28c05f3d4944352bda0c64d4059",
+  "switchback": "244c44ca513c6d12525cf5c32bcee82ec7a58f79354c8b1574171f515e47449f",
+  "passgraph": "d1fbedf7f1934785d3bd74fe06d0272c26de0f6132c3fd2e1bb17ffacf37d6b0",
+  "flume": "8a6d5951bb8157243bec1ad5b258e2427397e0915a8d9b8906886d9e1dec52a9",
+  "ridge": "7c980f119f78d1a3661d884a8224078cf088598f209aa1ee14bd7da1af822199",
+  "bubblegate": "1f9fef5471cbc5944b7fd999e73fb50980137a8e6d8ef040617afa999283ba05",
+  "returngate": "abf9a577009a322c72f6b97464063a5da1d78295fe981326166d004b89df5b8d",
+  "mull": "37d1bfd90a536c5c7b98de13f823fcef203d743f965126a9434f957bea3009c2",
+  "passage": "98ed7351b111825349a29a73ab462045fd89df9b0c10eb5011be3595a37227f7",
+  "arch": "5db56cf7ea56cf97a0f649a91bc05cea00c47adccb940decfd7647be2983cdbd",
+  "runnel": "13d6a80e0d0f2558425ee10e0d8a95065a009bbd2d9db5e9b480db3436c6ad23",
+  "thimble": "f13398a8e35f31ee0622dc59560106da35b5975bdf36adba3a135543ca57f831",
+  "gantry": "681c88db1b71874cd203588353188a6829d0eb94628156377b9c1c18a329f840",
+  "capstan": "c8e340c5c1733f5067d7b3236226594b88f286cf97f069394635537dd5da86f0",
+  "aqueduct": "41488fea662339359b60dbbb4c87fe63a323d7180ebcf4070b2b0b7b166a8ae3",
+  "spout": "bde0ab2bac9a0f5d439af6e4b5121a6c8eeca523d003200b7f4b3821e34e8624",
+  "lock12": "737e693946c6e65763dc5369d7dbb990bb5b6679b46b8ee98bbd112c1f09787e",
+  "piston": "a039d12e62a6c89c53958ee3d885322eb77fc59b17fdabe281d14daef3216520",
+  "hem": "466f2b258102e34fca816782508a0a251c5574ac1bdd0dfbab91ff9cce747f4b",
+  "siphon": "c98f59f8f905e9a6cfb3fb66e50ac8eeab9982f97fadee966a3acc2e9f76b36d",
+  "tidelock": "27cab4da99d152f81f9c4b6be4cf3784b825a47a8a4231ade26dc9187be9c469",
+  "arcade6": "72450db6b49281cc96c627a004314c08b88669770fe138366e78203830d6da4f",
+  "cleft11": "7cbad009bc37aadff7f5ab5cad6281ac51f09c1f8217411c5f936b4405ca16e6",
+  "sluice12": "56ec4c2ab98f231627e3fc2f5882d2fb364d13591d2a691ed646cb742994807d",
+  "switch9": "3e9e400feacd69fe509cdbf7ef1b4cbe43a84d5e24e057d9d43cf34800b21d14",
+  "alcove9": "4023a1e7d82fe2a7bd42d178052341962668f9435d06dda552fdd9f844a56293",
+  "keel8": "e032ba3d8a246fd03c67900fcae86d8a768fb9f4be841f359bff4f3d18148e50",
+  "elbow6": "336ab2860a3d887d097653f4e4fff425f8fa4e4eb778160b99612f2b8de8febb",
+  "fulcrum11": "d4e89d276b05d55b96eb73ec477da049774e36fcd3e350fb31e34597e6fb7664",
+  "keystone12": "4ac1565350ccd13a46164b719de779159f3bbcc0000ab2fb8e7ec9ac4e897456",
+  "arc12a": "81d44d766a2e5a54811b13cca8fcedee71340f90893290ee9f39ad25e2721ace",
+  "cam9": "2e95f7d237d4336be221d9448889d21639cd8edcfe2b9bab5518ee0484a2c271",
+  "adjacency": "26b4b2762d2c398771d7f8c2f6156c88891db345699603e3aecddf470de4ebde"
+ },
+ "files": {
+  "hull.py": "a9a7327bea35a5ea63968b117d3cb3e230da5ab1eb424ea2afd66d95af4c5fe3",
+  "body6.py": "8509578513ab67c769a9809a2be4c046ea274983a3c4064a50ae7b08a5a61ab3",
+  "salary.py": "0271505554d44684205652412bf3a99a598b9a510778a6b294774073feeb8f96",
+  "wharf.py": "6b707eaa37dc48f80e603c828317e318053e949442fa31faace6281530d33857",
+  "spout6.py": "598abd6cdde44f3987f67ff8f30f0e841f0f923864baee358098e21df5d91a42",
+  "truss.py": "fca2df957660fdf5481f1ac360ac7a8370da503ed70b310f189c1cec95713e16",
+  "beam6.py": "f89b90a17687c372e1a77e33144045b48c7cc7b645025e40df5e2b30160674ee",
+  "port6.py": "d68e803c14a8dc56b0aaad9457d4411d62c88539d0003e2a74b6a366f5283de1",
+  "sealroom.py": "6948d5015f66d2c744849b35b2ae299f01cfac6b0013fca3f48e658c54a98184",
+  "stream6.py": "fff5a720fb6eb6d9738102e8ac6b61db57f81fb7204ae69913f16874b17c82e0",
+  "test6.py": "d8569480bd1161a0135d5ff6ab736836044bdda99d0feb1570ed82b7681d8712",
+  "verify_channel.py": "280fe5ab1e8738d4588fad9f07a917e8b0a7c00516c7697aa1cd9878e07897f2",
+  "Terms.lean": "a85c5be58ad83ff9723f1c5d9d7b56cdadee271198d51e9d8608a160968082b7",
+  "Channel.lean": "477ac0a0adedcf7a8a922482db552241dbe0412baff7f0724ddaa6008f634341",
+  "contacts.json": "0b5219b2e91bdd8aee32c8007c0de3b084756cdf1479d7b986495342e2fe14e6",
+  "accepted.json": "f758c9e2875af076562795f28910a3bf549a85f46226dac922ed8b93d0674161",
+  "cross-first.log": "5342890c835b17a7ff0376b87802c90a12a4fceefd2c98b53b2c787320d6a25a",
+  "cross-second.log": "949caa9847f05bc5cfbc6f8d4a1b544d8cfcf70e565b655a2e464cd6368e7128",
+  "lean-1797777804473542700.log": "02bb956d3140bcd9299ad20bdc039ead92275363f56405146d222598149c001e"
+ },
+ "proof": {
+  "ports": {
+   "sources": {
+    "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+    "Player": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+    "DashBlock": "b60cb9892dd1ae8fa8c6f53aca74ded8f0c9b6878d18a0516ca941c02e36a626",
+    "Refill": "9f3f368b4198fd595cff3cccb15d6ee90772f68b185f5517256392854795bf5b",
+    "ChangeRespawnTrigger": "49664bfd7fe8aa2f85235e16e07cc6d292eb92b029ea2fc89c188e1f97d79afd"
+   },
+   "cuts": {
+    "3": -368,
+    "3b": -736,
+    "4": -552,
+    "5": -1024,
+    "5z": -1024,
+    "6z": -1208,
+    "6zb": -1208
+   },
+   "lower": -1212,
+   "eligible": [
+    "1",
+    "2",
+    "3",
+    "3b",
+    "4",
+    "5",
+    "5a",
+    "5z",
+    "6",
+    "6a",
+    "6z",
+    "6zb",
+    "7zb"
+   ],
+   "doors": [
+    [
+     "6a",
+     "6b"
+    ]
+   ],
+   "claims": [
+    [
+     "6",
+     "6a"
+    ]
+   ],
+   "arrivals": [
+    1,
+    0,
+    4,
+    4,
+    33
+   ],
+   "paths": [
+    [
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6a",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5a",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "3b",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "5a",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "5z",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "6",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "6",
+     "6a",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "6",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "5",
+     "6",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6a",
+     "5a",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6a",
+     "6",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6a",
+     "6",
+     "6a",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6a",
+     "6",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6a",
+     "6",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "3b",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "5z",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "6",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "6",
+     "6a",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "6",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "6",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "6zb",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "7zb",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "7zb",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6z",
+     "7zb",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "3b",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "5z",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6",
+     "6a",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6z",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "6z",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "7zb",
+     "5",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "7zb",
+     "6z",
+     "6",
+     "6a",
+     "6b"
+    ],
+    [
+     "6zb",
+     "7zb",
+     "6zb",
+     "6",
+     "6a",
+     "6b"
+    ]
+   ],
+   "springs": {
+    "6": [],
+    "6a": [],
+    "6z": [],
+    "6zb": [],
+    "7zb": [
+     952,
+     888
+    ]
+   },
+   "edges": [
+    [
+     "1",
+     "2"
+    ],
+    [
+     "2",
+     "1"
+    ],
+    [
+     "2",
+     "3"
+    ],
+    [
+     "3",
+     "2"
+    ],
+    [
+     "3",
+     "4"
+    ],
+    [
+     "3b",
+     "4"
+    ],
+    [
+     "3b",
+     "5"
+    ],
+    [
+     "4",
+     "3"
+    ],
+    [
+     "4",
+     "3b"
+    ],
+    [
+     "5",
+     "3b"
+    ],
+    [
+     "5",
+     "4"
+    ],
+    [
+     "5",
+     "5a"
+    ],
+    [
+     "5",
+     "5z"
+    ],
+    [
+     "5",
+     "6"
+    ],
+    [
+     "5a",
+     "5"
+    ],
+    [
+     "5z",
+     "3"
+    ],
+    [
+     "5z",
+     "3b"
+    ],
+    [
+     "5z",
+     "4"
+    ],
+    [
+     "5z",
+     "5"
+    ],
+    [
+     "6",
+     "5"
+    ],
+    [
+     "6",
+     "5a"
+    ],
+    [
+     "6",
+     "6a"
+    ],
+    [
+     "6",
+     "6z"
+    ],
+    [
+     "6",
+     "6zb"
+    ],
+    [
+     "6a",
+     "5a"
+    ],
+    [
+     "6a",
+     "6"
+    ],
+    [
+     "6z",
+     "3b"
+    ],
+    [
+     "6z",
+     "4"
+    ],
+    [
+     "6z",
+     "5"
+    ],
+    [
+     "6z",
+     "5z"
+    ],
+    [
+     "6z",
+     "6"
+    ],
+    [
+     "6z",
+     "6zb"
+    ],
+    [
+     "6z",
+     "7zb"
+    ],
+    [
+     "6zb",
+     "3"
+    ],
+    [
+     "6zb",
+     "3b"
+    ],
+    [
+     "6zb",
+     "4"
+    ],
+    [
+     "6zb",
+     "5z"
+    ],
+    [
+     "6zb",
+     "6"
+    ],
+    [
+     "6zb",
+     "6z"
+    ],
+    [
+     "6zb",
+     "7zb"
+    ],
+    [
+     "7zb",
+     "3"
+    ],
+    [
+     "7zb",
+     "3b"
+    ],
+    [
+     "7zb",
+     "4"
+    ],
+    [
+     "7zb",
+     "5"
+    ],
+    [
+     "7zb",
+     "5z"
+    ],
+    [
+     "7zb",
+     "6z"
+    ],
+    [
+     "7zb",
+     "6zb"
+    ]
+   ]
+  },
+  "ground": {
+   "tiles": {
+    "crop": 1488,
+    "board": "778a854077166f81e9ea964d711982f3e85b8b1c0b2277969621428a0725123a",
+    "checks": [
+     [
+      {
+       "positions": 86436,
+       "slats": 2450,
+       "align": 1176,
+       "drop": 300
+      },
+      {}
+     ],
+     [
+      {
+       "positions": 85677,
+       "slats": 2450,
+       "align": 1176,
+       "drop": 300
+      },
+      {}
+     ]
+    ]
+   },
+   "survey": 2166,
+   "sides": [
+    [
+     1120,
+     1121,
+     1122,
+     1123,
+     1124,
+     1125,
+     1126,
+     1127,
+     1128,
+     1129,
+     1130,
+     1131,
+     1132,
+     1133,
+     1134,
+     1135,
+     1136,
+     1137,
+     1138,
+     1139,
+     1140,
+     1141,
+     1142,
+     1143,
+     1144,
+     1145,
+     1146,
+     1232
+    ],
+    [
+     1120,
+     1121,
+     1122,
+     1123,
+     1124,
+     1125,
+     1126,
+     1127,
+     1128,
+     1129,
+     1130,
+     1131,
+     1132,
+     1133,
+     1134,
+     1135,
+     1136,
+     1137,
+     1138,
+     1139,
+     1140,
+     1141,
+     1232
+    ]
+   ],
+   "fence": 533,
+   "ready": 1033,
+   "minimum": 1644,
+   "slots": 245
+  },
+  "lean": [
+   "'Channel.pad' depends on axioms: [propext, Quot.sound]",
+   "'Channel.doorSlot' depends on axioms: [propext, Quot.sound]",
+   "'Channel.aperture' depends on axioms: [propext, Quot.sound]",
+   "'Channel.wash' depends on axioms: [propext, Quot.sound]",
+   "'Channel.drop' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Channel.runway' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Channel.under' depends on axioms: [propext, Quot.sound]",
+   "'Channel.edge' depends on axioms: [propext, Quot.sound]",
+   "'Channel.body' depends on axioms: [propext, Quot.sound]",
+   "'Channel.again' depends on axioms: [propext, Quot.sound]",
+   "'Channel.mul' depends on axioms: [propext]",
+   "'Channel.series' does not depend on any axioms",
+   "'Channel.roll' depends on axioms: [propext, Quot.sound]",
+   "'Channel.rollback' depends on axioms: [propext, Quot.sound]",
+   "'Channel.tours' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Channel.relay' depends on axioms: [propext, Quot.sound]",
+   "'Channel.branch' depends on axioms: [propext, Quot.sound]",
+   "'Channel.joint' depends on axioms: [propext, Quot.sound]",
+   "'Channel.clock' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Channel.finite' does not depend on any axioms"
+  ]
+ },
+ "closure": {
+  "pins": {
+   "switch24.out": "ab4325c3fef9528f8a8645556e1a0936d05e443f2f391af082b1aabe6f41a75b",
+   "switch24.gz": "7128356ebd1009389a89c8a4ebc66a21b704a26cd54d87809cc13c07355f90ff",
+   "switch24.bin": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+   "switch24.entry.json": "d2165e4ab4dfc09a0c1f35ba5ce36f724465fe5a4a3237f8e3de97b2a9fec492",
+   "switch24.checked.json": "1c8f409d4766d9e594b1a790fc1b2bc2dcc89b43e0c50fcb1f9b19f349c8245d",
+   "quay.out": "4fbe1650ca8a51b9380aa0311849d77a841443f0a49d8dce1b440fcf2b51a768",
+   "quay.gz": "ccbeab2339e5a41e8e2af91efad4d4b3e4ec6d04e9662355c3cd51c22ef9cf26",
+   "quay.bin": "6eb69e26de2a26eda48af77d4cec893aa0cf4748a64cbefcfe11a22c1e680ad9",
+   "quay.entry.json": "be911c755e85b2d9a362d0ec23d2444b58d9371a03b40c5c0329505cdf1f60dd",
+   "quay.checked.json": "def8efab9be318dc023f5d80de76acf32c99db2d400e834659edcadbc25bb787",
+   "lower.out": "8ecae32bd63d3a4f0a6a168026e0d0ef2cc0643a269e4c298de1ce92fa74d73a",
+   "lower.gz": "acde40153619fbd991f799d4a8ebdb0338cfa0c658581d633c932fff8c314b73",
+   "lower.bin": "7119f314d3837dac54bf984118de657f6f1e6dfd2a2b2a20510454f762dddf11",
+   "lower.entry.json": "1c793a99543258275305d4abfa29209f94fcb5595788c6d33e50075bfd4fa311",
+   "lower.checked.json": "c2cfd7894a032383f5568093c3c69f6dfa796e17e2f0fb7116ef7e9146079f00",
+   "level.out": "f2f28e6870fc7f14249e891b0fe3a69b01a2ff630e910e03c2b38f674db3119c",
+   "level.gz": "2c3f4ab15c5f7f605caa2815744a05bf33d43c5cb80ce42fbac63989b8db5c0b",
+   "level.bin": "5e3bf57da004081618816fa53ea5a2bae613c70f9c8078b6d2858da92649a3e0",
+   "level.entry.json": "fc3253cf1e9247fb7686ea46a9a6035645e4a927e1313fd0c9454f74e89d1f6a",
+   "level.checked.json": "a070ca61b915c80ac9517fe3d4a956ed1a71830250ee02a688ece9ceb672b4ba",
+   "jet.out": "5e007ffa38dab2efc509494f3aca203bdb9c6cbbe9fc64e1a7a46dbaec6ce49c",
+   "jet.gz": "7cb62d84dc6bf553aae8e0cba54bc794d36cfd55f2762c1a7de76e4023721e8d",
+   "jet.bin": "f4e7f5dbc3166610d64fd860e8d8414d5ed6ef70774ddc17eeb8485f19e7f938",
+   "jet.entry.json": "e1d3e6e5596dce1ffefa732f5fbcf215a716c8d83659735d03d26a0790b7933c",
+   "jet.checked.json": "85d159c8f6fa4d74e7de07801d8ccd3a0fc26461fee0d501f980ed8a279d64c1",
+   "spar.out": "fd51dc257e892c3701c4d2abec6ba72e017fc2fe76b77dcbb2ae555407b3d3a6",
+   "spar.gz": "bc380b84b5153b94a9563f1251af46c285bd8b3928c66448db7d8942c48523f7",
+   "spar.bin": "2b0d41eaedb7dee56bc997e0018ee43525f3900ac7d76bdc9d836883eea2fb62",
+   "spar.entry.json": "fb865d1873c6ce4852c0a50915d5201fab694b43eb9cd4ed7f515185490c7af9",
+   "spar.checked.json": "6181ca6e0f28e993d9f6f66836621add1c0ad1e53a3cc87f538ea6f623b72c97",
+   "brake.out": "7d2c8ae7af5e848629204beaf96bcfc0bd0f768453981573139680d673c233a5",
+   "brake.gz": "dc33721b7dacd434098bb4ef27b7a26e82c381add6595629eb878b4865c10ef3",
+   "brake.bin": "d82b75cc6d7ffcc482ea344b1e377c18c4ca39976a7887698dcf33f88883ca8f",
+   "brake.entry.json": "eafa79fd8f4a05b277952c60e99c88ff5c62af196963356a2c1cbfdd0e2a8a00",
+   "brake.checked.json": "5a0a76289de753914fc47ff6b9c4a21667c3f65b6e37da4e8395800327936936",
+   "beam.out": "d08849dd5cdf02c8ed8e454163960d431c4b06f586806cc64be2fc82728acea5",
+   "beam.gz": "12fb11c2d7b8d7f480387e3cfcc03e449d6c8166d8604a43172b96d2651ab368",
+   "beam.bin": "fced892c73c66d68fdbb01bb68464549f19996231e05ceddce888520d3b70227",
+   "beam.entry.json": "e5a3846d7b01ef4c5a19c84aca299e6857148f159234b7ea2354011c075c2d2c",
+   "beam.checked.json": "1da91af9d6217363f1e7901c911924c1b3c6685005a2f54ee13c288d3c40c53a",
+   "spara107.bin": "b35f07c18fcf0d52031e88fdac3cafc5ce3d80293f9d649c51ab92f5a73fb509"
+  },
+  "data": {
+   "switch24": {
+    "entry": {
+     "scenario": [
+      "6D",
+      24,
+      320
+     ],
+     "production": "c6844fae2d5b0754c45676dc44b4443e27d5ffb979ab51512b5a069806fa842b",
+     "review": "b344d2acfc77e07959bb6aa1ab85b75b73adb3c4b2b28c368cc453834a6a9cf6",
+     "program": "62562a39993b402f1efc60edcbad330b5f781159d652a0707e2d691862b55194",
+     "incoming": null,
+     "producer": "ab4325c3fef9528f8a8645556e1a0936d05e443f2f391af082b1aabe6f41a75b",
+     "bits": "7128356ebd1009389a89c8a4ebc66a21b704a26cd54d87809cc13c07355f90ff",
+     "plain": "0939a6d153b47326cbe7ba718183cbe14c1f261ef283e6b75f55cc81aecb1cf3",
+     "projection": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       51,
+       0
+      ],
+      "slots": 0,
+      "peak": 157391,
+      "count": [
+       1023287,
+       1212414,
+       1108772
+      ],
+      "fields": "c0f17be733e87a69acba2afd4b104aebaca60419ad08536307fcf9471090533a",
+      "sizes": "4b8113721ab16946c453c1b927931da9144f508616ffaabf5bd68a0898de2cb1"
+     }
+    },
+    "checked": {
+     "hash": "5d3fbecfb786e47a7642a2782eb0838d2ac9ea8c8059568f8355bcb23f6d868e",
+     "checks": [
+      12836609,
+      12836609,
+      0
+     ]
+    }
+   },
+   "quay": {
+    "entry": {
+     "scenario": [
+      "6H",
+      56,
+      320
+     ],
+     "production": "9cd51348d39d5808073157c3900787bcedb8052f77d36026aba138531de0a58c",
+     "review": "8555035c72b2b655bfd9037bcf212b0801e90f30372d696eb6b6877ae150e42d",
+     "program": "d70922d8047c2a62844d4599784d741b5cc7c3c2b3a3b6ae641b07bc2cc991d1",
+     "incoming": null,
+     "producer": "4fbe1650ca8a51b9380aa0311849d77a841443f0a49d8dce1b440fcf2b51a768",
+     "bits": "ccbeab2339e5a41e8e2af91efad4d4b3e4ec6d04e9662355c3cd51c22ef9cf26",
+     "plain": "cb85794b4ef3a23008b716c289f02b072afe17bd8c9fc09172c3aff666016b42",
+     "projection": "6eb69e26de2a26eda48af77d4cec893aa0cf4748a64cbefcfe11a22c1e680ad9",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       2,
+       0
+      ],
+      "slots": 0,
+      "peak": 1535326,
+      "count": [
+       19966126,
+       22677416,
+       21451570
+      ],
+      "fields": "280082db3998e56e740cac51a94cbb6d97a2422b27af2699bee1976ea1a0a835",
+      "sizes": "389b825bea0e208e9cdb984905eff569f4e7687db72c33e567630fbb9f681ca4"
+     }
+    },
+    "checked": {
+     "hash": "0fa236d22162a65d4698edc42d3a9993d8fd58775a4323e86636249a51ff8499",
+     "checks": [
+      241320108,
+      241320108,
+      0
+     ]
+    }
+   },
+   "lower": {
+    "entry": {
+     "scenario": [
+      "6L",
+      81,
+      320
+     ],
+     "production": "ebe0a775e2740799f1ed0b90e9289ba8691a2e665cbb1feb79fe00d7d032976c",
+     "review": "0604271efb4dc5893ca8ab1be57924cf6f75123ee29421c25d6fcbba0866a312",
+     "program": "9c987cae2db73c3a2cd8842ea0b0989303bd33f37df997ac58aa789c2fa4722a",
+     "incoming": null,
+     "producer": "8ecae32bd63d3a4f0a6a168026e0d0ef2cc0643a269e4c298de1ce92fa74d73a",
+     "bits": "acde40153619fbd991f799d4a8ebdb0338cfa0c658581d633c932fff8c314b73",
+     "plain": "e3e9d24749fdf88d9302f022c6ea989c84166fb34de59a262f275820cd753512",
+     "projection": "7119f314d3837dac54bf984118de657f6f1e6dfd2a2b2a20510454f762dddf11",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       2,
+       0
+      ],
+      "slots": 0,
+      "peak": 1444712,
+      "count": [
+       36381458,
+       39714428,
+       37163046
+      ],
+      "fields": "b121a55792e25d99582ae37232f653591522391c514657aa3c09966dc5b661eb",
+      "sizes": "8d74b961fca68d412512ec418c39924c306ce5c37502ac8ce6368c5c50153157"
+     }
+    },
+    "checked": {
+     "hash": "5032aa73fc5c3aba3d1e3ff3c9689ac69f285659ac63fa17f7c886afc8651246",
+     "checks": [
+      479427134,
+      479427134,
+      0
+     ]
+    }
+   },
+   "level": {
+    "entry": {
+     "scenario": [
+      "6D",
+      108,
+      320
+     ],
+     "production": "aa122b453610d2c7143b0c2d516fb03cb64aaacd0eb24be834a1af964b015f81",
+     "review": "bb14952290b1f68d4fdd5905dc80945333b367370e1fc09443d279f9632d54c0",
+     "program": "6805e935fadd5a9de9614a44b4f2323f3fb1e76a58e465dd69df55b68a1b9c16",
+     "incoming": null,
+     "producer": "f2f28e6870fc7f14249e891b0fe3a69b01a2ff630e910e03c2b38f674db3119c",
+     "bits": "2c3f4ab15c5f7f605caa2815744a05bf33d43c5cb80ce42fbac63989b8db5c0b",
+     "plain": "92daa5ea398bfe156310cacc9a3243e776e31d84eeee057da11d28979a6b9b90",
+     "projection": "5e3bf57da004081618816fa53ea5a2bae613c70f9c8078b6d2858da92649a3e0",
+     "data": {
+      "first": 92,
+      "roots": [
+       51,
+       51,
+       34
+      ],
+      "slots": 20982690,
+      "peak": 2672995,
+      "count": [
+       77856090,
+       84408099,
+       79746535
+      ],
+      "fields": "431fc0b8f3937f2941a2d6d2ac6e2fca7719d9f512c9bd5d862bdec4f62fe5a1",
+      "sizes": "67e120cf53901638b626b3d3c761e06ee922c9553f420c8f7105465c1c2dbeee"
+     }
+    },
+    "checked": {
+     "hash": "bacfb0f63adad4c7f9dc87f521ddbab9f40ace29a27e4ad522e240153e465a6f",
+     "checks": [
+      1022067198,
+      521904362,
+      343489
+     ]
+    }
+   },
+   "jet": {
+    "entry": {
+     "scenario": [
+      "6D",
+      108,
+      320
+     ],
+     "production": "b25ea72e2f1946e088390c8786283992e23b6be685c318ab82dc211604ece9e7",
+     "review": "bbcdadbe6117a1e52d2cfc033afa9fe38e4eb5f46e326d8988e327458b3ae73b",
+     "program": "736b29dd8eeea9a8909884bcd89942aa2ad143a8aa497b1a72b0c5e3ff89eac4",
+     "incoming": "5e3bf57da004081618816fa53ea5a2bae613c70f9c8078b6d2858da92649a3e0",
+     "producer": "5e007ffa38dab2efc509494f3aca203bdb9c6cbbe9fc64e1a7a46dbaec6ce49c",
+     "bits": "7cb62d84dc6bf553aae8e0cba54bc794d36cfd55f2762c1a7de76e4023721e8d",
+     "plain": "a9aa5f0502d21bd5df600454f0a13e4baf942fb868bdaa42508164c5bfff3e77",
+     "projection": "f4e7f5dbc3166610d64fd860e8d8414d5ed6ef70774ddc17eeb8485f19e7f938",
+     "data": {
+      "first": 104,
+      "roots": [
+       51,
+       51,
+       34
+      ],
+      "slots": 8290527,
+      "peak": 2086925,
+      "count": [
+       97602941,
+       81865999,
+       99480230
+      ],
+      "fields": "40e958c9dd6a0b13e472ebff4af9fc6cc15e8bded9113795777a7b614b37d5d4",
+      "sizes": "4b6b1ce5d2a92881e29c2ef35d800fce47067274812282d68321f8d8cfcdf629"
+     }
+    },
+    "checked": {
+     "hash": "39a674ca3ee18be89ac2f6ce92f40206c613355207e0acc3370655dd9fbdb475",
+     "checks": [
+      884360869,
+      511537226,
+      37414
+     ]
+    }
+   },
+   "spar": {
+    "entry": {
+     "scenario": [
+      "6D",
+      108,
+      320
+     ],
+     "production": "a1a934571df54486768806ab5a489b2a6406686c7a285c0d43ad7c8e4413e63e",
+     "review": "2bb00fb04d48f2b244c04e0fffc97c094eeecff858afe032c3d80e806fa90152",
+     "program": "fabcd68308715e150ae6efc431807a78a6c29503c801db7ba047ec20b539fa64",
+     "incoming": "f4e7f5dbc3166610d64fd860e8d8414d5ed6ef70774ddc17eeb8485f19e7f938",
+     "producer": "fd51dc257e892c3701c4d2abec6ba72e017fc2fe76b77dcbb2ae555407b3d3a6",
+     "bits": "bc380b84b5153b94a9563f1251af46c285bd8b3928c66448db7d8942c48523f7",
+     "plain": "2fe3a41cb2e9aa2652428a7b1ced4c5df94207d157291947475e43a61424f29f",
+     "projection": "2b0d41eaedb7dee56bc997e0018ee43525f3900ac7d76bdc9d836883eea2fb62",
+     "data": {
+      "first": 104,
+      "roots": [
+       51,
+       51,
+       34
+      ],
+      "slots": 2127930,
+      "peak": 3094376,
+      "count": [
+       122501529,
+       76417103,
+       116631421
+      ],
+      "fields": "6ad9ebb33b64b84afb903a1c50dc34eb7d404e9cbf97bd82e7c337a8fc36489e",
+      "sizes": "7c0ab8c66f4ed210ad6d69406762e23c2912dfcdb5953310b8eb2c76bdd267e9"
+     }
+    },
+    "checked": {
+     "hash": "705ca33b4e63c64ed99b5a5fcc6e17080b75018e567d0e065331ce3a9d7ba036",
+     "checks": [
+      871497491,
+      750366961,
+      24176
+     ]
+    }
+   },
+   "brake": {
+    "entry": {
+     "scenario": [
+      "6D",
+      107,
+      320
+     ],
+     "production": "b0af5d65050c798ba568831e7d455b54351599f01dd0d04587dfe1e97db01325",
+     "review": "9246848d55377750608291cdff9e98034f0dbf3695ad334131aa7a52e562f138",
+     "program": "f4ef164b3b1035e0076cc9117d24f0a69f367149b4daa98ab7b3d0d51cabc936",
+     "incoming": "b35f07c18fcf0d52031e88fdac3cafc5ce3d80293f9d649c51ab92f5a73fb509",
+     "producer": "7d2c8ae7af5e848629204beaf96bcfc0bd0f768453981573139680d673c233a5",
+     "bits": "dc33721b7dacd434098bb4ef27b7a26e82c381add6595629eb878b4865c10ef3",
+     "plain": "33459cc174127ff56192dfaf5c1153851c65e4b6f005d89f89e912f375be199f",
+     "projection": "d82b75cc6d7ffcc482ea344b1e377c18c4ca39976a7887698dcf33f88883ca8f",
+     "data": {
+      "first": 106,
+      "roots": [
+       51,
+       51,
+       34
+      ],
+      "slots": 1028826,
+      "peak": 1237269,
+      "count": [
+       36442932,
+       22628854,
+       34434479
+      ],
+      "fields": "cbd824b21dfe6775582c2b969bc423e24e37fbf0c046bca2ddf080a060d284f2",
+      "sizes": "c7aa6b2a014d5f64aede1b23181a2cf00b1a8a0e247bd5fa623298c75d9f8bbb"
+     }
+    },
+    "checked": {
+     "hash": "5dd52e35ba490cf2e0b8234eb9061e7bf62c213960e811d26e5c75cc0958f28c",
+     "checks": [
+      252812261,
+      197850148,
+      170
+     ]
+    }
+   },
+   "beam": {
+    "entry": {
+     "scenario": [
+      "6D",
+      107,
+      320
+     ],
+     "production": "434e14f69aa8b418ebbc6680bb085de34b968574c856b84c401bab7110999475",
+     "review": "c1dc8d248d7657f39ada1cea4869c61aa59e7d2f802f012d879895e264fa6243",
+     "program": "365d7e4f250a514b1a4000292c87549f38ff5c15df423e8a38255deb3c5fb615",
+     "incoming": "d82b75cc6d7ffcc482ea344b1e377c18c4ca39976a7887698dcf33f88883ca8f",
+     "producer": "d08849dd5cdf02c8ed8e454163960d431c4b06f586806cc64be2fc82728acea5",
+     "bits": "12fb11c2d7b8d7f480387e3cfcc03e449d6c8166d8604a43172b96d2651ab368",
+     "plain": "07c3915f41bf9d8e92e111371b31d53b52aaa19712f47b0d7c94059a55b4ca6e",
+     "projection": "fced892c73c66d68fdbb01bb68464549f19996231e05ceddce888520d3b70227",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       51,
+       0
+      ],
+      "slots": 0,
+      "peak": 596976,
+      "count": [
+       14620420,
+       9619911,
+       14555139
+      ],
+      "fields": "bc2ee124ede9a390feca53de90298dbf686c10b5362900d8b852b153566cb4d6",
+      "sizes": "27c78f380e98a563c05011bff535f3c8eb64d94eeacf605dbf3ed2f4b4f5fdb7"
+     }
+    },
+    "checked": {
+     "hash": "3264a85c1f8c4867e3907506368a2955516a51584dbe9b4004ea13ff5201c479",
+     "checks": [
+      104448158,
+      104448158,
+      0
+     ]
+    }
+   }
+  },
+  "first": [
+   0,
+   0,
+   0,
+   92,
+   104,
+   104,
+   106,
+   0
+  ],
+  "survivors": [
+   0,
+   0,
+   0,
+   20982690,
+   8290527,
+   2127930,
+   1028826,
+   0
+  ],
+  "checks": [
+   3868769828,
+   2819690706,
+   405249
+  ]
+ },
+ "bill": {
+  "first6": 738,
+  "options": {
+   "direct": [
+    108,
+    40
+   ],
+   "lower": [
+    26,
+    82,
+    40
+   ],
+   "high": [
+    25,
+    26,
+    57,
+    40
+   ],
+   "rebuilt in 6a": [
+    104,
+    40,
+    26
+   ],
+   "three": [
+    109,
+    38,
+    1
+   ],
+   "four": [
+    146,
+    1,
+    1
+   ],
+   "five or more": [
+    183
+   ]
+  },
+  "toK": 148,
+  "fromK": [
+   576,
+   577
+  ],
+  "conservativeSplit": [
+   2213,
+   2215
+  ],
+  "mid": 724,
+  "first9": 1462,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1639,
+   1625
+  ],
+  "after9": [
+   755,
+   791
+  ],
+  "lower": 2217,
+  "west": 2253,
+  "ms": 37689,
+  "westMs": 38301,
+  "upper": 2887,
+  "gap": 670,
+  "optimal": false
+ },
+ "liveGameAdvanced": false,
+ "scope": "first 6 to last K and first 9. Fixed map, ordinary 1A."
+}

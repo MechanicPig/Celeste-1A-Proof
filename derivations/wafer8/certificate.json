@@ -1,0 +1,525 @@
+{
+ "parents": {
+  "ridge6c": "7a3efbbc7c9220f2b20972f6ad576dde1c372d60c9f451934fe3e60c2d28d725",
+  "cam9": "2e95f7d237d4336be221d9448889d21639cd8edcfe2b9bab5518ee0484a2c271",
+  "arc12a": "81d44d766a2e5a54811b13cca8fcedee71340f90893290ee9f39ad25e2721ace",
+  "hem": "466f2b258102e34fca816782508a0a251c5574ac1bdd0dfbab91ff9cce747f4b",
+  "ridge": "7c980f119f78d1a3661d884a8224078cf088598f209aa1ee14bd7da1af822199",
+  "returngate": "abf9a577009a322c72f6b97464063a5da1d78295fe981326166d004b89df5b8d",
+  "lock12": "737e693946c6e65763dc5369d7dbb990bb5b6679b46b8ee98bbd112c1f09787e",
+  "thimble": "f13398a8e35f31ee0622dc59560106da35b5975bdf36adba3a135543ca57f831",
+  "bubblegate": "1f9fef5471cbc5944b7fd999e73fb50980137a8e6d8ef040617afa999283ba05",
+  "fuse": "460408b496b7f2a4307a2cb10f0c3666a9ca7e4d1ea43dbffd20a4b4053b46e1",
+  "spindle": "700c7a6fdc5e6c85e6c4ff1533e42a8f789af28c05f3d4944352bda0c64d4059",
+  "shuttle10": "ff695717fecdf4232914d07a39dccb3963936e978c8a92ad08ffec20dbaa0523",
+  "cleft11": "7cbad009bc37aadff7f5ab5cad6281ac51f09c1f8217411c5f936b4405ca16e6",
+  "fulcrum11": "d4e89d276b05d55b96eb73ec477da049774e36fcd3e350fb31e34597e6fb7664",
+  "sluice12": "56ec4c2ab98f231627e3fc2f5882d2fb364d13591d2a691ed646cb742994807d",
+  "sieve": "6b6cd28c44806f29c5bee8e09429e77ae38f3bb0f4cce51d350cb41a04469491",
+  "keystone12": "4ac1565350ccd13a46164b719de779159f3bbcc0000ab2fb8e7ec9ac4e897456",
+  "isthmus": "c4e1cd001478d4f98f7953d695ba2d3a70af4e54d1a315340394ffb80acfc206",
+  "delta12": "148cc2087f2f493dc98179d1a875ceb4a21714a8f6d2d6722114ca40de6d7278",
+  "spout": "bde0ab2bac9a0f5d439af6e4b5121a6c8eeca523d003200b7f4b3821e34e8624",
+  "gantry12a": "d5dd4d1240e8f28e0937a1c571db4363b1cf089c3caf43bf7c3cb8b0ec5b851e",
+  "anchor8": "8d6cf46cc914dee230fd1586f9492221770507397fdd764b6bbe25c7a84ae4a1",
+  "tunnel6a": "2e981727cc5e53a0fa659348d65759741333a739a58747d2f50db2babcbae3a6",
+  "iris1": "cbf724e08915c5b33ef2131284f85b6c5ff5d6af2f793f823cb9b3a1cd931879",
+  "capstan": "c8e340c5c1733f5067d7b3236226594b88f286cf97f069394635537dd5da86f0",
+  "keel8": "e032ba3d8a246fd03c67900fcae86d8a768fb9f4be841f359bff4f3d18148e50",
+  "channel6": "44aa203dedaab53bd07c861ed0342670413e9c151d4cf92204e7e3582a66a42f"
+ },
+ "files": {
+  "wafer.py": "6d31a8955e60ad36ecf5d2bb940ae5e4d669965e01b9c13b34b29bafdc0d8848",
+  "layers8.py": "18130ba8768e6ec2e829d296df62b9100df62c1096bb89d14b924d06ba4466bb",
+  "wafer_geo.py": "2fe245d592d2a3c357d1c9f241b195fe5ea9602fe29d8d661404a4cdba419893",
+  "verify_wafer.py": "0075d1008a73c75834a92aee40a8cf622aeddc81ec9f5b437a4bdde90fc71b19",
+  "Crumb.lean": "823138eb24c37a912f69ad9fb7e0ee3009449fda49b3ba8a8ee8625803c3c318",
+  "Wafer.lean": "9ef7d9f0d451d93bee9337570101d316ea787d6213dd70695ce3acc741bdd971"
+ },
+ "sources": {
+  "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+  "Player": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+  "Actor": "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+  "Spring": "7c32310864514c2db1e6650b7881f0c404912d11de7c8c901d92af4efdf90d2c",
+  "Refill": "9f3f368b4198fd595cff3cccb15d6ee90772f68b185f5517256392854795bf5b",
+  "JumpThru": "ba636d098654cf3f834ae86914314505249bacb6065c93623f8a4753d9ab3780",
+  "Spikes": "96e594472477244c285875a25a8cf7fff513a8c74fcd059550bc301512428ed0",
+  "WallBooster": "7e61db083d2fb4646c17a6b6135be738c0d24e347b394cdc9640871f7f5da5a5",
+  "ZipMover": "c5f751d87a34054144fac3b9cb7d3593632872faae40331f384fc06e44c50874"
+ },
+ "geometry": {
+  "portal": [
+   2368,
+   2387,
+   1856,
+   1866
+  ],
+  "roof": [
+   2421,
+   2443,
+   1850
+  ],
+  "last": [
+   2677,
+   2696,
+   1768,
+   1786
+  ],
+  "active": [
+   559,
+   354
+  ],
+  "hazards": [
+   [
+    "spikesUp",
+    2576,
+    -1776,
+    16
+   ],
+   [
+    "spikesDown",
+    2576,
+    -1808,
+    16
+   ],
+   [
+    "spikesUp",
+    2648,
+    -1760,
+    8
+   ],
+   [
+    "spikesUp",
+    2656,
+    -1784,
+    16
+   ],
+   [
+    "spikesUp",
+    2504,
+    -1720,
+    72
+   ],
+   [
+    "spikesUp",
+    2592,
+    -1712,
+    32
+   ],
+   [
+    "spikesUp",
+    2624,
+    -1728,
+    24
+   ],
+   [
+    "spikesUp",
+    2472,
+    -1712,
+    32
+   ]
+  ],
+  "rider": [
+   [
+    2216,
+    -1768,
+    [
+     [
+      2216,
+      -1832
+     ]
+    ]
+   ]
+  ],
+  "spawn": 67280,
+  "crystals": 598,
+  "floors": [
+   1784,
+   1856
+  ],
+  "tiles": "cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516"
+ },
+ "logic": [
+  "'Wafer.shortSlot' depends on axioms: [propext, Quot.sound]",
+  "'Wafer.noLanding' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Wafer.noEarlyDrop' depends on axioms: [propext, Quot.sound]",
+  "'Wafer.rightBound' depends on axioms: [propext, Quot.sound]",
+  "'Wafer.necessary' does not depend on any axioms",
+  "'Wafer.prefixAlive' depends on axioms: [propext, Quot.sound]",
+  "'Wafer.layers' does not depend on any axioms",
+  "'Wafer.tariff' depends on axioms: [propext, Quot.sound]"
+ ],
+ "account": {
+  "fees": [
+   [
+    [
+     "@",
+     "7z",
+     "8z",
+     "8zb",
+     "8"
+    ],
+    "wafer",
+    47
+   ],
+   [
+    [
+     "@",
+     "7z",
+     "8z",
+     "8zb",
+     "7"
+    ],
+    "wafer",
+    47
+   ],
+   [
+    [
+     "@",
+     "7z",
+     "8z",
+     "8zb",
+     "9z"
+    ],
+    "wafer",
+    47
+   ]
+  ],
+  "price": [
+   668,
+   [
+    [
+     "western",
+     256,
+     40,
+     1
+    ],
+    [
+     "firstWest",
+     30,
+     40,
+     25
+    ],
+    [
+     "tower",
+     56,
+     40,
+     6
+    ],
+    [
+     "wafer",
+     47,
+     40,
+     0
+    ],
+    [
+     "slowSlat",
+     10,
+     40,
+     0
+    ],
+    [
+     "redB",
+     29,
+     40,
+     0
+    ]
+   ]
+  ],
+  "dual": [
+   636,
+   636,
+   636
+  ],
+  "alternatives": [
+   [
+    636,
+    "7 8 7a 8 8b 9",
+    "from8to7a"
+   ],
+   [
+    636,
+    "7 8 8b 9",
+    "final"
+   ],
+   [
+    637,
+    "7 8 8zb 8 8b 9",
+    "from8to8zb"
+   ],
+   [
+    637,
+    "7 8 9z 8 8b 9",
+    "from8to9z"
+   ],
+   [
+    637,
+    "7z 6c 7 8 8b 9",
+    "western"
+   ],
+   [
+    641,
+    "7 8 7 8 8b 9",
+    "from8to7"
+   ],
+   [
+    645,
+    "7 6c 7 8 8b 9",
+    "read"
+   ],
+   [
+    651,
+    "6b 6c 7 8 8b 9",
+    "reverse"
+   ],
+   [
+    682,
+    "7 8 8b 8 8b 9",
+    "read"
+   ],
+   [
+    723,
+    "7 8 8b 8zb 8 8b 9",
+    "read"
+   ],
+   [
+    723,
+    "7 8 8b 9z 8 8b 9",
+    "read"
+   ],
+   [
+    725,
+    "7 8 8b 7a 8 8b 9",
+    "read"
+   ],
+   [
+    859,
+    "1 2 3 4 3b 5 6 6a 6b 6c 7 8 8b 9",
+    "freeInitial"
+   ],
+   [
+    939,
+    "7 1 2 3 4 3b 5 6 6a 6b 6c 7 8 8b 9",
+    "loose"
+   ],
+   [
+    1061,
+    "7 8 1 2 3 4 3b 5 6 6a 6b 6c 7 8 8b 9",
+    "loose"
+   ],
+   [
+    1170,
+    "7 8 8b 1 2 3 4 3b 5 6 6a 6b 6c 7 8 8b 9",
+    "loose"
+   ]
+  ]
+ },
+ "layers": {
+  "prefix": [
+   2553432,
+   2554880,
+   "a925f8ec6ac168ed48d89aef39bb033159a41d4fc395b5d5c6f06b7f24e4d1ed"
+  ],
+  "rows": {
+   "steam": {
+    "entry": {
+     "scenario": [
+      "throat",
+      48,
+      64
+     ],
+     "production": "9e4053946798ce62e902379dcd3f5f6e26ae768a6d93d3277d99718b1512a72f",
+     "review": "f230f5d1d71ddc4d7a91d4b7e0582aa8698b8cb3a0f824e531a0e24bd34f8654",
+     "program": "9a5806938617945d417ee40a100ce3a9444ebe5019a984aca9367c81279b8cab",
+     "incoming": null,
+     "producer": "21ee184876ac239a48a70b7e7d3141c9d78a6caf0e64802e2111c548b359c999",
+     "bits": "3320eec400181ac6c05424faf6886e21060dd2779a85e7c032f28d17ef4744a9",
+     "plain": "f5e849950aa9decf233d0229f73c8dba559d47145dabf9d78730587c89f8307b",
+     "projection": "2f5d758a8db93436a477a0d92b2bdd97d52f6f66be45dea174719fa16de3bcf6",
+     "data": {
+      "first": 39,
+      "roots": [
+       83850,
+       83850,
+       41925
+      ],
+      "slots": 6918338,
+      "peak": 1420842,
+      "count": [
+       34584935,
+       37162254,
+       35959477
+      ],
+      "fields": "12c566b3c50c4c3cc262c35b14e542dabd90c5cc2e77337f66bb8c6b2951aede",
+      "sizes": "5035cdf3d866f89587955d20d03f0bb6d8266f3bc8bc3e89f928eb57868aae83"
+     }
+    },
+    "checked": {
+     "hash": "431117706e9c671c26742b141ef293afb5cf2ae7a8c0c7474916c7f317c7b45a",
+     "checks": [
+      537605591,
+      214570796,
+      106807
+     ]
+    }
+   },
+   "dish": {
+    "entry": {
+     "scenario": [
+      "throat",
+      48,
+      64
+     ],
+     "production": "1f04c7a9dbfbeba49a7b640eb85eac70ec96f5b9025fb13a2a3927fee50a6685",
+     "review": "abd002b1b504b28be7ff354fac4a785f10ba31cdd2b5fb3f9a4a4495525417df",
+     "program": "3d5042b0972edd450c064e3eb5ce34dba18f58384615f3843d88ac568ce8ef15",
+     "incoming": "2f5d758a8db93436a477a0d92b2bdd97d52f6f66be45dea174719fa16de3bcf6",
+     "producer": "da841f2606c88f825c354ad836c44fadbd9a6c9202e4d012353eab7a7ef6e2f8",
+     "bits": "c914cc508ae13e4a6d5659450c7330d1b9b0ff98778c8e9f6801ea1603ca5d18",
+     "plain": "166098cb5ca15bf3e7f56c505bb871e0009fa643400e6a5f2014f668de2d5d0d",
+     "projection": "ac883869250972d01501a9d058f6b0621082356b048b5879b6607a9c444f2a11",
+     "data": {
+      "first": 41,
+      "roots": [
+       83800,
+       83850,
+       41925
+      ],
+      "slots": 2196181,
+      "peak": 1712673,
+      "count": [
+       60504773,
+       41797882,
+       58530712
+      ],
+      "fields": "62cdba6a0754ab5f4072312a755ebfa3d32e65494319d69cc5e4462fa2d7bc3e",
+      "sizes": "45dcea96cdfe0b02f8c95eef7383d166ba47b72cca55f5641dce947d3e74c712"
+     }
+    },
+    "checked": {
+     "hash": "0f9731f3d638edb615d919451fcfb9fe2e3d0e1f461c1fd11558ad7f63dd147a",
+     "checks": [
+      706192723,
+      348681104,
+      294969
+     ]
+    }
+   },
+   "firm": {
+    "entry": {
+     "scenario": [
+      "throat",
+      48,
+      64
+     ],
+     "production": "fe7ef3f42efa931c7fb5ee977f791082203b5d6e9f4a080242d6d61c735f7306",
+     "review": "2750019005cf9efd6f8ab5d5b37e9024dfb3cdea3f4de31550b33e97659c6470",
+     "program": "8ebb3f8a7fd8e6f43fe20999dad307d1672f7f0fc2d34ee61d88427d38309032",
+     "incoming": "ac883869250972d01501a9d058f6b0621082356b048b5879b6607a9c444f2a11",
+     "producer": "55485d3ef9d32586cb19fa70ccbf860c8ddf1ff61c8bf32cd8734409cd4b6507",
+     "bits": "84009061c3dd050a075b24e25738084abb96de4ecd55615927c2fedc4ae4768a",
+     "plain": "bd1fd1d0f2716e728eb82c1e1430adc2885d5b7e8879ee8500c7e740892d620b",
+     "projection": "1c7935a8d2682fb1886eb3450f987697aa89a32845ab7b3219111351aff27316",
+     "data": {
+      "first": 47,
+      "roots": [
+       73091,
+       83850,
+       37400
+      ],
+      "slots": 638672,
+      "peak": 7706891,
+      "count": [
+       154529618,
+       96131763,
+       134712373
+      ],
+      "fields": "d589046f35e58a722286b8d2d495bfccbc139bb1037ae1b7284b6302cfe6777c",
+      "sizes": "407b8c12ed84462de378fad30aed35a09dd2a579c63767b655e663895bad61eb"
+     }
+    },
+    "checked": {
+     "hash": "9cd1073f9f7f23e7b03a4a1061779bd560d761590a547d2129c6523e291fb524",
+     "checks": [
+      1566017222,
+      875499123,
+      2097
+     ]
+    }
+   },
+   "thin46": {
+    "entry": {
+     "scenario": [
+      "cookie",
+      46,
+      64
+     ],
+     "production": "fe7ef3f42efa931c7fb5ee977f791082203b5d6e9f4a080242d6d61c735f7306",
+     "review": "2750019005cf9efd6f8ab5d5b37e9024dfb3cdea3f4de31550b33e97659c6470",
+     "program": "8ebb3f8a7fd8e6f43fe20999dad307d1672f7f0fc2d34ee61d88427d38309032",
+     "incoming": "a925f8ec6ac168ed48d89aef39bb033159a41d4fc395b5d5c6f06b7f24e4d1ed",
+     "producer": "bfb2c813dd52534f3053e88432df28497ed4f009ab5f7122e81ac85cd3f4bc3c",
+     "bits": "5d47b1f1b3f18b0a7d0f992e51d5766408463048496323fc5dea62b3b3de082e",
+     "plain": "994174bbfefd13e30ddeeb837cb8559520fd86a6d68896cb78dfb371a4e841da",
+     "projection": "d81bfb50e59a9abbe66f6ae0c6b45c7b9c0bc6eead2cf982118ac4d62b6ffeda",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       83850,
+       0
+      ],
+      "slots": 0,
+      "peak": 6477222,
+      "count": [
+       76850002,
+       48250579,
+       67358225
+      ],
+      "fields": "8e7e0c5421f917bb73483ece2d296b7c0ba97bfce839106e807bb1f6759d6638",
+      "sizes": "d7390e7d7e78d081ce330897ed6da5ec8a03d2af46bf9124ad51ec7e38641a83"
+     }
+    },
+    "checked": {
+     "hash": "a9763bc8d94f6747d2d7d00fa795d1bdde4008d5e1d4575fe3850609e6d13aaa",
+     "checks": [
+      863056962,
+      863056962,
+      0
+     ]
+    }
+   }
+  },
+  "checks": [
+   3672872498,
+   2301807985,
+   403873
+  ]
+ },
+ "bill": {
+  "first6": 738,
+  "toK": 157,
+  "mid": 793,
+  "first9": 1531,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1708,
+   1694
+  ],
+  "after9": [
+   802,
+   884
+  ],
+  "lower": 2333,
+  "west": 2415,
+  "ms": 39661,
+  "westMs": 41055,
+  "upper": 2887,
+  "gap": 554,
+  "optimal": false
+ },
+ "gameAdvanced": false
+}

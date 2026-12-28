@@ -1,0 +1,1118 @@
+{
+ "native": {
+  "native": {
+   "Monocle/Calc": "c8e46dbdd6e7204e188fae23392ee28e2f18b9971077758076db8db2aa8b0fae",
+   "Monocle/StateMachine": "eaa9b2cc64c8f7b3caa2b3450888d21c967959e0cc89923a74661eea5906dff1",
+   "Monocle/Coroutine": "62d51aa6ee320af60b75966706df057c1a68e173af867b819252d01c92923d70",
+   "Monocle/ComponentList": "df0eec9a6e50024e03ddf09f98ec71b70217c0b16adde7f830cbaac2e4e3f222",
+   "Celeste/Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+   "Celeste/MapData": "635586e14b5916426a6bb60551cbdb010698cb728f9147f279ffe0cd4e64c552",
+   "Celeste/FallingBlock": "02969858f3af3d61c6dc875e4a14e7e749431814553dc8c4216ae37362ca5bdf",
+   "Celeste/ZipMover": "c5f751d87a34054144fac3b9cb7d3593632872faae40331f384fc06e44c50874",
+   "Celeste/Platform": "9359d985f737804b06dc233f59d81f854b812fb9b07685d691ef72a456984b1e",
+   "Celeste/Player": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   "Celeste/NPC01_Theo": "30de0ff468e25b610e214ccd5c1b7b28158a632f30ecea8f88b330aba891ad0f",
+   "Celeste/NPC": "07d1462a89680b29fc1ec51816ec5d043869f6876f78f7c853228950d7c5d45c",
+   "Celeste/TalkComponent": "0fdb3121b0693e5adc86977ba0996c4c3259695502bd9af35f862bac4a836db2",
+   "Celeste/HeartGem": "a6d56fece979bd70b33dccb0e691ed558767273d8561945021730a4547b23635",
+   "Celeste/Refill": "9f3f368b4198fd595cff3cccb15d6ee90772f68b185f5517256392854795bf5b",
+   "Celeste/DashBlock": "b60cb9892dd1ae8fa8c6f53aca74ded8f0c9b6878d18a0516ca941c02e36a626",
+   "Celeste/JumpThru": "ba636d098654cf3f834ae86914314505249bacb6065c93623f8a4753d9ab3780",
+   "Celeste/ChangeRespawnTrigger": "49664bfd7fe8aa2f85235e16e07cc6d292eb92b029ea2fc89c188e1f97d79afd"
+  },
+  "pack": "ace1892261c03aa766f45aaa38cb2cd60a8823c34eda673f5b2ed8ab31c890ab",
+  "nativeGrid": 34399,
+  "parents": {
+   "gateway": "12f19b60c5248058fb1ac3b285e3c5ef75727d45e04402b45a200658528f7dac",
+   "landmarks": "3e3bec9b3c9d24f4e9018c83ee3b2234333a4b417bc267e44eeebc46f5ee60d9",
+   "bubblegate": "1f9fef5471cbc5944b7fd999e73fb50980137a8e6d8ef040617afa999283ba05",
+   "turngate": "d9019510988d9c5e05682beb02ad94ddd41b8cb452dd5fe4b9f9344f548fe89b",
+   "shaftgate": "c6a8368874eaf1a756e2a4f1ab79ed890bc14241b9e29e6539254aa06861e279"
+  }
+ },
+ "geometry": {
+  "firstShores": [
+   [
+    "2",
+    [
+     "1"
+    ]
+   ],
+   [
+    "3",
+    [
+     "1",
+     "2"
+    ]
+   ],
+   [
+    "4",
+    [
+     "1",
+     "2",
+     "3"
+    ]
+   ],
+   [
+    "3b",
+    [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   ],
+   [
+    "5",
+    [
+     "1",
+     "2",
+     "3",
+     "3b",
+     "4"
+    ]
+   ],
+   [
+    "6",
+    [
+     "1",
+     "2",
+     "3",
+     "3b",
+     "4",
+     "5",
+     "5a",
+     "5z"
+    ]
+   ]
+  ],
+  "first6Count": 68,
+  "bank": [
+   "1",
+   "2",
+   "3",
+   "3b",
+   "4",
+   "5",
+   "5a",
+   "5z",
+   "6",
+   "6a"
+  ],
+  "firstDeparture": [
+   [
+    "6",
+    "6z"
+   ],
+   [
+    "6",
+    "6zb"
+   ],
+   [
+    "6a",
+    "6b"
+   ]
+  ],
+  "preSweepRows": 204,
+  "admission": [
+   1620,
+   1698,
+   -1202,
+   -1029
+  ],
+  "microBand": [
+   -1239,
+   -1001
+  ],
+  "obligatoryOnDirectCrossing": [
+   [
+    1699,
+    1703,
+    -1058,
+    -1040
+   ],
+   [
+    1887,
+    1891,
+    -1239,
+    -1144
+   ]
+  ],
+  "splitControl": [
+   -1144,
+   -1144,
+   -1128,
+   -1128,
+   -1128
+  ],
+  "minimumReturnRise": 86
+ },
+ "zip": {
+  "rooms": 30,
+  "zipMovers": 19,
+  "fallingBlocks": 4,
+  "phasePairs": 9348,
+  "earlyEnclosures": 1140,
+  "polynomialMargins": [
+   1240,
+   106,
+   5600
+  ]
+ },
+ "prefix": {
+  "clock": {
+   "0.15": 9,
+   "0.2": 12
+  },
+  "components": [
+   {
+    "room": "1",
+    "destination": "2",
+    "bands": [],
+    "target": 5,
+    "slow": 3000,
+    "offers": [
+     {
+      "mode": "ready",
+      "start": 144,
+      "delay": 0,
+      "minimumGain": 138000,
+      "credit": 0,
+      "boundOneBefore": 135030,
+      "boundAt": 138030,
+      "active": 39,
+      "fee": 0,
+      "paid": 77
+     },
+     {
+      "mode": "reload",
+      "start": 144,
+      "delay": 0,
+      "minimumGain": 138000,
+      "credit": 0,
+      "boundOneBefore": 135030,
+      "boundAt": 138030,
+      "active": 39,
+      "fee": 0,
+      "paid": 77
+     }
+    ],
+    "paid": 77
+   },
+   {
+    "room": "2",
+    "destination": "3",
+    "bands": [
+     [
+      -48,
+      -29
+     ],
+     [
+      -25,
+      -9
+     ]
+    ],
+    "target": -179,
+    "slow": 3170,
+    "offers": [
+     {
+      "mode": "ready",
+      "start": -9,
+      "delay": 11,
+      "minimumGain": 135000,
+      "credit": 0,
+      "boundOneBefore": 133910,
+      "boundAt": 137234,
+      "active": 40,
+      "fee": 0,
+      "paid": 78
+     },
+     {
+      "mode": "reload",
+      "start": -24,
+      "delay": 0,
+      "minimumGain": 135000,
+      "credit": 0,
+      "boundOneBefore": 132710,
+      "boundAt": 135880,
+      "active": 38,
+      "fee": 28,
+      "paid": 104
+     }
+    ],
+    "paid": 78
+   },
+   {
+    "room": "3",
+    "destination": "4",
+    "bands": [
+     [
+      -201,
+      -185
+     ]
+    ],
+    "target": -363,
+    "slow": 3000,
+    "offers": [
+     {
+      "mode": "ready",
+      "start": -193,
+      "delay": 11,
+      "minimumGain": 162000,
+      "credit": 0,
+      "boundOneBefore": 159030,
+      "boundAt": 162030,
+      "active": 47,
+      "fee": 0,
+      "paid": 85
+     },
+     {
+      "mode": "reload",
+      "start": -200,
+      "delay": 0,
+      "minimumGain": 162000,
+      "credit": 0,
+      "boundOneBefore": 161038,
+      "boundAt": 165039,
+      "active": 46,
+      "fee": 28,
+      "paid": 112
+     }
+    ],
+    "paid": 85
+   },
+   {
+    "room": "4",
+    "destination": "3b",
+    "bands": [
+     [
+      -493,
+      -436
+     ],
+     [
+      -393,
+      -377
+     ]
+    ],
+    "target": -547,
+    "slow": 3335,
+    "offers": [
+     {
+      "mode": "ready",
+      "start": -377,
+      "delay": 11,
+      "minimumGain": 89000,
+      "credit": 8,
+      "boundOneBefore": 86700,
+      "boundAt": 90035,
+      "active": 26,
+      "fee": 0,
+      "paid": 64
+     },
+     {
+      "mode": "reload",
+      "start": -392,
+      "delay": 0,
+      "minimumGain": 89000,
+      "credit": 8,
+      "boundOneBefore": 86690,
+      "boundAt": 90025,
+      "active": 25,
+      "fee": 28,
+      "paid": 91
+     }
+    ],
+    "paid": 64
+   },
+   {
+    "room": "3b",
+    "destination": "5",
+    "bands": [
+     [
+      -569,
+      -553
+     ]
+    ],
+    "target": -731,
+    "slow": 3335,
+    "offers": [
+     {
+      "mode": "ready",
+      "start": -561,
+      "delay": 11,
+      "minimumGain": 162000,
+      "credit": 0,
+      "boundOneBefore": 159384,
+      "boundAt": 163385,
+      "active": 46,
+      "fee": 0,
+      "paid": 84
+     },
+     {
+      "mode": "reload",
+      "start": -568,
+      "delay": 0,
+      "minimumGain": 162000,
+      "credit": 0,
+      "boundOneBefore": 158042,
+      "boundAt": 162043,
+      "active": 45,
+      "fee": 28,
+      "paid": 111
+     }
+    ],
+    "paid": 84
+   },
+   {
+    "room": "5",
+    "destination": "6",
+    "bands": [
+     [
+      -904,
+      -885
+     ],
+     [
+      -753,
+      -737
+     ]
+    ],
+    "target": -1019,
+    "slow": 5000,
+    "offers": [
+     {
+      "mode": "ready",
+      "start": -852,
+      "delay": 0,
+      "minimumGain": 137000,
+      "credit": 10,
+      "boundOneBefore": 135000,
+      "boundAt": 140000,
+      "active": 28,
+      "fee": 0,
+      "paid": 66
+     },
+     {
+      "mode": "reload",
+      "start": -852,
+      "delay": 0,
+      "minimumGain": 137000,
+      "credit": 10,
+      "boundOneBefore": 135000,
+      "boundAt": 140000,
+      "active": 28,
+      "fee": 28,
+      "paid": 94
+     }
+    ],
+    "paid": 66
+   }
+  ],
+  "parts": [
+   77,
+   78,
+   85,
+   64,
+   84,
+   66
+  ],
+  "total": 454
+ },
+ "clock": {
+  "standard5MinimumBody": 28,
+  "nonstandard5Credit": 28,
+  "freshCooldown": 11,
+  "dashFastReads": 10,
+  "unlockedUpper": 290,
+  "preLock": 4,
+  "variableGift": 17,
+  "gravityTail": [
+   5,
+   5,
+   5,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "firstReleaseReads": 1,
+  "scriptFootFloor": -1235
+ },
+ "controls": {
+  "exe": "1118104b54b31f896e7e9266b6f65c1b4bda05f7b8efb5a4f2808cae27aecaed",
+  "start": "fd9d2345ccf1f688e13e92a4533b4e167c0244f46f306f5d722ad2a0b1afa11a",
+  "official": "ccc38646551e81f431479eced52a14a3553987b88c043a93ed386fa7122ae110",
+  "word": "05775eda830168871087ce7eaa5c652031c0c7a8017a842a0036e492dd590e6f",
+  "west": "addb1faa99305a13730504205d6c65e9b233f2e5a3e990632d89573b3990f4bf",
+  "admitted": {
+   "2": [
+    1006,
+    1046,
+    120
+   ],
+   "3": [
+    1164,
+    1204,
+    269
+   ],
+   "4": [
+    1311,
+    1351,
+    407
+   ],
+   "3b": [
+    1442,
+    1482,
+    529
+   ],
+   "5": [
+    1579,
+    1619,
+    657
+   ],
+   "6": [
+    1752,
+    1792,
+    818
+   ],
+   "6a": [
+    1919,
+    1959,
+    973
+   ],
+   "6b": [
+    2123,
+    2163,
+    1159
+   ],
+   "6c": [
+    2273,
+    2313,
+    1297
+   ],
+   "7": [
+    2423,
+    2463,
+    1438
+   ],
+   "8": [
+    2569,
+    2609,
+    1572
+   ],
+   "8b": [
+    2716,
+    2756,
+    1710
+   ],
+   "9": [
+    2855,
+    2895,
+    1837
+   ],
+   "9b": [
+    2992,
+    3032,
+    1968
+   ],
+   "10a": [
+    3105,
+    3145,
+    2072
+   ]
+  },
+  "gates": [
+   [
+    1022,
+    1699,
+    -1040
+   ],
+   [
+    1023,
+    1703,
+    -1042
+   ]
+  ],
+  "crest": [
+   [
+    1086,
+    1887,
+    -1151
+   ]
+  ],
+  "proofSamples": 1012,
+  "words": {
+   "6>6a": {
+    "start": [
+     1324,
+     -1033
+    ],
+    "atDispatch": [
+     1614,
+     -1176
+    ],
+    "ready": [
+     1620,
+     -1176
+    ],
+    "cost": 155
+   },
+   "6a>6b": {
+    "start": [
+     1620,
+     -1176
+    ],
+    "atDispatch": [
+     2005,
+     -1205
+    ],
+    "ready": [
+     2012,
+     -1205
+    ],
+    "cost": 186
+   },
+   "6b>6c": {
+    "start": [
+     2012,
+     -1205
+    ],
+    "atDispatch": [
+     2328,
+     -1315
+    ],
+    "ready": [
+     2332,
+     -1315
+    ],
+    "cost": 138
+   },
+   "6c>7": {
+    "start": [
+     2332,
+     -1315
+    ],
+    "atDispatch": [
+     2596,
+     -1454
+    ],
+    "ready": [
+     2596,
+     -1461
+    ],
+    "cost": 141
+   },
+   "7>8": {
+    "start": [
+     2596,
+     -1461
+    ],
+    "atDispatch": [
+     2731,
+     -1667
+    ],
+    "ready": [
+     2731,
+     -1681
+    ],
+    "cost": 134
+   },
+   "8>8b": {
+    "start": [
+     2731,
+     -1681
+    ],
+    "atDispatch": [
+     3017,
+     -1820
+    ],
+    "ready": [
+     3020,
+     -1820
+    ],
+    "cost": 138
+   },
+   "8b>9": {
+    "start": [
+     3020,
+     -1820
+    ],
+    "atDispatch": [
+     3276,
+     -1902
+    ],
+    "ready": [
+     3276,
+     -1913
+    ],
+    "cost": 127
+   },
+   "9>9b": {
+    "start": [
+     3276,
+     -1913
+    ],
+    "atDispatch": [
+     3557,
+     -2044
+    ],
+    "ready": [
+     3564,
+     -2044
+    ],
+    "cost": 131
+   },
+   "9b>10a": {
+    "start": [
+     3564,
+     -2044
+    ],
+    "atDispatch": [
+     3815,
+     -2188
+    ],
+    "ready": [
+     3815,
+     -2197
+    ],
+    "cost": 104
+   },
+   "9b>10": {
+    "start": [
+     3564,
+     -2044
+    ],
+    "atDispatch": [
+     3605,
+     -2187
+    ],
+    "ready": [
+     3605,
+     -2197
+    ],
+    "cost": 158
+   }
+  },
+  "motion": {
+   "Celeste.ZipMover@4#2": [
+    [
+     1312,
+     848,
+     -472
+    ],
+    null
+   ],
+   "Celeste.ZipMover@5#30": [
+    [
+     1580,
+     1128,
+     -760
+    ],
+    [
+     1656,
+     1128,
+     -761
+    ]
+   ],
+   "Celeste.ZipMover@6b#2": [
+    [
+     2124,
+     2096,
+     -1152
+    ],
+    null
+   ],
+   "Celeste.ZipMover@6b#10": [
+    [
+     2124,
+     2216,
+     -1160
+    ],
+    null
+   ],
+   "Celeste.FallingBlock@7#2": [
+    [
+     2424,
+     2688,
+     -1512
+    ],
+    [
+     2513,
+     2688,
+     -1511
+    ]
+   ],
+   "Celeste.FallingBlock@7#3": [
+    [
+     2424,
+     2720,
+     -1592
+    ],
+    [
+     2558,
+     2720,
+     -1591
+    ]
+   ],
+   "Celeste.FallingBlock@8#10": [
+    [
+     2570,
+     2808,
+     -1800
+    ],
+    null
+   ],
+   "Celeste.ZipMover@8b#0": [
+    [
+     2717,
+     3152,
+     -1760
+    ],
+    [
+     2802,
+     3152,
+     -1761
+    ]
+   ],
+   "Celeste.ZipMover@8b#5": [
+    [
+     2717,
+     3240,
+     -1752
+    ],
+    [
+     2815,
+     3240,
+     -1753
+    ]
+   ],
+   "Celeste.ZipMover@9#4": [
+    [
+     2856,
+     3312,
+     -2016
+    ],
+    [
+     2948,
+     3313,
+     -2016
+    ]
+   ],
+   "Celeste.ZipMover@9b#3": [
+    [
+     2993,
+     3576,
+     -2120
+    ],
+    null
+   ]
+  },
+  "price": 2887,
+  "points": "4986aa6e83e3f3e4d193ddc334b6241ad20932a4d0a6d787faf10b37394a8b79",
+  "endEvent": [
+   4020,
+   "cutscene",
+   "end_city"
+  ]
+ },
+ "gallery": {
+  "band": [
+   1620,
+   1698,
+   -1202,
+   -1029
+  ],
+  "expanded": 13746,
+  "intervals": 357,
+  "interiorArcs": 249692,
+  "exitArcs": 4440,
+  "resetCeiling": 96,
+  "nativeControl": {
+   "start": [
+    1620,
+    -1176
+   ],
+   "atDispatch": [
+    2005,
+    -1205
+   ],
+   "ready": [
+    2012,
+    -1205
+   ],
+   "cost": 186
+  },
+  "controlRow": [
+   [
+    1620,
+    1659,
+    76
+   ],
+   [
+    1660,
+    1684,
+    77
+   ],
+   [
+    1685,
+    1698,
+    96
+   ]
+  ]
+ },
+ "lowerCertificate": {
+  "baseVertices": 321135,
+  "baseEdges": 1051957,
+  "worldSHA": "a9ddd4d03886361ab06c815a566a88913f7e921c3feebb09d0b2ab930d57e3f4",
+  "rawSHA": "d709260d7fc3d401a707c87b7e37181759c4bf8c3864d8fe63d36e77cf72c278",
+  "nondefault": 8893315,
+  "cap": 539,
+  "arcs": [
+   [
+    0,
+    0,
+    51335811,
+    0
+   ],
+   [
+    1,
+    0,
+    6903022,
+    0
+   ],
+   [
+    2,
+    37,
+    444693,
+    37
+   ],
+   [
+    2,
+    40,
+    13429413,
+    40
+   ],
+   [
+    3,
+    65,
+    92088,
+    65
+   ],
+   [
+    3,
+    68,
+    1700868,
+    68
+   ],
+   [
+    4,
+    28,
+    65426,
+    26
+   ],
+   [
+    5,
+    1,
+    8162463,
+    1
+   ],
+   [
+    6,
+    0,
+    7347733,
+    0
+   ],
+   [
+    7,
+    0,
+    130170,
+    0
+   ],
+   [
+    8,
+    37,
+    15717,
+    37
+   ],
+   [
+    9,
+    65,
+    23205,
+    54
+   ],
+   [
+    10,
+    0,
+    217,
+    0
+   ],
+   [
+    11,
+    0,
+    248912,
+    0
+   ],
+   [
+    12,
+    0,
+    23242,
+    0
+   ]
+  ],
+  "inequalities": 89922980,
+  "roomRanksAndLabelCounts": {
+   "1": [
+    230,
+    6153
+   ],
+   "2": [
+    182,
+    14641
+   ],
+   "3": [
+    140,
+    8534
+   ],
+   "4": [
+    97,
+    244350
+   ],
+   "3b": [
+    97,
+    7983
+   ],
+   "5": [
+    41,
+    1040470
+   ],
+   "5a": [
+    49,
+    307463
+   ],
+   "5z": [
+    98,
+    23612
+   ],
+   "6": [
+    0,
+    67524
+   ],
+   "6a": [
+    72,
+    100876
+   ],
+   "6z": [
+    61,
+    6875
+   ],
+   "6zb": [
+    58,
+    65652
+   ],
+   "6b": [
+    150,
+    722856
+   ],
+   "7zb": [
+    110,
+    13804
+   ],
+   "6c": [
+    206,
+    11422
+   ],
+   "7z": [
+    211,
+    8247
+   ],
+   "s0": [
+    206,
+    1178896
+   ],
+   "7": [
+    265,
+    1669845
+   ],
+   "8z": [
+    309,
+    676011
+   ],
+   "s1": [
+    263,
+    5245
+   ],
+   "7a": [
+    366,
+    239734
+   ],
+   "8": [
+    322,
+    1871869
+   ],
+   "8zb": [
+    364,
+    3045
+   ],
+   "8b": [
+    377,
+    137341
+   ],
+   "9z": [
+    385,
+    183206
+   ],
+   "9": [
+    435,
+    84594
+   ],
+   "9b": [
+    485,
+    187037
+   ],
+   "9c": [
+    528,
+    6029
+   ],
+   "10": [
+    539,
+    0
+   ],
+   "10a": [
+    537,
+    1
+   ]
+  },
+  "gallerySHA": "319d0ae70126f30849f59376f78b9e6d04c882b753240fab5c1a343556f5270c",
+  "kernelSHA": "230d3cbe559cd1822d26f7496cdacc29b4cb7e1249ff0d73f73569c0f7cbd9af"
+ },
+ "bill": {
+  "startTo6": 454,
+  "west": 539,
+  "east": 537,
+  "from6ToEast11": 673,
+  "suffix": [
+   54,
+   98,
+   13
+  ],
+  "lower": 1292,
+  "lowerMillis": 21964,
+  "officialUpper": 2887
+ },
+ "liveAdvanced": false
+}

@@ -1,0 +1,4272 @@
+{
+ "coverage": {
+  "parent": {
+   "cleft11": "7cbad009bc37aadff7f5ab5cad6281ac51f09c1f8217411c5f936b4405ca16e6",
+   "lock12": "737e693946c6e65763dc5369d7dbb990bb5b6679b46b8ee98bbd112c1f09787e",
+   "spout": "bde0ab2bac9a0f5d439af6e4b5121a6c8eeca523d003200b7f4b3821e34e8624",
+   "fulcrum11": "d4e89d276b05d55b96eb73ec477da049774e36fcd3e350fb31e34597e6fb7664",
+   "abutment": "28175547de38bf08b340168aded7ddc25287e2b1eae302716d5839f56ffac65d",
+   "channel6": "44aa203dedaab53bd07c861ed0342670413e9c151d4cf92204e7e3582a66a42f",
+   "iris1": "cbf724e08915c5b33ef2131284f85b6c5ff5d6af2f793f823cb9b3a1cd931879",
+   "delta12": "148cc2087f2f493dc98179d1a875ceb4a21714a8f6d2d6722114ca40de6d7278",
+   "gantry12a": "d5dd4d1240e8f28e0937a1c571db4363b1cf089c3caf43bf7c3cb8b0ec5b851e",
+   "flintlock": "170c3872399bf962db40c3d366d9ad517088171bafe07de6bf689edac5b80633",
+   "harp11": "0e724ee8814d58d4886cfd506edf4309c8b50401415055965396e383c3978411",
+   "bubblegate": "1f9fef5471cbc5944b7fd999e73fb50980137a8e6d8ef040617afa999283ba05",
+   "arc12a": "81d44d766a2e5a54811b13cca8fcedee71340f90893290ee9f39ad25e2721ace",
+   "sluice12": "56ec4c2ab98f231627e3fc2f5882d2fb364d13591d2a691ed646cb742994807d",
+   "returngate": "abf9a577009a322c72f6b97464063a5da1d78295fe981326166d004b89df5b8d",
+   "keystone12": "4ac1565350ccd13a46164b719de779159f3bbcc0000ab2fb8e7ec9ac4e897456",
+   "wash6b": "7a399379b51b229cb27f9af37181208871a4787d160e97bcc7e0c495e2063031",
+   "sieve": "6b6cd28c44806f29c5bee8e09429e77ae38f3bb0f4cce51d350cb41a04469491"
+  },
+  "engine": {
+   "FallingBlock": [
+    "02969858f3af3d61c6dc875e4a14e7e749431814553dc8c4216ae37362ca5bdf",
+    {
+     "return HasPlayerRider();": [
+      92
+     ],
+     "if (PlayerFallCheck())": [
+      103
+     ],
+     "Position - Vector2.UnitX": [
+      109
+     ],
+     "Position + Vector2.UnitX": [
+      111
+     ],
+     "yield return 0.2f;": [
+      139,
+      176,
+      179,
+      198
+     ],
+     "float timer = 0.4f;": [
+      140
+     ],
+     "PlayerWaitCheck()": [
+      97,
+      145
+     ],
+     "500f * Engine.DeltaTime": [
+      164
+     ],
+     "MoveVCollideSolids": [
+      165
+     ]
+    }
+   ],
+   "Player": [
+    "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+    {
+     "climbTriggerDir = 0;": [
+      1437
+     ],
+     "if (wallSlideDir != 0)": [
+      1555,
+      3763
+     ],
+     "ClimbTrigger(wallSlideDir);": [
+      3767
+     ],
+     "Ducking = true;": [
+      3189,
+      3331,
+      3506,
+      3649,
+      3662,
+      4318,
+      4521,
+      5378
+     ],
+     "Position = data.TargetPosition;": [
+      3514
+     ],
+     "TrySquishWiggle(data, 3, 5)": [
+      3523
+     ],
+     "TopLeft - Vector2.UnitX": [
+      4155
+     ],
+     "-4f + addY": [
+      4158
+     ],
+     "wallSpeedRetentionTimer > 0f": [
+      1667
+     ],
+     "0.06f;": [
+      175,
+      3220
+     ],
+     "forceMoveXTimer = 0.2f;": [
+      4147,
+      5576
+     ]
+    }
+   ],
+   "Platform": [
+    "9359d985f737804b06dc233f59d81f854b812fb9b07685d691ef72a456984b1e",
+    {
+     "MoveVExactCollideSolids": [
+      360,
+      431,
+      474
+     ],
+     "LiftSpeed.Y = moveV / Engine.DeltaTime;": [
+      198,
+      313,
+      353,
+      408
+     ]
+    }
+   ],
+   "Actor": [
+    "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+    {
+     "CollideFirstOutside<JumpThru>": [
+      261
+     ],
+     "TargetPosition = targetPosition": [
+      225,
+      253,
+      269
+     ],
+     "Position = data.TargetPosition + vector2;": [
+      108
+     ]
+    }
+   ],
+   "Level": [
+    "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+    {
+     "player.Center + Vector2.UnitX * -8f": [
+      2739,
+      2742
+     ],
+     "player.Left = bounds.Left;": [
+      2745
+     ]
+    }
+   ],
+   "MapData": [
+    "635586e14b5916426a6bb60551cbdb010698cb728f9147f279ffe0cd4e64c552",
+    {
+     "return !transitionTarget.Dummy;": [
+      97
+     ]
+    }
+   ],
+   "Solid": [
+    "8434def14d7dfcc50808d1637718b42a300229e7be2e022eaaee0fcdf70cb644",
+    {
+     "entity.MoveVExact(moveV, entity.SquishCallback, this);": [
+      228
+     ],
+     "else if (riders.Contains(entity))": [
+      187,
+      232
+     ]
+    }
+   ]
+  },
+  "grid": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec",
+  "timeline": {
+   "clock": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    24,
+    26,
+    29,
+    32,
+    34,
+    37,
+    40,
+    42,
+    45,
+    48,
+    50,
+    53,
+    56,
+    58,
+    61,
+    64,
+    66,
+    69,
+    72,
+    74
+   ],
+   "waiting": [
+    12,
+    24
+   ],
+   "first": [
+    15,
+    16
+   ],
+   "press": [
+    33,
+    45
+   ]
+  },
+  "actors": {
+   "stones": {
+    "6": {
+     "type": "fallingBlock",
+     "id": 6,
+     "x": 3520,
+     "y": -2888,
+     "width": 24,
+     "height": 40,
+     "attrs": {
+      "tiletype": 3,
+      "behind": false,
+      "climbFall": true
+     }
+    },
+    "9": {
+     "type": "fallingBlock",
+     "id": 9,
+     "x": 3592,
+     "y": -2848,
+     "width": 24,
+     "height": 32,
+     "attrs": {
+      "tiletype": 3,
+      "behind": false,
+      "climbFall": true
+     }
+    },
+    "21": {
+     "type": "fallingBlock",
+     "id": 21,
+     "x": 3496,
+     "y": -2784,
+     "width": 16,
+     "height": 24,
+     "attrs": {
+      "tiletype": 3,
+      "behind": false,
+      "climbFall": true
+     }
+    }
+   },
+   "bands": [
+    17002,
+    14512,
+    14512
+   ],
+   "walls": [
+    43096,
+    13773,
+    1905,
+    2688,
+    2730
+   ],
+   "top": [
+    [
+     3496,
+     2784,
+     16,
+     24
+    ],
+    [
+     3520,
+     2888,
+     24,
+     40
+    ],
+    [
+     3592,
+     2848,
+     24,
+     32
+    ]
+   ],
+   "board": [
+    140,
+    [
+     30,
+     3517,
+     2808,
+     11,
+     2807
+    ]
+   ],
+   "floor": [
+    460,
+    [
+     62,
+     3493,
+     2688,
+     11,
+     2687
+    ]
+   ],
+   "lease": {
+    "21": [
+     691,
+     14,
+     [
+      [
+       5,
+       116,
+       6,
+       2778,
+       0
+      ],
+      [
+       5,
+       116,
+       11,
+       2773,
+       0
+      ]
+     ]
+    ],
+    "6": [
+     403,
+     21,
+     [
+      [
+       5,
+       148,
+       6,
+       2882,
+       0
+      ],
+      [
+       5,
+       148,
+       11,
+       2877,
+       0
+      ]
+     ]
+    ],
+    "9": [
+     251,
+     14,
+     [
+      [
+       5,
+       220,
+       6,
+       2842,
+       0
+      ],
+      [
+       5,
+       220,
+       11,
+       2837,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  "faces": {
+   "faces": {
+    "0,6,+": [],
+    "0,6,-": [
+     [
+      2755,
+      2783
+     ]
+    ],
+    "0,11,+": [],
+    "0,11,-": [
+     [
+      2750,
+      2783
+     ]
+    ],
+    "1,6,+": [
+     [
+      2856,
+      2882
+     ]
+    ],
+    "1,6,-": [
+     [
+      2843,
+      2887
+     ]
+    ],
+    "1,11,+": [
+     [
+      2856,
+      2877
+     ]
+    ],
+    "1,11,-": [
+     [
+      2838,
+      2887
+     ]
+    ],
+    "2,6,+": [],
+    "2,6,-": [
+     [
+      2811,
+      2847
+     ]
+    ],
+    "2,11,+": [],
+    "2,11,-": [
+     [
+      2806,
+      2847
+     ]
+    ]
+   },
+   "contact": {
+    "116": [
+     [
+      [
+       100,
+       0,
+       1
+      ],
+      [
+       [
+        2747,
+        2749
+       ]
+      ]
+     ],
+     [
+      [
+       116,
+       0,
+       -1
+      ],
+      [
+       [
+        2750,
+        2788
+       ]
+      ]
+     ],
+     [
+      [
+       116,
+       0,
+       0
+      ],
+      [
+       [
+        2750,
+        2788
+       ]
+      ]
+     ],
+     [
+      [
+       116,
+       0,
+       1
+      ],
+      [
+       [
+        2750,
+        2788
+       ]
+      ]
+     ]
+    ],
+    "148": [
+     [
+      [
+       124,
+       0,
+       1
+      ],
+      [
+       [
+        2835,
+        2837
+       ]
+      ]
+     ],
+     [
+      [
+       148,
+       0,
+       -1
+      ],
+      [
+       [
+        2838,
+        2892
+       ]
+      ]
+     ],
+     [
+      [
+       148,
+       0,
+       0
+      ],
+      [
+       [
+        2838,
+        2892
+       ]
+      ]
+     ],
+     [
+      [
+       148,
+       0,
+       1
+      ],
+      [
+       [
+        2838,
+        2892
+       ]
+      ]
+     ]
+    ],
+    "220": [
+     [
+      [
+       196,
+       0,
+       1
+      ],
+      [
+       [
+        2803,
+        2805
+       ]
+      ]
+     ],
+     [
+      [
+       220,
+       0,
+       -1
+      ],
+      [
+       [
+        2806,
+        2852
+       ]
+      ]
+     ],
+     [
+      [
+       220,
+       0,
+       0
+      ],
+      [
+       [
+        2806,
+        2852
+       ]
+      ]
+     ],
+     [
+      [
+       220,
+       0,
+       1
+      ],
+      [
+       [
+        2806,
+        2852
+       ]
+      ]
+     ]
+    ]
+   },
+   "origins": [
+    {
+     "body": 100,
+     "h": 2747,
+     "old": [],
+     "eligible": [
+      [
+       2742,
+       2743,
+       2744,
+       2745,
+       2746
+      ],
+      []
+     ]
+    },
+    {
+     "body": 124,
+     "h": 2835,
+     "old": [],
+     "eligible": [
+      [
+       2830,
+       2831,
+       2832,
+       2833,
+       2834
+      ],
+      []
+     ]
+    },
+    {
+     "body": 196,
+     "h": 2803,
+     "old": [],
+     "eligible": [
+      [
+       2798,
+       2799,
+       2800,
+       2801,
+       2802
+      ],
+      []
+     ]
+    }
+   ]
+  },
+  "gate": {
+   "freeColumns": [
+    3436,
+    3452
+   ],
+   "up": [
+    2685,
+    2696
+   ],
+   "east": [
+    3813,
+    3835,
+    2720,
+    2786
+   ],
+   "below": [
+    2192,
+    2416
+   ]
+  },
+  "ceiling": [
+   [
+    6,
+    3813,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3814,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3815,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3816,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3817,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3818,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3819,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3820,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3821,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3822,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3823,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3824,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3825,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3826,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3827,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3828,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3829,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3830,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3831,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3832,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3833,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3834,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3835,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3836,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3837,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3838,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3839,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3840,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3841,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3842,
+    2720,
+    2786
+   ],
+   [
+    6,
+    3843,
+    2720,
+    2786
+   ],
+   [
+    11,
+    3813,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3814,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3815,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3816,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3817,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3818,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3819,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3820,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3821,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3822,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3823,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3824,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3825,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3826,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3827,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3828,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3829,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3830,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3831,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3832,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3833,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3834,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3835,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3836,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3837,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3838,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3839,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3840,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3841,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3842,
+    2720,
+    2781
+   ],
+   [
+    11,
+    3843,
+    2720,
+    2781
+   ]
+  ],
+  "hop": {
+   "startCount": 691,
+   "highest": [
+    2778,
+    3516,
+    6,
+    5
+   ],
+   "upper": [
+    2779000,
+    2783001,
+    2787002,
+    2791003,
+    2796004,
+    2801005,
+    2806006,
+    2813001,
+    2817002,
+    2821003,
+    2825004,
+    2829005,
+    2833006,
+    2837007
+   ],
+   "line": [
+    3528,
+    3534,
+    3540,
+    3548,
+    3554,
+    3560,
+    3566,
+    3572,
+    3580,
+    3588,
+    3596,
+    3602,
+    3608,
+    3614
+   ],
+   "wide": [
+    3528,
+    3534,
+    3540,
+    3551,
+    3557,
+    3563,
+    3569,
+    3580,
+    3591,
+    3600,
+    3606,
+    3612,
+    3623
+   ],
+   "down": [
+    3528,
+    3534,
+    3540,
+    3548,
+    3554,
+    3560,
+    3566,
+    3572,
+    3583,
+    3592,
+    3600,
+    3606,
+    3612,
+    3623
+   ]
+  },
+  "separation": {
+   "examined": 10044,
+   "first": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "reset": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "seal": {
+    "0": [
+     2478,
+     []
+    ],
+    "5": [
+     2478,
+     []
+    ],
+    "6": [
+     2478,
+     [
+      [
+       3514,
+       2877,
+       3517,
+       2882
+      ]
+     ]
+    ]
+   },
+   "paid": 82,
+   "stone": {
+    "type": "fallingBlock",
+    "id": 6,
+    "x": 3520,
+    "y": -2888,
+    "width": 24,
+    "height": 40,
+    "attrs": {
+     "tiletype": 3,
+     "behind": false,
+     "climbFall": true
+    }
+   }
+  },
+  "wint": {
+   "heights": [
+    2864,
+    2882
+   ],
+   "spans": [
+    [
+     "A",
+     [
+      92,
+      107,
+      124,
+      145,
+      169,
+      197,
+      230,
+      269,
+      314
+     ]
+    ],
+    [
+     "R",
+     [
+      75,
+      86,
+      100,
+      115,
+      133,
+      154,
+      178,
+      206
+     ]
+    ]
+   ],
+   "room": {
+    "name": "lvl_12z",
+    "width": 320,
+    "height": 200,
+    "windPattern": "None",
+    "dark": false,
+    "cameraOffsetX": 0,
+    "cameraOffsetY": 0,
+    "alt_music": "",
+    "music": "",
+    "musicLayer1": false,
+    "musicLayer2": true,
+    "musicLayer3": true,
+    "musicLayer4": true,
+    "musicProgress": "",
+    "ambience": "",
+    "ambienceProgress": "",
+    "underwater": false,
+    "space": false,
+    "disableDownTransition": false,
+    "whisper": false,
+    "x": 3088,
+    "y": -3008,
+    "c": 2
+   }
+  },
+  "projection": {
+   "source": [
+    [
+     0,
+     [
+      107
+     ],
+     [
+      707389,
+      125
+     ],
+     103
+    ],
+    [
+     1,
+     [
+      107,
+      107
+     ],
+     [
+      849574189,
+      125000
+     ],
+     122
+    ],
+    [
+     2,
+     [
+      95,
+      107,
+      107
+     ],
+     [
+      401003344411,
+      50000000
+     ],
+     142
+    ],
+    [
+     3,
+     [
+      83,
+      95,
+      107,
+      107
+     ],
+     [
+      582384091719383,
+      62500000000
+     ],
+     164
+    ],
+    [
+     4,
+     [
+      71,
+      83,
+      95,
+      107,
+      107
+     ],
+     [
+      2667847748407977809,
+      250000000000000
+     ],
+     186
+    ],
+    [
+     5,
+     [
+      59,
+      71,
+      83,
+      95,
+      107,
+      107
+     ],
+     [
+      1506192113316221831443,
+      125000000000000000
+     ],
+     209
+    ],
+    [
+     6,
+     [
+      47,
+      59,
+      71,
+      83,
+      95,
+      107,
+      107
+     ],
+     [
+      3351980172296714078572763,
+      250000000000000000000
+     ],
+     232
+    ],
+    [
+     7,
+     [
+      35,
+      47,
+      59,
+      71,
+      83,
+      95,
+      107,
+      107
+     ],
+     [
+      45884123413185548061766843,
+      3125000000000000000000
+     ],
+     253
+    ],
+    [
+     8,
+     [
+      23,
+      35,
+      47,
+      59,
+      71,
+      83,
+      95,
+      107,
+      107
+     ],
+     [
+      3946533122653782231901684626917,
+      250000000000000000000000000
+     ],
+     272
+    ],
+    [
+     9,
+     [
+      11,
+      23,
+      35,
+      47,
+      59,
+      71,
+      83,
+      95,
+      107,
+      107
+     ],
+     [
+      2074623820533602552120300992525597,
+      125000000000000000000000000000
+     ],
+     285
+    ]
+   ],
+   "renewed": [
+    [
+     0,
+     [
+      86
+     ],
+     [
+      4625051,
+      1000
+     ],
+     86
+    ],
+    [
+     1,
+     [
+      86,
+      86
+     ],
+     [
+      5554686251,
+      1000000
+     ],
+     101
+    ],
+    [
+     2,
+     [
+      74,
+      86,
+      86
+     ],
+     [
+      6528536267759,
+      1000000000
+     ],
+     117
+    ],
+    [
+     3,
+     [
+      62,
+      74,
+      86,
+      86
+     ],
+     [
+      7526817192336467,
+      1000000000000
+     ],
+     134
+    ],
+    [
+     4,
+     [
+      50,
+      62,
+      74,
+      86,
+      86
+     ],
+     [
+      13632009176237351,
+      1600000000000
+     ],
+     151
+    ],
+    [
+     5,
+     [
+      38,
+      50,
+      62,
+      74,
+      86,
+      86
+     ],
+     [
+      9465723211091010851483,
+      1000000000000000000
+     ],
+     166
+    ],
+    [
+     6,
+     [
+      26,
+      38,
+      50,
+      62,
+      74,
+      86,
+      86
+     ],
+     [
+      10304760440964900990417791,
+      1000000000000000000000
+     ],
+     180
+    ],
+    [
+     7,
+     [
+      14,
+      26,
+      38,
+      50,
+      62,
+      74,
+      86,
+      86
+     ],
+     [
+      10956024034104807035793603299,
+      1000000000000000000000000
+     ],
+     191
+    ],
+    [
+     8,
+     [
+      2,
+      14,
+      26,
+      38,
+      50,
+      62,
+      74,
+      86,
+      86
+     ],
+     [
+      11310131045419532346496622968007,
+      1000000000000000000000000000
+     ],
+     197
+    ]
+   ]
+  },
+  "cross": [
+   [
+    2,
+    3170,
+    3170
+   ],
+   [
+    3,
+    6340,
+    6340
+   ],
+   [
+    4,
+    9510,
+    9510
+   ],
+   [
+    5,
+    12680,
+    12680
+   ],
+   [
+    6,
+    16005,
+    16005
+   ],
+   [
+    7,
+    20006,
+    20006
+   ],
+   [
+    8,
+    24007,
+    24007
+   ],
+   [
+    9,
+    28008,
+    28008
+   ],
+   [
+    10,
+    32009,
+    32009
+   ],
+   [
+    11,
+    36010,
+    36010
+   ],
+   [
+    12,
+    40011,
+    40011
+   ],
+   [
+    13,
+    43181,
+    43181
+   ],
+   [
+    15,
+    46351,
+    46351
+   ],
+   [
+    18,
+    49521,
+    49521
+   ]
+  ]
+ },
+ "claims": {
+  "dry0": {
+   "name": "dry0",
+   "n": 112,
+   "m": 64,
+   "code": "36dd6490640c0263439384aa337d2a2001d42b0fb436f820d5d9a0bb3678483b",
+   "prior": null,
+   "tables": {
+    "dry0": [
+     "38f0bca2e0a7cfbf8292fef59376c4e34001cbf63f2582b1ed3caf99e426432d",
+     "8fbc5755d10872feef0793b77f4e286ac6c94ab3730f7e08f3c977af077438fd",
+     29391466
+    ]
+   },
+   "sum": {
+    "Cleared": 1400306374,
+    "red": 720724905,
+    "tainted": 56338226,
+    "support": 29391466,
+    "terminal": 1082961
+   },
+   "report": "2ccb03884dbd4089f348a6dabccee304f3dd9ac7aa49701047ee7c2787a257cf",
+   "peak": 3021773
+  },
+  "dry1": {
+   "name": "dry1",
+   "n": 112,
+   "m": 64,
+   "code": "d7747b80ec2602c22b6f0a1aabcfed79a58a193e8c9002a0a6e3eb0112aea05a",
+   "prior": "dry0",
+   "tables": {
+    "dry1": [
+     "7b1bb8b39362a113d37d0b2e5ab3e24e3db7a80483b0a51356462ccc8545b603",
+     "36fdf532e1dba9693298d45a01046aea5179fc25becb3bab71b4d2cfef6d3841",
+     9790519
+    ],
+    "dry0": [
+     "38f0bca2e0a7cfbf8292fef59376c4e34001cbf63f2582b1ed3caf99e426432d",
+     "8fbc5755d10872feef0793b77f4e286ac6c94ab3730f7e08f3c977af077438fd",
+     29391466
+    ]
+   },
+   "sum": {
+    "Cleared": 1252893876,
+    "red": 633941418,
+    "tainted": 61314827,
+    "support": 9790519,
+    "terminal": 1542572
+   },
+   "report": "2ccd592f7b04a4cbd94e872c79843b5f7950c7d482c5e39030115aca3f57394c",
+   "peak": 2544705
+  },
+  "dry2": {
+   "name": "dry2",
+   "n": 112,
+   "m": 69,
+   "code": "48557fb95e4dc111906ff6eb2f4bd503ba8a88d767e67cc975357585faefab8e",
+   "prior": "dry1",
+   "tables": {
+    "dry2": [
+     "f5b46d141593b1a7c099af464e3f6d786af2a5c1332e981626de62462fd02d00",
+     "31e2a8067549acd8b5ffde7fa254deb5f30a13590e47459f2fa5c4ab53b707ce",
+     5618941
+    ],
+    "dry1": [
+     "7b1bb8b39362a113d37d0b2e5ab3e24e3db7a80483b0a51356462ccc8545b603",
+     "36fdf532e1dba9693298d45a01046aea5179fc25becb3bab71b4d2cfef6d3841",
+     9790519
+    ]
+   },
+   "sum": {
+    "Cleared": 1038388358,
+    "red": 303087528,
+    "tainted": 43122835,
+    "support": 5618941,
+    "terminal": 1197735
+   },
+   "report": "97125d077594d89ad713c26ce7dcb84673a219f0566f0dbf3292c87637263874",
+   "peak": 3219628
+  },
+  "dry3": {
+   "name": "dry3",
+   "n": 112,
+   "m": 64,
+   "code": "ee1d60690dc1064cfda8b4ae1d026dfaee512a166d3ee353ace9463a8e642438",
+   "prior": "dry2",
+   "tables": {
+    "dry2": [
+     "f5b46d141593b1a7c099af464e3f6d786af2a5c1332e981626de62462fd02d00",
+     "31e2a8067549acd8b5ffde7fa254deb5f30a13590e47459f2fa5c4ab53b707ce",
+     5618941
+    ]
+   },
+   "sum": {
+    "Cleared": 415946660,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "0ba2c2f43ac04d452714c32b3d5573b10de354290566352d5d66852f6aeb6c9a",
+   "peak": 2078889
+  },
+  "return1": {
+   "name": "return1",
+   "n": 86,
+   "m": 64,
+   "code": "c118f05a5a57db4627976095d93ef9525f4e0e32b8ea9b10eacddb0b7d29edf1",
+   "prior": null,
+   "tables": {},
+   "sum": {
+    "Cleared": 1013336467,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "9e2c9364353332a36cbc2cfce799c68ff99f4b84e8d5d8a2a36d21e59ff38fce",
+   "peak": 3565853
+  },
+  "sentry3": {
+   "name": "sentry3",
+   "n": 27,
+   "m": 64,
+   "code": "8e50e94c8684ed2b73f7327b650f37a4cf0b4ff3ff8fa14a38363c6619df5a09",
+   "prior": null,
+   "tables": {},
+   "sum": {
+    "Cleared": 21336291,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "88174be690604afc8cceb2841c006ad339e37e8a1226bcad7eb516a782e8e616",
+   "peak": 281121
+  },
+  "sentry4": {
+   "name": "sentry4",
+   "n": 27,
+   "m": 64,
+   "code": "5476d648ad2de3045a38f1655a1ed0f40ad4d8a85159e913a8f9fa719fa93a8e",
+   "prior": null,
+   "tables": {},
+   "sum": {
+    "Cleared": 17275340,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "68fcf2010af2d25eba5da16179ac060476b1473544f1f9674cbd039759b1575a",
+   "peak": 230487
+  },
+  "prior32": {
+   "name": "prior32",
+   "n": 32,
+   "m": 64,
+   "code": "87adc3667b25f658cb138b6431d34fc8c14798324e7d754fecc4a91542a16f8c",
+   "prior": null,
+   "tables": {},
+   "sum": {
+    "Cleared": 42820758,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "03bbcdc2ee63cd87b7ad02c07cc9dd5f7544e2dabbfb61beed9bf93d2e4ee36c",
+   "peak": 418279
+  },
+  "waterA0": {
+   "name": "waterA0",
+   "n": 84,
+   "m": 64,
+   "code": "2fa99f030cb3aac6136e6a1a5374e429495e68145a6ad1144979ded28f265253",
+   "prior": null,
+   "tables": {
+    "waterA0": [
+     "f04682f44a687dc92d6ea8e9b109cb025d75ba0fc16ff3e1cd2f6414b1f8e854",
+     "f882c1d61f7786cc4f92ee126dce9d45998b50b5ca853d32fd6ce7752cf66120",
+     26702419
+    ]
+   },
+   "sum": {
+    "Cleared": 2099171878,
+    "red": 1110659326,
+    "tainted": 80161116,
+    "support": 26702419,
+    "terminal": 727696
+   },
+   "report": "24ac348178db053ad64faec535cf8fa98298f84557c8fd88346570bf5e81b0d1",
+   "peak": 3669339
+  },
+  "waterA1": {
+   "name": "waterA1",
+   "n": 84,
+   "m": 64,
+   "code": "31d8ae993e061c6a4e919360294127872c1c66fefdaf5410dcbf5040bc5c7d21",
+   "prior": "waterA0",
+   "tables": {
+    "waterA1": [
+     "a582f6dec3da19b63b44a4acc1199d2886e0f9a5b911794dfeacf15bf63061f0",
+     "33a9ea439fed5f71170c2cbd9f2a983dc2fc61b2285e66588a85c67e47ed2cca",
+     12405647
+    ],
+    "waterA0": [
+     "f04682f44a687dc92d6ea8e9b109cb025d75ba0fc16ff3e1cd2f6414b1f8e854",
+     "f882c1d61f7786cc4f92ee126dce9d45998b50b5ca853d32fd6ce7752cf66120",
+     26702419
+    ]
+   },
+   "sum": {
+    "Cleared": 1363120749,
+    "red": 651812437,
+    "tainted": 52801344,
+    "support": 12405647,
+    "terminal": 145840
+   },
+   "report": "88d61394e0ba869dafb13e75bc448d3ea7a001a80413a179d411dd9386d223dc",
+   "peak": 3401888
+  },
+  "waterA2": {
+   "name": "waterA2",
+   "n": 84,
+   "m": 64,
+   "code": "55596864f7fbf801cc932443e64e20b7bac1ebaff22b2ee9427634533609a7d7",
+   "prior": "waterA1",
+   "tables": {
+    "waterA2": [
+     "f670cd0135e2da800d99de09c78d110afce4231a52a3f7a17635a2762f6b203b",
+     "57061663763056b22ba06805475e6a73580a303a0199d4f15525fbfcd8ed3814",
+     9726973
+    ],
+    "waterA1": [
+     "a582f6dec3da19b63b44a4acc1199d2886e0f9a5b911794dfeacf15bf63061f0",
+     "33a9ea439fed5f71170c2cbd9f2a983dc2fc61b2285e66588a85c67e47ed2cca",
+     12405647
+    ]
+   },
+   "sum": {
+    "Cleared": 943282048,
+    "red": 266648856,
+    "tainted": 22735875,
+    "support": 9726973,
+    "terminal": 128992
+   },
+   "report": "0cf5d89c7d8886787250f1163acd4a2b626e470feff9f78d1750392a6c44b296",
+   "peak": 2209441
+  },
+  "waterA3": {
+   "name": "waterA3",
+   "n": 84,
+   "m": 69,
+   "code": "55596864f7fbf801cc932443e64e20b7bac1ebaff22b2ee9427634533609a7d7",
+   "prior": "waterA2",
+   "tables": {
+    "waterA3": [
+     "ade5f9f5c836ca3437b6673c1f8d37af2a5658fc1e800125d5cc700bb88128a1",
+     "5c428cb24ded9eda0689b411be3e979cb2b457968e6227fa8bf7b912ed8b1a51",
+     5133739
+    ],
+    "waterA2": [
+     "f670cd0135e2da800d99de09c78d110afce4231a52a3f7a17635a2762f6b203b",
+     "57061663763056b22ba06805475e6a73580a303a0199d4f15525fbfcd8ed3814",
+     9726973
+    ]
+   },
+   "sum": {
+    "Cleared": 1319405583,
+    "red": 563976911,
+    "tainted": 64253251,
+    "support": 5133739,
+    "terminal": 9183
+   },
+   "report": "cfdf0a846d0180c037bc338fdd2ef93de06f185c9b1bb8c0b68afa46f8b9760e",
+   "peak": 5015284
+  },
+  "capP0": {
+   "name": "capP0",
+   "n": 84,
+   "m": 69,
+   "code": "e8d7072208005096dc088521fc37f1d2410c3b9b335272702cf23f26cc538e35",
+   "prior": "waterA3",
+   "tables": {
+    "waterA3": [
+     "ade5f9f5c836ca3437b6673c1f8d37af2a5658fc1e800125d5cc700bb88128a1",
+     "5c428cb24ded9eda0689b411be3e979cb2b457968e6227fa8bf7b912ed8b1a51",
+     5133739
+    ]
+   },
+   "sum": {
+    "Cleared": 453943751,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "9510f3a82b8359dd67620b853f8d9a2c8c77ec6e749e3b08ff0be71a2440ecbe",
+   "peak": 2589412
+  },
+  "gateQ0": {
+   "name": "gateQ0",
+   "n": 82,
+   "m": 69,
+   "code": "bfc33ec5519f02165c01535393347793e0c3283a936a2a4201ae51db0d59ee5a",
+   "prior": "waterA3",
+   "tables": {
+    "waterA3": [
+     "ade5f9f5c836ca3437b6673c1f8d37af2a5658fc1e800125d5cc700bb88128a1",
+     "5c428cb24ded9eda0689b411be3e979cb2b457968e6227fa8bf7b912ed8b1a51",
+     5133739
+    ]
+   },
+   "sum": {
+    "Cleared": 513837370,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "f0cb75ce625a3e3b1530a8551f9f76cd3fe46bb22a5886a0fbed83aeace57a16",
+   "peak": 2760419
+  },
+  "gateR0": {
+   "name": "gateR0",
+   "n": 79,
+   "m": 69,
+   "code": "a6eb13fc1ff44796d8d592a458c5f02c8ac38976165faa370ae16976af2f6c5a",
+   "prior": "waterA3",
+   "tables": {
+    "waterA3": [
+     "ade5f9f5c836ca3437b6673c1f8d37af2a5658fc1e800125d5cc700bb88128a1",
+     "5c428cb24ded9eda0689b411be3e979cb2b457968e6227fa8bf7b912ed8b1a51",
+     5133739
+    ]
+   },
+   "sum": {
+    "Cleared": 907703354,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "6194e208983b7fe7110f5c703697b78ba9ad707a5ef4c8e4f88569342d6f2b5c",
+   "peak": 3749641
+  },
+  "squash": {
+   "name": "squash",
+   "n": 40,
+   "m": 64,
+   "code": "86aa9c442f76338c30373e660b8a65959afdbac078434985bd1dfcbeb6bb5fe4",
+   "prior": null,
+   "tables": {},
+   "sum": {
+    "Cleared": 696802998,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "03ac3cf2cd719f39da5b6f8941fa2f24397d15414fb50c2b9da8ee4f50608c6b",
+   "peak": 1669883
+  },
+  "lamp0": {
+   "name": "lamp0",
+   "n": 66,
+   "m": 64,
+   "code": "775c157cd9b83974c04ff4fdddafc5a578cc798d268bae1e840dc889565002ea",
+   "prior": null,
+   "tables": {
+    "lamp0": [
+     "34b60790cd687f4e7f9b7dcb7e6b3c7cea24770a17819fa986ea2e800ce7cf27",
+     "ba039d1bef4b7d3c0b2c905273ca69de4b432b9046bb4e5454f0163caabcfe99",
+     3249071
+    ]
+   },
+   "sum": {
+    "Cleared": 652628559,
+    "red": 536779152,
+    "tainted": 10490992,
+    "support": 3249071,
+    "terminal": 2397
+   },
+   "report": "bf480fa968e230c6809ff83a2b16d65710ee3e8c487de645839623ab8aee4a2b",
+   "peak": 624885
+  },
+  "lamp1": {
+   "name": "lamp1",
+   "n": 66,
+   "m": 64,
+   "code": "abd46039fc337824b2fbc623fb0a893ae88d7803ae9fc51ee8a5adc95d5ac2aa",
+   "prior": "lamp0",
+   "tables": {
+    "lamp1": [
+     "0a39e5f2d33cd6bfcb00c5ac0f0d9af9a49dc58b8d0448911ed3a184af1641e6",
+     "0abf99898bf72fc36f1c1ea56c515fcebdef2aacb40ae8f824057dfc0326064c",
+     1242352
+    ],
+    "lamp0": [
+     "34b60790cd687f4e7f9b7dcb7e6b3c7cea24770a17819fa986ea2e800ce7cf27",
+     "ba039d1bef4b7d3c0b2c905273ca69de4b432b9046bb4e5454f0163caabcfe99",
+     3249071
+    ]
+   },
+   "sum": {
+    "Cleared": 170010073,
+    "red": 92922801,
+    "tainted": 8340723,
+    "support": 1242352,
+    "terminal": 721
+   },
+   "report": "f7efde3a05ba09c33c0e4b26a23b2dd994fd5134729dfcb5af659844c6b216db",
+   "peak": 620350
+  },
+  "lamp2": {
+   "name": "lamp2",
+   "n": 66,
+   "m": 64,
+   "code": "512319f426e22d33d7357297990ee4196666b49fe44676c1c252097d03c86c3a",
+   "prior": "lamp1",
+   "tables": {
+    "lamp2": [
+     "6e7ec4610e867725e4ef316c49322c78d9ee2af3631465f0712a1a6a84099f39",
+     "5c4ab160c0145411297f6118b1cd114f7c303680eb05a34e17e4553cf4955b81",
+     694136
+    ],
+    "lamp1": [
+     "0a39e5f2d33cd6bfcb00c5ac0f0d9af9a49dc58b8d0448911ed3a184af1641e6",
+     "0abf99898bf72fc36f1c1ea56c515fcebdef2aacb40ae8f824057dfc0326064c",
+     1242352
+    ]
+   },
+   "sum": {
+    "Cleared": 221373002,
+    "red": 93509840,
+    "tainted": 9560568,
+    "support": 694136,
+    "terminal": 216
+   },
+   "report": "fa55e8d913ca2493d0fc2d7b7b0c8db3d27f5f135fd4d37b4e7fdca281066181",
+   "peak": 1170322
+  },
+  "stop63": {
+   "name": "stop63",
+   "n": 63,
+   "m": 64,
+   "code": "75e73ba24275c3eed42a3c6b2c01bebab5bfb81339780cd10023adb3fef7283c",
+   "prior": "lamp2",
+   "tables": {
+    "lamp2": [
+     "6e7ec4610e867725e4ef316c49322c78d9ee2af3631465f0712a1a6a84099f39",
+     "5c4ab160c0145411297f6118b1cd114f7c303680eb05a34e17e4553cf4955b81",
+     694136
+    ]
+   },
+   "sum": {
+    "Cleared": 395589479,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "06657a1e27e6e6d2bd9745f17dbc1448bb05ef805b21bf1dbbbb642f8e794458",
+   "peak": 3449678
+  },
+  "fresh43": {
+   "name": "fresh43",
+   "n": 43,
+   "m": 64,
+   "code": "5c98abcf953807358be85824b7f4baff9b6b19576ea44c1128d2cab8df0d44d2",
+   "prior": null,
+   "tables": {},
+   "sum": {
+    "Cleared": 7927278,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "a5e4209c762a35149fc9305062d643457f2c890b677de0dbdfc517cd7d1f9f40",
+   "peak": 70848
+  },
+  "torch0": {
+   "name": "torch0",
+   "n": 71,
+   "m": 64,
+   "code": "379ce4f075fa8896b0f2358e99b6d0e5681ed5a157884bf9f44b4a6e55bd6935",
+   "prior": null,
+   "tables": {
+    "torch0": [
+     "d7784e8031e3f758a0c9dbad4ec8dc52527db4b4ae373fa669fd1464568233ad",
+     "f5d7654dcedfe36cfacbac5cce1e1a5eda00d24f7ad386ee773590c33ea7fd3e",
+     5137271
+    ]
+   },
+   "sum": {
+    "Cleared": 826293607,
+    "red": 641414580,
+    "tainted": 13492936,
+    "support": 5137271,
+    "terminal": 5366
+   },
+   "report": "5877424f9ae458436847c01643c73004d813689abdc90c624d804f57886dd09c",
+   "peak": 854349
+  },
+  "torch1": {
+   "name": "torch1",
+   "n": 71,
+   "m": 64,
+   "code": "57d4d129b4a7efefcedcaef72651645b29443429753f44f6cb5cf6b337a66959",
+   "prior": "torch0",
+   "tables": {
+    "torch1": [
+     "bd55bc4ca9a53eacadf3e12b2b64541f92c1eb47427d4867576b94027ed10dd8",
+     "7f51c0ba0b5a9fe5aac8cd1caaddc62cf6cefc6173562ea36edfabc93808350b",
+     2045799
+    ],
+    "torch0": [
+     "d7784e8031e3f758a0c9dbad4ec8dc52527db4b4ae373fa669fd1464568233ad",
+     "f5d7654dcedfe36cfacbac5cce1e1a5eda00d24f7ad386ee773590c33ea7fd3e",
+     5137271
+    ]
+   },
+   "sum": {
+    "Cleared": 296777617,
+    "red": 173516380,
+    "tainted": 13085597,
+    "support": 2045799,
+    "terminal": 4114
+   },
+   "report": "a96e60c84a80a362e68bb4ba76b1d4b830acee43a3184e6002565e5c8884db75",
+   "peak": 782469
+  },
+  "query68": {
+   "name": "query68",
+   "n": 68,
+   "m": 64,
+   "code": "066b2e6baabd4a22cc0b38070014dead5ddbe615ee0f937d8954a45e2df441d9",
+   "prior": "torch1",
+   "tables": {
+    "torch1": [
+     "bd55bc4ca9a53eacadf3e12b2b64541f92c1eb47427d4867576b94027ed10dd8",
+     "7f51c0ba0b5a9fe5aac8cd1caaddc62cf6cefc6173562ea36edfabc93808350b",
+     2045799
+    ]
+   },
+   "sum": {
+    "Cleared": 306327479,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "292fcc795122bc9328d348ee74e24617a1e45490d0480dbc00a6d856c6e54ef4",
+   "peak": 1742222
+  },
+  "renew": {
+   "name": "renew",
+   "n": 39,
+   "m": 64,
+   "code": "8c207ef7a7af23bd5f5c3a4b5c929d81aa326d1fb09efd29c20d79509eca9ac9",
+   "prior": null,
+   "tables": {},
+   "sum": {
+    "Cleared": 202067377,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   },
+   "report": "b1386edff8e648ddd92dabd56395982caa56476f1405e627e596869b280fdc28",
+   "peak": 709965
+  },
+  "palm640": {
+   "name": "palm640",
+   "left": 1,
+   "right": 48,
+   "clock": 48,
+   "m": 64,
+   "code": "c4205f8c533047e8b510e57821bbc51fcbfb66d9268fdea8fbef5458a1845344",
+   "report": "8a21ab4c9900601969d4c69d28bbc3c1d33413952452a8014d239aa8a1395048",
+   "incoming": null,
+   "outgoing": null,
+   "lines": [
+    200,
+    0
+   ],
+   "peak": 3072035,
+   "sum": {
+    "Cleared": 4221778130,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   }
+  },
+  "weather0": {
+   "name": "weather0",
+   "left": 1,
+   "right": 26,
+   "clock": 51,
+   "m": 64,
+   "code": "ae52d0068e552ef9f38decb950a2e9c5e0da00b19601837b5129a9c6d32ad261",
+   "report": "13eedd6a22e8a06c0549773037ccd5c3f8d159a13c37edfc402fcc2ae566e7ef",
+   "incoming": null,
+   "outgoing": "15919cc3a0b3183bad9a3209e2877fcdc368f764c59d4b14210e063fd98b9615",
+   "lines": [
+    368,
+    3613357
+   ],
+   "peak": 4168263,
+   "sum": {
+    "Cleared": 3814536280,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   }
+  },
+  "opal691": {
+   "name": "opal691",
+   "left": 27,
+   "right": 43,
+   "clock": 43,
+   "m": 64,
+   "code": "93bd89eaa35cc2a06d4f7a85d4875ce304da0f9b8f0a66ed77fd30a427a657ca",
+   "report": "0c1d4ea9589efc60c1b079317703dc464c8f5304aaeae5f85145b10c662da76c",
+   "incoming": "15919cc3a0b3183bad9a3209e2877fcdc368f764c59d4b14210e063fd98b9615",
+   "outgoing": null,
+   "lines": [
+    3613357,
+    0
+   ],
+   "peak": 4287633,
+   "sum": {
+    "Cleared": 1303121381,
+    "red": 0,
+    "tainted": 0,
+    "support": 0,
+    "terminal": 0
+   }
+  }
+ },
+ "control": {
+  "negative": {
+   "code": 5,
+   "err": "failed clearance 66 1 94",
+   "full": 39,
+   "omit": [
+    149,
+    80,
+    0
+   ],
+   "src": "6e7ec4610e867725e4ef316c49322c78d9ee2af3631465f0712a1a6a84099f39"
+  },
+  "order": {
+   "fault": [
+    "flash0",
+    39,
+    [
+     16556376,
+     46331343
+    ],
+    [
+     16556381,
+     46331349
+    ]
+   ],
+   "control": {
+    "lamp0": [
+     "fbf8b15816489836bc45ec1b8a13fb6b5c0dee1705f4fb334286da4daeca0585",
+     [
+      16554895,
+      46331333
+     ]
+    ],
+    "lamp1": [
+     "d8f0c0988b4eba339d1d6c291c19b96f10033d5274de7f77b308711dc1b3accf",
+     [
+      24351604,
+      36568801
+     ]
+    ],
+    "lamp2": [
+     "d909dc9e3ee90741158961f4db09a47cea97ddde582120632a52f28f4cbbfc29",
+     [
+      47219553,
+      64588393
+     ]
+    ]
+   }
+  },
+  "pairs": {
+   "tests": [
+    [
+     "low",
+     "actual",
+     2737,
+     0,
+     0,
+     "f969f18980c4e3fd593bffb3f888ca212f8e02b1961a42725fd012361975f466"
+    ],
+    [
+     "high",
+     "actual",
+     418,
+     0,
+     0,
+     "4f6edfacf4c295d6350da3c004cb880727ffc48d7e560d0ee99ca21b6e03c312"
+    ],
+    [
+     "still",
+     "actual",
+     512,
+     0,
+     0,
+     "aa1e4fb43c3f6305f8c453ee5824abadf713e84903d2ba400e1d03cd8912d24c"
+    ],
+    [
+     "high",
+     "zero",
+     418,
+     30,
+     0,
+     "b969892ec2504a0f7ca074e37dfffffdbf75fc1f1c65816753cb6c6e945aa6de"
+    ],
+    [
+     "low",
+     "zero",
+     2737,
+     54,
+     0,
+     "928176907d769b632628cc4a24b23210c5a1957a46d9d7ae678a92885a82ae44"
+    ]
+   ],
+   "real": {
+    "celeste-sim": "1118104b54b31f896e7e9266b6f65c1b4bda05f7b8efb5a4f2808cae27aecaed",
+    "continuation/fresh.state": "fd9d2345ccf1f688e13e92a4533b4e167c0244f46f306f5d722ad2a0b1afa11a",
+    "continuation/officialtest/candidate.ipt": "05775eda830168871087ce7eaa5c652031c0c7a8017a842a0036e492dd590e6f",
+    "fork1/race_resume/12.state": "292d4a4a55efbc8b89a467135d39bcd397c50ef1629452a0b5cb503b50a149eb",
+    "optimality/terrace12/calibration.json": "e77ed64dc060bfce7f3bb05e5f2b2ad43022bae68b5eb121b1734220a483b287",
+    "optimality/terrace12/motion.json": "68886de70bad0df8a3e451615284b80aeb45a11e7497a5e60570d840ba6297ae"
+   }
+  }
+ },
+ "performance": {
+  "live": [
+   "dry0",
+   "dry1",
+   "dry2",
+   "waterA0",
+   "waterA1",
+   "waterA2",
+   "waterA3",
+   "lamp0",
+   "lamp1",
+   "lamp2",
+   "torch0",
+   "torch1"
+  ],
+  "trials": {
+   "Cleared": 25918002117,
+   "red": 5788994134,
+   "tainted": 435698290,
+   "support": 111138333,
+   "terminal": 4847793
+  },
+  "cutoffs": [
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112
+  ]
+ },
+ "logic": [
+  "'Terrace.flow' does not depend on any axioms",
+  "'Terrace.prune' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.representative' does not depend on any axioms",
+  "'Terrace.inherit' does not depend on any axioms",
+  "'Terrace.waitClosure' does not depend on any axioms",
+  "'Terrace.noLoss' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.pre' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.wait' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.rolling' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.clock' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.earlyPairs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.schedule' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.dRequired' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.stepRequired' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.crossedEarly' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.activationHigh' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.pressureLow' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.board' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.heightD' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.lowDoor' does not depend on any axioms",
+  "'Terrace.cannotClamp' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.shortRoof' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.lateRoof' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.onePulse' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.oldPulse' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.twoPulse' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.coldCeiling' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.costAtHandoff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.restartLast' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.standard' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.renewal' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.otherFour' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.more' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.upperEast' does not depend on any axioms",
+  "'Terrace.upperWest' does not depend on any axioms",
+  "'Terrace.sum' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.first' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.west' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.clocks' does not depend on any axioms",
+  "'Terrace.matureNorth' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.twoClocks' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.highWindows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Terrace.roofK' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.boundDirect' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.altPaid' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.laterMultiply' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.precedingRelease' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.windowEast' depends on axioms: [propext, Quot.sound]",
+  "'Terrace.priorHead' does not depend on any axioms"
+ ],
+ "scripts": {
+  "calibration.json": "e77ed64dc060bfce7f3bb05e5f2b2ad43022bae68b5eb121b1734220a483b287",
+  "motion.json": "68886de70bad0df8a3e451615284b80aeb45a11e7497a5e60570d840ba6297ae",
+  "Survey.lean": "7fcfd1d3bb6e449602658a1d3dc4e24aff7362994b94af28917db0c8ec1ff053",
+  "Terrace.lean": "5be8a79f904544557975b6415f481edb69a6ba50cceb8372da4c90dad6108c97",
+  "terrace.py": "1c10ff684bbaa7965eb139b2907c223df1164426983192737a26ce57cb2a4dab",
+  "terrace_account.py": "22ceb4525d9d3829e4ff8c9405474c3777fd3acfda9784315e9f3c7d2c7bbbdc",
+  "terrace_band.py": "cd85f1e6e4138e92bdcc9a0413a2a28a8b91c9c546796e8904dd8a8be2700295",
+  "terrace_beacon.py": "6c290a176742b99310f2c2e864c6c776b3eed5439210afe3192c636cec4c14b3",
+  "terrace_book.py": "7316de4ab2636710e3248fb96e93319f1c8fa865f43c8fe00207f1d7a4f4b2b1",
+  "terrace_cliff.py": "26fc9e17745b35f9898d85136c038575a15d2ab541bfde30997a1046ff31ace6",
+  "terrace_clock.py": "d3d29c02c89ed8ae25390d11712c8a80c64f80112b84f3f305cf41c123924ee3",
+  "terrace_dam.py": "bead715ca9ccfe57c57dfc6ff0fb8852344848a7e87000af6c87049a5b4b1513",
+  "terrace_dates.py": "c4366d6aec9ed09b015f64cdc314b218d85f69b061d0a11ccc03f519a792f30e",
+  "terrace_diff.py": "4ff5647075e7bc9c12086b9dca284eeae38f9cae1c27e401925eb528cd20d03f",
+  "terrace_dike.py": "21f88e99d3669b1ff8b06e4790c2489b271674a170d516c07f42fb77974fc760",
+  "terrace_ebb.py": "8bfa021de6a786468a59010a90b151f0434a4024d9c07be844e0b1f90b8df5f7",
+  "terrace_edge.py": "ac7cdbf467d654a5bf73cc25c1ed4a1a051f4396defb32172afc2f722f68ef8b",
+  "terrace_faces.py": "c3abe73db146e7b890b0fc3d260ea03a30aa71c9c7ce58db758e00a695d8a8b1",
+  "terrace_film.py": "47f58f62ae1620faab3fb353c07011691cb31111102b4e5ec3a922b9ff498667",
+  "terrace_fold.py": "7f835179b9ad0cf90349d36707a1c49b82db4f7bb9646493f00ebba8a62e1721",
+  "terrace_head.py": "4f078cfc5e79f4b0440c2b3d8b3f2ded88b0464f9d24a49f8b2ce60d8aa3f710",
+  "terrace_high.py": "8eec009c2d0b7ebe85d997605fb253383e82e0799edcd6f340f8e036cf2d9b97",
+  "terrace_joint.py": "610f096394adc64c6bb83ac6ae1f4c413856fcc764847a68132b57c5b0879e39",
+  "terrace_lamps.py": "573ee54de9f3e911b4aa8e273d6965e4da6e2e591402c4f45096f02f2bf092df",
+  "terrace_layer.py": "7ee4f5ab2d4de5827637d1095c18acd91f3e138cee2f2b87958d09738b91b3a9",
+  "terrace_low.py": "25f142fa708bc78b26255085771883057ad803031c06043188b99eb584ec357b",
+  "terrace_pair.py": "693cbc23c948337ded9f9851d07494ef7c4a305880887a81332b5c4adb4e4641",
+  "terrace_pilot.py": "9b61c3753c656f7002f4c741f0a7f89da8bbb8e57ad57bd32a1101374e303462",
+  "terrace_progress.py": "64c35af4aa59c9235259be29d757e571af3b5de3e0f4aef71d3b874275e954f7",
+  "terrace_rain.py": "1e73c6624bb33ace81677ff6dc2cac811f5d927e043152ac3846585ab3851b07",
+  "terrace_reach.py": "1b986a150af965e6610b989a3e6d5c08ebf64bb0dbbb2ac6e73346bf0c4acce4",
+  "terrace_rescue.py": "93184a8fcd01308e483c26b7945addfdbb12ba614c4ac44669b516ffeb26359f",
+  "terrace_return.py": "74ce7749d374ff8ca8e4ad289b484c80353ac9b3ba5ecd7cb9a88969439da832",
+  "terrace_rim.py": "c9696ec2d3061bf817ce9a16c1674e8dd8bf9ea75ee2d8f0da355aac2c7f6a60",
+  "terrace_ring.py": "be4de638d91c818b201f2b9e8232b6891d32de46cc8f8bc23ec59335b875488d",
+  "terrace_roof.py": "ade7fc918e5c3200105f2f00b4445e44ebd49058c041aad0d149d8a245e9b887",
+  "terrace_rows.py": "1d0f702fdc9d9fee412d4a4a845eb5e54262d322c24af0539e6509b306320a4c",
+  "terrace_safety.py": "78f7c3cc733861ca4593303506959d55e3a4d049495681026e95ae85c4271cff",
+  "terrace_screen.py": "7884e0e557d892c8f1b216dc92e7210f8ab59adf51c98bce0ba934d8ad2f261f",
+  "terrace_scuttle.py": "4f30aab2234dab438c0fac74404558f6be8da87efa67b9a6b3c895dc541025ff",
+  "terrace_sensor.py": "fc5e8165db12135ace1c6066c7e74002f5866df574249d4e35964a0b81b52179",
+  "terrace_series.py": "aedba66fe7f31dc388b43fcebb17cbb7658db1d99d714315cdfba00dfa479c02",
+  "terrace_shutter.py": "90c7e51bd0a53ddea9affb0e38be1e400358142304654299e5ce976b06c91ee4",
+  "terrace_signal.py": "230f22476f605cf59f393df8f6e39692921fb8daa810fd2195c7dace25e1d20d",
+  "terrace_split.py": "83d877bc291a0d6c40aa28a7c6c38bdc9a4b75774325e29f37ab6aea1d8ca6f1",
+  "terrace_squash.py": "93799b6a2b4482a019f83b12bdcd8989a289a6518be9e42ee17b85b426e5abc2",
+  "terrace_stones.py": "d1cf096e1dbb63e39e5b9dca9c40ae9e800bfc96f9c7bf873f064452959e99f7",
+  "terrace_terms.py": "09ff9424c1610c86850a43ddf889d298c6c3d48f7f3b0047913581a7ca196c55",
+  "terrace_thaw.py": "33253799a4c1b8ee4f768813a4e34c41f30d6ea5fe0370c48ea02458fbc9e845",
+  "terrace_toll.py": "4c0a5ccf19d7737897b016da7c1b0936531eaca5e8941af12c68ea3a6dcd8f5c",
+  "terrace_torch.py": "925579913449720f0091092fd5c9eb505b74a662841f303c0a2f2f3f1067cf30",
+  "terrace_unit.py": "6c646154bfb8e41f52e8c4c4b577563067dd1fffc64221f308675c739f684eba",
+  "terrace_wave.py": "001a9c388d416a5bcce2e95da284efe7cf7c9baac1d1e47ad932c2087790a366",
+  "terrace_weather.py": "2f512659c7a6716eb096076b954dbbd8d97f0b587e1dbfbf5d7fb15376805923",
+  "terrace_west.py": "1fdeb2fa01af4be258442999ae6451b88a562c5f0cd98b0e0b84c253495973d0",
+  "terrace_words.py": "5192be901bd773cd13e6c4f502d767e910729075849c0bcf8a5057e68ac4c74e",
+  "tests.json": "8e2db684dcab8fba3309465438fc35a0c522c8de9d8ae9a9a137181d11088886",
+  "verify_terrace.py": "8ab6bbab625bdc16c923bf17d51ec96fa11bb82d38b93b1ab1b5f3d6d5fb820e"
+ },
+ "loops": {
+  "rows": [
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "renewed",
+    264
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "first east",
+    260
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "shutter",
+    279
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "shutter",
+    319
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    277
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "11:W",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "9",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    296
+   ],
+   [
+    [
+     "12",
+     "10",
+     "11:W",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "10",
+     "9",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "10",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "11:E",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "10a",
+     "9c",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "10",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "10a",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:E",
+     "9",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:W",
+     "10",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "11:W",
+     "9",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "10a",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12a",
+     "9c",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "10",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12z",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:E",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "11:W",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "12z",
+     "9",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "9",
+     "9c",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "length",
+    333
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "10",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12z",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "10a",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "9",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ],
+   [
+    [
+     "12",
+     "9b",
+     "9c",
+     "9b",
+     "10a",
+     "11:E",
+     "12",
+     "12a",
+     "end"
+    ],
+    "not below",
+    null
+   ]
+  ],
+  "types": {
+   "renewed": 1,
+   "first east": 1,
+   "shutter": 2,
+   "not below": 20,
+   "length": 86
+  },
+  "minimum": 260
+ },
+ "opening": 169,
+ "local": [
+  100,
+  115,
+  177
+ ],
+ "common": 257,
+ "core": 473,
+ "prior": {
+  "first6": 738,
+  "toK": 157,
+  "mid": 811,
+  "first9": 1549,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1726,
+   1712
+  ],
+  "upper": 2887,
+  "optimal": false,
+  "after9": [
+   829,
+   911
+  ],
+  "lower": 2378,
+  "west": 2460,
+  "ms": 40426,
+  "westMs": 41820,
+  "gap": 509
+ },
+ "official": [
+  [
+   "1",
+   "2",
+   120,
+   120,
+   0
+  ],
+  [
+   "2",
+   "4",
+   266,
+   287,
+   21
+  ],
+  [
+   "4",
+   "3b",
+   105,
+   122,
+   17
+  ],
+  [
+   "3b",
+   "5",
+   113,
+   128,
+   15
+  ],
+  [
+   "5",
+   "6",
+   134,
+   161,
+   27
+  ],
+  [
+   "6",
+   "7",
+   481,
+   620,
+   139
+  ],
+  [
+   "7",
+   "9",
+   330,
+   399,
+   69
+  ],
+  [
+   "9",
+   "10a",
+   177,
+   235,
+   58
+  ],
+  [
+   "10a",
+   "11",
+   199,
+   226,
+   27
+  ],
+  [
+   "11",
+   "12",
+   169,
+   186,
+   17
+  ],
+  [
+   "12",
+   "end",
+   257,
+   350,
+   93
+  ],
+  [
+   "end",
+   "registered",
+   47,
+   53,
+   6
+  ]
+ ],
+ "arms": [
+  [
+   849,
+   925,
+   1030,
+   1048,
+   1050,
+   1229,
+   1032
+  ],
+  [
+   931,
+   1007,
+   1112,
+   984,
+   986,
+   1165,
+   968
+  ]
+ ],
+ "bill": {
+  "first6": 738,
+  "toK": 157,
+  "mid": 811,
+  "first9": 1549,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1726,
+   1712
+  ],
+  "upper": 2887,
+  "optimal": false,
+  "after9": [
+   849,
+   931
+  ],
+  "lower": 2398,
+  "west": 2480,
+  "ms": 40766,
+  "westMs": 42160,
+  "gap": 489
+ },
+ "gameAdvanced": false
+}

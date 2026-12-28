@@ -1,0 +1,747 @@
+{
+ "files": {
+  "bend.cpp": "de2408e0bd4763aa160666e559472d4d0426d96e4d53b64e9c2101177f271040",
+  "makefold.py": "e9bafbb353196ba047ec63081c5551b093a7863c04842e2926b7330ad4322c94",
+  "drive.py": "39651c7f5eb6da33f3152ebaa57ec404a8f009d56c6a0f57e1bb6518377035af",
+  "search.py": "6dadeb35dc916d982dd3ac01839cf2e633772ed7541f0d2aed13b1a82e6875a0",
+  "layers.json": "280db76a8fdac3e2a7895eab3c26e2f91a68ef4c881eecffdc74091f43f32491",
+  "shaft.py": "da1f27dfa9b3bb93caef7ff8db640fbdebdd3915e9a72ddb210eb6a250da00df",
+  "price.py": "bce15956545bc3e765a0b3867dfb1ae1f03e67fac12cb04264ac47170e5aa936",
+  "local_cut.py": "3865c73f78eb581fa6995595cd7b0badf1d4db41bd498d64a24c8ecaeae79ef0",
+  "Switchback.lean": "7780d1c5ab6ed819bf4d4ccd7a4e486e814903e6eafb4666d86bd8948e09ebaa",
+  "check_switchback.py": "dae01896d5cf62a993c1a15647f9d4048bb98cea32aef7362555b8b0251d4666"
+ },
+ "parents": {
+  "portico": "2a8b3fc4c48841bcecd3107559864663d79ff76085bd5cd18605a4d1fa1c503b",
+  "viaduct": "8f3eb06634dca74c8c43f094fb4d83f17af46c396b57836f2651fee1c3975e76",
+  "mull": "37d1bfd90a536c5c7b98de13f823fcef203d743f965126a9434f957bea3009c2",
+  "keystone": "ee07a44c982b32a0ac6aa6814d0bc69c59ed5c6989de0bbbcdf2480bac9426ed",
+  "passage": "98ed7351b111825349a29a73ab462045fd89df9b0c10eb5011be3595a37227f7",
+  "ridge": "7c980f119f78d1a3661d884a8224078cf088598f209aa1ee14bd7da1af822199",
+  "isthmus": "c4e1cd001478d4f98f7953d695ba2d3a70af4e54d1a315340394ffb80acfc206",
+  "returngate": "abf9a577009a322c72f6b97464063a5da1d78295fe981326166d004b89df5b8d",
+  "turngate": "d9019510988d9c5e05682beb02ad94ddd41b8cb452dd5fe4b9f9344f548fe89b",
+  "shaftgate": "c6a8368874eaf1a756e2a4f1ab79ed890bc14241b9e29e6539254aa06861e279",
+  "landmarks": "3e3bec9b3c9d24f4e9018c83ee3b2234333a4b417bc267e44eeebc46f5ee60d9",
+  "arch": "5db56cf7ea56cf97a0f649a91bc05cea00c47adccb940decfd7647be2983cdbd",
+  "end52/README.md": "d964bce4ea6a03944d0a1a1c4bacc32dd2239595abfdd706821e4d2c5a3773ba",
+  "end52/landmark.json": "0019de97e20b5c17a5e01cf90a7e42fdcd09cfd45f054c2de46fb62b7e1a9e7e",
+  "end52/chamber.json": "176f7f27cdb478b5c54d8e2b4e8c96d8106c981b736bfeeb40800f78d6a739b9"
+ },
+ "physics": {
+  "waits": [
+   4,
+   6,
+   9,
+   10,
+   12,
+   15,
+   18
+  ],
+  "sources": {
+   "Spikes": "96e594472477244c285875a25a8cf7fff513a8c74fcd059550bc301512428ed0",
+   "Player": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   "Actor": "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+   "Refill": "9f3f368b4198fd595cff3cccb15d6ee90772f68b185f5517256392854795bf5b",
+   "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084"
+  },
+  "dt": "4473933/268435456",
+  "speed": {
+   "lips": {
+    "6": [
+     [
+      -2414,
+      [
+       [
+        3708,
+        3724
+       ]
+      ]
+     ],
+     [
+      -2362,
+      [
+       [
+        3708,
+        3732
+       ]
+      ]
+     ]
+    ],
+    "11": [
+     [
+      -2414,
+      [
+       [
+        3708,
+        3724
+       ]
+      ]
+     ],
+     [
+      -2357,
+      [
+       [
+        3708,
+        3732
+       ]
+      ]
+     ]
+    ]
+   },
+   "fastReads": 10,
+   "fullWB": 15,
+   "unit": 60000
+  },
+  "camera": 40
+ },
+ "geometry": {
+  "sides": [
+   3670,
+   3691,
+   3981,
+   3995
+  ],
+  "lowChecks": 272,
+  "foot": [
+   -2266,
+   -2216
+  ],
+  "slats": {
+   "grounds": {
+    "-2320": [
+     [
+      3717,
+      3732
+     ]
+    ],
+    "-2224": [
+     [
+      3708,
+      3715
+     ]
+    ],
+    "-2216": [
+     [
+      3716,
+      3744
+     ]
+    ]
+   },
+   "refunds": {
+    "-2320": [
+     [
+      3717,
+      3732
+     ]
+    ]
+   },
+   "slats": [
+    -2320
+   ],
+   "ceilings": [
+    -2362,
+    -2357,
+    -2266,
+    -2261
+   ],
+   "leftStops": {
+    "3708": [
+     [
+      -2429,
+      -2224
+     ]
+    ],
+    "3716": [
+     [
+      -2223,
+      -2216
+     ]
+    ]
+   }
+  },
+  "spikes": [
+   [
+    3704,
+    -2224,
+    8
+   ],
+   [
+    3712,
+    -2216,
+    40
+   ],
+   [
+    3752,
+    -2224,
+    40
+   ],
+   [
+    3784,
+    -2296,
+    32
+   ],
+   [
+    3816,
+    -2320,
+    16
+   ],
+   [
+    3848,
+    -2328,
+    16
+   ],
+   [
+    3856,
+    -2200,
+    64
+   ],
+   [
+    3864,
+    -2336,
+    16
+   ],
+   [
+    3880,
+    -2344,
+    16
+   ],
+   [
+    3920,
+    -2208,
+    40
+   ],
+   [
+    3960,
+    -2240,
+    24
+   ]
+  ],
+  "lift": {
+   "supplierFoot": -2132,
+   "slatYs": [
+    -2160,
+    -2128,
+    -2112,
+    -2104,
+    -2088,
+    -2048,
+    -2040,
+    -1928
+   ],
+   "optimisticFeet": [
+    -2133,
+    -2139,
+    -2145,
+    -2152,
+    -2165,
+    -2171,
+    -2177,
+    -2183,
+    -2189
+   ],
+   "bodyUntilUpAtLeast": 8,
+   "first10aToFilterAtLeast": 5,
+   "oldXAtFilter": 0,
+   "wholeDecrementsEvenGivingEdges": 10
+  }
+ },
+ "tail": {
+  "proper": {
+   "roof": 45,
+   "buy": 15,
+   "next29": 5370029,
+   "final": 45,
+   "table": [
+    [
+     0,
+     -2910000,
+     -2813996
+    ],
+    [
+     1,
+     -2739999,
+     -2643995
+    ],
+    [
+     2,
+     -2569998,
+     -2473994
+    ],
+    [
+     3,
+     -2399997,
+     -2303993
+    ],
+    [
+     4,
+     -2189996,
+     -2093992
+    ],
+    [
+     5,
+     -1949995,
+     -1853991
+    ],
+    [
+     6,
+     -1709994,
+     -1613990
+    ],
+    [
+     7,
+     -1469993,
+     -1373989
+    ],
+    [
+     8,
+     -1229992,
+     -1133988
+    ],
+    [
+     9,
+     -989991,
+     -733983
+    ],
+    [
+     10,
+     -709989,
+     -453981
+    ],
+    [
+     11,
+     -429987,
+     78003
+    ],
+    [
+     12,
+     -229985,
+     126004
+    ],
+    [
+     13,
+     270001,
+     366005
+    ],
+    [
+     14,
+     430002,
+     526006
+    ],
+    [
+     15,
+     590003,
+     686007
+    ],
+    [
+     16,
+     750004,
+     846008
+    ],
+    [
+     17,
+     990004,
+     1086008
+    ],
+    [
+     18,
+     1150005,
+     1246009
+    ],
+    [
+     19,
+     1310006,
+     1406010
+    ],
+    [
+     20,
+     1470007,
+     1566011
+    ],
+    [
+     21,
+     1630008,
+     1726012
+    ],
+    [
+     22,
+     1790009,
+     1886013
+    ],
+    [
+     23,
+     1950010,
+     2046014
+    ],
+    [
+     24,
+     2190009,
+     2296002
+    ],
+    [
+     25,
+     2350010,
+     2446014
+    ],
+    [
+     26,
+     2510011,
+     2628003
+    ],
+    [
+     27,
+     2670012,
+     2766016
+    ],
+    [
+     28,
+     2830013,
+     2926017
+    ],
+    [
+     29,
+     2990014,
+     3086018
+    ],
+    [
+     30,
+     3150015,
+     3246019
+    ],
+    [
+     31,
+     3310016,
+     3406020
+    ],
+    [
+     32,
+     3470017,
+     3566021
+    ],
+    [
+     33,
+     3630018,
+     3726022
+    ],
+    [
+     34,
+     3790019,
+     3886023
+    ],
+    [
+     35,
+     3950020,
+     4046024
+    ],
+    [
+     36,
+     4110021,
+     4206025
+    ],
+    [
+     37,
+     4270022,
+     4366026
+    ],
+    [
+     38,
+     4430023,
+     4526027
+    ],
+    [
+     39,
+     4590024,
+     4686028
+    ],
+    [
+     40,
+     4750025,
+     4846029
+    ],
+    [
+     41,
+     4910026,
+     5006030
+    ],
+    [
+     42,
+     5070027,
+     5166031
+    ],
+    [
+     43,
+     5230028,
+     5326032
+    ],
+    [
+     44,
+     5390029,
+     5486033
+    ],
+    [
+     45,
+     5550030,
+     5646034
+    ],
+    [
+     46,
+     5710031,
+     5806035
+    ]
+   ]
+  },
+  "earlierFoot": 44,
+  "uncleared": 40,
+  "code": "5e0fdf91c7152a324b15d0381cd5d3a1a33ea607a6c48ed217ee2a0958b55aff"
+ },
+ "lean": [
+  "'Switchback.frontier' does not depend on any axioms",
+  "'Switchback.trim' does not depend on any axioms",
+  "'Switchback.twoHalves' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Switchback.room' depends on axioms: [propext, Quot.sound]",
+  "'Switchback.age' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Switchback.expire' depends on axioms: [propext, Quot.sound]",
+  "'Switchback.charge' depends on axioms: [propext, Quot.sound]",
+  "'Switchback.bill' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Switchback.rangeCut' depends on axioms: [propext, Quot.sound]",
+  "'Switchback.clamp' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Switchback.merge' depends on axioms: [propext, Quot.sound]",
+  "'Switchback.prefixCost' depends on axioms: [propext, Quot.sound]"
+ ],
+ "failures": [
+  "open east",
+  "higher mouth",
+  "remove final ceiling",
+  "entry on 69",
+  "change a stage",
+  "discard original grant",
+  "two fast pulses",
+  "old foot bound",
+  "earlier 9b",
+  "extend guard"
+ ],
+ "bill": {
+  "options": [
+   155,
+   155,
+   176
+  ],
+  "room": 155,
+  "afterE": [
+   435,
+   435,
+   484
+  ],
+  "afterW": [
+   556,
+   567
+  ],
+  "first": [
+   1255,
+   1259
+  ],
+  "lower": 1690,
+  "westLower": 1815,
+  "ms": 28730,
+  "westMs": 30855,
+  "camera": {
+   "possible": [
+    [
+     "1",
+     "2",
+     "3",
+     "4",
+     "3b",
+     "5",
+     "6",
+     "6a",
+     "6b",
+     "6c",
+     "7",
+     "7a",
+     "8b",
+     "9",
+     "9b"
+    ],
+    [
+     "1",
+     "2",
+     "3",
+     "4",
+     "3b",
+     "5",
+     "6",
+     "6a",
+     "6b",
+     "6c",
+     "7",
+     "8",
+     "8b",
+     "9",
+     "9b"
+    ],
+    [
+     "1",
+     "2",
+     "3",
+     "4",
+     "3b",
+     "5",
+     "6",
+     "6zb",
+     "6b",
+     "6c",
+     "7",
+     "7a",
+     "8b",
+     "9",
+     "9b"
+    ],
+    [
+     "1",
+     "2",
+     "3",
+     "4",
+     "3b",
+     "5",
+     "6",
+     "6zb",
+     "6b",
+     "6c",
+     "7",
+     "8",
+     "8b",
+     "9",
+     "9b"
+    ]
+   ],
+   "short": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "3b",
+    "5",
+    "6",
+    "6a",
+    "6b",
+    "6c",
+    "7",
+    "8",
+    "8b",
+    "9",
+    "9b"
+   ],
+   "direct": 557,
+   "all": 555,
+   "tolls": [
+    755,
+    835
+   ]
+  },
+  "guard": {
+   "dates": [
+    954,
+    999
+   ],
+   "peaks": [
+    63434789664,
+    126210135868
+   ],
+   "floorSlack": [
+    1090234832,
+    43977020
+   ],
+   "failingAt1001": 130095226166
+  },
+  "knownSignedOnly": {
+   "firstE": 2452,
+   "firstW": 2331
+  },
+  "upper": 2887,
+  "formal": "ccc38646551e81f431479eced52a14a3553987b88c043a93ed386fa7122ae110",
+  "optimality": "open"
+ },
+ "observedCut": {
+  "visits": [
+   [
+    "9b",
+    1968
+   ],
+   [
+    "10",
+    2126
+   ],
+   [
+    "9b",
+    2205
+   ],
+   [
+    "10a",
+    2462
+   ]
+  ],
+  "gate": [
+   3815,
+   "L",
+   0,
+   1,
+   11,
+   0,
+   "-",
+   0
+  ],
+  "westWord": {
+   "omitted": "input example",
+   "count": 33
+  },
+  "sameSuffix": {
+   "omitted": "input example",
+   "count": 104
+  },
+  "xPeak": 3836.1807,
+  "counters": [
+   0,
+   0.18333331,
+   0,
+   0
+  ],
+  "digest": "719ca45a2d544fce8452359417dd70f611400510a4c6ae8f46bed3fbbbe0595d",
+  "original": "fd9d2345ccf1f688e13e92a4533b4e167c0244f46f306f5d722ad2a0b1afa11a",
+  "engine": "1118104b54b31f896e7e9266b6f65c1b4bda05f7b8efb5a4f2808cae27aecaed",
+  "parent": "8a732a3ffd8db9dcdecb2dfdac5453c73242114feb733068ee5dfadc798661db",
+  "area": 3302,
+  "activeToGo": 424,
+  "increment": 840,
+  "totalResponse": "bf652741b5783f08be6691e33915b6acc4536404abc640e6a27cfb590e281e43"
+ },
+ "local": {
+  "cutRows": [
+   [
+    "E",
+    2452,
+    454,
+    1300515541,
+    2125808089
+   ],
+   [
+    "W",
+    2331,
+    575,
+    8132444843,
+    2011942379
+   ],
+   [
+    "film",
+    2462,
+    444,
+    1083454930,
+    2129425773
+   ]
+  ],
+  "preMarkerLimit": 1000000,
+  "formerly": 2881,
+  "lowerForExample": 2897
+ },
+ "advancedGame": false
+}

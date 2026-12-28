@@ -1,0 +1,1239 @@
+{
+  "name": "oriel12",
+  "witness": "9abc90ddd5d3c1b7591fc3697a27c7117af2e6d1ff71829e4aeb341b81513215",
+  "tasks": {
+    "a12to18": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/a12to18.cpp",
+        "id": "d113a9210646d1820fa7624678929d4c90f47a594b1f2b9af6158fe8cc4c2e08"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/a12to18.out",
+        "id": "e614294bde3fa224791ff1671c253ae93e0608cc204bfedefa139e6358229e9c"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "a19to28": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/a19to28.cpp",
+        "id": "263e5d172a27f63116f9ab547d27ffad7e2ed2eef18926cfdf50b2a34ffcaa44"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/a19to28.out",
+        "id": "af752bb79c5a354c37654f4c1cf2d54cdb9a73e2a152a0762bf2c87346023a28"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "a1to7": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/a1to7.cpp",
+        "id": "daad3b53a9cd2aba8fa632d97403622ac1584035774bad28c6b4d98982af6511"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/a1to7.out",
+        "id": "2c6456adefda0fea0bfacf94d07a42509f582a69bd409464ac828cda1a7241b6"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "a8to11": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/a8to11.cpp",
+        "id": "fa67bb97cc5826bd1cf5e5dee756550afddb78a35be95959e5e706d4a30a39d9"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/a8to11.out",
+        "id": "9d1b33a0dd8d0e148164fceef27e2809e130ce9fe9292f1719ce99749a7aef87"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "arch": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/arch.cpp",
+        "id": "572a4575ee4b18526ef6ac1597d8c8c2205cb965de469608b041e7ff7acccd79"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/arch.out",
+        "id": "9b1e317a2fdbfecdcc7a28f3ae1d4188d894d4381892eda1eb9cd14f8df2cc44"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "29",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 29,
+      "role": "closed"
+    },
+    "archBare": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/archBare.cpp",
+        "id": "33ae098dac0335afa076b56eac303d453f8065606691b1dc794a55424b70f15f"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/archBare.out",
+        "id": "79d89f34e056e2f445787c126f322f2218b029f89f22bc0229b421ffdfa4e833"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "36",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 36,
+      "role": "closed"
+    },
+    "archDiag": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/archDiag.cpp",
+        "id": "decc456bc78f0824ee38f66deaef5da50f5d2ec921659490ce287dae00654068"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/archDiag.out",
+        "id": "feeab5673160e90290d79e693af622eaf1b8f062703e97ef76fe00bec824d61b"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "36",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 36,
+      "role": "closed"
+    },
+    "archStock": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/archStock.cpp",
+        "id": "148c47396d2ed0cf893b0305f6dff5652555a3b0e038b6c5bf1f1b5bce1d5f96"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/archStock.out",
+        "id": "c569479010ea582a947aa7a8a61ee27bd04b214c1a6ffbad9e82f6667fc90134"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "36",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 36,
+      "role": "closed"
+    },
+    "archUp": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/archUp.cpp",
+        "id": "06cc8561c84bd3529ccd8ab3592cf63c114d6189bf0bd5e22db147acaed016fe"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/archUp.out",
+        "id": "e1812b6638b6131b5c7f231a3fb4e6f759a5f587717d847eb0de3e72bd3888c5"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "36",
+        "1",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 36,
+      "role": "closed"
+    },
+    "bank": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/bank.cpp",
+        "id": "10f987c661e3094114050b4ad649ae4e51dfbd71dd26625ed136249691c74548"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/bank.out",
+        "id": "c095b03f0d2ab42e13ba5c7893839e6b67aef119c8107bf90cf06c58aefab882"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "58",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 58,
+      "role": "closed"
+    },
+    "c12to14": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c12to14.cpp",
+        "id": "7d583c58d5602194d7ccb8583a8288363b30882fc20926e5191a9c3dd980146a"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c12to14.out",
+        "id": "a11e62657d715cd34c67eb3d150f9d7ba7e45acdd1134414e3029927d7b17fbf"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c15to16": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c15to16.cpp",
+        "id": "0fedb6c35be1b0be8a1961ac6d8a2fac2d88763e1ab024c352522c243e1fa4c4"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c15to16.out",
+        "id": "cbbd59b1b344564a2bd90fab4caa31a913ec93004f683010d88133808bb504fe"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c17to18": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c17to18.cpp",
+        "id": "c16be2559922a8511b5f0d24318fdb0bd0b091732d35e6429af61e3a7e8e4f4c"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c17to18.out",
+        "id": "f5cef2516d4e5f9518a1216749f7765b7f9bb131ac5380cc1b77b53fd84f967f"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c19to20": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c19to20.cpp",
+        "id": "9e1b16aea25dbb3e9ee29addbc5ec85964347d6d155ca34bbb505dca0ff35f34"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c19to20.out",
+        "id": "4bfc6157186759babcd86a4576a8362b0da36ceddd40bc1881e8f38f8f01926f"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c1to5": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c1to5.cpp",
+        "id": "779724bc89af182865bdd1c90d94448f9efb9bfe2034f166c2b90fa6daf34e88"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c1to5.out",
+        "id": "c69bce4f791c6d2f216419495e58a2fcff62a93ecc92d31290acb339ae01205e"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c21to23": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c21to23.cpp",
+        "id": "4b55aafef4d49ec0a733e0d368c824379af503c061077ecc08f6e0a8b0615c9d"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c21to23.out",
+        "id": "2fd1c30decfcd9a126611b3092e41cd765788a6ae9488b7e163ea2111d8a56c5"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c24to28": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c24to28.cpp",
+        "id": "323f9354f24e8d2e462974928bc1d5d4cffc8e17aab47e9db30b618db824a43b"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c24to28.out",
+        "id": "0e8763b946aaa445901c218c891f058235f25553ab41fd4ef1356c373f3feebc"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c6to8": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c6to8.cpp",
+        "id": "303fb5e244ba79c4a490ea18159dd1010ad03330264c1d01b683e023b308f842"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c6to8.out",
+        "id": "82c6acee0883d8e9fcf680c59a6650af83148af97d01f7da374a7b30d19d765a"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "c9to11": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/c9to11.cpp",
+        "id": "9e31e5b388aa3e8dc03249a971d9ab2929735e38e9d007ebbd911989af2f8c45"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/c9to11.out",
+        "id": "b3b0f4d6c2837168a4d5c51ca5092545cd1e7f721afabec9f6e16045c6eb3f59"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "drift": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/drift.cpp",
+        "id": "06f6738d49e3695ffb573f477a0a01750ddeff9993ffa111d549227f0891cb6f"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/drift.out",
+        "id": "7730cf75628846036ace02be955590a09adbf9298ab2ecc2a026390b45f458a0"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "61",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 61,
+      "role": "closed"
+    },
+    "melt": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/melt.cpp",
+        "id": "a0cfe1e0f97d20b7f8baef51cc15a485ca8f2396db60e456890fb370511aeddb"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/melt.out",
+        "id": "073fc975e98045f3f8e6f363056bd8e0e78a9fbe3f061613722b973e4342c23a"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "29",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 29,
+      "role": "closed"
+    },
+    "n11to12": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n11to12.cpp",
+        "id": "b17fdfee6a9a932d7e0bb2b0da2caf7af4b6ca469a167265d9d2128c86eff96f"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n11to12.out",
+        "id": "842565c019cf31c7234bf51576323255e338c0411c2e0a557b906181d338c8b5"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n13to14": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n13to14.cpp",
+        "id": "b0457412fca7e322739744670cd540d65481210d3ab25f6ecb39e309983895f8"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n13to14.out",
+        "id": "4874c7544b5b0bd4aaf21bf1f7bc0ded83f4a89d4ac306ec9b6661d9ba1c341b"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n15to16": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n15to16.cpp",
+        "id": "2f32577c2f6fd66f901857283c75147f4145c734a0fee684b2c9225ff18ce81f"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n15to16.out",
+        "id": "64161cf0193bb2db5d39f5b1c5578fef573e7aad33fb8e2c66cae165d79c88bd"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n17to17": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n17to17.cpp",
+        "id": "f426bfda61aa6be16ba1c914e9142dccea8e028ff0be4f4fec03aa0e8190a648"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n17to17.out",
+        "id": "e8247be8c9d6d17666bcafa84ae5d19c33e8265d59168a879f241128396319c3"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n18to18": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n18to18.cpp",
+        "id": "d48234e53e4eb63ba5da69e69ddf241369f5a791edc48a68a12ce0c915a76dae"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n18to18.out",
+        "id": "95e05afcab75f4acd37344f188f419c21b2fde1f17728c9b359b1a12523de03f"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n19to19": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n19to19.cpp",
+        "id": "fe8aef47ae63e4df9bdbe1df534b5b26cac3f2c64e0693427baa76891c064813"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n19to19.out",
+        "id": "9ee4f4a6c3c95ae318c69cb7f29dd62f061e2a58502ed121c9d20ec43bdb0fb8"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n1to6": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n1to6.cpp",
+        "id": "890b113842cc2ec580caa3083ba38bbaf20aadcf7e84220f9b8f327802adc0ed"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n1to6.out",
+        "id": "7c7588cc1ab99048ac802bbe767184f297edc398d67a46a543c538e41c2f7acb"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n20to20": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n20to20.cpp",
+        "id": "ebb24c6d58b33c8f71a5e87e17a12b8128d44a82e0d09ac2328353cf73547a51"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n20to20.out",
+        "id": "b7d7b665d723587cb6542e37a52ab967af8b5afc8743e04ae21e6101161121d8"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n21to21": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n21to21.cpp",
+        "id": "0d8e9bba60383c63c13827a580956bcee36aca4fe9a8f9d0a773fa95f200ff63"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n21to21.out",
+        "id": "f0edcccde340f546928644d442cbb4df0d189527d2657fe1425388215ce8e316"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n22to24": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n22to24.cpp",
+        "id": "6ebfccbcc078109548a1da8621c99f9d7b36ca474fe17092a6df1cb1c13a8198"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n22to24.out",
+        "id": "f5af7992d393788f06da5e631b5f42c6cd22c3ed5a1eb3c4acc272397fafc271"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n25to26": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n25to26.cpp",
+        "id": "4fd6c91c79f9c52a4e7727cd8bb5ed235255411bdf36efee6c607738331ac97a"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n25to26.out",
+        "id": "d515450eb8d7d04e6053912d4a2e8d55d33663c4ee8253345b833522455cffb1"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n27to28": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n27to28.cpp",
+        "id": "3435c720701ab2829575278c79572f58f4e6e33a0923b93bb14ada57a3b42702"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n27to28.out",
+        "id": "3ebb8b30e4d2607b0d6fba9f02c49c38472c945005626d1b037d0b618c571d6e"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "n7to10": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/n7to10.cpp",
+        "id": "173b6b52600150b3610eb9674c660d6377721de864477d29d7ed79f0fa15cf57"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/n7to10.out",
+        "id": "901e23870b207a02446d14afeb059078accabe57813bf7deb6696cfabcdc50ca"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "permit": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/permit.cpp",
+        "id": "153a3cb116de2a01858b9a86a79990ee344c878e9f79ed6224fb814da2d27fbb"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/permit.out",
+        "id": "ee565b9f233e51675a46eae4b1f8a865c9b8d3927264bc00efbe7efe015eb1b3"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "61",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 61,
+      "role": "closed"
+    },
+    "ray": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/ray.cpp",
+        "id": "b451be91d6751f9de9955885af8c76429fbf508d286dbdd7c5a5e1279af62b3a"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/ray.out",
+        "id": "4d4e40c85069ba25961252bcf0738b86a5d250d32a228dcbbaa113ca51ea49e9"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "57",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 57,
+      "role": "closed"
+    },
+    "ray2": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/ray2.cpp",
+        "id": "0f3e117d2448433e9d28544134a84ee206b9a7d1c8c0d7377a4f89e65b3612fb"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/ray2.out",
+        "id": "72362b1c888dbb429e4a590d5028249b14f412d873b87256264ec7dfe1f9c838"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "58",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 58,
+      "role": "closed"
+    },
+    "ray5": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/ray5.cpp",
+        "id": "688e0894121db6cef397c89d973dbee5816e713b1d0ef5a11410709011ef30bf"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/ray5.out",
+        "id": "ba4b8b9ff03c8f9f87ecf1e875efcc9d20b2aeb655df7defbbd84bbba9200556"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "59",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 59,
+      "role": "closed"
+    },
+    "ray8": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/ray8.cpp",
+        "id": "52e517f031c2fa09f46a6f5f674d05552517f8654e497f65316b667f284a5259"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/ray8.out",
+        "id": "4a8e2f173245493f808fd84fc12b3d3f0e9b1671ce20032b5d7e9a4d01f62695"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "60",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 60,
+      "role": "closed"
+    },
+    "spent": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/spent.cpp",
+        "id": "9f2df40e8e9bf11a6cdfd9364f7937670b752649d8ad5f86c0f0affa58df5d1a"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/spent.out",
+        "id": "49ee3651897744468f050b06630f452ea8129b6d8159d63e44b654024c1ff7de"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "61",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 61,
+      "role": "closed"
+    },
+    "u12to18": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/u12to18.cpp",
+        "id": "9adffca36e1e4978c3d6c0ea0f8253a00a47d367662d0936b2fe6859a8446e89"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/u12to18.out",
+        "id": "c7836c1e24e8efb569293e2481dc398d6c10ab5f29489ee5edb9750ab53444cc"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "u19to28": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/u19to28.cpp",
+        "id": "f1ba79db7f005abaec03e7a9d66ee5395dbf1fe7811598ea5579cc54233443f2"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/u19to28.out",
+        "id": "ce1d02d371a2dc6a80a06b327f9b1322133a7e02fc060a6ba33d8aa7ce7806ca"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "u1to7": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/u1to7.cpp",
+        "id": "581fd54a150da3d99df4b1ac4b4c292faaa2d7a4b6f13dc9280afad9fe006bb5"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/u1to7.out",
+        "id": "964fa4e25f0c6fefcfc143a80208fe4275eaf4db7e81b94367f966af4d5e2fe1"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    },
+    "u8to11": {
+      "kernel": {
+        "file": "derivations/oriel12/audit/u8to11.cpp",
+        "id": "af9bfa855e5ce2140a99e80b7ba85649c55308dc2a459d5d9a96a189c1b09a8d"
+      },
+      "ledger": {
+        "file": "derivations/oriel12/audit/u8to11.out",
+        "id": "e63019984564359f6ecbcaad3d86c3253eb09b59a6c904804a56671e8d1c9edb"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "62",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 62,
+      "role": "closed"
+    }
+  },
+  "description": {}
+}

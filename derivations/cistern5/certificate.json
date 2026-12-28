@@ -1,0 +1,1552 @@
+{
+ "parents": {
+  "ramp8": "af2743c3cc8e09a31527786925939af81270c409e8cfe7fd413eafc526ba4697",
+  "ridge6c": "7a3efbbc7c9220f2b20972f6ad576dde1c372d60c9f451934fe3e60c2d28d725",
+  "portico6": "c02c0d124d878620b173325086370f7c288313bc69e688080b6d926cc6b68c08",
+  "chicane6c": "9d9152fc14d239e02b41461220940a60eb449de050cc7cbfa98a19560e22156e",
+  "wash6b": "7a399379b51b229cb27f9af37181208871a4787d160e97bcc7e0c495e2063031",
+  "turn9": "0b3295d9859bd2815136428a667a9b30d640404e8838ce42345d5d4ef2113274",
+  "tunnel6a": "2e981727cc5e53a0fa659348d65759741333a739a58747d2f50db2babcbae3a6",
+  "flintlock": "170c3872399bf962db40c3d366d9ad517088171bafe07de6bf689edac5b80633",
+  "arcade6": "72450db6b49281cc96c627a004314c08b88669770fe138366e78203830d6da4f",
+  "flume": "8a6d5951bb8157243bec1ad5b258e2427397e0915a8d9b8906886d9e1dec52a9",
+  "anchor8": "8d6cf46cc914dee230fd1586f9492221770507397fdd764b6bbe25c7a84ae4a1",
+  "wafer8": "80635ce98c606903924273185b0c82d10b7d6ffda72c3a228f31eff85296e042",
+  "iris1": "cbf724e08915c5b33ef2131284f85b6c5ff5d6af2f793f823cb9b3a1cd931879",
+  "capstan": "c8e340c5c1733f5067d7b3236226594b88f286cf97f069394635537dd5da86f0",
+  "isthmus": "c4e1cd001478d4f98f7953d695ba2d3a70af4e54d1a315340394ffb80acfc206",
+  "chute7": "6ab27cdd348141bee7ddca8572addfa5069529d7c189ab3ea5667828c1c96c05",
+  "aqueduct": "41488fea662339359b60dbbb4c87fe63a323d7180ebcf4070b2b0b7b166a8ae3",
+  "sluice6": "365a2cd036b8fdd8cee0c533aa86b15dc91e17311fb2362d916c252175ec33f3",
+  "tidelock": "27cab4da99d152f81f9c4b6be4cf3784b825a47a8a4231ade26dc9187be9c469",
+  "channel6": "44aa203dedaab53bd07c861ed0342670413e9c151d4cf92204e7e3582a66a42f",
+  "terrace12": "18af61c0eedb8b865943b927b032d76146a0f59810f3c3efdef12199067e82fb",
+  "arc12a": "81d44d766a2e5a54811b13cca8fcedee71340f90893290ee9f39ad25e2721ace",
+  "sluice12": "56ec4c2ab98f231627e3fc2f5882d2fb364d13591d2a691ed646cb742994807d",
+  "gantry12a": "d5dd4d1240e8f28e0937a1c571db4363b1cf089c3caf43bf7c3cb8b0ec5b851e",
+  "sieve": "6b6cd28c44806f29c5bee8e09429e77ae38f3bb0f4cce51d350cb41a04469491",
+  "balcony9": "33a87b560939633161817c74afa300ec8cb835fb4b97c0f4b6516087e5ff0234",
+  "vault6": "7e10a395a48a0d613fce6569897882d8e330d9bd40778751ad8ff3ea1190290b",
+  "truss12": "179ec34c27f2bd1c8f4ba45c774a25589a5a6964994656f876c82c4c059d9475",
+  "oriel12": "9abc90ddd5d3c1b7591fc3697a27c7117af2e6d1ff71829e4aeb341b81513215",
+  "quarry6": "4c440fb11757d49f36ce495bf90cee28cdbe00459ed6a669ea62c0949755ac95",
+  "helix3": "b18832be2ff89b99ccea6b22311182c48cc159bc5c93363b32b6988a7d45d73a",
+  "prism2": "9fbbe6d5f3a2ce31fed1ce353646c84a7c88050ec9b2b5f51336f0d7bfd9ae96",
+  "lamina": "170bef18cea54d9d433e9fcc590fe11eb4d065f4e6c6c6bdb8c487166ce12a1b",
+  "skylift4": "f4d726a92a95e8ce26c75591620b0edb8c53dac1aac39d9addfb873beda08b88",
+  "shatter3b": "238639acb4e5c4c4ef2e50c3951344f521d645ee1ef5fceaadbf0f0bfc76d23c",
+  "stride": "f57da5f1c6dc61ea46b825dad24d94cbe3e84c0118683be0043f6b788473de53",
+  "beam3": "6e400c126634299742b5d9268977910a6160433be05f7ed865a90a3de8ea4cb8",
+  "reed": "76fe213301af999d0cebb75a246bac32a1eb6b9bcd06ea37cc98e89d97013db2",
+  "tumbler": "5178eeba9a9960572d9f7c1a2cdf681825cc4e18f4cac667637aa922f4db419e",
+  "baton": "58bb98862f04d44aa838b39cc020ee84568234bb733e7de30979b0efc71f0416",
+  "landmarks": "3e3bec9b3c9d24f4e9018c83ee3b2234333a4b417bc267e44eeebc46f5ee60d9",
+  "gable4": "d2b66d16a146e1e22bfdef9db1a78639dc6f0804980ed4ab5918e132f0a7b6df",
+  "vane3b": "14a18164226ac034a7d9cd34127c9a743a2a73d7c5bbfc904e0cc4fdcc2a75fc",
+  "escapement5": "bdb670c420141e8587ee3a292007ae66365cd2bc7dea00ee1c653ad637ff8c66",
+  "stair5": "0f508f83bb809155caab1ee80b15d85b696a9f65fa7769e910569bd9c0caa94f",
+  "pulley5": "ea6e3605a1f1fbb363939b86ea72c5eec98a4f011e40e80d7977642ff3d8ec8d",
+  "rack5": "a349f0d33c2a8287587e7c41b339c0476a529fea3cf5a934f334fa9582368e92",
+  "winch": "768fce32e7c819dc9ae79949d250f8b853c54a7b5913d75928c809a1c2a84b2b",
+  "abutment": "28175547de38bf08b340168aded7ddc25287e2b1eae302716d5839f56ffac65d"
+ },
+ "sources": [
+  [
+   "Level",
+   "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+   [
+    1836,
+    1842,
+    1850,
+    1868,
+    1870,
+    1872,
+    1889,
+    1893
+   ]
+  ],
+  [
+   "../Monocle/Scene",
+   "f904003621c5eff0b95257b9c0ff0b8f8810075d4ef48bbf76484900db66c0bd",
+   [
+    75,
+    79
+   ]
+  ],
+  [
+   "../Monocle/EntityList",
+   "73dc5a322a02ec4fdc8728c5070702f69dcc961dcad21b37c79ecf26dd512bcc",
+   [
+    251,
+    255,
+    257
+   ]
+  ],
+  [
+   "../Monocle/Coroutine",
+   "62d51aa6ee320af60b75966706df057c1a68e173af867b819252d01c92923d70",
+   [
+    38,
+    40,
+    49,
+    57
+   ]
+  ],
+  [
+   "ZipMover",
+   "c5f751d87a34054144fac3b9cb7d3593632872faae40331f384fc06e44c50874",
+   [
+    337,
+    342,
+    350,
+    353,
+    356,
+    357,
+    358,
+    359,
+    365,
+    371,
+    377
+   ]
+  ],
+  [
+   "Platform",
+   "9359d985f737804b06dc233f59d81f854b812fb9b07685d691ef72a456984b1e",
+   [
+    53,
+    55,
+    56,
+    167,
+    169,
+    170,
+    174,
+    198,
+    200,
+    201,
+    205,
+    223,
+    233,
+    243,
+    244
+   ]
+  ],
+  [
+   "Actor",
+   "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+   [
+    20,
+    47,
+    48,
+    129,
+    131,
+    169,
+    172,
+    175
+   ]
+  ],
+  [
+   "Solid",
+   "8434def14d7dfcc50808d1637718b42a300229e7be2e022eaaee0fcdf70cb644",
+   [
+    106,
+    156,
+    158,
+    163,
+    163,
+    165,
+    167,
+    183,
+    184,
+    196,
+    198,
+    207,
+    209,
+    212,
+    228,
+    229,
+    241,
+    243
+   ]
+  ],
+  [
+   "Player",
+   "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   [
+    984,
+    1437,
+    1504,
+    1562,
+    1563,
+    1584,
+    1596,
+    1632,
+    1635,
+    1640,
+    1648,
+    1650,
+    1651,
+    1664,
+    1667,
+    1680,
+    1683,
+    1778,
+    1789,
+    1791,
+    1793,
+    1801,
+    1805,
+    1917
+   ]
+  ],
+  [
+   "Player",
+   "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   [
+    2289,
+    2292,
+    2300,
+    2308,
+    2309,
+    2339,
+    2341,
+    2344,
+    2353,
+    2355,
+    2357,
+    2443,
+    2455,
+    2456,
+    2487,
+    2499,
+    2505,
+    2506,
+    2515,
+    2555,
+    2577,
+    2579,
+    2582,
+    2587,
+    2614,
+    2628,
+    2651,
+    2661,
+    2664
+   ]
+  ],
+  [
+   "Player",
+   "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   [
+    3019,
+    3029,
+    3033,
+    3037,
+    3220,
+    3238,
+    3370,
+    3372,
+    3374,
+    3385,
+    3573,
+    3577,
+    3617,
+    3716,
+    3767,
+    3805,
+    3812,
+    3816,
+    3889,
+    3892,
+    3895,
+    3896,
+    3933,
+    3954,
+    3959,
+    4003,
+    4021,
+    4023,
+    4107,
+    4129,
+    4131,
+    4145,
+    4146,
+    4147,
+    4153,
+    4155,
+    4155,
+    4158
+   ]
+  ],
+  [
+   "Level",
+   "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+   [
+    1624,
+    1625
+   ]
+  ],
+  [
+   "../Monocle/EntityList",
+   "73dc5a322a02ec4fdc8728c5070702f69dcc961dcad21b37c79ecf26dd512bcc",
+   [
+    26,
+    106
+   ]
+  ],
+  [
+   "../Monocle/Scene",
+   "f904003621c5eff0b95257b9c0ff0b8f8810075d4ef48bbf76484900db66c0bd",
+   [
+    815,
+    821
+   ]
+  ],
+  [
+   "ZipMover",
+   "c5f751d87a34054144fac3b9cb7d3593632872faae40331f384fc06e44c50874",
+   [
+    132,
+    194,
+    196
+   ]
+  ],
+  [
+   "Player",
+   "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   [
+    1121,
+    1560,
+    1563,
+    1632,
+    1635,
+    1640,
+    1648,
+    1649,
+    1651,
+    2614,
+    2627,
+    2651,
+    2661,
+    2664
+   ]
+  ],
+  [
+   "Player",
+   "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+   [
+    3500,
+    3506,
+    3514,
+    3523,
+    3543,
+    3546,
+    3889,
+    3892,
+    3918,
+    3926,
+    4129,
+    4136,
+    4146,
+    4147
+   ]
+  ],
+  [
+   "Actor",
+   "3d1f7b412c43a5c019e1dd3c6b1b6aec6ba8fc6db409565c90ba6757aa587a53",
+   [
+    67,
+    83,
+    85,
+    106,
+    166,
+    168,
+    169,
+    172
+   ]
+  ],
+  [
+   "Solid",
+   "8434def14d7dfcc50808d1637718b42a300229e7be2e022eaaee0fcdf70cb644",
+   [
+    207,
+    209,
+    211,
+    212,
+    226,
+    228,
+    229,
+    232,
+    241,
+    243
+   ]
+  ]
+ ],
+ "geometry": {
+  "static": {
+   "raw": 2112,
+   "grids": {
+    "928": "94e663956b5acb1d3e4ac71bffa484c6529da8bbb15a4e92dde4346c9e548872",
+    "960": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+   },
+   "overlap": 625,
+   "align": 300,
+   "drop": 300,
+   "duck": [],
+   "inlet": [
+    {
+     "source": "3b",
+     "dest": "5",
+     "mode": "U",
+     "floorX": [
+      [
+       1052,
+       1076
+      ]
+     ],
+     "readyFloorY": [
+      -741,
+      -741
+     ],
+     "integerProvedBeforeThisFirstGate": true
+    }
+   ]
+  },
+  "chamber": "6d1cb76a213d10a525c20ea0c6f0159804818f1a82cb4ea829a63a4b99fe41fc",
+  "edges": [
+   [
+    "5",
+    "3b",
+    "5",
+    "6"
+   ],
+   [
+    "5",
+    "4",
+    "3b",
+    "5",
+    "6"
+   ],
+   [
+    "5",
+    "5a",
+    "5",
+    "6"
+   ],
+   [
+    "5",
+    "5z",
+    "3b",
+    "5",
+    "6"
+   ],
+   [
+    "5",
+    "5z",
+    "5",
+    "6"
+   ],
+   [
+    "5",
+    "6"
+   ]
+  ],
+  "anchorMargin": 67200,
+  "order": [
+   148,
+   148,
+   222
+  ]
+ },
+ "motion": {
+  "angles": "8925bf63ae178f1f92ded99ce2d251df789996da51dcfe113bb2e0d5b2bb261f",
+  "path": "bcef8848019259ed77f07a9f3dd2ce5c5c2fc49e45d74b59199e6dc95bde2f74",
+  "ease": [
+   "../Monocle/Ease",
+   "4376d89fedb713a02a12629b1b7ab40050422899d1dd42281e3cb4227a860436",
+   [
+    11,
+    11
+   ]
+  ],
+  "shift": "1/800",
+  "clearance": 0.014514923095703125,
+  "slack": 0.13323809113822066,
+  "phases": [
+   [
+    120,
+    200,
+    0,
+    0
+   ],
+   [
+    120,
+    200,
+    0,
+    7
+   ],
+   [
+    120,
+    200,
+    0,
+    20
+   ],
+   [
+    120,
+    199,
+    0,
+    34
+   ],
+   [
+    120,
+    198,
+    0,
+    47
+   ],
+   [
+    120,
+    197,
+    0,
+    59
+   ],
+   [
+    120,
+    196,
+    0,
+    72
+   ],
+   [
+    120,
+    195,
+    0,
+    85
+   ],
+   [
+    120,
+    193,
+    0,
+    97
+   ],
+   [
+    120,
+    191,
+    0,
+    109
+   ],
+   [
+    120,
+    189,
+    0,
+    121
+   ],
+   [
+    120,
+    187,
+    0,
+    130
+   ],
+   [
+    120,
+    185,
+    0,
+    130
+   ],
+   [
+    120,
+    182,
+    0,
+    130
+   ],
+   [
+    120,
+    179,
+    0,
+    130
+   ],
+   [
+    120,
+    177,
+    0,
+    130
+   ],
+   [
+    120,
+    174,
+    0,
+    130
+   ],
+   [
+    120,
+    170,
+    0,
+    130
+   ],
+   [
+    120,
+    167,
+    0,
+    130
+   ],
+   [
+    120,
+    164,
+    0,
+    130
+   ],
+   [
+    120,
+    160,
+    0,
+    130
+   ],
+   [
+    120,
+    156,
+    0,
+    130
+   ],
+   [
+    120,
+    153,
+    0,
+    130
+   ],
+   [
+    120,
+    149,
+    0,
+    130
+   ],
+   [
+    120,
+    145,
+    0,
+    130
+   ],
+   [
+    120,
+    141,
+    0,
+    130
+   ],
+   [
+    120,
+    137,
+    0,
+    130
+   ],
+   [
+    120,
+    133,
+    0,
+    130
+   ],
+   [
+    120,
+    128,
+    0,
+    130
+   ],
+   [
+    120,
+    124,
+    0,
+    130
+   ],
+   [
+    120,
+    120,
+    0,
+    130
+   ]
+  ],
+  "wait": [
+   4,
+   6,
+   10,
+   12,
+   30
+  ],
+  "round": {
+   "rate": "4473933/268435456",
+   "brake": 4.333341598510742,
+   "ticks": [
+    4,
+    6,
+    12,
+    15,
+    18
+   ],
+   "add": {
+    "1081": [
+     180.1666717529297,
+     215.8333282470703,
+     1294.9999694824219
+    ],
+    "1295": [
+     215.83334350585938,
+     251.5,
+     1509.0
+    ],
+    "1261": [
+     210.1666717529297,
+     245.8333282470703,
+     1474.9999694824219
+    ]
+   },
+   "bounds": [
+    "1343325/524288",
+    "33075/1048576",
+    "235125/16777216"
+   ]
+  }
+ },
+ "pressure": {
+  "values": [
+   71925,
+   92,
+   480,
+   804,
+   79372,
+   5582,
+   1342,
+   70,
+   82924
+  ],
+  "code": "77729475fa1a699d67666aba6d35ba9adb1402987e1e041e8efead40bd66de0c"
+ },
+ "logic": [
+  "'Cistern.mono' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.upper' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.envelope' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.miss' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.follow' does not depend on any axioms",
+  "'Cistern.firstAt' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Cistern.suffixClock' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.phaseShift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Cistern.calendarShift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Cistern.clockLimit' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.grantAge' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.westRoof' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.eastWarm' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.springWarm' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.hitCost' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.stepWindow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Cistern.risingGap' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.returnAway' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.returnCold' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.returnBounce' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.noLowBounce' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.reenter' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.beforeRight' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.loopTotals' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.loopReset' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.boundSums' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.pushOnce' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Cistern.noDelayedReturn' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.noEpochReplay' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.spanFinish' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.lateBill' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Cistern.waitDoor' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.grid0Check' does not depend on any axioms",
+  "'Cistern.exclude0' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.grid1Check' does not depend on any axioms",
+  "'Cistern.exclude1' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.grid2Check' does not depend on any axioms",
+  "'Cistern.exclude2' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.grid3Check' does not depend on any axioms",
+  "'Cistern.exclude3' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.grid4Check' does not depend on any axioms",
+  "'Cistern.exclude4' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.grid5Check' does not depend on any axioms",
+  "'Cistern.exclude5' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.direct' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.alternatives' depends on axioms: [propext, Quot.sound]",
+  "'Cistern.total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ ],
+ "cold": [
+  {
+   "days": 73,
+   "params": "jacketHh:108_31_320:1:",
+   "cleared": "Cleared 166483377 red 0 tainted 0 support 0 terminal 0",
+   "active": 73,
+   "cost": 13199984,
+   "peak": 668447,
+   "code": [
+    "5af0fa0db7085f9de8b3e2167ff1ffcd0346aa8cc2d00aa7ccefaab1c19cf499",
+    "2dc1fe643a8909488dca636743039f212a15281528bcc08154b2ad41bf85304d"
+   ],
+   "files": [
+    "d107a8c3a8616e1f3ef35db00d3614c6d16f47a790748feac681a8d5d5e257bd",
+    "f562e265c804b705c11fabfaa1f0e8e0422677a0ef1bf5bfa2fe7c9704b28ae0"
+   ]
+  },
+  {
+   "days": 53,
+   "params": "portR:88_31_320_1:1:",
+   "cleared": "Cleared 10087047 red 0 tainted 0 support 0 terminal 0",
+   "active": 43,
+   "cost": 913865,
+   "peak": 129277,
+   "code": [
+    "3371429ab19d10b38dee363ab3dd7cc8f41721052e5026dbb94d74e569b7a05a",
+    "6ba1c7c4d48f16bcb7c815767de7d3232560560b26fceb20bb7c563a0a4cece2"
+   ],
+   "files": [
+    "e9eb916c15111e5cd3e2f5e8d0c0751aa67148a8ca56237edab772448f78c971",
+    "ec7d228ca5ac2238dc6f970f7e7a0ca06dac12fdfc7e4290aeb2838f3331a565"
+   ]
+  }
+ ],
+ "front": {
+  "days": 34,
+  "params": "actual5:34_31_320_2:1:",
+  "cleared": "Cleared 69232732 red 0 tainted 0 support 0 terminal 0",
+  "active": 34,
+  "cost": 5436516,
+  "peak": 584342,
+  "code": [
+   "fdeb9222d8750aab519ddf0a11bd36efa7789cdcb8f19e92aa7d3a4d8d593b11",
+   "3ae26ba3bc0fdb16443568784d8ae0f2ca77881c7492f5cb1269a2e4b740cb11"
+  ],
+  "files": [
+   "33faf9643e04ac053ce0801620eedf09e5482ed9b9c495949bc87f7039aa9647",
+   "f27d26473284ce395d166dcb7604ea2b43651853cea7c347f65d600e64d02304"
+  ],
+  "digest": "d030b462f7379414b750054f0f710af02e049c91d7067203818f571b9b9982b8",
+  "receipts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   52,
+   511,
+   1591,
+   3008,
+   4810,
+   7096,
+   9558,
+   11172,
+   11862,
+   12874,
+   13848,
+   15339,
+   16326,
+   17148,
+   17490,
+   18028,
+   18655,
+   18834
+  ],
+  "total": 198202
+ },
+ "hot": [
+  {
+   "params": "tagD:actual5:19:20:104",
+   "rule": 16,
+   "first": 19,
+   "last": 20,
+   "read": 104,
+   "counts": [
+    198202,
+    4599,
+    1074625710,
+    11
+   ],
+   "code": [
+    "2f1be9a3a2a956b8b8f95f76f2217cc7b768d39407a4b9cb35d9b1164ed6ba06",
+    "3f887128a053af446731efda685a2cb046249fd5fb5e7978d0726814b1b67b16"
+   ],
+   "ledger": "c6b02b6277a5bf91c80478accffe38b39d8b021576c08ecc55b50a613dff0fbc",
+   "peak": 4253035,
+   "cost": 85233872,
+   "watch": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ],
+   "dates": 62,
+   "height": 959
+  },
+  {
+   "params": "tagE:actual5:21:29:104",
+   "rule": 0,
+   "first": 21,
+   "last": 29,
+   "read": 104,
+   "counts": [
+    198202,
+    102885,
+    899795613,
+    0
+   ],
+   "code": [
+    "28bec968d56ff3e88f5c761eed07a4120dbd7b6a37bccc0638569e3cf2910266",
+    "5ba852c4072d557a4d56dc445b93e7161f661b5960fc9edf163735bce09ed748"
+   ],
+   "ledger": "78a9be16b6e403b03f2a07d17a2f27f777800106ca5fe1472f884e6e8146cd35",
+   "peak": 3173108,
+   "cost": 63436581,
+   "watch": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "dates": 60,
+   "height": 958
+  }
+ ],
+ "ablation": {
+  "anchor": {
+   "params": "tagA:actual5:19:27:102",
+   "rule": 0,
+   "first": 19,
+   "last": 27,
+   "read": 102,
+   "counts": [
+    198202,
+    75819,
+    888869548,
+    0
+   ],
+   "code": [
+    "28bec968d56ff3e88f5c761eed07a4120dbd7b6a37bccc0638569e3cf2910266",
+    "5ba852c4072d557a4d56dc445b93e7161f661b5960fc9edf163735bce09ed748"
+   ],
+   "ledger": "4262721c41c286127a9dcc8f960f0a19403e0d1eeb2472ec66290679e3537b28",
+   "peak": 3166548,
+   "cost": 62858543,
+   "watch": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "dates": 60,
+   "height": 958
+  },
+  "tests": [
+   {
+    "code": "ef99c2a42dc9dc93733b979e898ee130abfaaa731a846dbcb3934cf515fd6111",
+    "file": "81eb5c84b5e40bf38bc1041b7fb3cc3b2a6c2e3e2d6137b334e0727aa2a1d3b4",
+    "end": "OK 198202 75819 75819 75819 950230785 0",
+    "prior": 66982883
+   },
+   {
+    "code": "af166a2b92c45c9c0f1baf82bf13238f25fcc2d5f2bf9944e3e4ce53e9a97436",
+    "file": "63e70986a6ec099480a71cbfde5af0917e62f34d9103ae3bb323b51e8bdbe319",
+    "end": "Goal 51 @30 276 78 0 0 12 5351 -4776 17400 -9600 0 0 0 0 3600 3600 0 0 0 9 0 0 0 30 0",
+    "prior": 57365657
+   }
+  ]
+ },
+ "tables": [
+  {
+   "V": 240,
+   "length": 8,
+   "cost": 36,
+   "inc": [
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    3768,
+    3535,
+    3301,
+    3068,
+    2835,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668
+   ],
+   "max": 1018019,
+   "min": 899491,
+   "data": "def450952074bc4bad686bee2392a6a3ed2af19246d1992dd3d96e7fed858ee5"
+  },
+  {
+   "V": 240,
+   "length": 10,
+   "cost": 35,
+   "inc": [
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    3768,
+    3535,
+    3301,
+    3068,
+    2835,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668
+   ],
+   "max": 1016871,
+   "min": 900629,
+   "data": "bfd59d438f01518ded3921079aa38ef2f50bb35b23baef085b101850053a5991"
+  },
+  {
+   "V": 240,
+   "length": 12,
+   "cost": 34,
+   "inc": [
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    4001,
+    3768,
+    3535,
+    3301,
+    3068,
+    2835,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668
+   ],
+   "max": 1016869,
+   "min": 900631,
+   "data": "adc8bc521a516dd33916e8d501cc1086e6b2b82f941e9d98d03f9d8fc9804c97"
+  },
+  {
+   "V": 290,
+   "length": 14,
+   "cost": 28,
+   "inc": [
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4601,
+    4368,
+    4135,
+    3901,
+    3668,
+    3435,
+    3201,
+    2968,
+    2735,
+    2668,
+    2668,
+    2668,
+    2668
+   ],
+   "max": 1015803,
+   "min": 901655,
+   "data": "5d7b8384d8d70afe312859447bf0a1ff50c10f674a5d6039ccb147b41855e4a3"
+  },
+  {
+   "V": 290,
+   "length": 10,
+   "cost": 30,
+   "inc": [
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4601,
+    4368,
+    4135,
+    3901,
+    3668,
+    3435,
+    3201,
+    2968,
+    2735,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668
+   ],
+   "max": 1017637,
+   "min": 899863,
+   "data": "6230fa0017b0d49a4feceab4b9687b4380f0daf8248cfe9705f6a77d434c6790"
+  },
+  {
+   "V": 290,
+   "length": 7,
+   "cost": 32,
+   "inc": [
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4835,
+    4601,
+    4368,
+    4135,
+    3901,
+    3668,
+    3435,
+    3201,
+    2968,
+    2735,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668,
+    2668
+   ],
+   "max": 1016682,
+   "min": 900961,
+   "data": "6cc5a179a19839227cb9860da516adee883f0ee76b5d923ff893414775e7ad77"
+  }
+ ],
+ "clocks": {
+  "control": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+  "schedules": [
+   28,
+   28,
+   28,
+   28,
+   30,
+   30,
+   30,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "delays": [
+   1668,
+   "5047b288eb50cdbe1be589e4b2951b435b1bd768c49a672a1ed1ccee0ed1682e"
+  ],
+  "late": [
+   12940,
+   38
+  ],
+  "reset": [
+   15940,
+   23
+  ],
+  "shifts": 84935
+ },
+ "tests": [
+  {
+   "title": "faithful",
+   "source": "f0fdf8f06f830eb2d4721d68cbdc56e9ad3e6c053b8b0bc43ea11473012b2789",
+   "outputs": [
+    [
+     0,
+     "covered 21 52 90 31 4069"
+    ],
+    [
+     0,
+     "covered 42 38 76 85 3686"
+    ]
+   ]
+  },
+  {
+   "title": "expire one early",
+   "source": "678d20783e5aac641c319caaed63c945ca4c82b27ee2a32128cdc70fbe2512c9",
+   "outputs": [
+    [
+     8,
+     "absent 42 18 98 at 116 191"
+    ]
+   ]
+  },
+  {
+   "title": "forbid lateral squish release",
+   "source": "9419e241909b808b2f1e1b7fb3c9ed713709ea74778df8d3b99f76bfe188592d",
+   "outputs": [
+    [
+     8,
+     "absent 42 28 13 at 124 156"
+    ]
+   ]
+  },
+  {
+   "title": "lose carried rise",
+   "source": "85ae627456cd7228f6c568ddd03235ce41827e3bc8fe543435dee8d3969a5b5d",
+   "outputs": [
+    [
+     8,
+     "absent 42 20 56 at 117 182"
+    ]
+   ]
+  },
+  {
+   "title": "shorten stored lift",
+   "source": "68efa3941a2956bed2d013590327ea0ef831e4c34453e1010bc38e015175a2eb",
+   "outputs": [
+    [
+     8,
+     "absent 21 47 79 at 211 83"
+    ],
+    [
+     0,
+     "covered 42 38 76 85 3686"
+    ]
+   ]
+  }
+ ],
+ "files": {
+  "cash.lean": "488094e81bc6d94bddc538b2e20d44f272e2cd95a5582ec3e2f3b410fb6dcdb6",
+  "cbase.py": "f48d2bc6a7ee55ba65e57b8f062a3ab259b780878572f752e3beb5ecd54b202c",
+  "cearly.py": "e4a6f06425cd0aa72bc2b41829eb57de4bedd3918b35dedc2f0c101ae544bf96",
+  "ceast.py": "465863b36f3ce9e59741da0c6ecaac3cddcf1371a29768fc692c09a86d2dfa41",
+  "cempty.py": "6bb84ebe5fb06902016a2e8d5d0b67f5498c0fdc3e17aa53627053ee0285b8f4",
+  "cengine.py": "fc0f2d82f931d28fafb4579f630246a2fb21c68c8a911923c8bba06c6e04ac69",
+  "cfacts.py": "c59613342d36ffd920a1e4aa7e7deb414cb3bcf968db95e882b501f5449b5479",
+  "cfee.py": "b487c403d8091e50e5ee9a82879de617811cb9fa0c9c609c9f63acd678e5717b",
+  "cfeesolo.py": "2dc118126134eaef56788f42d7bb7ed25abad16edd14841a0b72872b3cbd26a5",
+  "CHECKS.md": "a9d0362b369f68ba4f9104d03df82adcc522c3b38822f8b29036b72d674ef43b",
+  "Cistern.lean": "06bcfd78b551132ce2d879704bc5b5bc158814656eba18c5e9e07821fb4fba36",
+  "ckernel.py": "c088cf2b8fd58584b71efa7c5ee88b203847706e5a7096a43562619f6bc432d8",
+  "clatch.py": "30403122077d8ed181c123cf181b800f8649aafa2fe9af164410b1b45f61a88f",
+  "clead.py": "fea3f7bc17b4ff713f134eb25a106b9e5789c2c22547b097d841d547832a1e93",
+  "clock.cc": "e6f0380af0bdee46667df28f03298fc4e5687d221ee979287dae7a0769a52222",
+  "cloose.py": "153fe10b193acc6a901e38aa1910becde6c98b7e26cc7affdc1c14ab988d058d",
+  "cmovie.py": "7c460e0b35004f17fe8ebfca1583cf637dc0533aa32cfb0bc2aff8fef131c71c",
+  "cnegative.py": "4fa361cce535be7c22d186716ba64cf19f51026f73e717102bb4db47a7e6f7b4",
+  "cpeak.py": "06dd6f96f89e489aeb26880054815e1810ce11b5aa1a8cdfa2738649a0e7b26c",
+  "cpilot.cc": "d82c719918d092df1108daf9e4ce10961abc1d3cd4f14f719c1abd9866a9c5c0",
+  "cpress.cc": "fd75ccc5192a351a782f65bdda98e44c24a9123dc3f1e23e3426cf8e89d67ba0",
+  "croot.py": "6f919602eb26f34194d1fe481f7e602eb016d816be32b020c3832ae2ca8f5c66",
+  "cshaft.py": "38c55b686018ae1194556e7075a4abfd1ed1a5f1f8b48b1c6bb1e60d32068062",
+  "csift.cc": "6455bb0c97c53977a1e414ebb3b6e36bd8656d9913cf3e3a235d6a2ac1959b61",
+  "ctag.py": "74e0b91e4500b308547e7e637ac9d92284d93aac1b165dc434d70b755878dd5d",
+  "ctest.cc": "c8ab8da73fb7d56de4c199d6a410a4151316e724b1fde90caa2b00f788b0d05b",
+  "ctoll.py": "82204e9aafa512ac3d774b0fe7af5ac7ea8e244256a4b32e1ba351659f897ddc",
+  "ctrial.py": "ff93a049c05237d6dbce11ef22331e7cd11668a36e4e17e967378e683af4c7fd",
+  "cverify.py": "39779cb9a24d9503b9c841e6db9f446d3b630670c33572358eb5ec7516462ec4",
+  "HEIGHT.md": "b0ab3aea6c10eac6f776235c572f038e8ef9c0ce48e26830b4b9cec7878569be",
+  "intake-first.log": "f2bc87c1ec32977344794a4e9220401c6c461604ba401b10616d9f972669ee47",
+  "lean-1798283670183232600.log": "403ab469ebf3383313e84a0d45bbe852a4d9bd9d473983d29460f3b6294710be",
+  "MOVE.md": "ee1321d8440bf733536f48a5e50c15a0275b9f19e41927be50eb9e2887479f4d",
+  "movie.json": "f7d1fc6be68a02f44be2f9048e153d21f101ff2c30dc2579e2ac7b5802c7dd45",
+  "pilot-first.log": "0c22a8734eafd52df6d7a27bf246eac4f099d2bda765b3adc72f8672536a4609",
+  "README.md": "2d6bf54f3a2a928a6fe61b02d24917760db8e6026a3c24620f85cd467e49d22b",
+  "Steps.lean": "705cc3207555fa64d73610f012a12f522afa1a372546cb7e95cef82706bc99ec",
+  "verify_cistern.py": "ec8d1a42ee5f431a0f639a0c683598233d1592001067bb12bcd77e85f1396ef8",
+  "width.py": "aa3ed41574b4d46cb39781c00252132256b274c699b6adfe9de1ddc5a930e9b5",
+  "work/film-1798282713250938100.json": "7807b03dce4d23ec26415a514b30f8d184568c50dab919bc63f0e486e1c17e67",
+  "work/pineA-1798282378648723700.log": "4d5adda163d0c40c73524bcda9ddd412559c13df9fa54dee98f4c2760b94ae81",
+  "work/pineA-1798282438511774600.log": "175737848b0dbbbf627f5f27e7b54f4821c96f1be5b85fbc81aa3077c7c78101",
+  "work/sealB-1798282786057270700.log": "2f9630f2e2cc48db731f583cdf8ab7e3186795e4b6b8018d8945045368de654e",
+  "work/slitB-1798281513341374000.log": "486c9438815b7eed291546989d4a0841c98adf31bf9fac717ed8a28cd79c5b16",
+  "work/warmA-1798281148132647300.log": "26500d12ac485409a36f65ec5ca22989800aefa215c152a41c71f310a1b41efc",
+  "work/warmA-1798281182847272500.log": "37288a96d6951297c0e1c474a60bb958b7677288249dd58365c76b8019afef1c",
+  "work/widthA-1798281219310290600.log": "e711681c0eac591901ffa2c19e2f7dc655f19c23072ec8de28ae816bfd7b690f",
+  "work/widthB-1798282512187719000.log": "574437b518c769458838a12a50d38ec0cfe78067743915465b22efe10ef3e541"
+ },
+ "gameAdvanced": false,
+ "bill": {
+  "first6": 772,
+  "toK": 157,
+  "mid": 854,
+  "first9": 1626,
+  "segment": [
+   191,
+   163
+  ],
+  "fork": [
+   1817,
+   1789
+  ],
+  "upper": 2887,
+  "optimal": false,
+  "after9": [
+   882,
+   950
+  ],
+  "lower": 2508,
+  "west": 2576,
+  "ms": 42636,
+  "westMs": 43792,
+  "gap": 379,
+  "first3": 262,
+  "first4": 394,
+  "first3b": 509,
+  "first5": 627
+ },
+ "official": [
+  [
+   "1",
+   "2",
+   120,
+   120,
+   0
+  ],
+  [
+   "2",
+   "4",
+   274,
+   287,
+   13
+  ],
+  [
+   "4",
+   "5",
+   233,
+   250,
+   17
+  ],
+  [
+   "5",
+   "6",
+   145,
+   161,
+   16
+  ],
+  [
+   "6",
+   "7",
+   511,
+   620,
+   109
+  ],
+  [
+   "7",
+   "9",
+   343,
+   399,
+   56
+  ],
+  [
+   "9",
+   "10a",
+   191,
+   235,
+   44
+  ],
+  [
+   "10a",
+   "11",
+   199,
+   226,
+   27
+  ],
+  [
+   "11",
+   "12",
+   169,
+   186,
+   17
+  ],
+  [
+   "12",
+   "end",
+   276,
+   350,
+   74
+  ],
+  [
+   "end",
+   "registered",
+   47,
+   53,
+   6
+  ]
+ ],
+ "branches": [
+  145,
+  155,
+  148,
+  148
+ ],
+ "contrast": [
+  134,
+  136,
+  136,
+  145,
+  145
+ ],
+ "prior": {
+  "first6": 761,
+  "toK": 157,
+  "mid": 854,
+  "first9": 1615,
+  "segment": [
+   191,
+   163
+  ],
+  "fork": [
+   1806,
+   1778
+  ],
+  "upper": 2887,
+  "optimal": false,
+  "after9": [
+   882,
+   950
+  ],
+  "lower": 2497,
+  "west": 2565,
+  "ms": 42449,
+  "westMs": 43605,
+  "gap": 390,
+  "first3": 262,
+  "first4": 394,
+  "first3b": 509,
+  "first5": 627
+ },
+ "arms": [
+  [
+   882,
+   939,
+   1044,
+   1067,
+   1050,
+   1229,
+   1032
+  ],
+  [
+   950,
+   1007,
+   1112,
+   1003,
+   986,
+   1165,
+   968
+  ]
+ ],
+ "recorded": "ccc38646551e81f431479eced52a14a3553987b88c043a93ed386fa7122ae110"
+}

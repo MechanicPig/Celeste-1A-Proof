@@ -1,0 +1,226 @@
+{
+ "mapSHA": "f89528ce48a6fc00dd3f2573d33867888a11653f9975b4ef6b042ddeebb61edf",
+ "sourceBasis": {
+  "Level": "7ac4f431a5e168f140abde4989cfc3c21753e5a05406dd4de08593aeba9f0084",
+  "MapData": "635586e14b5916426a6bb60551cbdb010698cb728f9147f279ffe0cd4e64c552",
+  "LevelData": "ebe97731f8c9beadcb97a3483d486d33be0693f9c0634d8f42223528320f0ce7",
+  "Player": "25d9229130b3c83b3bd207389254944f98ae4ef8fc257e8eb23be13732c5907a",
+  "HeartGem": "a6d56fece979bd70b33dccb0e691ed558767273d8561945021730a4547b23635",
+  "EventTrigger": "d1149a768ce009aaaa0a9bbd080a43bf5f2a237183ab999f1b1b078c6d7709a6",
+  "CS01_Ending": "bd3075192f3aa562367c2c8e91a507768e120645cc86db5978f5400f15cc936e",
+  "Cassette": "6a2ed34eef11539263139d332db424ed2e468e2810a1f52f1cbb06ffa2e01a04",
+  "ForsakenCitySatellite": "aeeccbebc8399084d9d17cdaab0054ad96fac9ef4b94451ebb45c6494a9a87d0",
+  "ChangeRespawnTrigger": "49664bfd7fe8aa2f85235e16e07cc6d292eb92b029ea2fc89c188e1f97d79afd",
+  "LevelExit": "842c37ec0b49e11e50396e64829258d338b092e8f724701de182aa340a8c1056",
+  "NPC01_Theo": "30de0ff468e25b610e214ccd5c1b7b28158a632f30ecea8f88b330aba891ad0f",
+  "GoldBerryCollectTrigger": "8175cd65030fe0d3a8e57c677eb3d2dccfccd3a2f9759313878f0abbc227869d",
+  "Strawberry": "93399f22c361e88929f96cf37d97eb9ceac01e7e08c8c69e8d99922c095b9d5b"
+ },
+ "rooms": 38,
+ "spawns": 66,
+ "types": [
+  "birdForsakenCityGem",
+  "bonfire",
+  "cassette",
+  "cassetteBlock",
+  "checkpoint",
+  "coverupWall",
+  "crumbleBlock",
+  "dashBlock",
+  "fakeWall",
+  "fallingBlock",
+  "flutterbird",
+  "goldenBerry",
+  "jumpThru",
+  "lightbeam",
+  "memorial",
+  "memorialTextController",
+  "npc",
+  "refill",
+  "spikesDown",
+  "spikesLeft",
+  "spikesRight",
+  "spikesUp",
+  "spring",
+  "strawberry",
+  "wire",
+  "zipMover"
+ ],
+ "triggerTypes": [
+  "cameraOffsetTrigger",
+  "cameraTargetTrigger",
+  "changeRespawnTrigger",
+  "eventTrigger",
+  "goldenBerryCollectTrigger"
+ ],
+ "special": {
+  "goldenBerry": [
+   [
+    "1",
+    {
+     "type": "goldenBerry",
+     "id": 12,
+     "x": 20,
+     "y": 112
+    }
+   ]
+  ],
+  "cassette": [
+   [
+    "11z",
+    {
+     "type": "cassette",
+     "id": 12,
+     "x": 3264,
+     "y": -2608,
+     "nodes": [
+      [
+       3112,
+       -2560
+      ],
+      [
+       3328,
+       -2504
+      ]
+     ]
+    }
+   ]
+  ],
+  "npc": [
+   [
+    "6zb",
+    {
+     "type": "npc",
+     "id": 18,
+     "x": 760,
+     "y": -1056,
+     "attrs": {
+      "npc": "theo_01_campfire"
+     }
+    }
+   ]
+  ],
+  "memorialTextController": [
+   [
+    "end",
+    {
+     "type": "memorialTextController",
+     "id": 4,
+     "x": 3944,
+     "y": -3120
+    }
+   ]
+  ],
+  "birdForsakenCityGem": [
+   [
+    "s1",
+    {
+     "type": "birdForsakenCityGem",
+     "id": 14,
+     "x": 1160,
+     "y": -1592,
+     "nodes": [
+      [
+       1072,
+       -1568
+      ],
+      [
+       1168,
+       -1520
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "firstDoorPotential": {
+  "1": 0,
+  "10": 7,
+  "10a": 7,
+  "10z": 6,
+  "10zb": 6,
+  "11": 7,
+  "11z": 6,
+  "12": 7,
+  "12a": 7,
+  "12z": 6,
+  "2": 1,
+  "3": 2,
+  "3b": 4,
+  "4": 3,
+  "5": 4,
+  "5a": 4,
+  "5z": 3,
+  "6": 4,
+  "6a": 4,
+  "6b": 4,
+  "6c": 4,
+  "6z": 4,
+  "6zb": 3,
+  "7": 5,
+  "7a": 5,
+  "7z": 4,
+  "7zb": 3,
+  "8": 6,
+  "8b": 6,
+  "8z": 5,
+  "8zb": 5,
+  "9": 7,
+  "9b": 7,
+  "9c": 7,
+  "9z": 6,
+  "end": 8,
+  "s0": 4,
+  "s1": 4
+ },
+ "relaxedPath": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "s1",
+  "7",
+  "10zb",
+  "10a",
+  "end"
+ ],
+ "relaxedNeighborsOfEnd": [
+  "10a",
+  "12a",
+  "9b",
+  "9c"
+ ],
+ "requiredFirstDiscoveries": 8,
+ "non12aUpwardRiseStrictlyGreaterIfPreviousTopClamped": {
+  "10a": 576,
+  "9b": 800,
+  "9c": 800
+ },
+ "conservativeInteriorUpdatesEach": 37,
+ "chapterLower": 296,
+ "conditionalOnly_verticalGap140": {
+  "doors": 16,
+  "path": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "3b",
+   "5",
+   "6",
+   "6a",
+   "s0",
+   "7a",
+   "8b",
+   "9",
+   "10",
+   "11",
+   "12",
+   "12a",
+   "end"
+  ],
+  "endSources": [
+   "12a"
+  ]
+ }
+}

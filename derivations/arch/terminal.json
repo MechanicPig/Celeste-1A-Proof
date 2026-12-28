@@ -1,0 +1,471 @@
+{
+ "hot": {
+  "mode": "plain",
+  "lower": 47,
+  "args": [
+   46,
+   6,
+   0,
+   0,
+   1
+  ],
+  "roots": [
+   [
+    3892,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3893,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3894,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3895,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3896,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3897,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3898,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3899,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3900,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3901,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3902,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3903,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3904,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3905,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3906,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3907,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3908,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "solver": "ada1e72675b303ee214ac440d05b559ab9848c599760d620c38b6238366ea2f8",
+  "flags": [
+   "-std=c++20",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-ffp-contract=off",
+   "-O3",
+   "-march=native"
+  ],
+  "inputSHA": "7728e1aeb19f174aad43f9c219de7a7d3c12622cf54f76d9491f75281696b13e",
+  "records": [
+   "1 first 41 cells 12111068 peak 773351 keep 1784967 visits 614976246 accepted 922558398 digest 9054289924278614016 traced 0",
+   "2 first 45 cells 6241039 peak 471687 keep 518969 visits 178072782 accepted 361252068 digest 10511412627747779948 traced 0",
+   "3 first 46 cells 1067030 peak 79166 keep 305711 visits 21847793 accepted 106313579 digest 6273379602495749512 traced 0",
+   "4 first 0 cells 498209 peak 45232 keep 0 visits 3848281 accepted 22164924 digest 0 traced 0"
+  ]
+ },
+ "far": {
+  "mode": "plain",
+  "lower": 50,
+  "args": [
+   50,
+   6,
+   0,
+   0,
+   1
+  ],
+  "roots": [
+   [
+    3898,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3899,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3900,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3901,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3902,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3903,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3904,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3905,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3906,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3907,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3908,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "solver": "ada1e72675b303ee214ac440d05b559ab9848c599760d620c38b6238366ea2f8",
+  "flags": [
+   "-std=c++20",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-ffp-contract=off",
+   "-O3",
+   "-march=native"
+  ],
+  "inputSHA": "b497a065dea0c156262573b4552fc6ea3839603d8f221fb2bcb4b59d9fbca1c1",
+  "records": [
+   "1 first 43 cells 14415660 peak 825154 keep 3385580 visits 695887948 accepted 1111915025 digest 16204981511044043776 traced 0",
+   "2 first 48 cells 13110732 peak 802664 keep 3582142 visits 344458992 accepted 856186133 digest 2319797801453705210 traced 0",
+   "3 first 48 cells 8007433 peak 593654 keep 2146916 visits 184297440 accepted 478486568 digest 1632483292007795444 traced 0",
+   "4 first 49 cells 5747490 peak 393771 keep 2405604 visits 90746161 accepted 382760909 digest 7613288524173130526 traced 0",
+   "5 first 50 cells 15791412 peak 1900998 keep 53257 visits 247045289 accepted 2728617996 digest 13791604222552638494 traced 0"
+  ]
+ },
+ "wk": {
+  "mode": "disc",
+  "lower": 48,
+  "args": [
+   47,
+   7,
+   3897,
+   18,
+   1
+  ],
+  "roots": [
+   [
+    3897,
+    18,
+    0,
+    -1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "solver": "2b58c9125254c2b9f5db955353b74e36db9c6ba8770ad3caccae0637988b86fa",
+  "flags": [
+   "-std=c++20",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-ffp-contract=off",
+   "-O3",
+   "-march=native"
+  ],
+  "inputSHA": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "records": [
+   "1 first 44 cells 10605424 peak 717883 keep 1073603 visits 566213909 accepted 815697141 digest 6530022232153195520 traced 0",
+   "2 first 0 cells 2880952 peak 238033 keep 0 visits 34206437 accepted 92727884 digest 0 traced 0"
+  ]
+ },
+ "r94": {
+  "mode": "reset",
+  "lower": 52,
+  "args": [
+   51,
+   7,
+   3894,
+   0,
+   1
+  ],
+  "roots": [
+   [
+    3894,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "solver": "19f8051d35c562ab43bdde1f0c8e5493a7d55f1ae4e477b08ee3f7c3c405d47d",
+  "flags": [
+   "-std=c++20",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-ffp-contract=off",
+   "-O3",
+   "-march=native"
+  ],
+  "inputSHA": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "records": [
+   "1 first 43 cells 13507281 peak 795150 keep 3515265 visits 1112621198 accepted 1836781005 digest 6410562809858675712 traced 0",
+   "2 first 48 cells 12281238 peak 710261 keep 5085974 visits 476148587 accepted 1100232586 digest 11974112459464448042 traced 0",
+   "3 first 49 cells 12866702 peak 1177047 keep 2176040 visits 438210718 accepted 550993465 digest 17065347015331914455 traced 0",
+   "4 first 49 cells 5954202 peak 466999 keep 2325736 visits 215220377 accepted 348855775 digest 17404735819717735632 traced 0",
+   "5 first 51 cells 10719827 peak 1021022 keep 2474524 visits 262065045 accepted 662835636 digest 654500053607044490 traced 0",
+   "6 first 0 cells 11946377 peak 2148177 keep 0 visits 141675614 accepted 1656821882 digest 0 traced 0"
+  ]
+ },
+ "r95": {
+  "mode": "reset",
+  "lower": 52,
+  "args": [
+   51,
+   7,
+   3895,
+   0,
+   1
+  ],
+  "roots": [
+   [
+    3895,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "solver": "19f8051d35c562ab43bdde1f0c8e5493a7d55f1ae4e477b08ee3f7c3c405d47d",
+  "flags": [
+   "-std=c++20",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-ffp-contract=off",
+   "-O3",
+   "-march=native"
+  ],
+  "inputSHA": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "records": [
+   "1 first 44 cells 12251951 peak 753066 keep 2678453 visits 1034676043 accepted 1644833500 digest 17744059076877804544 traced 0",
+   "2 first 49 cells 7612040 peak 528401 keep 651536 visits 284131997 accepted 410184451 digest 9455438421956266824 traced 0",
+   "3 first 51 cells 1158035 peak 108545 keep 296640 visits 20398043 accepted 18168266 digest 13329959798763724090 traced 0",
+   "4 first 51 cells 931099 peak 76341 keep 93975 visits 28866788 accepted 35987913 digest 455852345893608766 traced 0",
+   "5 first 0 cells 327694 peak 35206 keep 0 visits 3082764 accepted 6006004 digest 0 traced 0"
+  ]
+ },
+ "r02": {
+  "mode": "reset",
+  "lower": 52,
+  "args": [
+   51,
+   7,
+   3902,
+   0,
+   1
+  ],
+  "roots": [
+   [
+    3902,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "solver": "19f8051d35c562ab43bdde1f0c8e5493a7d55f1ae4e477b08ee3f7c3c405d47d",
+  "flags": [
+   "-std=c++20",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-ffp-contract=off",
+   "-O3",
+   "-march=native"
+  ],
+  "inputSHA": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "records": [
+   "1 first 47 cells 7932830 peak 636046 keep 568229 visits 700859202 accepted 990137697 digest 5127502857110334464 traced 0",
+   "2 first 51 cells 1458889 peak 165764 keep 26888 visits 41838226 accepted 46192416 digest 14540534408957665299 traced 0",
+   "3 first 0 cells 41402 peak 4590 keep 0 visits 253611 accepted 183320 digest 0 traced 0"
+  ]
+ }
+}

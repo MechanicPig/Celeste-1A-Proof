@@ -1,0 +1,517 @@
+{
+  "name": "archway10",
+  "witness": "0fbe70959d1ba83231c9cd1e2f0ba36bae9e024cd033462f886ac18f622f49af",
+  "tasks": {
+    "alpineb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/alpineb.cpp",
+        "id": "04aee691ecc0ecebed50ccd37a72d57a10e925fb204957c8e3031047a2bc0015"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/alpineb.out",
+        "id": "5d3cb0c62a964aa7dcf287c44b57cfce4473c850394319371d058c177ddd7792"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/02b46370142d62d4ac460dd1f485256724c5f60361e52f56a1eeed8ac9461e2f.lx",
+          "id": "02b46370142d62d4ac460dd1f485256724c5f60361e52f56a1eeed8ac9461e2f",
+          "lens": 169,
+          "stamps": 5455025,
+          "size": 21820776,
+          "compressed": "4c1b67017648e2bf4c351b3ac8d223d05dada0ce3b92e4f18a11abb726840e12"
+        },
+        "keep": {
+          "file": "tables/3ec183bb1d739a47e42305ce2e91172ef2c6e05c940b38404adaa0454536afeb.lx",
+          "id": "3ec183bb1d739a47e42305ce2e91172ef2c6e05c940b38404adaa0454536afeb",
+          "lens": 169,
+          "stamps": 9767132,
+          "size": 39069204,
+          "compressed": "2a07379619eb0d8f7e5502547e30957af6506bc870357c3dd42f13c8acf83c2f"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "silverb"
+      ],
+      "days": 169,
+      "role": "colour"
+    },
+    "dew": {
+      "kernel": {
+        "file": "derivations/archway10/checks/dew.cpp",
+        "id": "b5b434fe83e7d8baa4b1bc96b1c72dad63fb794e38ced661a11fbb9c36770468"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/dew.out",
+        "id": "73225ed0ff5b5739d593fe605dec85662d26cb70e08bd79d7d05c86beda8c35c"
+      },
+      "inputs": {
+        "keep": {
+          "file": "tables/fd861629909db2f0efeacdf458d8339c2812a6da2aa205f3c24e08ca80ec33f6.lx",
+          "id": "fd861629909db2f0efeacdf458d8339c2812a6da2aa205f3c24e08ca80ec33f6",
+          "lens": 169,
+          "stamps": 3849541,
+          "size": 15398840,
+          "compressed": "1a7d9a8c2c157a63ef176516ef8b17a1a86b9886c7b0a7c54631e0082774e67e"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "-",
+        "keep",
+        "1",
+        "169",
+        "a",
+        "b"
+      ],
+      "flags": [],
+      "requires": [
+        "irisbb"
+      ],
+      "days": 169,
+      "role": "closed"
+    },
+    "irisbb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/irisbb.cpp",
+        "id": "d83d1809805688af7ac62a7a761c8af47bac3b8fcccff66379637d88f8ab80e5",
+        "pad": {
+          "153": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/irisbb.out",
+        "id": "092b1a7a17ae81d71da61be68fd30c986b5f2fafd57b4e43978d5afde8cbcf1d"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/fd861629909db2f0efeacdf458d8339c2812a6da2aa205f3c24e08ca80ec33f6.lx",
+          "id": "fd861629909db2f0efeacdf458d8339c2812a6da2aa205f3c24e08ca80ec33f6",
+          "lens": 169,
+          "stamps": 3849541,
+          "size": 15398840,
+          "compressed": "1a7d9a8c2c157a63ef176516ef8b17a1a86b9886c7b0a7c54631e0082774e67e"
+        },
+        "keep": {
+          "file": "tables/57b466f4ef30877f57ea2a5f0087e847f47ea822722eb714808bac0026233de0.lx",
+          "id": "57b466f4ef30877f57ea2a5f0087e847f47ea822722eb714808bac0026233de0",
+          "lens": 169,
+          "stamps": 4510385,
+          "size": 18042216,
+          "compressed": "9a2cd44951e9fa88b829dabdcc0e693c714fdd62a76c621fb1c235806d531a8b"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "keep",
+        "1",
+        "169",
+        "a",
+        "b"
+      ],
+      "flags": [],
+      "requires": [
+        "rimeb"
+      ],
+      "days": 169,
+      "role": "colour"
+    },
+    "ladder": {
+      "kernel": {
+        "file": "derivations/archway10/checks/ladder.cpp",
+        "id": "716a52b07bc5d0e5b0121e68514b622588d837df4f6f91cae6ededd908baaba0"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/ladder.out",
+        "id": "b97be4107e7eaf78d4086a8585c3c1c116e9535d6059ed1f8a139ed1fb43dd27"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "45",
+        "0",
+        "0",
+        "-",
+        "-",
+        "1",
+        "45",
+        "a",
+        "b"
+      ],
+      "flags": [],
+      "days": 45,
+      "role": "closed"
+    },
+    "low": {
+      "kernel": {
+        "file": "derivations/archway10/checks/low.cpp",
+        "id": "386c0bcfa0e232fb52f37d55feaf6e9b1feb6e3c81a1128cf149daab216250be"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/low.out",
+        "id": "b97be4107e7eaf78d4086a8585c3c1c116e9535d6059ed1f8a139ed1fb43dd27"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "45",
+        "0",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 45,
+      "role": "closed"
+    },
+    "mistb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/mistb.cpp",
+        "id": "e5c9b1f08dc7d8176fc8efe4dcac135b1b0584e458d15c8cc20f4c6e03430006"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/mistb.out",
+        "id": "fe0e4a44c2fea6b26bc5167a7d70914d463a177beffc6cb4c536ce76b31197ee"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/3895d895276eb0ef5ca9b7826bb3ce89ce144f295d6b6ce52151227d24c47e77.lx",
+          "id": "3895d895276eb0ef5ca9b7826bb3ce89ce144f295d6b6ce52151227d24c47e77",
+          "lens": 169,
+          "stamps": 33284344,
+          "size": 133138052,
+          "compressed": "512c29b56aecf644ab91957ba795e5233a2919be20416a426d6055b9d9c4f895"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "-"
+      ],
+      "flags": [],
+      "days": 169,
+      "role": "colour"
+    },
+    "ribb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/ribb.cpp",
+        "id": "e746d3ccec160624a7a2ee18ac082d9ddd5d24bbba59346fdda40bd4ebcdc3e5"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/ribb.out",
+        "id": "1d6dd564fa0edea83edf998f28852cc6d2f378ef493dc2eb40b81301139f35ee"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/7707a57392c57da66f1fce667b630bbf273c5ed8a493560d6ad31a92a933f8c7.lx",
+          "id": "7707a57392c57da66f1fce667b630bbf273c5ed8a493560d6ad31a92a933f8c7",
+          "lens": 169,
+          "stamps": 19134768,
+          "size": 76539748,
+          "compressed": "f743859b9b128e218ec41c5cdc8e1142ac4f91536f17c75514b7aa6c646cc94b"
+        },
+        "keep": {
+          "file": "tables/213a0767227b7fa261c654c340ff2e3265c87e1c2d6c46746e0e85b2ef92aba6.lx",
+          "id": "213a0767227b7fa261c654c340ff2e3265c87e1c2d6c46746e0e85b2ef92aba6",
+          "lens": 169,
+          "stamps": 29188532,
+          "size": 116754804,
+          "compressed": "a0be6d24d945b02bc50d9300da07b1e33f105372634391122c2ce47a6182ffa3"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "velvetb"
+      ],
+      "days": 169,
+      "role": "colour"
+    },
+    "rimeb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/rimeb.cpp",
+        "id": "3fbff8e5d6ba2caea9457d9e09fb9a6f74acadc7adeb2ad5d7c2b8b7a606d516",
+        "pad": {
+          "153": 4
+        }
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/rimeb.out",
+        "id": "0364fcc7f56ef54cf6fed292def7671f663bacfe760e98e81ff183589292b762"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/57b466f4ef30877f57ea2a5f0087e847f47ea822722eb714808bac0026233de0.lx",
+          "id": "57b466f4ef30877f57ea2a5f0087e847f47ea822722eb714808bac0026233de0",
+          "lens": 169,
+          "stamps": 4510385,
+          "size": 18042216,
+          "compressed": "9a2cd44951e9fa88b829dabdcc0e693c714fdd62a76c621fb1c235806d531a8b"
+        },
+        "keep": {
+          "file": "tables/02b46370142d62d4ac460dd1f485256724c5f60361e52f56a1eeed8ac9461e2f.lx",
+          "id": "02b46370142d62d4ac460dd1f485256724c5f60361e52f56a1eeed8ac9461e2f",
+          "lens": 169,
+          "stamps": 5455025,
+          "size": 21820776,
+          "compressed": "4c1b67017648e2bf4c351b3ac8d223d05dada0ce3b92e4f18a11abb726840e12"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "keep",
+        "1",
+        "169",
+        "a",
+        "b"
+      ],
+      "flags": [],
+      "requires": [
+        "alpineb"
+      ],
+      "days": 169,
+      "role": "colour"
+    },
+    "silverb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/silverb.cpp",
+        "id": "de0b5c0ad83d6ccc3c833e623253911da74439cf6c161f7702bdba447e540d55"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/silverb.out",
+        "id": "128873cf2b565e52294f4050a88be1e74944b236ff6382750cd24f07380bbc6d"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/3ec183bb1d739a47e42305ce2e91172ef2c6e05c940b38404adaa0454536afeb.lx",
+          "id": "3ec183bb1d739a47e42305ce2e91172ef2c6e05c940b38404adaa0454536afeb",
+          "lens": 169,
+          "stamps": 9767132,
+          "size": 39069204,
+          "compressed": "2a07379619eb0d8f7e5502547e30957af6506bc870357c3dd42f13c8acf83c2f"
+        },
+        "keep": {
+          "file": "tables/dabd12d8b4c8478645ea9cee0d8d12bf966dd7c184adade94f2e721e00c4abf1.lx",
+          "id": "dabd12d8b4c8478645ea9cee0d8d12bf966dd7c184adade94f2e721e00c4abf1",
+          "lens": 169,
+          "stamps": 15231757,
+          "size": 60927704,
+          "compressed": "9288ff6d98c4a7b081ec2eb029f3379b62d2c27d1ea853097587d2d82275f5f7"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "weaveb"
+      ],
+      "days": 169,
+      "role": "colour"
+    },
+    "startR": {
+      "kernel": {
+        "file": "derivations/archway10/checks/startR.cpp",
+        "id": "3f556ab67df9ddd3aa267b791da3e909d7cad357243a7f689ea416c41a6077c4"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/startR.out",
+        "id": "a995c1aea98c391f2076f922c55d37713e2187e0fa6ec11bb5fd2f6ce13ec8ee"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "143",
+        "64",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 143,
+      "role": "closed"
+    },
+    "velvetb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/velvetb.cpp",
+        "id": "cad3753c4987fe6d717d8f489415bdbd952d63660555f46591a754c515a2c062"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/velvetb.out",
+        "id": "573c57ff586b4f2379cc833a7fa44751706492e2792a39e7029071b58169fdee"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/213a0767227b7fa261c654c340ff2e3265c87e1c2d6c46746e0e85b2ef92aba6.lx",
+          "id": "213a0767227b7fa261c654c340ff2e3265c87e1c2d6c46746e0e85b2ef92aba6",
+          "lens": 169,
+          "stamps": 29188532,
+          "size": 116754804,
+          "compressed": "a0be6d24d945b02bc50d9300da07b1e33f105372634391122c2ce47a6182ffa3"
+        },
+        "keep": {
+          "file": "tables/3895d895276eb0ef5ca9b7826bb3ce89ce144f295d6b6ce52151227d24c47e77.lx",
+          "id": "3895d895276eb0ef5ca9b7826bb3ce89ce144f295d6b6ce52151227d24c47e77",
+          "lens": 169,
+          "stamps": 33284344,
+          "size": 133138052,
+          "compressed": "512c29b56aecf644ab91957ba795e5233a2919be20416a426d6055b9d9c4f895"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "mistb"
+      ],
+      "days": 169,
+      "role": "colour"
+    },
+    "weaveb": {
+      "kernel": {
+        "file": "derivations/archway10/checks/weaveb.cpp",
+        "id": "7bfa7b7e46f145376f2b4cd2b29e24246e6bfd01034a6e13e5f4c04aea8a4fea"
+      },
+      "ledger": {
+        "file": "derivations/archway10/checks/weaveb.out",
+        "id": "b76217087786e91dd480e3e2da6fb14a6c5f1650286f679bd99b10e621f0f119"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/dabd12d8b4c8478645ea9cee0d8d12bf966dd7c184adade94f2e721e00c4abf1.lx",
+          "id": "dabd12d8b4c8478645ea9cee0d8d12bf966dd7c184adade94f2e721e00c4abf1",
+          "lens": 169,
+          "stamps": 15231757,
+          "size": 60927704,
+          "compressed": "9288ff6d98c4a7b081ec2eb029f3379b62d2c27d1ea853097587d2d82275f5f7"
+        },
+        "keep": {
+          "file": "tables/7707a57392c57da66f1fce667b630bbf273c5ed8a493560d6ad31a92a933f8c7.lx",
+          "id": "7707a57392c57da66f1fce667b630bbf273c5ed8a493560d6ad31a92a933f8c7",
+          "lens": 169,
+          "stamps": 19134768,
+          "size": 76539748,
+          "compressed": "f743859b9b128e218ec41c5cdc8e1142ac4f91536f17c75514b7aa6c646cc94b"
+        },
+        "g": {
+          "file": "tables/33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4.grid",
+          "id": "33496c580eea34f371337a5ce52ccc7ed85b06a03613c77218683f69ba3745c4"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "169",
+        "64",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "ribb"
+      ],
+      "days": 169,
+      "role": "colour"
+    }
+  },
+  "description": {}
+}

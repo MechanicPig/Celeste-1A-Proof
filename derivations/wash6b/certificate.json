@@ -1,0 +1,907 @@
+{
+ "parent": {
+  "stamp": "9d9152fc14d239e02b41461220940a60eb449de050cc7cbfa98a19560e22156e",
+  "charged": {
+   "top": 48431008,
+   "spawn": 8482165,
+   "coldA": 399642707,
+   "coldB": 595235722,
+   "coldbay3": 490881191,
+   "fade0": 19677486,
+   "hand0": 174869427,
+   "still": 166809016,
+   "paid": 371669814,
+   "old": 503808865
+  },
+  "rules": [
+   66,
+   330,
+   2,
+   67
+  ],
+  "bill": {
+   "first6": 738,
+   "toK": 157,
+   "mid": 811,
+   "first9": 1549,
+   "segment": [
+    177,
+    163
+   ],
+   "fork": [
+    1726,
+    1712
+   ],
+   "after9": [
+    802,
+    884
+   ],
+   "lower": 2351,
+   "west": 2433,
+   "ms": 39967,
+   "westMs": 41361,
+   "upper": 2887,
+   "gap": 536,
+   "optimal": false
+  }
+ },
+ "figures": {
+  "newX": [
+   "123703/250",
+   "791191177/1000000"
+  ],
+  "climb": [
+   1263008,
+   1263012,
+   1250000
+  ],
+  "oldLease": [
+   5000,
+   5000,
+   5000,
+   4769,
+   4302
+  ],
+  "positions": [
+   2228,
+   2282
+  ],
+  "oldGrid": [
+   [
+    140,
+    1245
+   ],
+   [
+    141,
+    1249
+   ],
+   [
+    142,
+    1254
+   ],
+   [
+    143,
+    1258
+   ],
+   [
+    144,
+    1263
+   ],
+   [
+    145,
+    1268
+   ],
+   [
+    146,
+    1273
+   ],
+   [
+    147,
+    1276
+   ],
+   [
+    148,
+    1278
+   ],
+   [
+    149,
+    1280
+   ],
+   [
+    150,
+    1280
+   ],
+   [
+    151,
+    1280
+   ]
+  ]
+ },
+ "slope": {
+  "motion": {
+   "2": [
+    203,
+    4,
+    [
+     8,
+     18,
+     29,
+     39,
+     49,
+     59,
+     69,
+     79,
+     89,
+     98,
+     107,
+     116,
+     125,
+     133,
+     141,
+     148,
+     155,
+     162,
+     168,
+     174,
+     179,
+     184,
+     188,
+     192,
+     195,
+     198,
+     200,
+     202,
+     203,
+     203
+    ]
+   ],
+   "0.5": [
+    53,
+    1,
+    [
+     3,
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     7,
+     8,
+     9,
+     9,
+     10,
+     11,
+     11,
+     12,
+     13,
+     13,
+     14,
+     14,
+     15,
+     16,
+     16,
+     17,
+     18,
+     18,
+     19,
+     19,
+     20,
+     21,
+     21,
+     22,
+     23,
+     23,
+     24,
+     24,
+     25,
+     25,
+     26,
+     27,
+     27,
+     28,
+     28,
+     29,
+     29,
+     30,
+     31,
+     31,
+     32,
+     32,
+     33,
+     33,
+     34,
+     34,
+     35,
+     35,
+     36,
+     36,
+     37,
+     37,
+     38,
+     38,
+     39,
+     39,
+     40,
+     40,
+     40,
+     41,
+     41,
+     42,
+     42,
+     42,
+     43,
+     43,
+     44,
+     44,
+     44,
+     45,
+     45,
+     45,
+     46,
+     46,
+     46,
+     47,
+     47,
+     47,
+     48,
+     48,
+     48,
+     48,
+     49,
+     49,
+     49,
+     49,
+     50,
+     50,
+     50,
+     50,
+     50,
+     51,
+     51,
+     51,
+     51,
+     51,
+     51,
+     52,
+     52,
+     52,
+     52,
+     52,
+     52,
+     52,
+     52,
+     52,
+     52,
+     53,
+     53,
+     53,
+     53,
+     53,
+     53
+    ]
+   ]
+  },
+  "ages": [
+   4,
+   6,
+   10,
+   12,
+   15,
+   18
+  ],
+  "script": "bcef8848019259ed77f07a9f3dd2ce5c5c2fc49e45d74b59199e6dc95bde2f74",
+  "uses": 9
+ },
+ "pressure": {
+  "files": {
+   "miss_w.py": "f19395d3883fb87f0d17ffe969e9626560edba70378d0cdc9b75387d9d048eb9",
+   "required.py": "cc55b4d6343aeb05aa9803e1bec45accfc3bf9638301c6e4760f2556ee08125c",
+   "seam_wash.py": "67177d09b156dd0b6ba53973fd758d130d3ebcb8d058ef29b93835e36ad1270c",
+   "settle_w.py": "2cb6dae596827f1eaf33988db43158ff58a771d2c6c7a76c4607a416db921c9c",
+   "unpack6.py": "cc517138ec08a6d125d1eecfdc23a7696f318132da412f2e519717a446fcbd9f",
+   "verify_wash.py": "fb8943c7104fbb43d7d55680eba7b64cd0a9388f411ff47d5aebd49b9e2938a7",
+   "wash6.py": "7d10e116de6c2933372f4430bc493257b57acecac055ff1324538e219f946e0f",
+   "wash_rules.py": "174292890dcd34a719f37fed8a34a052cfabc7166f9fa124d718f56243029511",
+   "wash_test.py": "77a06c7e901cd7dc382f985f4f937aed3e79f9b9c5809eb2989e39756e244cb8",
+   "Wash.lean": "53d5b03a90a0ed10d00a55cace41402f3941944645a0b1cc7dee345177537b93",
+   "Terms.lean": "8cafb1c285d787be345b377e720c5430aa342c6ee5be0ab5632f7ce7b68c3252",
+   "atlasM2_204_67.out": "d263dc9c960d54868df461a39d9a6103e29bc7a9cd5cc3975ba01a83d2334dd1",
+   "atlasD6_204_67.out": "03912b8dd94dc8e53ec48664f895e723637ccff8e250a909954a0fe080fa34db",
+   "atlasD7_204_67.out": "907664c31751a90ad7c38b0ad0eb2a244e0b5b91359de07d7205b7ff1a8de2d6",
+   "atlasY8800_204_67.out": "d6907ec31dc7546823c8e7891d9490cbad1975a1dfc152ea430e9880958c8bf2",
+   "atlasY9800_204_67.out": "12c2fb3d11fe99fb5b5a2dee6ab5aeb99f4aac627013f5e92e99675af712f09c",
+   "atlasF10650_204_67.out": "2cbb88e5d0106d31ceb810f2efe79a0a364e6765685a64793c81cb22c3e42c00",
+   "atlasF11650_204_67.out": "50e697230f0574fe34da64593cd47e7571b5836d22ac28070829b5c691e72fd8",
+   "atlasA780_204_67.out": "ffa20dac4e511da8e7a08b2b91a2e63d81609f704941c0dc216c6c7773992ba1"
+  },
+  "rates": {
+   "M2m67": [
+    136,
+    0,
+    46,
+    153,
+    25,
+    1370,
+    7842
+   ],
+   "D6m67": [
+    140,
+    4,
+    42,
+    155,
+    32,
+    1370,
+    10020
+   ],
+   "D7m67": [
+    143,
+    4,
+    39,
+    154,
+    44,
+    1370,
+    19194
+   ],
+   "Y8800m67": [
+    140,
+    4,
+    42,
+    154,
+    26,
+    1370,
+    8190
+   ],
+   "Y9800m67": [
+    143,
+    4,
+    39,
+    155,
+    26,
+    1370,
+    8190
+   ],
+   "F10650m67": [
+    145,
+    2,
+    37,
+    156,
+    25,
+    1370,
+    7254
+   ],
+   "F11650m67": [
+    147,
+    0,
+    35,
+    157,
+    24,
+    1370,
+    7086
+   ],
+   "A780m67": [
+    150,
+    0,
+    32,
+    165,
+    25,
+    1371,
+    7938
+   ]
+  },
+  "seam": 202078,
+  "inputs": [
+   [
+    "M2m67",
+    40371
+   ],
+   [
+    "D6m67",
+    66656
+   ],
+   [
+    "D7m67",
+    82608
+   ],
+   [
+    "Y8800m67",
+    68621
+   ],
+   [
+    "Y9800m67",
+    74688
+   ],
+   [
+    "F10650m67",
+    70160
+   ],
+   [
+    "F11650m67",
+    63535
+   ],
+   [
+    "A780m67",
+    146828
+   ]
+  ],
+  "tables": {
+   "M2m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      46,
+      67
+     ],
+     "production": "7fe85d7b845e9cbde8293d5807e7b9a930cc709449928290da4dbc6ab73eb0ae",
+     "review": "5ab4838f0870bee4b637a556056ca795bfe70d39b65c52b14b2487e8d8bf3b1f",
+     "program": "0f157172c16463dd9813677a97b99c8810afac078844d78af203203ce8b50ee1",
+     "incoming": null,
+     "stream": "e2650a76c9642cc6f5b225888cbbe12eb0853968efdeb6b435db4f1f7f2827e1",
+     "producer": "2129f3ded17cff92e9f21b01d2deee6832a9639e6fa5e906b1ffa80144260c5b",
+     "plain": "8b1a1f4018e88c6eced60e77ee79eec92bbdcff18d8de0c40f52b0ac2d70d953",
+     "bits": "46cffaecc7c738e490450771060919400fa3cc04aba2e5b2823b6272de5b4137",
+     "projection": "d81bfb50e59a9abbe66f6ae0c6b45c7b9c0bc6eead2cf982118ac4d62b6ffeda",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       12750,
+       0
+      ],
+      "slots": 0,
+      "peak": 2027993,
+      "count": [
+       47421182,
+       33053081,
+       45655597
+      ],
+      "fields": "8e7e0c5421f917bb73483ece2d296b7c0ba97bfce839106e807bb1f6759d6638",
+      "sizes": "aeeded45d2474852c4740f6ac4cdceb640e9533cd4f4c310695d622901c4cc03"
+     }
+    },
+    "checked": {
+     "hash": "c1569ef647bbb6fd54ae10c895f2f1b54184fe0fa11e018c31f013796a4001c7",
+     "checks": [
+      414144591,
+      414144591,
+      0
+     ]
+    }
+   },
+   "D6m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      42,
+      67
+     ],
+     "production": "c7000c008a9228bfd0b0fcde967ea3bee2a6b873f81fb18576ce021053a28cbe",
+     "review": "bb952e3825a976d080ba829ccdc186e75f48f430fcce4a9ec64a30303f32e7f3",
+     "program": "83b7c87d9aa844a744e343ffe8cc570c420acaaff83bc28725d921445fa8e599",
+     "incoming": null,
+     "stream": "a707b098f3524bf233dbf345dea7f1cd6a9d1d274bee50d2ea0b48b3e42d764b",
+     "producer": "a87b8735c5d755085f39a75c513bf3a66995b9d95c5fb7d265c38376be29caea",
+     "plain": "d42a5dc7cdff6794adcdc941d2d54cd65e5f9e1224e86ca2f6a9ecbc86523737",
+     "bits": "dbd6773cbe48096909416c9139d6e2d1e09d691c00123e5f7000b214647e12ba",
+     "projection": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       30600,
+       0
+      ],
+      "slots": 0,
+      "peak": 2676154,
+      "count": [
+       63181321,
+       41846358,
+       60093931
+      ],
+      "fields": "3a0a7b3f5ef63fb6df85a43e94d741e4618c5a41edcf8c0a25c08637ab94cc95",
+      "sizes": "e0b0e768b351cf4ecf2e101a32e111a72440a892fdd4ca917b23b0942c034252"
+     }
+    },
+    "checked": {
+     "hash": "60471f38ce4ead05f1e52d441f9092f43a1c2bad193857a43cd0525d21b78602",
+     "checks": [
+      577067813,
+      577067813,
+      0
+     ]
+    }
+   },
+   "D7m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      39,
+      67
+     ],
+     "production": "6925ad899d18460b9fac4f44406959cdfe00549081faafdfb8853fdc3900a3d8",
+     "review": "01b7cb405ce6aa985ee7c3f743ffe395bbd011cbaa0a38911109f79684914652",
+     "program": "4c15016c5dcd65c1b98ff3b584d2be18e5b0918d466e4b4c38a71932df77e404",
+     "incoming": null,
+     "stream": "c0995de9c271ba52e20aeff0650931ff4f627dfc6fd3a95cd475659682a3abbe",
+     "producer": "1264fae2a76ec8c293e9998261e1357954f1c5b9e0c86c147d54c9424c3fd4ac",
+     "plain": "158396d46ebeff4a43d65e5bbc762202c23cce0cf05466198f6652b587f7d502",
+     "bits": "8ea8f087f0e1dedf2f921c2c4c6a8a603bb4866898a6b98c1844b337d2e962f2",
+     "projection": "59bf9091f4cbbd2a8796bfe086a501c57226c42739dcf8ad323e7493ad51e38f",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       53550,
+       0
+      ],
+      "slots": 0,
+      "peak": 2997155,
+      "count": [
+       66636790,
+       42589016,
+       63031143
+      ],
+      "fields": "6b690d2c68ff5f954c012b754bdfc3f5135e4fc1c2eb2674190e645884e0ba5d",
+      "sizes": "a0b74d6c17da0c8e288c2af456b1f947d54dbd19b07ee99181bf5d4ed4b1e547"
+     }
+    },
+    "checked": {
+     "hash": "2f5f24a76d0cc63bd14f75de83a9db1ad7c8882794c08334cab684138fbef483",
+     "checks": [
+      644600318,
+      644600318,
+      0
+     ]
+    }
+   },
+   "Y8800m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      42,
+      67
+     ],
+     "production": "2f5a57d37de88c71cb4bc85c16a7c95cad3cbb07764101e7808d88fca9d2805d",
+     "review": "0859066e1477273e4ebee28d01ebac4421fec9a48b3a1bbbde4f48b25b205b5d",
+     "program": "155cc8cb8f095d80bc2f0211fb9c0131d1387447f68e76053e57882453e50c36",
+     "incoming": null,
+     "stream": "475ee41541dc50e71a58122d78d8e0c72c6228394d68caf341fde7b4f1ff5347",
+     "producer": "64a3f70e38927f8c2313ead316cdd11c5a8315a3bd7575be6a6fba1197114019",
+     "plain": "8377424e46665cc50d0f04490f2075971719030bf53df14d23c6ede0b4f48ec0",
+     "bits": "81d5922e164400aba663d707548f4f7f8a91f00e66d3306138e4836b6d85e2b1",
+     "projection": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       30600,
+       0
+      ],
+      "slots": 0,
+      "peak": 2546178,
+      "count": [
+       61754508,
+       41392061,
+       58635106
+      ],
+      "fields": "3a0a7b3f5ef63fb6df85a43e94d741e4618c5a41edcf8c0a25c08637ab94cc95",
+      "sizes": "b8d9c090133882a49aafb621643b284adc4efeb873a0deb7948a699064290bb8"
+     }
+    },
+    "checked": {
+     "hash": "738e55d4bc3ec8a9724967e4464fb203b2193cd162a483e1fd1da5b257f07b02",
+     "checks": [
+      549403274,
+      549403274,
+      0
+     ]
+    }
+   },
+   "Y9800m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      39,
+      67
+     ],
+     "production": "996cc867c9fcb467fdbf546f9f89ff7ef1e194084fc9a4ea2820527ffc566c22",
+     "review": "cfd369a398a496ea10e7f4219269c740d77ba468941df65412f77316f27c6b10",
+     "program": "b29c1251de21caa9dccfd9dc41d3cf0d810c6d412a511a6746e166de64decf95",
+     "incoming": null,
+     "stream": "9f89fcf4ea115979c4a219219618fdc07fdf20b9592e88b485d6c5c17b4b44e2",
+     "producer": "d0cb2f6e30d3e6b86a71b6c5433a1b0b1796567ca561d77d808be6a741183294",
+     "plain": "f322f0684ca0c8f1f4dc719b924415b2f5df8f3de8c8d9cd071641758de441b3",
+     "bits": "25dddb16c5806edf2fc04fe86a4665e929bc677c452c930c3f938fc98f5a67dd",
+     "projection": "59bf9091f4cbbd2a8796bfe086a501c57226c42739dcf8ad323e7493ad51e38f",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       53550,
+       0
+      ],
+      "slots": 0,
+      "peak": 2868158,
+      "count": [
+       64411010,
+       42050219,
+       60790473
+      ],
+      "fields": "6b690d2c68ff5f954c012b754bdfc3f5135e4fc1c2eb2674190e645884e0ba5d",
+      "sizes": "89bacda5f9dc955721348f9bf10dfc22ed0f376d9c130692e948c860a0685288"
+     }
+    },
+    "checked": {
+     "hash": "ed31aad877102c47bf127aa07b1223ed41010aeb984fd67e6075d77ee7757504",
+     "checks": [
+      586417603,
+      586417603,
+      0
+     ]
+    }
+   },
+   "F10650m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      37,
+      67
+     ],
+     "production": "e9ebcb74d82593426d4ff700687f8b93f2b83aaeafb6d448d4496f61446f2b52",
+     "review": "710210a80a03ab94456b7f69b0081e4b814716a3f72652c8e66e83b98072a8cf",
+     "program": "7556d8c87bb3827b557c30d7a627b27e8418345b8dfd39fbcb1beea4d7289f86",
+     "incoming": null,
+     "stream": "f06e14c362af902f3db5186d2d7d45b58b154e389f89c18c7be7c00ece7a9bd1",
+     "producer": "8a9765dcc339c2b7eea1f14d8ef91389618bc8ad8f12b8e0bc41c7f70622963c",
+     "plain": "af0eb5ca61a14291f0f3f9feb818fabb91b784af917e87520f116f6611b32c6a",
+     "bits": "12ef87d804c976c29844d888a1559bf4b8f883d9c74015663293cbe69c47c7b3",
+     "projection": "3b18c58c739716e76429634a61375c45b3b5cd470c22ab6d3e14cee23dd992e1",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       291150,
+       0
+      ],
+      "slots": 0,
+      "peak": 3101357,
+      "count": [
+       76594108,
+       48099089,
+       71825776
+      ],
+      "fields": "d58c5713aaa771154251397eafc167b076792868233bc114cb9c79c578499f41",
+      "sizes": "61c20f2d4afa90711212d73d4971209dd82aa55a8af821c8095c3657f331e837"
+     }
+    },
+    "checked": {
+     "hash": "6465c14f1be383f09db9cf844486ce5379a158ea796c44d992528c9b4372cb01",
+     "checks": [
+      729665419,
+      729665419,
+      0
+     ]
+    }
+   },
+   "F11650m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      35,
+      67
+     ],
+     "production": "26ea732011c2388487ed4d9557b5f443aa71c73378761ae64750a79a8d55f026",
+     "review": "1d90cbabfc935b85fd81a05453832d0a5a779f69ba8c77d710873c175b47a6ea",
+     "program": "89fdcac9ebeb4a13effc4925e4c086b42b62d3b085e1723831ab5a3d8621a7e3",
+     "incoming": null,
+     "stream": "858e288b0160f02d9db4625145c7c0255181e61cfed40cb2d91797c3254f1a44",
+     "producer": "6ecd49d386b155eea0dfc6b8e372adf4d1abf66175564a2b62efd534ebd22ffe",
+     "plain": "7df001844bd2492563c0eed67ca24cf3e0f15026ac821f9e073f8d1866af924f",
+     "bits": "87ac738c8e37998b6e8ae68fcb78472ea8b7d1e8239deca9b59b2640c36cff73",
+     "projection": "24045c10c12a89f4c11e3b88ea34558fcdf926a8c1008cd08cc33bc71407c774",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       312450,
+       0
+      ],
+      "slots": 0,
+      "peak": 2456368,
+      "count": [
+       66815482,
+       41651160,
+       63502062
+      ],
+      "fields": "87390a4fcf1d2d407ab5a87a9fb116d957efa444c45c054a0743979a8a600230",
+      "sizes": "88c9fa2c1e68bb85b077b0266f99eb6fc96d4d3815780a946aec97b0473c2466"
+     }
+    },
+    "checked": {
+     "hash": "e5c3b3fcaca524d935989c9c044a8efab12d2df690e72a6571491896ae558da8",
+     "checks": [
+      628215301,
+      628215301,
+      0
+     ]
+    }
+   },
+   "A780m67": {
+    "entry": {
+     "scenario": [
+      "CheckPoint",
+      32,
+      67
+     ],
+     "production": "9c507a302e8913a24255f1a514b2b14ab0415034b049f9bfb7ac7d1f3a7c8870",
+     "review": "fa7ff03923175caa98a1714cdd62d31e785bfcaac2ad03a8d82d868d48641611",
+     "program": "ce70b24caf09447aa5956b34033f9d2a08a5c5dc7b8eb989a2c0f0aebf6f8abc",
+     "incoming": null,
+     "stream": "b73d993d99bf2814171ff552432af3eec1894bacdb54fc7a437bdba0da4d1321",
+     "producer": "1b5edb954ac7b37953d66bd7b7e329ce82fd0298766477be8af9899af66d1fe3",
+     "plain": "dcd4938903e6862dd8e3d3df91ac73f20c9a512699538e59d74b240bbbe08116",
+     "bits": "64bb44f562f07bbabd357283c7e5c3cc4018d8428c8ddf17f177a6376e41aed9",
+     "projection": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       6750,
+       0
+      ],
+      "slots": 0,
+      "peak": 1631998,
+      "count": [
+       25784475,
+       17509912,
+       25933497
+      ],
+      "fields": "54f65952ad8d24e1cc555b1ccd5de84cdb2052aa402e567295838ee33194b565",
+      "sizes": "71dd42c06fa602b0b4cf9ebb7cd41d1ba50bb55f2843d49da987d306ed989d32"
+     }
+    },
+    "checked": {
+     "hash": "81eaf6ed7c414b8cbdd117a11823a2d7ebc504bf85cfa2b66d1ab7e821853e1d",
+     "checks": [
+      263550105,
+      263550105,
+      0
+     ]
+    }
+   },
+   "bill-M2m67-D6m67-D7m67-Y8800m67-Y9800m67-F10650m67-F11650m67-A780m67": {
+    "entry": {
+     "scenario": [
+      "GateBill",
+      50,
+      67
+     ],
+     "production": "a42fec83bea56dac4698db396d0ba249525288bcab79339d323351c7489a871f",
+     "review": "adf81a424828db567f3f50dac51fa79277bd95737c60788b297dcab7700ac696",
+     "program": "b984e3b9403285ee41a096ced520213207467a43140551f488a86e4753721b32",
+     "incoming": null,
+     "stream": "bf1a2a8b6c7a950ba2c549e8ec54f704cd223a09c7c2d630704205642f5d12f2",
+     "producer": "e7de4012d4e771058b465cf1dfaed70385aa0637b40fc572de7764f6a5a87602",
+     "plain": "6998782f6c2249a177bb1568163067b5dd7511b9a473eb3bbf003706da82049d",
+     "bits": "b174717f73af17018c61ae87a75b71c133537bcc5719b932077c5cfa42690ea9",
+     "projection": "6d9c54dee5660c46886f32d80e57e9dd0ffa57ee0cd2a762b036d9c8e0c3a33a",
+     "data": {
+      "first": 0,
+      "roots": [
+       0,
+       1,
+       0
+      ],
+      "slots": 0,
+      "peak": 3827440,
+      "count": [
+       48527162,
+       30715367,
+       49986553
+      ],
+      "fields": "8f2231347942acdc1f9dd5db3c0110528808b2b51ff1292cdf5f5ac35811d3e4",
+      "sizes": "b2d42b6fb299b66384c8ac8290d6edb75ee0d50a458a0c39fc843e5fc9ee6b7a"
+     }
+    },
+    "checked": {
+     "hash": "21f4f0f97256a77b020f22f09daa5e98273fd9119a50fd2ee9d3a6ac90082422",
+     "checks": [
+      532978278,
+      532978278,
+      0
+     ]
+    }
+   }
+  },
+  "maps": {
+   "M2m67": "62d32932437df1d4e1bd82f10b91e0dee97b1ca8bb0af508411f6ee5faf275f8",
+   "D6m67": "96caeb9068f33f7d2fa77ba36ea3bb928301cdbb1b42d2161eb973e7e0f692bb",
+   "D7m67": "69a1859d1ab5cb71ebfe960430d279d93e6da9d5ee8f2d4836d307c4b142867c",
+   "Y8800m67": "5880af329bb9f5f519077271a7420d8cfd6ad2dfd6474bce2d96f24979d94da9",
+   "Y9800m67": "3a55d2e842b41d29e3e7c191042775d04cbd2dd0d443c88cdd503cdeacdd68fb",
+   "F10650m67": "28f25858b29eacbe8a8f3e404ae7f097526bd4eb9face92565977c9271b334ce",
+   "F11650m67": "ab809ea2d4392cb07233609a930f430e4eb8b02f3911f63efcd058363b6757e5",
+   "A780m67": "206992ca4ecae8094fbeb0e2eca2a1203c72a87c35deedb6e5a32f1bc20e9b55",
+   "bill-M2m67-D6m67-D7m67-Y8800m67-Y9800m67-F10650m67-F11650m67-A780m67": "b46021a06487d16d46017c6cccb10ab47d0cfaac839e4a06af16915f111ab8c8"
+  },
+  "total": 4926042702,
+  "edges": [
+   414144591,
+   577067813,
+   644600318,
+   549403274,
+   586417603,
+   729665419,
+   628215301,
+   263550105,
+   532978278
+  ]
+ },
+ "challenge": {
+  "missing": [
+   [
+    153,
+    12,
+    1306,
+    0,
+    12,
+    5232,
+    152,
+    6,
+    0
+   ],
+   "Goal 17 213 102 0 0 12 5041 -4614 9003 -8096 0 0 0 1 3600 3600 0 0 0",
+   "c1bd9eb1f0350bc75fdff8435dc96659cf680b8736f40ab96bbca01f9e4786d1"
+  ],
+  "positive": {
+   "J212_204_3_1": 35,
+   "M8m67_204_3_2": 47,
+   "Y8800m67-Y9800m67_204_3_2": 49,
+   "A1100m67_204_3_2": 32,
+   "M2m67-M8m67-M9m67-F10650m67-F11650m67_204_3_1": 39
+  }
+ },
+ "lean": [
+  "'Wash.compose' depends on axioms: [propext]",
+  "'Wash.payer' depends on axioms: [propext, Quot.sound]",
+  "'Wash.residual' depends on axioms: [propext, Quot.sound]",
+  "'Wash.day' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Wash.charges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'Wash.third' depends on axioms: [propext, Quot.sound]",
+  "'Wash.buyTwo' depends on axioms: [propext, Quot.sound]",
+  "'Wash.crossing' depends on axioms: [propext, Quot.sound]",
+  "'Wash.latest' depends on axioms: [propext, Quot.sound]",
+  "'Wash.ptr' depends on axioms: [propext, Quot.sound]",
+  "'Wash.lateRight' depends on axioms: [propext, Quot.sound]",
+  "'Wash.burnt' depends on axioms: [propext, Quot.sound]",
+  "'Wash.firstAfterDash' depends on axioms: [propext, Quot.sound]",
+  "'Wash.oldX' depends on axioms: [propext, Quot.sound]",
+  "'Wash.join' depends on axioms: [propext, Quot.sound]"
+ ],
+ "gameAdvanced": false,
+ "bill": {
+  "first6": 738,
+  "toK": 157,
+  "mid": 811,
+  "first9": 1549,
+  "segment": [
+   177,
+   163
+  ],
+  "fork": [
+   1726,
+   1712
+  ],
+  "after9": [
+   802,
+   884
+  ],
+  "lower": 2351,
+  "west": 2433,
+  "ms": 39967,
+  "westMs": 41361,
+  "upper": 2887,
+  "gap": 536,
+  "optimal": false
+ }
+}
