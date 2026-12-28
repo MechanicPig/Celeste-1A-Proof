@@ -50,7 +50,7 @@ python3 reproduce.py --all
 |[linchpin6](../packages/linchpin6.json)|11|6 的冷热基础、回返和直接两臂的早期表；不含上游 5|
 |[casement6](../packages/casement6.json)|2|上表派生的 `awake/night` 两臂。只是入口前向层；不是后续的三个计价截面，也不能代替 [CUT](../derivations/casement6/CUT.md)|
 |[derrick7](../packages/derrick7.json)|16|7 的落石和绕行义务。其适用的房序由词典给定|
-|[ramp8](../packages/ramp8.json)|6|早期 8 入口与返回；不等于把 Viaduct 和 Gondola 的末价跑完|
+|[ramp8](../packages/ramp8.json)|6|早期 8 入口与返回；[两室联合价](viaduct.md)另用两组 `flow.py`|
 |[balcony9](../packages/balcony9.json)|37|低层和上井的 69、43、12 三个日期条件，含发车、重建、过井和再传|
 |[cam9](../packages/cam9.json)|7|9b 的 7 组前沿验收，`max35` 给通用门价至少 36。这里不依靠 Cam 旧的前房联合报价|
 |[harbor9](../packages/harbor9.json)|64|传递、重建和晚段入口。`extend → g10` 给特定入口至少 42；41 是检查截止，不是实测售价|
@@ -79,7 +79,7 @@ python3 reproduce.py --all
 
 ### 逐日交接与真正的起点
 
-[跨进程大表](flow.md)不能靠保存一个坐标或成品总数来重开。`flow.py` 对照整个状态流，`verify.py` 另算每组预算、输入域、错误传播与收口所需的短窗。参照 [章首的 627](opening.md)、[5→K₆ 的 319](socket.md)、[12 到登记室的 305](chamber.md)，再按 [执行图](../networks/) 重跑。这里和上面基础控制器可以复用同一个程序，不能把它们的工作量相加说成独立验证次数。
+[跨进程大表](flow.md)不能靠保存一个坐标或成品总数来重开。`flow.py` 对照整个状态流，`verify.py` 另算每组预算、输入域、错误传播与收口所需的短窗。参照 [章首的 627](opening.md)、[5→K₆ 的 319](socket.md)、[7 到 9 的 379](viaduct.md)、[12 到登记室的 305](chamber.md)，再按 [执行图](../networks/) 重跑。这里和上面基础控制器可以复用同一个程序，不能把它们的工作量相加说成独立验证次数。
 
 ## 第四层：仍需审查什么
 

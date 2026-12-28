@@ -52,6 +52,8 @@ K₆ 是 6a 西区的最后一次合格低穿，依据是[过口](../derivations
 <a id="middle"></a>
 ## 3　K₆ → 9
 
+[后半 379 的完整日期、物理程序和图边核对](viaduct.md)
+
 - 通过 [Parapet 的修正交接](../derivations/parapet6a/HANDOFF.md)、[Strake 的门序](../derivations/strake6a/DOOR.md) 和 [Arbor 的借力范围](../derivations/arbor6/LIFT.md) 给直接上井分组。[Watershed](../derivations/watershed6/POCKET.md) 区分早热、晚热和是否曾到上腔，[上升论证](../derivations/watershed6/ASCENT.md) 要求热量与变跳余期能在同一天兑现。直通五组动作必要价为 276、276、287、277、276；加两次镜头 80 得 356。[重建和迂回](../derivations/watershed6/DETOURS.md) 在同一终点前也逐类不低于 356。再加**离开** 6c 的镜头 40，才是 396。见 [costs 和 returns.prices](../derivations/watershed6/certificate.json)。
 - 匹配直接词时，[Derrick](../derivations/derrick7/CHECK.md) 按最后过井和两块落石给 7 收 90；[Viaduct](../derivations/viaduct8/MOTION.md) 给 8 收 89；[Gondola 的交接](../derivations/gondola8/RELAY.md) 要求在接手时的资源确能在这个日期买到，8 和 8b 合计 169，扣除已收 89 后，监视器记 80。**联合价不能拆来对任意侧入口征收**。含三次镜头即 379。
 - [97 个条目的逐项来源](rates.md) 区分原价、可降价、绕路、空前缀及最低费用支撑。逐边只取最大，不累加同一读的不同条件。监视器还允许任意回环和免费回 1，所以直接词不是假设。这给出首次 9 ≥946+775=1721。

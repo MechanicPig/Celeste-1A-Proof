@@ -143,6 +143,8 @@ def run_one(group,key,j,store):
         from .dove import prefix, riders, negative
     if group=="casement6":
         from .quotes import rerun
+    if group=="gondola8":
+        from .cable import prepare, issue
     if group=="gable4":
         from .packets import inspect
         from .critical import negative as gable_probe
@@ -154,6 +156,8 @@ def run_one(group,key,j,store):
             write(local(work,label),spec)
         for label,recipe in j["parents"].items():
             load_frontier(store,recipe,local(work,label))
+        if group=="gondola8":
+            prepare(work,key)
         for role,prog in j["programs"].items():
             print("Run",group,key,role,flush=True)
             for name,r in j["outputs"].items():
@@ -174,6 +178,8 @@ def run_one(group,key,j,store):
                         shorten(local(work,"bank"),f,r["prefix"])
                     if group=="dovetail5" and "through" in r:
                         prefix(work,f,r)
+                    if group=="gondola8":
+                        issue(work,key,name)
                     save_frontier(store,r,f)
                     if group=="gable4":
                         inspect(key,name,f)
