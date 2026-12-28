@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 
 from .atlas.proofs import inspect_source, library
+from .atlas import shadow
 
 from .prices import read_ledger
 from .towpath import ROOT, certificate, require, sha
@@ -34,6 +35,7 @@ def compile_all(lean, tmp):
     require(sha((folder/'West.lean').read_bytes()) ==
             '1c9d63a49afd68d29a01d9c21d4c20e0970d25f67f2fb1f0104e9582197203ca',
             'changed west corollary')
+    require(shadow.source() == (folder/'Shadow.lean').read_bytes(), "Lean phase drift")
     key = 'gantry/Gantry.lean'
     info = library()[key]
     gantry = inspect_source(key, info)
@@ -45,7 +47,7 @@ def compile_all(lean, tmp):
                               capture_output=True, timeout=300, text=True, encoding='utf8')
         require(not base.returncode and not base.stderr, base.stderr+base.stdout)
         require(sha((base.stdout.strip()+'\n').encode()) == info['report'], 'Gantry kernel')
-    for name in ("Towpath", "Chapter", "West"):
+    for name in ("Towpath", "Chapter", "West", "Shadow"):
         f = folder / (name + ".lean")
         s = f.read_text(encoding="utf-8")
         names = re.findall(r"^theorem (\w+)", s, re.M)

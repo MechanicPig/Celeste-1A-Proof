@@ -20,7 +20,7 @@ python -m unittest discover -s tests -v
 
 ## 第二层：实际编译 Lean
 
-用 Lean 4.24.0，不用 Mathlib。`verify.py --lean` 现检查 Towpath、Chapter 和 [West](../lean/West.lean)，第三份在独立临时目录导入刚编过的 Gantry 和 Chapter。整套旧章另作独立核验。
+用 Lean 4.24.0，不用 Mathlib。`verify.py --lean` 现检查 Towpath、Chapter、[West](../lean/West.lean) 和 [Shadow](../lean/Shadow.lean)。第三份在独立临时目录导入刚编过的 Gantry 和 Chapter；第四份用本库程序重新生成日期势与 13 室标签表，检查[主横移数域的短证明](range.md)。整套旧章另作独立核验。
 
 ~~~sh
 python verify.py --lean

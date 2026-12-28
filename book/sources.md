@@ -22,7 +22,7 @@
 
 - [Landmarks](../derivations/landmarks/README.md) 与 [ForkCut](../derivations/forkcut/README.md) 从房间开口构造必经割；[BubbleGate](../derivations/bubblegate/README.md) 和 [ReturnGate](../derivations/returngate/README.md) 把 11 分室，处理可回访的东、西入口。图上连通只是必要条件。可逐步重建的部分见 [doors.py](../tools/doors.py)。
 - [Isthmus](../derivations/isthmus/CUTS.md) 写明何时用普通镜头 40，何时只能用 37、必须让价或另计重建；[上切](../derivations/upseam/README.md) 与 [Lamina](../derivations/lamina/UP.md) 说明重置了什么、哪些资源仍存。不能把每段镜头都不加说明地定成 40。
-- [Iris](../derivations/iris1/COVER.md) 说明从原版动作到有向舍入的宽包围；[Windlass](../derivations/windlass8/RANGE.md) 与 [Flintlock](../derivations/flintlock/README.md) 处理数值范围、饱和及符号。证明只需覆盖 ≤2886 的假想反例。超出这个时限，本页不承诺同样的横移范围。
+- [Iris](../derivations/iris1/COVER.md) 说明从原版动作到有向舍入的宽包围；[Windlass](../derivations/windlass8/RANGE.md) 与 [Flintlock](../derivations/flintlock/README.md) 处理数值范围、饱和及符号。[逐阶段的数值保证](range.md)重算旧表，并用不依赖 s0 双车相位的另一套证明复核。证明只需覆盖 ≤2886 的假想反例。超出这个时限，本页不承诺同样的横移范围。
 - 每份 `MODEL.md` 可查公式、分支、检查器及原程序。它不是把所有旧脚本都变成了可直接运行的命令。独立的 [chain.py](../tools/atlas/chain.py) 串联各段，现场重跑与历史证据要按[复核表](replication.md)区分。
 
 <a id="first"></a>

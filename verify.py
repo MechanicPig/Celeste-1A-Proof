@@ -16,6 +16,7 @@ from tools.atlas.timebase import check as timebase
 from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
+from tools.atlas.pressure import check as pressure
 
 
 def main():
@@ -30,6 +31,7 @@ def main():
     print('Board index (no map loaded):', boards()[2], flush=True)
     print('Clock reconstruction:', timebase(), flush=True)
     print("Door cover:", check_doors(), "reconstructed:", ports(), flush=True)
+    print("Horizontal domain through 2886 (NOT elapsed cost):", pressure(), flush=True)
     z = summarize(read_ledger())
     print("Study chain:", studies(), flush=True)
     print("Study theorems (source check):", archive(None), flush=True)
