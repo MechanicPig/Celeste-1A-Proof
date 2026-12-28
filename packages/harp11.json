@@ -1,0 +1,432 @@
+{
+  "name": "harp11",
+  "witness": "0e724ee8814d58d4886cfd506edf4309c8b50401415055965396e383c3978411",
+  "tasks": {
+    "S0": {
+      "kernel": {
+        "file": "derivations/harp11/proof/S0.cpp",
+        "id": "5812de7e36054555ffeb595931f1de30ebe34b7306082f4c11b27b6cf7ed2a8b"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/S0.out",
+        "id": "bbf26a4df110c0aee4bc81550279a1fc3d56d4bca46097c86c26b2ec4e2de29e"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/ba0a591b297ae975992d392b9ddba7274866cbadd07356c6f8eee7bc7e9f9f8e.lx",
+          "id": "ba0a591b297ae975992d392b9ddba7274866cbadd07356c6f8eee7bc7e9f9f8e",
+          "lens": 128,
+          "stamps": 14996806,
+          "size": 59987736,
+          "compressed": "e63d78bfc36487d0c9ec489187f7b583f48f8633b50d7d2a635218ed7b3b6d00"
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "128",
+        "64",
+        "0",
+        "test",
+        "-"
+      ],
+      "flags": [],
+      "days": 128,
+      "role": "colour"
+    },
+    "S1": {
+      "kernel": {
+        "file": "derivations/harp11/proof/S1.cpp",
+        "id": "5812de7e36054555ffeb595931f1de30ebe34b7306082f4c11b27b6cf7ed2a8b"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/S1.out",
+        "id": "77a3dc0480973f95ebdf5c7483003d09e390e39b45aeab0aaaabd84486513441"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/08756914ac1856745058fbf0e18fa34b412464325694e14719a80388ec7a831f.lx",
+          "id": "08756914ac1856745058fbf0e18fa34b412464325694e14719a80388ec7a831f",
+          "lens": 128,
+          "stamps": 9877081,
+          "size": 39508836,
+          "compressed": "5b2ca21b5391bffc05eddae674184c200bb74626f5286b924cc9718c941d2d71"
+        },
+        "keep": {
+          "file": "tables/ba0a591b297ae975992d392b9ddba7274866cbadd07356c6f8eee7bc7e9f9f8e.lx",
+          "id": "ba0a591b297ae975992d392b9ddba7274866cbadd07356c6f8eee7bc7e9f9f8e",
+          "lens": 128,
+          "stamps": 14996806,
+          "size": 59987736,
+          "compressed": "e63d78bfc36487d0c9ec489187f7b583f48f8633b50d7d2a635218ed7b3b6d00"
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "128",
+        "49216",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "S0"
+      ],
+      "days": 128,
+      "role": "colour"
+    },
+    "S2": {
+      "kernel": {
+        "file": "derivations/harp11/proof/S2.cpp",
+        "id": "aa06fbd27b49c25b0f11fa55f37233cccc2f05a031203b7cfc74d06e78b3acf4"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/S2.out",
+        "id": "bc02fdb9182b605b96c4db38a4a71fbcc74d8d5a411ef4a68712b7cc5bb4dfc1"
+      },
+      "inputs": {
+        "test": {
+          "file": "tables/a5b95dc4f78348b780c8ba4f19581efcc98a13e03fd9e1b14c0b483949cec347.lx",
+          "id": "a5b95dc4f78348b780c8ba4f19581efcc98a13e03fd9e1b14c0b483949cec347",
+          "lens": 128,
+          "stamps": 906473,
+          "size": 3626404,
+          "compressed": "ec25e057aa4ed5b233c3b7a8e9508707c3cd014b46e0935680390bd2ee422f98"
+        },
+        "keep": {
+          "file": "tables/08756914ac1856745058fbf0e18fa34b412464325694e14719a80388ec7a831f.lx",
+          "id": "08756914ac1856745058fbf0e18fa34b412464325694e14719a80388ec7a831f",
+          "lens": 128,
+          "stamps": 9877081,
+          "size": 39508836,
+          "compressed": "5b2ca21b5391bffc05eddae674184c200bb74626f5286b924cc9718c941d2d71"
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "128",
+        "65",
+        "0",
+        "test",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "S1"
+      ],
+      "days": 128,
+      "role": "colour"
+    },
+    "S3": {
+      "kernel": {
+        "file": "derivations/harp11/proof/S3.cpp",
+        "id": "9fe3981ee83358ada0b28723b1d304bbc7b87ef6fb59a48de032f10869586656"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/S3.out",
+        "id": "5db8a525d1da43b6656433627d8c79798a944c1f1b5fc4b3ced12d42153e1e32"
+      },
+      "inputs": {
+        "keep": {
+          "file": "tables/a5b95dc4f78348b780c8ba4f19581efcc98a13e03fd9e1b14c0b483949cec347.lx",
+          "id": "a5b95dc4f78348b780c8ba4f19581efcc98a13e03fd9e1b14c0b483949cec347",
+          "lens": 128,
+          "stamps": 906473,
+          "size": 3626404,
+          "compressed": "ec25e057aa4ed5b233c3b7a8e9508707c3cd014b46e0935680390bd2ee422f98"
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "128",
+        "72",
+        "0",
+        "-",
+        "keep"
+      ],
+      "flags": [],
+      "requires": [
+        "S2"
+      ],
+      "days": 128,
+      "role": "closed"
+    },
+    "B0": {
+      "kernel": {
+        "file": "derivations/harp11/proof/B0.cpp",
+        "id": "a04164071f25c5353380787f388699aae822af2693e67461ba3621175d822f8c"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/B0.out",
+        "id": "65e83aeb31cf910a04a14f8b2f1d2caf8da9b919b96f97b41c3bc3f50dfa4969"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "102",
+        "64",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 102,
+      "role": "closed"
+    },
+    "XA": {
+      "kernel": {
+        "file": "derivations/harp11/proof/XA.cpp",
+        "id": "44ddef6c8e336777bb75eb9c84c7359f9733fe67e34b5cf69a4d6bc230c33c45"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/XA.out",
+        "id": "15e6c99ee8cf87974860563ec074b74b3d7aca16739c431ff313fee8fc5de9ac"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {
+        "g.arm": {
+          "file": "tables/b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a.pack",
+          "id": "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+          "size": 20482980,
+          "compressed": "b74af73a7dce704fcba2d22368cb267c47c597148b85ec867406d6975580f5a6",
+          "row": 60
+        }
+      },
+      "args": [
+        "g",
+        "109",
+        "64",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 109,
+      "role": "closed"
+    },
+    "XB": {
+      "kernel": {
+        "file": "derivations/harp11/proof/XB.cpp",
+        "id": "55151280b733794576cfa909aefd613aeb2069a690727dd9bcd55afa518f8dfb"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/XB.out",
+        "id": "778a95d0349ab36eca39c64dcec3c58dab51aa6b20c720d1b3805bfa440ecdc6"
+      },
+      "inputs": {
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {
+        "g.arm": {
+          "file": "tables/dce3a374ef69ab8df1a38637671399651575d90394bc87c7343ea686ee125d95.pack",
+          "id": "dce3a374ef69ab8df1a38637671399651575d90394bc87c7343ea686ee125d95",
+          "size": 7623720,
+          "compressed": "6397f5d4223e2969a084e2e044cbd18cf235adccb90a085eccbe0b6ea2571795",
+          "row": 60
+        }
+      },
+      "args": [
+        "g",
+        "83",
+        "64",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 83,
+      "role": "closed"
+    },
+    "H0": {
+      "kernel": {
+        "file": "derivations/harp11/proof/H0.cpp",
+        "id": "3249a2cd794759ee4fdd0ada3dfec6f9b00d29bb57eccf455645da49f08ea763"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/H0.out",
+        "id": "3c932f123b0f69d23e601f41b1d4756eaf6cbb17a37a22f68eae78d7e257d928"
+      },
+      "inputs": {
+        "g.arm": {
+          "file": "tables/b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a.pack",
+          "id": "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+          "size": 20482980,
+          "compressed": "b74af73a7dce704fcba2d22368cb267c47c597148b85ec867406d6975580f5a6",
+          "row": 60
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "77",
+        "49216",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 77,
+      "role": "closed",
+      "supplier": [
+        "harp11",
+        "XA"
+      ]
+    },
+    "H1": {
+      "kernel": {
+        "file": "derivations/harp11/proof/H1.cpp",
+        "id": "0ff166e35d0f1401c93cf771e08702f1f4c633410438b24c3f74d634ac216954"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/H1.out",
+        "id": "ecc695346369fa5a8a005c672bc635b816741fd0ed69216d262baa5367b2628a"
+      },
+      "inputs": {
+        "g.arm": {
+          "file": "tables/b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a.pack",
+          "id": "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+          "size": 20482980,
+          "compressed": "b74af73a7dce704fcba2d22368cb267c47c597148b85ec867406d6975580f5a6",
+          "row": 60
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "71",
+        "49216",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 71,
+      "role": "closed",
+      "supplier": [
+        "harp11",
+        "XA"
+      ]
+    },
+    "H2": {
+      "kernel": {
+        "file": "derivations/harp11/proof/H2.cpp",
+        "id": "0ef47826ee93e483c3ce7346df9591f6a5518fa4a8c9dd14bb5add6b165de411"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/H2.out",
+        "id": "927cd0f6bc4193e432211ccd612067729c00f328ad58927fd81f53877eb84bc0"
+      },
+      "inputs": {
+        "g.arm": {
+          "file": "tables/b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a.pack",
+          "id": "b1e037f9e09151bfff9e4548d756a505d6f26fdb5f85695ec5ee9ad13563cb3a",
+          "size": 20482980,
+          "compressed": "b74af73a7dce704fcba2d22368cb267c47c597148b85ec867406d6975580f5a6",
+          "row": 60
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "65",
+        "64",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 65,
+      "role": "closed",
+      "supplier": [
+        "harp11",
+        "XA"
+      ]
+    },
+    "HB": {
+      "kernel": {
+        "file": "derivations/harp11/proof/HB.cpp",
+        "id": "bbbaaae3afa745681ce8dd1759879b5d8257bc7e4a47c22ab5263154fe1072af"
+      },
+      "ledger": {
+        "file": "derivations/harp11/proof/HB.out",
+        "id": "924dd4bda3b817660a8b0448917b5cada5e2916a81a356b4a2f21aa99fa1f747"
+      },
+      "inputs": {
+        "g.arm": {
+          "file": "tables/dce3a374ef69ab8df1a38637671399651575d90394bc87c7343ea686ee125d95.pack",
+          "id": "dce3a374ef69ab8df1a38637671399651575d90394bc87c7343ea686ee125d95",
+          "size": 7623720,
+          "compressed": "6397f5d4223e2969a084e2e044cbd18cf235adccb90a085eccbe0b6ea2571795",
+          "row": 60
+        },
+        "g": {
+          "file": "tables/c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323.grid",
+          "id": "c415057d6c2e5ade7c250e6fa1c8ad6f494dbf8345735698cb5f69568868b323"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "49",
+        "64",
+        "0",
+        "-",
+        "-"
+      ],
+      "flags": [],
+      "days": 49,
+      "role": "closed",
+      "supplier": [
+        "harp11",
+        "XB"
+      ]
+    }
+  },
+  "description": {}
+}

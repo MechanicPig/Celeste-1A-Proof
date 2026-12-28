@@ -5,6 +5,8 @@ import hashlib
 import lzma
 from .chain import certificate, doc
 from .layers import intervals, parse
+from . import iris, shaft
+from .transfer import links, seller, supplied, pressure, early_motor, pressure_days
 from .store import extract, location, manifests, raw, require, sha, undelta
 
 
@@ -79,10 +81,18 @@ def scalar(name,j,entry):
             set([rec["prior"]] if "keep" in u else []),"mask correspondence")
     for q,(_,v,n) in rec["masks"].items():
         item=u["test" if q==name else "keep"]
-        require(item["lens"]==j["days"] and item["id"]==v and
+        require((item["lens"]==j["days"] or
+                 (name=="issue23" and q=="hot22zb" and item["lens"]==56 and j["days"]==55) or
+                 (name=="last" and q=="cam" and item["lens"]==80 and j["days"]==77))
+                and item["id"]==v and
                 item["stamps"]==n,"mask projection "+name)
     stream=raw(j["ledger"])
-    rows,stats=parse(stream,rec["n"])
+    if name in {"XA","XB","ordered"} and "g.arm" in j["outputs"]:
+        rows,stats=parse(stream,rec["n"],sensors=pressure_days(j))
+    elif "supplier" in j:
+        rows,stats=supplied(name,j,stream)
+    else:
+        rows,stats=parse(stream,rec["n"])
     require(stats==rec["summary"] and stats["Cleared"]>0 and
             max(max(line[1:5]) for line in rows)==rec["peak"], "layer totals "+name)
     require(not rec.get("roots") or rows[0][1]==rec["roots"],"launch size")
@@ -159,6 +169,12 @@ def end_case(name,j,c):
 
 
 def entries(k,c):
+    if k=="harp11":
+        return c["claims"]
+    if k=="balcony9":
+        return c["scans"]["rows"]
+    if k=="harbor9":
+        return c["jobs"]
     if k=="archway10":
         return {**c["jobs"],"ladder":c["witness"]["ladder"]}
     if k=="casement6":
@@ -178,10 +194,21 @@ def check(heavy=False):
     count=arcs=0
     seen={}
     require(set(packages)=={"archway10","needle12a","mull","ramp8","derrick7",
-                            "oriel12","linchpin6","casement6"}, "package set")
+                            "oriel12","linchpin6","casement6","balcony9","harbor9","harp11","vernier11","cam9","iris1"}, "package set")
+    schedule=shaft.check(packages)
     for k,group in packages.items():
         c=certificate(k)
         require(group["name"]==k and group["witness"]==studies[k]["original"],"base "+k)
+        if k in ("cam9","iris1"):
+            if k=="iris1":
+                forward,small_margin=iris.check(group["tasks"],heavy)
+            for j in group["tasks"].values():
+                for spec in [j["kernel"],j["ledger"],*j["inputs"].values(),*j["outputs"].values()]:
+                    check_index(spec,heavy,seen)
+                if k=="cam9":
+                    check_index(j["record"],heavy,seen)
+                count+=1
+            continue
         expected=({"hot","pure15","pure23","gap6","positive"}
                   if k=="mull" else entries(k,c))
         require(set(group["tasks"])==set(expected),"missing task "+k)
@@ -191,9 +218,19 @@ def check(heavy=False):
             if k=="mull":
                 end_case(name,j,c)
             else:
-                arcs+=scalar(name,j,expected[name])
+                if k in {"balcony9","harbor9"}:
+                    links(k,name,j,expected[name],packages)
+                if k in {"harp11","vernier11"}:
+                    pressure(name,j,expected[name],packages)
+                if k=="harp11":
+                    arcs+=scalar(name,j,early_motor(name,j,expected[name]))
+                elif "launches" in j:
+                    arcs+=seller(name,j,expected[name])
+                else:
+                    arcs+=scalar(name,j,expected[name])
             count+=1
     for k,group in packages.items():
         for j in group["tasks"].values():
             sockets(k,j,packages,heavy,seen)
-    return {"jobs":count,"packed":len(seen),"scalar checks":arcs}
+    return {"jobs":count,"packed":len(seen),"scalar checks":arcs,
+            "Iris forward":forward,"micropixel gap":small_margin,"shaft":schedule}

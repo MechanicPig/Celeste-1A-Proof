@@ -7,6 +7,7 @@ from tools.proofs import check_files
 from tools.validation import validate
 from tools.sweep import check_sweeps
 from tools.atlas.chain import check as studies
+from tools.atlas.ports import check as ports
 from tools.atlas.proofs import check as archive
 from tools.atlas.validate import check as portfolios
 
@@ -19,7 +20,7 @@ def main():
                         help="also decode and compare all upstream grids and lens prefixes")
     args = parser.parse_args()
     recorded_summary()
-    print("Door cover:", check_doors(), flush=True)
+    print("Door cover:", check_doors(), "reconstructed:", ports(), flush=True)
     z = summarize(read_ledger())
     print("Study chain:", studies(), flush=True)
     print("Study theorems (source check):", archive(None), flush=True)

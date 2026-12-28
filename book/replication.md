@@ -46,21 +46,36 @@ python3 reproduce.py --all
 
 |可重编译的组|项数|作用和未包含的部分|
 |---|---:|---|
+|[iris1](../packages/iris1.json)|28|14 轮反向提议各配一个独立前推审核；末端 1128 个位置标记另以有理数核算脚位差|
 |[linchpin6](../packages/linchpin6.json)|11|6 的冷热基础、回返和直接两臂的早期表；不含上游 5|
 |[casement6](../packages/casement6.json)|2|上表派生的 `awake/night` 两臂。只是入口前向层；不是后续的三个计价截面，也不能代替 [CUT](../derivations/casement6/CUT.md)|
 |[derrick7](../packages/derrick7.json)|16|7 的落石和绕行义务。其适用的房序由词典给定|
 |[ramp8](../packages/ramp8.json)|6|早期 8 入口与返回；不等于把 Viaduct 和 Gondola 的末价跑完|
+|[balcony9](../packages/balcony9.json)|37|低层和上井的 69、43、12 三个日期条件，含发车、重建、过井和再传|
+|[cam9](../packages/cam9.json)|7|9b 的 7 组前沿验收，`max35` 给通用门价至少 36。这里不依靠 Cam 旧的前房联合报价|
+|[harbor9](../packages/harbor9.json)|64|传递、重建和晚段入口。`extend → g10` 给特定入口至少 42；41 是检查截止，不是实测售价|
 |[archway10](../packages/archway10.json)|12|低口、梯子对照、重建、9 级直接链。时限和水晶领取前提见 [CUT](../derivations/archway10/CUT.md)|
+|[harp11](../packages/harp11.json)|11|原始 11:E 时间界及 `XA/XB` 两份首次感应全包|
+|[vernier11](../packages/vernier11.json)|25|分时接力和重建控制器，`ordered`、`XA`、`XB` 都按各自时窗交接|
 |[oriel12](../packages/oriel12.json)|44|12 区上游的 112 种日期交接及静态分支；不是 Slalom 全部计算|
 |[needle12a](../packages/needle12a.json)|42|后房冷、热、初动和回落。使用已有的入口域，另查 [Needle](../derivations/needle12a/README.md)|
 |[mull](../packages/mull.json)|5|普通末房的四组全井拒绝及一个带轨迹数值的保留对照。不重放原生录像，也不将固定木板结论偷换为所有入口|
+
+另见[如何复核 69、43、12、36 和 41](shaft.md)，包括来自不同章节的同一高度表和完整发车日期。精确到程序和输出文件的路径可从[计算目录](controllers.md)按任务名查。
 
 ### 文件与复现约定
 
 - 组内每个 `tasks` 项说明 `kernel`、`args`、`inputs`、`outputs` 和 `ledger`；`id` 是恢复后的 SHA-256。`.out` 的尾空格属于旧程序的字节输出。控制器源码以 LF 存放，若旧源码行尾有填充，`pad` 记录需补回的空格数，行号从 0 起。`.grid` 是检查器需要的数值表，不是截图。
 - [store.py](../tools/atlas/store.py) 的 `.lx` 无损编码：先解开 XZ。每页先取小端 uint32 的 n，再看 n 字节差分；遇 255 从这一页差分区**之后**的 uint32 队列取原差分。模 2³² 累加，每页清零，保留空页。截短交接只取原表前 n−1 页，末页为 0；不能拿新算的近似表替代。
-- [layers.py](../tools/atlas/layers.py) 将单张账还原为连续区间，不用重开前沿猜测下一份入口。每个断点对照读数、条数、实际写出的全行指纹及接续；末五个累计计数器只减去之前的前缀，其余字段不改。旧脚本如把一次计算拆成多个进程，本库亦可在同一进程走到终点比较总账。
+- `.pack` 是整份载荷的无损 XZ 压缩。跨门记录排序只用于无序收据对照，**重复行不删**，原日期不改；交给消费程序的就是有摘要的完整包。`Seeds` 是起始或定时注入条数，`Post` 是剩余日期的高度观测，不凭空增加起点。分段售出任务按日序接续 80 字节行的整层状态，最后对所有批次的总包一起排序。
+- [layers.py](../tools/atlas/layers.py) 将单张账还原为连续区间，不用重开前沿猜测下一份入口。每个断点对照读数、条数、实际写出的全行指纹及接续；末五个累计计数器只减去之前的前缀，其余字段不改。这里的“累计”只对该分段器成立；Harp 的 XA 等把第 18 列（从零算）写成当天读数，逐日核对实际写出数量。旧脚本如把一次计算拆成多个进程，本库亦可在同一进程走到终点比较总账。
 - [physical.py](../tools/atlas/physical.py) 在全新临时目录编译，逐字节核对标准输出和交接表，不比较进度或耗时。无法重新计算、报错、随意改表、只取碰巧成功的一次，都不算通过。
+
+### 整组与诊断
+
+每组可用 `python3 audit.py 组名 --all`。某些标量程序需独占数 GB，连续跑完全部组需要数小时以上，建议分组顺序运行。请勿将内存不足、超时、个别对照通过或少跑一件解释为“清空”。控制器有上限，不通过网络下载文件。原有三项不可拆的 Harbor 搜索每项超过 25 亿次检查，单独预留较长的墙钟时间；并未放松结果比对条件。
+
+`python verify.py --tables` 同时核对 Iris 的位串分层、跨时钟交接和所有有损截时的原投影。Iris 的审核并非用本次检查器生成一套新答案自证：正向重跑输出对照原先保留的 `passes.stages[i].check.audit`；必须与同轮反向程序的 `geometry`、`maskCounts`、总格数和下一层文件吻合。
 
 ## 第四层：仍需审查什么
 

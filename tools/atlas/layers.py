@@ -14,16 +14,22 @@ def summary(text):
     return out
 
 
-def parse(raw, horizon, first=1):
+def parse(raw, horizon, first=1, deliveries=None, sensors=None):
     lines=raw.decode("ascii").splitlines()
     require(lines and lines[-1].startswith("Cleared "), "trailing receipt")
     rows=[]
     for i,line in enumerate(lines[:-1],first):
         z=[int(v) for v in line.split()]
         require(len(z)==20 and z[0]==i, "bad daily record")
-        require(not rows or rows[-1][4]==z[1], "state count mismatch")
-        require(not rows or all(x<=y for x,y in zip(rows[-1][15:],z[15:],strict=True)),
-                "reversed counters")
+        if deliveries is None:
+            require(not rows or rows[-1][4]==z[1], "state count mismatch")
+        else:
+            prev=rows[-1][4] if rows else 0
+            require(prev<=z[1]<=prev+deliveries.get(i,0), "unfunded daily arrival")
+        if sensors is not None:
+            require(z[18]==sensors.get(i,0),"unfunded sensor day")
+        counters=(15,16,17,19) if sensors is not None else range(15,20)
+        require(not rows or all(rows[-1][k]<=z[k] for k in counters), "reversed counters")
         rows.append(z)
     require(rows and len(rows)==horizon, "wrong interval length")
     return rows,summary(lines[-1])

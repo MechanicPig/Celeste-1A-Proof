@@ -1,0 +1,308 @@
+{
+  "name": "cam9",
+  "witness": "2e95f7d237d4336be221d9448889d21639cd8edcfe2b9bab5518ee0484a2c271",
+  "tasks": {
+    "max41": {
+      "kernel": {
+        "file": "derivations/cam9/calc/go.cpp",
+        "id": "703eb35ca5c0019385250cbe05e4e39dbbbe564c80f4a751cd56ae5a1a26a2cc"
+      },
+      "ledger": {
+        "file": "derivations/cam9/calc/max41.out",
+        "id": "02be86370f084c1b0f3efff48a44b8ad8affbd662d72aa776ce0bd5c7020fbcc"
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/cam9/calc/t.inc",
+          "id": "e06cd63b874f933e8b3bfe45e750bd1e05c9475bfd48767773cdbc750f21870b",
+          "pad": {
+            "430": 8,
+            "536": 20,
+            "542": 16,
+            "545": 20,
+            "728": 12
+          }
+        },
+        "g": {
+          "file": "tables/2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb.grid",
+          "id": "2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "41",
+        "3564",
+        "2058",
+        "1140",
+        "53"
+      ],
+      "flags": [],
+      "days": 41,
+      "role": "aperture",
+      "record": {
+        "file": "derivations/cam9/calc/full-41-3564-2058-1140-53.json",
+        "id": "2cdc456b2dca23d2fe4b276828d13038ba54b8162c3837d97379a3bb90f51e08"
+      }
+    },
+    "max40": {
+      "kernel": {
+        "file": "derivations/cam9/calc/go.cpp",
+        "id": "703eb35ca5c0019385250cbe05e4e39dbbbe564c80f4a751cd56ae5a1a26a2cc"
+      },
+      "ledger": {
+        "file": "derivations/cam9/calc/max40.out",
+        "id": "73a0f91a389b57cc294f2446d8e6c23bbdffba24802229b4b9aa2d483d65017d"
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/cam9/calc/t.inc",
+          "id": "e06cd63b874f933e8b3bfe45e750bd1e05c9475bfd48767773cdbc750f21870b",
+          "pad": {
+            "430": 8,
+            "536": 20,
+            "542": 16,
+            "545": 20,
+            "728": 12
+          }
+        },
+        "g": {
+          "file": "tables/2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb.grid",
+          "id": "2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "40",
+        "3576",
+        "2058",
+        "1565",
+        "53"
+      ],
+      "flags": [],
+      "days": 40,
+      "role": "aperture",
+      "record": {
+        "file": "derivations/cam9/calc/full-40-3576-2058-1565-53.json",
+        "id": "ce56893799ba0105bf7b8949803073a963363d9d63ce9c6a9a2d2cbd2f7de632"
+      }
+    },
+    "max40b": {
+      "kernel": {
+        "file": "derivations/cam9/calc/go.cpp",
+        "id": "703eb35ca5c0019385250cbe05e4e39dbbbe564c80f4a751cd56ae5a1a26a2cc"
+      },
+      "ledger": {
+        "file": "derivations/cam9/calc/max40b.out",
+        "id": "1129d3c5d438da23f510eb81f195c9ecde3a848f98fb6d07558583a3fe58aaa3"
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/cam9/calc/t.inc",
+          "id": "e06cd63b874f933e8b3bfe45e750bd1e05c9475bfd48767773cdbc750f21870b",
+          "pad": {
+            "430": 8,
+            "536": 20,
+            "542": 16,
+            "545": 20,
+            "728": 12
+          }
+        },
+        "g": {
+          "file": "tables/2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb.grid",
+          "id": "2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "40",
+        "3578",
+        "2058",
+        "1324",
+        "37"
+      ],
+      "flags": [],
+      "days": 40,
+      "role": "aperture",
+      "record": {
+        "file": "derivations/cam9/calc/full-40-3578-2058-1324-37.json",
+        "id": "76c839e865ac83e9631c79a3933a24dda0067858bdff02383fa841eeb1be74c5"
+      }
+    },
+    "max39": {
+      "kernel": {
+        "file": "derivations/cam9/calc/go.cpp",
+        "id": "703eb35ca5c0019385250cbe05e4e39dbbbe564c80f4a751cd56ae5a1a26a2cc"
+      },
+      "ledger": {
+        "file": "derivations/cam9/calc/max39.out",
+        "id": "c98fc6ecccf04431c1ccdc892baa17cb133789d43725059f9d7c266f01929d18"
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/cam9/calc/t.inc",
+          "id": "e06cd63b874f933e8b3bfe45e750bd1e05c9475bfd48767773cdbc750f21870b",
+          "pad": {
+            "430": 8,
+            "536": 20,
+            "542": 16,
+            "545": 20,
+            "728": 12
+          }
+        },
+        "g": {
+          "file": "tables/2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb.grid",
+          "id": "2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "39",
+        "3582",
+        "2058",
+        "2005",
+        "293"
+      ],
+      "flags": [],
+      "days": 39,
+      "role": "aperture",
+      "record": {
+        "file": "derivations/cam9/calc/full-39-3582-2058-2005-293.json",
+        "id": "1b64eb4d2ddec191976fd80423ab92ebd10b4cf2aff7f7307a82409246c7ac53"
+      }
+    },
+    "max38": {
+      "kernel": {
+        "file": "derivations/cam9/calc/go.cpp",
+        "id": "703eb35ca5c0019385250cbe05e4e39dbbbe564c80f4a751cd56ae5a1a26a2cc"
+      },
+      "ledger": {
+        "file": "derivations/cam9/calc/max38.out",
+        "id": "f3e41ca7cd743deaf9bf39704327dd5cc253a8748d7e5b05f94416652803e9b6"
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/cam9/calc/t.inc",
+          "id": "e06cd63b874f933e8b3bfe45e750bd1e05c9475bfd48767773cdbc750f21870b",
+          "pad": {
+            "430": 8,
+            "536": 20,
+            "542": 16,
+            "545": 20,
+            "728": 12
+          }
+        },
+        "g": {
+          "file": "tables/2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb.grid",
+          "id": "2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "38",
+        "3604",
+        "2059",
+        "2300",
+        "293"
+      ],
+      "flags": [],
+      "days": 38,
+      "role": "aperture",
+      "record": {
+        "file": "derivations/cam9/calc/full-38-3604-2059-2300-293.json",
+        "id": "92885b134037b549c9f7b549e419ac36436f886b38272f547dd5298d5722dc79"
+      }
+    },
+    "max37": {
+      "kernel": {
+        "file": "derivations/cam9/calc/go.cpp",
+        "id": "703eb35ca5c0019385250cbe05e4e39dbbbe564c80f4a751cd56ae5a1a26a2cc"
+      },
+      "ledger": {
+        "file": "derivations/cam9/calc/max37.out",
+        "id": "35be936b04c374ed77467b528e87c0ada404f91b143d45a4de673b96a26be5c0"
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/cam9/calc/t.inc",
+          "id": "e06cd63b874f933e8b3bfe45e750bd1e05c9475bfd48767773cdbc750f21870b",
+          "pad": {
+            "430": 8,
+            "536": 20,
+            "542": 16,
+            "545": 20,
+            "728": 12
+          }
+        },
+        "g": {
+          "file": "tables/2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb.grid",
+          "id": "2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "37",
+        "3620",
+        "2063",
+        "3000",
+        "549"
+      ],
+      "flags": [],
+      "days": 37,
+      "role": "aperture",
+      "record": {
+        "file": "derivations/cam9/calc/full-37-3620-2063-3000-549.json",
+        "id": "ccd4945f886ff4ac73c305fc84e0f038bd41ce9ceaac9ede87eaac397e235ee9"
+      }
+    },
+    "max35": {
+      "kernel": {
+        "file": "derivations/cam9/calc/go.cpp",
+        "id": "703eb35ca5c0019385250cbe05e4e39dbbbe564c80f4a751cd56ae5a1a26a2cc"
+      },
+      "ledger": {
+        "file": "derivations/cam9/calc/max35.out",
+        "id": "02d3cc88fabc1f23f3a5cc3182dd53ab3721a0ff261538bcb1e068bd8d2e3de7"
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/cam9/calc/t.inc",
+          "id": "e06cd63b874f933e8b3bfe45e750bd1e05c9475bfd48767773cdbc750f21870b",
+          "pad": {
+            "430": 8,
+            "536": 20,
+            "542": 16,
+            "545": 20,
+            "728": 12
+          }
+        },
+        "g": {
+          "file": "tables/2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb.grid",
+          "id": "2fc5e0d6d77265c841af75cc7469eb56a61f1fbf9bfb00ea9078ff99e7018dfb"
+        }
+      },
+      "outputs": {},
+      "args": [
+        "g",
+        "35",
+        "3868",
+        "2063",
+        "32767",
+        "3109"
+      ],
+      "flags": [],
+      "days": 35,
+      "role": "aperture",
+      "record": {
+        "file": "derivations/cam9/calc/full-35-3868-2063-32767-3109.json",
+        "id": "2e26da42ccda4bb69cc160e4d9b516f8de0a4811ec03d6463ee8f51e6932e1d3"
+      }
+    }
+  },
+  "description": {}
+}
