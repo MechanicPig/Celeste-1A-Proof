@@ -11,6 +11,8 @@ from tools.atlas.ports import check as ports
 from tools.atlas.proofs import check as archive
 from tools.atlas.validate import check as portfolios
 from tools.atlas.circuit import check as circuits
+from tools.atlas.sources import check as sources
+from tools.atlas.timebase import check as timebase
 
 
 def main():
@@ -21,6 +23,8 @@ def main():
                         help="also decode and compare all upstream grids and lens prefixes")
     args = parser.parse_args()
     recorded_summary()
+    print('Source index (not local source comparison):', sources(), flush=True)
+    print('Clock reconstruction:', timebase(), flush=True)
     print("Door cover:", check_doors(), "reconstructed:", ports(), flush=True)
     z = summarize(read_ledger())
     print("Study chain:", studies(), flush=True)

@@ -11,7 +11,7 @@
 
 ## 只拿到仓库，从这里开始
 
-**[一条命令复算](book/replay.md)** · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
+**[一条命令复算](book/replay.md)** · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
 
 ~~~sh
 python3 replicate.py --plan              # 不运行，只列九段分工
