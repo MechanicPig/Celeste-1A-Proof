@@ -8,7 +8,8 @@ SOCKET={"escapement5":6,"dovetail5":10,"casement6":8}
 OPEN={"prism2":6,"helix3":7,"shatter3b":6,"skylift4":1,"lamina":21,"gable4":33}
 RIDGE={"cleft12":10,"gantry12a":17,"slalom12":28}
 CABLE={"viaduct8":21,"gondola8":23}
-GROUPS={**SOCKET,**OPEN,**RIDGE,**CABLE}
+CROSS={"wafer8":4}
+GROUPS={**SOCKET,**OPEN,**RIDGE,**CABLE,**CROSS}
 
 
 def inventory(sections,deep,expected):
@@ -45,7 +46,7 @@ def inventory(sections,deep,expected):
 
 
 def check(deep=False):
-    from . import dove,exchange,receiver,return12,upper8
+    from . import dove,exchange,receiver,return12,upper8,support8
     groups=networks()
     counts=inventory(groups,deep,GROUPS)
     first=exchange.opening(groups,deep)
@@ -58,7 +59,8 @@ def check(deep=False):
             first["earliest5"]+socket["minimum"]==ledger["bill"]["firstK"],
             "opening and chapter ledger disagree")
     bridge=upper8.check(groups,manifests(),ledger)
+    fares=support8.check(groups,bridge)
     ridge=return12.check(groups,manifests())
     return12.chapters(ledger,min(ridge["prices"]))
     return {"jobs/programs/packed":counts,"1-5":first,"rise":entry,
-            "5-K6":socket,"7-9":bridge,"12-end":ridge}
+            "5-K6":socket,"7-9":bridge,"bypass":fares,"12-end":ridge}

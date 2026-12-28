@@ -1,0 +1,289 @@
+{
+  "name": "wafer8",
+  "witness": "80635ce98c606903924273185b0c82d10b7d6ffda72c3a228f31eff85296e042",
+  "jobs": {
+    "steam": {
+      "inputs": {
+        "cells": {
+          "file": "tables/cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516.grid",
+          "id": "cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "steam",
+          "id": "2f5d758a8db93436a477a0d92b2bdd97d52f6f66be45dea174719fa16de3bcf6",
+          "size": 27673544,
+          "both": true
+        },
+        "dye": {
+          "key": "steam",
+          "id": "f5e849950aa9decf233d0229f73c8dba559d47145dabf9d78730587c89f8307b",
+          "size": 13463970
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/wafer8/units/steam-pull.cpp",
+            "id": "9e4053946798ce62e902379dcd3f5f6e26ae768a6d93d3277d99718b1512a72f",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/steam-pull.out",
+            "id": "21ee184876ac239a48a70b7e7d3141c9d78a6caf0e64802e2111c548b359c999"
+          },
+          "args": [
+            "cells",
+            "48",
+            "64",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/wafer8/units/steam-push.cpp",
+            "id": "f230f5d1d71ddc4d7a91d4b7e0582aa8698b8cb3a0f824e531a0e24bd34f8654"
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/steam-push.out",
+            "id": "431117706e9c671c26742b141ef293afb5cf2ae7a8c0c7474916c7f317c7b45a"
+          },
+          "args": [
+            "cells",
+            "48",
+            "64",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "dish": {
+      "inputs": {
+        "cells": {
+          "file": "tables/cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516.grid",
+          "id": "cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516"
+        }
+      },
+      "parents": {
+        "keep": {
+          "key": "steam",
+          "id": "2f5d758a8db93436a477a0d92b2bdd97d52f6f66be45dea174719fa16de3bcf6",
+          "size": 27673544,
+          "both": true
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "dish",
+          "id": "ac883869250972d01501a9d058f6b0621082356b048b5879b6607a9c444f2a11",
+          "size": 8784916,
+          "both": true
+        },
+        "dye": {
+          "key": "dish",
+          "id": "166098cb5ca15bf3e7f56c505bb871e0009fa643400e6a5f2014f668de2d5d0d",
+          "size": 20104806
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/wafer8/units/dish-pull.cpp",
+            "id": "1f04c7a9dbfbeba49a7b640eb85eac70ec96f5b9025fb13a2a3927fee50a6685",
+            "pad": {
+              "222": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/dish-pull.out",
+            "id": "da841f2606c88f825c354ad836c44fadbd9a6c9202e4d012353eab7a7ef6e2f8"
+          },
+          "args": [
+            "cells",
+            "48",
+            "64",
+            "0",
+            "bank",
+            "keep",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/wafer8/units/dish-push.cpp",
+            "id": "abd002b1b504b28be7ff354fac4a785f10ba31cdd2b5fb3f9a4a4495525417df"
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/dish-push.out",
+            "id": "0f9731f3d638edb615d919451fcfb9fe2e3d0e1f461c1fd11558ad7f63dd147a"
+          },
+          "args": [
+            "cells",
+            "48",
+            "64",
+            "bank",
+            "keep",
+            "dye"
+          ]
+        }
+      }
+    },
+    "firm": {
+      "inputs": {
+        "cells": {
+          "file": "tables/cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516.grid",
+          "id": "cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516"
+        }
+      },
+      "parents": {
+        "keep": {
+          "key": "dish",
+          "id": "ac883869250972d01501a9d058f6b0621082356b048b5879b6607a9c444f2a11",
+          "size": 8784916,
+          "both": true
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "firm",
+          "id": "1c7935a8d2682fb1886eb3450f987697aa89a32845ab7b3219111351aff27316",
+          "size": 2554880,
+          "both": true
+        },
+        "dye": {
+          "key": "firm",
+          "id": "bd1fd1d0f2716e728eb82c1e1430adc2885d5b7e8879ee8500c7e740892d620b",
+          "size": 48172361
+        },
+        "selected": {
+          "key": "firm",
+          "id": "a925f8ec6ac168ed48d89aef39bb033159a41d4fc395b5d5c6f06b7f24e4d1ed",
+          "size": 2553432,
+          "copy": 46
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/wafer8/units/firm-pull.cpp",
+            "id": "fe7ef3f42efa931c7fb5ee977f791082203b5d6e9f4a080242d6d61c735f7306",
+            "pad": {
+              "216": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/firm-pull.out",
+            "id": "55485d3ef9d32586cb19fa70ccbf860c8ddf1ff61c8bf32cd8734409cd4b6507"
+          },
+          "args": [
+            "cells",
+            "48",
+            "64",
+            "0",
+            "bank",
+            "keep",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/wafer8/units/firm-push.cpp",
+            "id": "2750019005cf9efd6f8ab5d5b37e9024dfb3cdea3f4de31550b33e97659c6470"
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/firm-push.out",
+            "id": "9cd1073f9f7f23e7b03a4a1061779bd560d761590a547d2129c6523e291fb524"
+          },
+          "args": [
+            "cells",
+            "48",
+            "64",
+            "bank",
+            "keep",
+            "dye"
+          ]
+        }
+      }
+    },
+    "thin46": {
+      "inputs": {
+        "cells": {
+          "file": "tables/cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516.grid",
+          "id": "cd69cc8d722a96407ed4e6be550a0abe030aa91d64aaf21f1934cda7d0a45516"
+        }
+      },
+      "parents": {
+        "keep": {
+          "key": "firm",
+          "id": "a925f8ec6ac168ed48d89aef39bb033159a41d4fc395b5d5c6f06b7f24e4d1ed",
+          "size": 2553432,
+          "copy": 46
+        }
+      },
+      "outputs": {
+        "bank": {
+          "key": "thin46",
+          "id": "d81bfb50e59a9abbe66f6ae0c6b45c7b9c0bc6eead2cf982118ac4d62b6ffeda",
+          "size": 184,
+          "both": true
+        },
+        "dye": {
+          "key": "thin46",
+          "id": "994174bbfefd13e30ddeeb837cb8559520fd86a6d68896cb78dfb371a4e841da",
+          "size": 24057970
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/wafer8/units/thin46-pull.cpp",
+            "id": "fe7ef3f42efa931c7fb5ee977f791082203b5d6e9f4a080242d6d61c735f7306",
+            "pad": {
+              "216": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/thin46-pull.out",
+            "id": "bfb2c813dd52534f3053e88432df28497ed4f009ab5f7122e81ac85cd3f4bc3c"
+          },
+          "args": [
+            "cells",
+            "46",
+            "64",
+            "0",
+            "bank",
+            "keep",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/wafer8/units/thin46-push.cpp",
+            "id": "2750019005cf9efd6f8ab5d5b37e9024dfb3cdea3f4de31550b33e97659c6470"
+          },
+          "ledger": {
+            "file": "derivations/wafer8/units/thin46-push.out",
+            "id": "a9763bc8d94f6747d2d7d00fa795d1bdde4008d5e1d4575fe3850609e6d13aaa"
+          },
+          "args": [
+            "cells",
+            "46",
+            "64",
+            "bank",
+            "keep",
+            "dye"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -136,6 +136,21 @@ def shorten(src,dst,depth):
         out.write(bytes(4))
 
 
+def first_pages(src,dst,n):
+    """Keep the full first n pages, including all last-day observations."""
+    require(1<=n<=500,"invalid depth")
+    with src.open("rb") as f,dst.open("xb") as out:
+        for _ in range(n):
+            header=f.read(4)
+            require(len(header)==4,"no page")
+            size,=struct.unpack("<I",header)
+            require(size<=1<<26,"unbounded page")
+            payload=f.read(4*size)
+            require(len(payload)==4*size,"missing member")
+            out.write(header)
+            out.write(payload)
+
+
 def run_one(group,key,j,store):
     # Resolve phase helpers before launching a long C++ pass. Use an
     # immutable checkout for the complete run, including subsequent jobs.
@@ -176,6 +191,8 @@ def run_one(group,key,j,store):
                     f=local(work,name)
                     if "prefix" in r:
                         shorten(local(work,"bank"),f,r["prefix"])
+                    if "copy" in r:
+                        first_pages(local(work,"bank"),f,r["copy"])
                     if group=="dovetail5" and "through" in r:
                         prefix(work,f,r)
                     if group=="gondola8":
