@@ -15,6 +15,7 @@ from tools.atlas.sources import check as sources
 from tools.atlas.timebase import check as timebase
 from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
+from tools.atlas.mapcheck import inventory as boards
 
 
 def main():
@@ -26,6 +27,7 @@ def main():
     args = parser.parse_args()
     recorded_summary()
     print('Source index (not local source comparison):', sources(), flush=True)
+    print('Board index (no map loaded):', boards()[2], flush=True)
     print('Clock reconstruction:', timebase(), flush=True)
     print("Door cover:", check_doors(), "reconstructed:", ports(), flush=True)
     z = summarize(read_ledger())
