@@ -1,0 +1,3954 @@
+{
+  "name": "strake6a",
+  "witness": "d81ff017c5a65d44d86f725b93a2f7a7f225aa2429e6da57d6f842e274edba23",
+  "jobs": {
+    "panel6b": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/panel6b-source.cpp",
+            "id": "8e60fc182053d4e713c36d410d51b437d25efc7fff6a00626d1ee4ed38994bef"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/panel6b.out",
+            "id": "aab28c31674fc2bbe303a1d0c4f7963f9d77b5cc13ceff83add006d0e4505017"
+          },
+          "args": [
+            "ground",
+            "116",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "-"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/panel6b-audit.cpp",
+            "id": "44eead129d035adc1ffce5bc403504c722803416e40400e4434caf2171dd4982"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/panel6b-audit.out",
+            "id": "cccd50797765bdbf6c2cac8080f4a84187ea5be701b2cc98e5fe3a9052eb7707"
+          },
+          "args": [
+            "ground",
+            "116",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "panel6b",
+          "size": 298943184,
+          "id": "0b355848328434e81cfcd46f85b2afb93aa86b48dc1543e3351f63adaf424cc7",
+          "after": "source"
+        },
+        "ground.cut.54": {
+          "key": "panel6b",
+          "size": 86740248,
+          "id": "a03fe74bb350f1f71a5a3c010b27c773ad1f6bc5a9cbe19ed8579e0f5e0ba8c5",
+          "after": "audit"
+        },
+        "ground.cut.66": {
+          "key": "panel6b",
+          "size": 103365024,
+          "id": "eed5f53d71d10dc1161d3e6d8413eaf69da90346b990387be3b56efd8cf3f70e",
+          "after": "audit"
+        }
+      },
+      "parents": {}
+    },
+    "union90": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/union90.cpp",
+            "id": "5482a0d2483aa77b89c7cf5f494c9c5c4b7cbba96c921b15e64de1db578b4491"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/union90.out",
+            "id": "a978fad3bd7e4c33e1b0a962fa92322e70688cd8bddcd8a6d25e3e9a2e762ece"
+          },
+          "args": [
+            "grid",
+            "90",
+            "64",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "grid66": {
+          "key": "union90",
+          "size": 126266280,
+          "id": "1fe26c5558c726e034f5cf9d0f09247caa7c23f0a215d55e1ec0a0a8a7399dcc",
+          "after": "source"
+        },
+        "grid90": {
+          "key": "union90",
+          "size": 250957168,
+          "id": "6bc6b3a1295842d362c05ee02e1292ed7d38722fc3a48efcfca788adc20023be",
+          "after": "source"
+        }
+      },
+      "parents": {}
+    },
+    "year": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/year.cpp",
+            "id": "3e0ef7fcb3f68110212a6327485e842d58a2f660b2d8d61740a8af065cddc66e"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/year.out",
+            "id": "75578706429eca3b5d65eab8438afc15d16f44e48c1ee4f196b31a9a44f078eb"
+          },
+          "args": [
+            "grid",
+            "178",
+            "64",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      }
+    },
+    "A_67_111_118_167_1_96_1": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/A_67_111_118_167_1_96_1.cpp",
+            "id": "56e1e262123b175686f0b8a39cff63747bbe8315a4eb0c386307b0099ea00d90"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/A_67_111_118_167_1_96_1.out",
+            "id": "ce251bc3ebb3a7b999278b1ffc615d53b545a9f9e855430507a8068bf1151f3d"
+          },
+          "args": [
+            "grid",
+            "62",
+            "67",
+            "0",
+            "graph",
+            "-"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/A_67_111_118_167_1_96_1-audit.cpp",
+            "id": "7f1a7e254e74a1c7c8d6dc1d07e560fa77b2019d0510b4e161f25791d8c63957"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/A_67_111_118_167_1_96_1-audit.out",
+            "id": "bff7b32f48b8ce87208a4a660753c9eee7d80d1d54bda2618965f73eccc75f7f"
+          },
+          "args": [
+            "grid",
+            "62",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "outputs": {
+        "grid.price": {
+          "key": "A_67_111_118_167_1_96_1",
+          "size": 272679,
+          "id": "5a955c640aa513bcda17a7396c8044125acb4ace1173f5aab095d8dbc5e8b8b7",
+          "after": "source"
+        },
+        "grid.demand": {
+          "key": "A_67_111_118_167_1_96_1",
+          "size": 8256320,
+          "id": "c22c4d5d3577f856093c8f5755ba9feda3bf425fa9b5faba9ef04fcc3ed0f20d",
+          "after": "audit"
+        }
+      }
+    },
+    "B_67_111_117_151_1_84_1": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/B_67_111_117_151_1_84_1.cpp",
+            "id": "63c2c5bf7c5a268cd778648adbbd6658b168c5dd0ddff03de6bd6124f48f64a2"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/B_67_111_117_151_1_84_1.out",
+            "id": "32ae9cb55070eae892b3a5cc671c3389bc6b858bb74d67860266cc830dbccaac"
+          },
+          "args": [
+            "grid",
+            "46",
+            "67",
+            "0",
+            "graph",
+            "-"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/B_67_111_117_151_1_84_1-audit.cpp",
+            "id": "7a0129871519f1ebd35ef9aa534117e020e90205d4e4ec672ba8630839b78f16"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/B_67_111_117_151_1_84_1-audit.out",
+            "id": "82fce2d9e12a34638368fdea00fc3360a1c98e1fb6b2f5110484063310299ca5"
+          },
+          "args": [
+            "grid",
+            "46",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "outputs": {
+        "grid.price": {
+          "key": "B_67_111_117_151_1_84_1",
+          "size": 282470,
+          "id": "54ea89a6ba234e798fa6fa17682e197519d4a66787b0bce4e74b7b2eca4f8efc",
+          "after": "source"
+        },
+        "grid.demand": {
+          "key": "B_67_111_117_151_1_84_1",
+          "size": 9350912,
+          "id": "91e9e85c82bbb7b1e692bbc3270703c0521e426f7f289b4b2560959025551022",
+          "after": "audit"
+        }
+      }
+    },
+    "H_67_111_114_127_48_3": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/H_67_111_114_127_48_3.cpp",
+            "id": "c6fc0baa142a539d40e3bac4c3b42bc8793d139cf6e9cb140543865d15f7e081"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/H_67_111_114_127_48_3.out",
+            "id": "54da12419112c4cbfc04bc6993b62a53760b55137567d121130069c50eaf5499"
+          },
+          "args": [
+            "grid",
+            "22",
+            "67",
+            "0",
+            "graph",
+            "-"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/H_67_111_114_127_48_3-audit.cpp",
+            "id": "f4798bc68b5d057a34efa9ce6880d8ac09d063b6649f2e8c1770a463e50ff8a0"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/H_67_111_114_127_48_3-audit.out",
+            "id": "901a209ebcf4af9ea085f2879b063f389ee21f4f628050864b1e24e1b0905553"
+          },
+          "args": [
+            "grid",
+            "22",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "outputs": {
+        "grid.price": {
+          "key": "H_67_111_114_127_48_3",
+          "size": 390599,
+          "id": "f5bfc9e94643a4e8f4214b7fc95b4494e262b06068397c29e34037c164ccc739",
+          "after": "source"
+        },
+        "grid.demand": {
+          "key": "H_67_111_114_127_48_3",
+          "size": 10748992,
+          "id": "56f97b157be936c8d13330f43911bfd64a5e71e6e97294a5b690107d74b19297",
+          "after": "audit"
+        }
+      }
+    },
+    "H_67_115_121_127_48_3": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/H_67_115_121_127_48_3.cpp",
+            "id": "914449677519d6364e492e597ae8f58e6afd2ba288010170c1d68c9d5ff501d0"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/H_67_115_121_127_48_3.out",
+            "id": "1421fe64811077526613c8a78a4c625d1e11328ff731b491c029e3ad7228e774"
+          },
+          "args": [
+            "grid",
+            "22",
+            "67",
+            "0",
+            "graph",
+            "-"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/H_67_115_121_127_48_3-audit.cpp",
+            "id": "dfadcde3d1aa81a491c6b0e12a225c4776e161de32ba66828e9281ad1941f16a"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/H_67_115_121_127_48_3-audit.out",
+            "id": "7625cc590d55d29426aec9977e3d68591207aae47640fa59d0c60a2a199ee222"
+          },
+          "args": [
+            "grid",
+            "22",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "outputs": {
+        "grid.price": {
+          "key": "H_67_115_121_127_48_3",
+          "size": 490531,
+          "id": "90c0e694acfd08a077d207556b73a0e0e2a297d7299a5a96ec447908910ecabe",
+          "after": "source"
+        },
+        "grid.demand": {
+          "key": "H_67_115_121_127_48_3",
+          "size": 4693440,
+          "id": "909782c9a8f4680d11c09fb06ac79367f85b9ad55c877220306b7ecd0cccad43",
+          "after": "audit"
+        }
+      }
+    },
+    "V_67_111_113_138_60_1": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/V_67_111_113_138_60_1.cpp",
+            "id": "4e4b7c1b6c579924da102e805062a05ab62f22bcb4f81a644a08f043d31b41fc"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/V_67_111_113_138_60_1.out",
+            "id": "6d6930630625c26a9a9264e6291d19be05317a5818483d89ac1646c53582497d"
+          },
+          "args": [
+            "grid",
+            "33",
+            "67",
+            "0",
+            "graph",
+            "-"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/V_67_111_113_138_60_1-audit.cpp",
+            "id": "fee284d48819690280addfd370784eabfea127dffe4907ab9e69cdb59e133021"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/V_67_111_113_138_60_1-audit.out",
+            "id": "948c42ebeb27b1a97ecedec2330974f39ef8f896443bda2d2db7843b11591839"
+          },
+          "args": [
+            "grid",
+            "33",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "outputs": {
+        "grid.price": {
+          "key": "V_67_111_113_138_60_1",
+          "size": 325504,
+          "id": "8c250bd01921ca0ce97d9368ddbbe0244b373422dcb7270f354ff96a75e7c142",
+          "after": "source"
+        },
+        "grid.demand": {
+          "key": "V_67_111_113_138_60_1",
+          "size": 3644928,
+          "id": "4518802c2836c08ddbb764eeb2e515b01f514f7cc50425cc612d2bf28a4f9c1d",
+          "after": "audit"
+        }
+      }
+    },
+    "V_67_114_121_138_60_1": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/V_67_114_121_138_60_1.cpp",
+            "id": "9c866860d5ef1e925d327b6ed8f673229d35633bb2d83e677330c648cdfbb196"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/V_67_114_121_138_60_1.out",
+            "id": "ba580a906decd27787713008d44964b673f022ca9da815610abba5747e5a515a"
+          },
+          "args": [
+            "grid",
+            "33",
+            "67",
+            "0",
+            "graph",
+            "-"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/V_67_114_121_138_60_1-audit.cpp",
+            "id": "8c4e6bc188d9ac5d228513b7779988f15e3ad2637ba9d1fb833ac1b044fe630e"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/V_67_114_121_138_60_1-audit.out",
+            "id": "fdcebd93db166bf45512ec56cfbac838c49916f978c2aea646bed73638e56774"
+          },
+          "args": [
+            "grid",
+            "33",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "outputs": {
+        "grid.price": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 424850,
+          "id": "08ab045f1369c865d25e5abc4df69697a7330f296c7ee143dbd1239b621bf9d1",
+          "after": "source"
+        },
+        "grid.demand": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      }
+    },
+    "dawn": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/dawn.cpp",
+            "id": "ebe6a3e2c201b6d5655fbd68af5dd6540cc346e20fa00f35572024c9d942f850"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/dawn.out",
+            "id": "1735e61017131a6907e24cd1d8e580040baea997bf3d20bd59b7107b9987f138"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/dawn-audit.cpp",
+            "id": "02c7e73fec89fac7401f87dd17d64577d6744d72c7fa0ac9fa0b4943fa47a312"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/dawn-audit.out",
+            "id": "2431baacb33e1eba188c54c00f402d7bbb44a5e3fd307b82bb105d443f44b7ec"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "panel6b",
+          "size": 298943184,
+          "id": "0b355848328434e81cfcd46f85b2afb93aa86b48dc1543e3351f63adaf424cc7",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "panel6b",
+          "size": 103365024,
+          "id": "eed5f53d71d10dc1161d3e6d8413eaf69da90346b990387be3b56efd8cf3f70e",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "dawn",
+          "size": 80971044,
+          "id": "79eab01ff600fb37675e7602afd32fe46fe287921ea0e22264c5fa254e46a73b",
+          "after": "source"
+        }
+      }
+    },
+    "cusp": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/cusp.cpp",
+            "id": "c9f4b5c7393f38272138355183d83584432b9782ecf018888d5e3911a65e69da"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/cusp.out",
+            "id": "2e8df38363fcf250bb3b40bb327641119def65007c300371e96efb732f969883"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/cusp-audit.cpp",
+            "id": "b2a1d21d24f513586c0c04d1590add7bc3c77bb6a52ea28c8e9c996e47fa4bf1"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/cusp-audit.out",
+            "id": "b0c383e55a205259e093a9931b1d04991d007418ff597be3696fd6527ad43dcc"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "dawn",
+          "size": 80971044,
+          "id": "79eab01ff600fb37675e7602afd32fe46fe287921ea0e22264c5fa254e46a73b",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "panel6b",
+          "size": 103365024,
+          "id": "eed5f53d71d10dc1161d3e6d8413eaf69da90346b990387be3b56efd8cf3f70e",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "cusp",
+          "size": 65403588,
+          "id": "1ddb18c3b8bc9eb5739cea177bfae56376147cf9d4802f4b5239cd3474dd7e15",
+          "after": "source"
+        }
+      }
+    },
+    "bar": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/bar.cpp",
+            "id": "3b702fa0180b7984b6adeb94e3000ade0c93087009e426e28736b400aae84913"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/bar.out",
+            "id": "757ea16cc00bbdc1c3da2fdeebc364e6ccf72fd944b5b7871e46341480a9ccb3"
+          },
+          "args": [
+            "ground",
+            "66",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/bar-audit.cpp",
+            "id": "d906455477f318f667f1a8df27c21b36033fdd3b45d4374a3c7ddaafe9e681e4"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/bar-audit.out",
+            "id": "c1b425ab9ecaa474741cb29ec433a2a6fbc9472c61846144f22dc1077c9f3615"
+          },
+          "args": [
+            "ground",
+            "66",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "panel6b",
+          "size": 298943184,
+          "id": "0b355848328434e81cfcd46f85b2afb93aa86b48dc1543e3351f63adaf424cc7",
+          "after": "source"
+        },
+        "buyer": {
+          "key": "dawn",
+          "size": 80971044,
+          "id": "79eab01ff600fb37675e7602afd32fe46fe287921ea0e22264c5fa254e46a73b",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "bar",
+          "size": 254671436,
+          "id": "3b87207648a74a5891e44c990b5126d76c5ca5296ed59f5d3ed72a75be822c27",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "bar",
+          "size": 656132736,
+          "id": "b53d9053e98f182454b7e50a506cface8673e24d3b154545cd3bcec28f3fe9be",
+          "after": "audit"
+        }
+      }
+    },
+    "zap": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/zap.cpp",
+            "id": "8bac7f201c478334beeabb6de7dad96e5bbea76151f82240cfdff1d2aba32552"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/zap.out",
+            "id": "99ade7ee20399fbd28051afc6995c8bbb6635f625c6426737cc17d86b47a9ea6"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/zap-audit.cpp",
+            "id": "fb399e6a448d1d4b5bfb4d28f7385f3691048cc1b7b3707ee21abd8386baed1a"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/zap-audit.out",
+            "id": "8f04ba465b072af7b18d3b3f0fa26e82cd23c0b1335660b29c6d6fcd07f0fd23"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "cusp",
+          "size": 65403588,
+          "id": "1ddb18c3b8bc9eb5739cea177bfae56376147cf9d4802f4b5239cd3474dd7e15",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "panel6b",
+          "size": 103365024,
+          "id": "eed5f53d71d10dc1161d3e6d8413eaf69da90346b990387be3b56efd8cf3f70e",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "zap",
+          "size": 49375268,
+          "id": "c731805e591be014abb47ffa959c76f050b653d3f040018ecf5f008a96790a05",
+          "after": "source"
+        }
+      }
+    },
+    "dive": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/dive.cpp",
+            "id": "46dd307bc0e9580976be0f10397db5954572c70f7eec0b502fbb7712270b1817"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/dive.out",
+            "id": "b0a31b54ab9cc2c852d2bae86a8002a3e10c9694b8d749870bfd6621a1b02597"
+          },
+          "args": [
+            "ground",
+            "66",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/dive-audit.cpp",
+            "id": "58bd4447ad091718dfab608a01b1086797414356946f165f66f781a817b0d32f"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/dive-audit.out",
+            "id": "11e3d19ccdb2789273d4f4f34aca51ee4c086467e85aee14a05d1bf784c98319"
+          },
+          "args": [
+            "ground",
+            "66",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "bar",
+          "size": 254671436,
+          "id": "3b87207648a74a5891e44c990b5126d76c5ca5296ed59f5d3ed72a75be822c27",
+          "after": "source"
+        },
+        "buyer": {
+          "key": "zap",
+          "size": 49375268,
+          "id": "c731805e591be014abb47ffa959c76f050b653d3f040018ecf5f008a96790a05",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "dive",
+          "size": 168959884,
+          "id": "561f42a088f2b00a41b18c53aa74c1feae0fb5db2ed7c02ac11b670761938e90",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "dive",
+          "size": 72274888,
+          "id": "1f2b459eefd78035ed7ec7a0c20824aa6d481d376c6baf568650ef38f0bef529",
+          "after": "audit"
+        }
+      }
+    },
+    "t110": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/t110.cpp",
+            "id": "cd059fcb27704b73be50364a6a7787797398ae3ab9439d126f4f9f741c88e5a4"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/t110.out",
+            "id": "6c9fbd73abed43278df5bacb07d0424f381d49ec9770728b07684f485a45a3cb"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/t110-audit.cpp",
+            "id": "6857420be07a623ffae41df999591a5ad45e341f6cc500c955ccf186d90abf59"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/t110-audit.out",
+            "id": "8c99ee5bdf9f5e165a4314854c902e4e9c238c2d533354381ae613936664c1c9"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "zap",
+          "size": 49375268,
+          "id": "c731805e591be014abb47ffa959c76f050b653d3f040018ecf5f008a96790a05",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "dive",
+          "size": 72274888,
+          "id": "1f2b459eefd78035ed7ec7a0c20824aa6d481d376c6baf568650ef38f0bef529",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "t110",
+          "size": 12272116,
+          "id": "3dd816276799f5113c8b06251334d467412ffc53823d7ccd0b429e75de249bb2",
+          "after": "source"
+        }
+      }
+    },
+    "wake": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/wake.cpp",
+            "id": "6f41012ba288a8545833530da5818569f0de702779af828b736622b4f22e79f0"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/wake.out",
+            "id": "6e015fe29f2f2d16cee999ae5bfd3417b8704864f961784fe4b72e113b1676b7"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/wake-audit.cpp",
+            "id": "3a3a451f242c6cfb3736f6e1ed2640320438aae479e0e64e2d1b56f4f5891f3c"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/wake-audit.out",
+            "id": "47a55dbad08c7fd040dbabbd5e418164ad779107fa803ae6dcee46741533b0e1"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "t110",
+          "size": 12272116,
+          "id": "3dd816276799f5113c8b06251334d467412ffc53823d7ccd0b429e75de249bb2",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "dive",
+          "size": 72274888,
+          "id": "1f2b459eefd78035ed7ec7a0c20824aa6d481d376c6baf568650ef38f0bef529",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "wake",
+          "size": 23648852,
+          "id": "628b850b467ad3e893585ca17f2c31c300d92ff3cd0f13ccdffe51148894607f",
+          "after": "source"
+        }
+      }
+    },
+    "beamt": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/beamt.cpp",
+            "id": "69d6bd483f142d8f4fcc24392bef457cb29e770d64a057eea145ed60e363813c"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/beamt.out",
+            "id": "c40f78b849d108382d58a6d63db560ebf84a56828d6ef7aa0c67791f50c4dd9d"
+          },
+          "args": [
+            "ground",
+            "12",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/beamt-audit.cpp",
+            "id": "2e6c75d2be37b2464e3fe6617ee470e47a7681e60b7d3cfa1d80013ca6aceb82"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/beamt-audit.out",
+            "id": "b705d3e5a62ae1ef21d6ad65200edbf663960b8841d03edb90e414360760e509"
+          },
+          "args": [
+            "ground",
+            "12",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "dive",
+          "size": 168959884,
+          "id": "561f42a088f2b00a41b18c53aa74c1feae0fb5db2ed7c02ac11b670761938e90",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "panel6b",
+          "size": 86740248,
+          "id": "a03fe74bb350f1f71a5a3c010b27c773ad1f6bc5a9cbe19ed8579e0f5e0ba8c5",
+          "after": "audit"
+        },
+        "buyer": {
+          "key": "t110",
+          "size": 12272116,
+          "id": "3dd816276799f5113c8b06251334d467412ffc53823d7ccd0b429e75de249bb2",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "beamt",
+          "size": 32658964,
+          "id": "53a5fd71310b3b12fbbbecf6e606a2aa4e3127963230b8eb44c6e9dc4cba55dd",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "beamt",
+          "size": 25079768,
+          "id": "6787939271bc3c8af7c12bf8fd8708072e8a4307dab8da40544428b33dae2e0d",
+          "after": "audit"
+        }
+      }
+    },
+    "head": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/head.cpp",
+            "id": "a5e9d95bb7028d1dd5e76deee8d0aa12c7aee69e516ae538f0f189140367bb2b"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/head.out",
+            "id": "ad743c88f27186b9800bc52ae5c81d358bd1abffa50735633ca24072fa09c6d5"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/head-audit.cpp",
+            "id": "7c3d95c6c1c1cdb2c39d129ad3c9e2276baf17507d3ea6e5b5218002cfc11309"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/head-audit.out",
+            "id": "d8570be78bbf71a7670744a06d1135d51808eed32a2760413fd627ae2447f33e"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "wake",
+          "size": 23648852,
+          "id": "628b850b467ad3e893585ca17f2c31c300d92ff3cd0f13ccdffe51148894607f",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "beamt",
+          "size": 25079768,
+          "id": "6787939271bc3c8af7c12bf8fd8708072e8a4307dab8da40544428b33dae2e0d",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "head",
+          "size": 20022996,
+          "id": "c78a92feb393723d38cd9bc3e5e46ad5cfe29e6be8d8ce4337708ad9ced39989",
+          "after": "source"
+        }
+      }
+    },
+    "north": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/north.cpp",
+            "id": "e764fa9a0155b748a775eb5add26df73d985d2895e084c2e8586ef80e966287d"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/north.out",
+            "id": "c5f89ae4cac18def71586fc33a555d77184b13df80240c93d6aafd757b04efdc"
+          },
+          "args": [
+            "ground",
+            "54",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/north-audit.cpp",
+            "id": "c9316e57afdd22ee61036b722c552dd979b2fb9ff3deb83b03e1ccb4e393f94f"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/north-audit.out",
+            "id": "6d919f05ccd37bbe3a407efc38a3a1bbb960dd4e116803d5c480110a54e33dbb"
+          },
+          "args": [
+            "ground",
+            "54",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "dive",
+          "size": 168959884,
+          "id": "561f42a088f2b00a41b18c53aa74c1feae0fb5db2ed7c02ac11b670761938e90",
+          "after": "source"
+        },
+        "buyer": {
+          "key": "beamt",
+          "size": 32658964,
+          "id": "53a5fd71310b3b12fbbbecf6e606a2aa4e3127963230b8eb44c6e9dc4cba55dd",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "north",
+          "size": 112778268,
+          "id": "aa6f058024316720e555b248ec97cee39215b4db90316958eeeeeb7650d86142",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "north",
+          "size": 183744792,
+          "id": "c842b178133cb0963baee84669e7f5d793e38f785d6461b074ae73cce440f789",
+          "after": "audit"
+        }
+      }
+    },
+    "pulse": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/pulse.cpp",
+            "id": "27763a75738d23577c158dea7b96c16b102b053afa9b0c2b487181111bcc76dd"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/pulse.out",
+            "id": "8ae38b6602157787c5b4163c8ac52845609fcefa869349a9b033f8b0baede048"
+          },
+          "args": [
+            "ground",
+            "12",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/pulse-audit.cpp",
+            "id": "bed56ec23294b6c05cc1ea2ec14dbd381b646820f678ce14dad4daf604fb5073"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/pulse-audit.out",
+            "id": "5d6e895642db9b6beb5e4b5f5fad482368f92cef5e9ba6833f995a5e4052f0fe"
+          },
+          "args": [
+            "ground",
+            "12",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "beamt",
+          "size": 32658964,
+          "id": "53a5fd71310b3b12fbbbecf6e606a2aa4e3127963230b8eb44c6e9dc4cba55dd",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "north",
+          "size": 183744792,
+          "id": "c842b178133cb0963baee84669e7f5d793e38f785d6461b074ae73cce440f789",
+          "after": "audit"
+        },
+        "buyer": {
+          "key": "head",
+          "size": 20022996,
+          "id": "c78a92feb393723d38cd9bc3e5e46ad5cfe29e6be8d8ce4337708ad9ced39989",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "pulse",
+          "size": 8107476,
+          "id": "28c1912041ba944b7fc8d836184ce3c55d16bec4bf86cae36a998e8d98773d9d",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "pulse",
+          "size": 12979400,
+          "id": "d867c11b71ad09ba2fca8ffdcf9ed00c1ddc7a4b7e92aa44b9afe5bb0db5b5b5",
+          "after": "audit"
+        }
+      }
+    },
+    "jet": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/jet.cpp",
+            "id": "78227e7d263072f79c5a8a45dbfd3a21e26a163f77a356110cd7ca08a45b6992"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/jet.out",
+            "id": "ed164b05d715e754a09f1e47a31055895d158bb787096762c120655f545dde59"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/jet-audit.cpp",
+            "id": "8f0afdaaa582114a0f652f24ed8339cfd3a0d25bb91da386dfb6df18abaf8d05"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/jet-audit.out",
+            "id": "0a18d5edcdb98a13ce3a48705a5578a74c93086f60df9383e24f5c18d391e72a"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "head",
+          "size": 20022996,
+          "id": "c78a92feb393723d38cd9bc3e5e46ad5cfe29e6be8d8ce4337708ad9ced39989",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "pulse",
+          "size": 12979400,
+          "id": "d867c11b71ad09ba2fca8ffdcf9ed00c1ddc7a4b7e92aa44b9afe5bb0db5b5b5",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "jet",
+          "size": 19884276,
+          "id": "87920186e588b53e58a56920db3d0220acbedfee459f8d6fc82e6cf9d9e84a91",
+          "after": "source"
+        }
+      }
+    },
+    "k7": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/k7.cpp",
+            "id": "4e35561d338701f99619e4194c843f69dd04a3d4997d64d9c82bff3a6d946a4f"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/k7.out",
+            "id": "bac01ff1da392141ba0925a9d45c40434392ba4b359866355ff31f7660e06a56"
+          },
+          "args": [
+            "ground",
+            "54",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/k7-audit.cpp",
+            "id": "26a0e8f1c658fa379216c425229afc4280740170802262e4b06a91dcdd85287e"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/k7-audit.out",
+            "id": "d648b9801e6077f4838255b0d3ff0301acb824e730ff59c6df08597a292f173a"
+          },
+          "args": [
+            "ground",
+            "54",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "north",
+          "size": 112778268,
+          "id": "aa6f058024316720e555b248ec97cee39215b4db90316958eeeeeb7650d86142",
+          "after": "source"
+        },
+        "buyer": {
+          "key": "pulse",
+          "size": 8107476,
+          "id": "28c1912041ba944b7fc8d836184ce3c55d16bec4bf86cae36a998e8d98773d9d",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "k7",
+          "size": 63075772,
+          "id": "45b6f383e12b1f6c3b8511c253084eaf83935c48bd68b3404bc9a7312bccdb0b",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "k7",
+          "size": 35165088,
+          "id": "b515ba9b06a01a472ad50b9acc38e6361b74b3268b7852927759c385ba737b85",
+          "after": "audit"
+        }
+      }
+    },
+    "oar": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/oar.cpp",
+            "id": "766138bea1d1266f7da7b7658d22893a79e74b3be6496a7b10254e8e52f62312"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/oar.out",
+            "id": "e8569b15a38ff8ff0f6a6059ae251060858679793d5335554fb3d7fad6127f80"
+          },
+          "args": [
+            "ground",
+            "12",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/oar-audit.cpp",
+            "id": "5f80af61eba0347890d0b6fc4994798cc1c2785254f841f5f92bb82dc0dd841e"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/oar-audit.out",
+            "id": "dd7b91a59251cda3ded73394efa51d3b2ced4e9722432be990ed1cb8fadf58a6"
+          },
+          "args": [
+            "ground",
+            "12",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "pulse",
+          "size": 8107476,
+          "id": "28c1912041ba944b7fc8d836184ce3c55d16bec4bf86cae36a998e8d98773d9d",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "k7",
+          "size": 35165088,
+          "id": "b515ba9b06a01a472ad50b9acc38e6361b74b3268b7852927759c385ba737b85",
+          "after": "audit"
+        },
+        "buyer": {
+          "key": "jet",
+          "size": 19884276,
+          "id": "87920186e588b53e58a56920db3d0220acbedfee459f8d6fc82e6cf9d9e84a91",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "oar",
+          "size": 7261524,
+          "id": "bdae7e86003ac72c945179c695850ac822363a5afaa6e0a9d87e7c620271f118",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "oar",
+          "size": 11513432,
+          "id": "54f079fb27eee8b276fcb7ff8bdc4431b17a9710d7114abc4dc1c1ad4204506d",
+          "after": "audit"
+        }
+      }
+    },
+    "sea": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/sea.cpp",
+            "id": "44dde8b93dbc437d25cd96a4619aff3d1aa13952e6f5eb51dcbb7347a14f750d"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/sea.out",
+            "id": "d0fd3c896f084df05e8f6053cafd6dcf2df3fcd49fbc160c19b52fb52f7760d6"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/sea-audit.cpp",
+            "id": "a6804926d2fdddd8e5eb40d08d3774bc5bb9f2a8d2e09bdde2286fe5347baec2"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/sea-audit.out",
+            "id": "27952db4f6473baaa87b4d5c87caa6010d39c4b0a1eedaecae34be5a8d9f520a"
+          },
+          "args": [
+            "ground",
+            "44",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "jet",
+          "size": 19884276,
+          "id": "87920186e588b53e58a56920db3d0220acbedfee459f8d6fc82e6cf9d9e84a91",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "oar",
+          "size": 11513432,
+          "id": "54f079fb27eee8b276fcb7ff8bdc4431b17a9710d7114abc4dc1c1ad4204506d",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "sea",
+          "size": 7116468,
+          "id": "f86e6aff40477b4d9b2c4185e274b30b4b9b2f5f58315ebd878b8bf29e2c9b1b",
+          "after": "source"
+        },
+        "ground.port": {
+          "key": "sea",
+          "size": 76746496,
+          "id": "08d4f84f341ac2f25a25c2f0305ca2f9378262ad423601c1477c2935d05d8ce5",
+          "after": "audit"
+        },
+        "west": {
+          "key": "sea",
+          "size": 53953728,
+          "id": "30eec92b9947c1ca98b86b4fb81d1bc67f8d6ca0b6e614bf40cb247c9f35d7be",
+          "after": "audit"
+        }
+      }
+    },
+    "harp": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/harp.cpp",
+            "id": "30e0851c6c908f9c23b764234b763ea309fb657129c49a6276410482d058463e"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/harp.out",
+            "id": "52e33cbc4a4922a5b21b1e0405b3a204146db77a3533f260bfabae822107d4fd"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/harp-audit.cpp",
+            "id": "6016507f36761fb6d62a2a675af320b9a8e0b443f09797a308c6baaa9cc4b26f"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/harp-audit.out",
+            "id": "44d6d1424b47e54b582a750a05c362f741fe4103291ed99bca7be0ed464a51bb"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "zap",
+          "size": 49375268,
+          "id": "c731805e591be014abb47ffa959c76f050b653d3f040018ecf5f008a96790a05",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "dive",
+          "size": 72274888,
+          "id": "1f2b459eefd78035ed7ec7a0c20824aa6d481d376c6baf568650ef38f0bef529",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "harp",
+          "size": 35384996,
+          "id": "2321a2163be0f1768a6030b71cddfa48203d5e083b64f50ed296e1e3ed11ab7c",
+          "after": "source"
+        }
+      }
+    },
+    "watch": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/watch.cpp",
+            "id": "b5da391a5f8010be02b8aaa8051c65507dfb21fc40b58bd65a9918bcc4c09b02"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/watch.out",
+            "id": "f61a947b39224d8304e95a57114382617a1ff5829b090098b53743ed75af84d9"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/watch-audit.cpp",
+            "id": "79c3599aca902732d31d269168668ebae229a60783fc0055e650d2967b3fc79c"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/watch-audit.out",
+            "id": "cf2ade620b32cfb142295c5159dd2b58731af5459f7744f8ad58ec4c863c1a62"
+          },
+          "args": [
+            "ground",
+            "48",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "harp",
+          "size": 35384996,
+          "id": "2321a2163be0f1768a6030b71cddfa48203d5e083b64f50ed296e1e3ed11ab7c",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "dive",
+          "size": 72274888,
+          "id": "1f2b459eefd78035ed7ec7a0c20824aa6d481d376c6baf568650ef38f0bef529",
+          "after": "audit"
+        },
+        "A_67_111_118_167_1_96_1": {
+          "key": "A_67_111_118_167_1_96_1",
+          "size": 8256320,
+          "id": "c22c4d5d3577f856093c8f5755ba9feda3bf425fa9b5faba9ef04fcc3ed0f20d",
+          "after": "audit"
+        },
+        "B_67_111_117_151_1_84_1": {
+          "key": "B_67_111_117_151_1_84_1",
+          "size": 9350912,
+          "id": "91e9e85c82bbb7b1e692bbc3270703c0521e426f7f289b4b2560959025551022",
+          "after": "audit"
+        },
+        "H_67_111_114_127_48_3": {
+          "key": "H_67_111_114_127_48_3",
+          "size": 10748992,
+          "id": "56f97b157be936c8d13330f43911bfd64a5e71e6e97294a5b690107d74b19297",
+          "after": "audit"
+        },
+        "V_67_111_113_138_60_1": {
+          "key": "V_67_111_113_138_60_1",
+          "size": 3644928,
+          "id": "4518802c2836c08ddbb764eeb2e515b01f514f7cc50425cc612d2bf28a4f9c1d",
+          "after": "audit"
+        },
+        "V_67_114_121_138_60_1": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "watch",
+          "size": 62392836,
+          "id": "f219a20c335ab64858cbd4292575864b136e88151e388eb41e62ee0ebd0ea381",
+          "after": "source"
+        },
+        "ground.port": {
+          "key": "watch",
+          "size": 52514176,
+          "id": "4c790614acc488979ea65d03d400f307fa62a1447dc99ecce7ba001ef5e6667c",
+          "after": "audit"
+        },
+        "west": {
+          "key": "watch",
+          "size": 35143424,
+          "id": "5ebcb72aa8b52afa47ee3c4a001eeb97993091791f738defdf70a8230e5111c0",
+          "after": "audit"
+        }
+      }
+    },
+    "bay": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/bay.cpp",
+            "id": "5f75998622f22db5e872beb59c59596c878e663632c76079e93b05433372e0bb"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/bay.out",
+            "id": "13a3aadff9b7cad30f21c023542bf2de07765a99e481d90d022d454595c4f31b"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "-",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/bay-audit.cpp",
+            "id": "29ee45b6e1eee90d744d1a09a7fea27fb40a51512ae1d68b63c9f28c89409680"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/bay-audit.out",
+            "id": "acba637e0561c148c721878648d02292fa3a38b5856ed88b554b3848a417bae5"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "-",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "ground.origin": {
+          "key": "union90",
+          "size": 250957168,
+          "id": "6bc6b3a1295842d362c05ee02e1292ed7d38722fc3a48efcfca788adc20023be",
+          "after": "source"
+        },
+        "A_67_111_118_167_1_96_1": {
+          "key": "A_67_111_118_167_1_96_1",
+          "size": 8256320,
+          "id": "c22c4d5d3577f856093c8f5755ba9feda3bf425fa9b5faba9ef04fcc3ed0f20d",
+          "after": "audit"
+        },
+        "B_67_111_117_151_1_84_1": {
+          "key": "B_67_111_117_151_1_84_1",
+          "size": 9350912,
+          "id": "91e9e85c82bbb7b1e692bbc3270703c0521e426f7f289b4b2560959025551022",
+          "after": "audit"
+        },
+        "H_67_115_121_127_48_3": {
+          "key": "H_67_115_121_127_48_3",
+          "size": 4693440,
+          "id": "909782c9a8f4680d11c09fb06ac79367f85b9ad55c877220306b7ecd0cccad43",
+          "after": "audit"
+        },
+        "V_67_114_121_138_60_1": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "bay",
+          "size": 37273148,
+          "id": "6b09afea40136e36460b8869b428d62b28f6e36d4c390a8185980a1305841bf1",
+          "after": "source"
+        }
+      }
+    },
+    "redcape": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/redcape.cpp",
+            "id": "a9363367d09a981e874474cfcf27f3f7e4a612db832f0f83ff4b5395187befad"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/redcape.out",
+            "id": "06a7deb2b82ab6a565ff0221cc1633c3fe9d311d6e711f77f19da85fc3479ecb"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/redcape-audit.cpp",
+            "id": "aab5e1e1e54d9dc2ddc0d8b19c186d54a86caccd2c454779e78b58e31ba2cab9"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/redcape-audit.out",
+            "id": "b2d5882242dec441f587a2d71cebd6df1e9b5089b088dae4c2785085f5d84b92"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "bay",
+          "size": 37273148,
+          "id": "6b09afea40136e36460b8869b428d62b28f6e36d4c390a8185980a1305841bf1",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "union90",
+          "size": 250957168,
+          "id": "6bc6b3a1295842d362c05ee02e1292ed7d38722fc3a48efcfca788adc20023be",
+          "after": "source"
+        },
+        "A_67_111_118_167_1_96_1": {
+          "key": "A_67_111_118_167_1_96_1",
+          "size": 8256320,
+          "id": "c22c4d5d3577f856093c8f5755ba9feda3bf425fa9b5faba9ef04fcc3ed0f20d",
+          "after": "audit"
+        },
+        "B_67_111_117_151_1_84_1": {
+          "key": "B_67_111_117_151_1_84_1",
+          "size": 9350912,
+          "id": "91e9e85c82bbb7b1e692bbc3270703c0521e426f7f289b4b2560959025551022",
+          "after": "audit"
+        },
+        "H_67_115_121_127_48_3": {
+          "key": "H_67_115_121_127_48_3",
+          "size": 4693440,
+          "id": "909782c9a8f4680d11c09fb06ac79367f85b9ad55c877220306b7ecd0cccad43",
+          "after": "audit"
+        },
+        "V_67_114_121_138_60_1": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "redcape",
+          "size": 36310268,
+          "id": "9f28357a94b0174002b3d8774b72a3069890f77e47bcd9000eb50e072f6c6ab4",
+          "after": "source"
+        },
+        "ground.port": {
+          "key": "redcape",
+          "size": 51035072,
+          "id": "445ad3776865538a63b5cc93e7ba635331a69dd49d27ea3208caa601fe554dbd",
+          "after": "audit"
+        }
+      }
+    },
+    "jetty": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/jetty.cpp",
+            "id": "a3cea6fb20238b9b16882fe639757642e27c37c4f35353e7f0776efc448d447f"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/jetty.out",
+            "id": "1c0b67e007ffb06cb99de2c63e1d45c42f553909e17adabd91d0dc3bdf5e459e"
+          },
+          "args": [
+            "ground",
+            "24",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "-",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/jetty-audit.cpp",
+            "id": "e7f6c83dcc0b526c29ddc8eaeaf427202758a0a1ae3f40df54c8dcd2c6c5c6ec"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/jetty-audit.out",
+            "id": "4510b2eb71112ae1852f4b445b12199fd4857f095c4661f86114c38bbb8cb0a5"
+          },
+          "args": [
+            "ground",
+            "24",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "-",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "ground.origin": {
+          "key": "union90",
+          "size": 126266280,
+          "id": "1fe26c5558c726e034f5cf9d0f09247caa7c23f0a215d55e1ec0a0a8a7399dcc",
+          "after": "source"
+        },
+        "buyer": {
+          "key": "bay",
+          "size": 37273148,
+          "id": "6b09afea40136e36460b8869b428d62b28f6e36d4c390a8185980a1305841bf1",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "jetty",
+          "size": 126338212,
+          "id": "fc84981b2d184e81fb0835499584ddabaa250d419ccfd523aee2411d0154a0cc",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "jetty",
+          "size": 155767024,
+          "id": "3aa9738ad5ad69396a6921f718d91dee1f2e1a15af68a24658b3c12ea32dfe8c",
+          "after": "audit"
+        }
+      }
+    },
+    "tide": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/tide.cpp",
+            "id": "509c3ad0967c502f2948e5fe206c44e845d6f2da737958a340ac5a862d61943d"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/tide.out",
+            "id": "6256c98143b043ad97e92eaf2aab2aaaf755479b2cc7b9c3f41ecdf006ad889e"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/tide-audit.cpp",
+            "id": "bddd845a1fcaa4c2a95743a2d55cc8a4f5c9e65629bac6a14727cf84c953c05b"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/tide-audit.out",
+            "id": "236371d9dcfa14c5ce28ddf3b23bf88232398404f6d7026e174e0f50eed84513"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "redcape",
+          "size": 36310268,
+          "id": "9f28357a94b0174002b3d8774b72a3069890f77e47bcd9000eb50e072f6c6ab4",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "union90",
+          "size": 250957168,
+          "id": "6bc6b3a1295842d362c05ee02e1292ed7d38722fc3a48efcfca788adc20023be",
+          "after": "source"
+        },
+        "V_67_114_121_138_60_1": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "tide",
+          "size": 69256124,
+          "id": "607fbb5e6f7e92d49cd39530ac67f76ec99f58dab45c05713e423e273f054998",
+          "after": "source"
+        },
+        "ground.port": {
+          "key": "tide",
+          "size": 7932416,
+          "id": "7901275ea2fba91bbdede19014d438503bbff9a70cfb6821facd137ebae42889",
+          "after": "audit"
+        }
+      }
+    },
+    "surf": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/surf.cpp",
+            "id": "ddfa1efb313635f3c3cb67e012a0687129ecc116e009918eb297308040be4331"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/surf.out",
+            "id": "de0a646b860f59728469148f6079f010071868cc89f1d69b73f19b402f31a2f7"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/surf-audit.cpp",
+            "id": "35ffd3af91af8905fd01b0d998c630bf55003da3f3500b352bb216e628e88606"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/surf-audit.out",
+            "id": "7864d7fe371c95bf22d5f8f2bda8be850c940405b2c59c093a92a4d217880d07"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "tide",
+          "size": 69256124,
+          "id": "607fbb5e6f7e92d49cd39530ac67f76ec99f58dab45c05713e423e273f054998",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "jetty",
+          "size": 155767024,
+          "id": "3aa9738ad5ad69396a6921f718d91dee1f2e1a15af68a24658b3c12ea32dfe8c",
+          "after": "audit"
+        },
+        "V_67_114_121_138_60_1": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "surf",
+          "size": 15825020,
+          "id": "b5c2b31fcd36e7fdb995dc270fb4f05332863f06ce71cd8a36a0bf18bed7e9d5",
+          "after": "source"
+        },
+        "ground.port": {
+          "key": "surf",
+          "size": 3235392,
+          "id": "4e74d5537b7b02bd42050da817f2f067701e100a07c16e4d6646b87a030380f2",
+          "after": "audit"
+        },
+        "west": {
+          "key": "surf",
+          "size": 1713920,
+          "id": "608dc0598d14552a9418250ee58b3e17c050df214d3604fde6867178efa08c98",
+          "after": "audit"
+        }
+      }
+    },
+    "eddy": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/eddy.cpp",
+            "id": "5ed5bb8a4ed46a0d1b4ce70a2bcadd5c913a84e0ac8150d29c4eaaeef4cc3e83"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/eddy.out",
+            "id": "a5972c254fc00b236b987728d460ce5a313bc3cee1c01bea01f74ab992d9b857"
+          },
+          "args": [
+            "ground",
+            "24",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/eddy-audit.cpp",
+            "id": "a65c5e9aa1a27c5105adb01bc2682d454426ec5e97c1c7f4f4d5d49c1d493544"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/eddy-audit.out",
+            "id": "1007b2e9dc95a7aae388784c1d7cf5dcd7bd835888070d5e4ea6610a1df2c720"
+          },
+          "args": [
+            "ground",
+            "24",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "jetty",
+          "size": 126338212,
+          "id": "fc84981b2d184e81fb0835499584ddabaa250d419ccfd523aee2411d0154a0cc",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "union90",
+          "size": 126266280,
+          "id": "1fe26c5558c726e034f5cf9d0f09247caa7c23f0a215d55e1ec0a0a8a7399dcc",
+          "after": "source"
+        },
+        "buyer": {
+          "key": "tide",
+          "size": 69256124,
+          "id": "607fbb5e6f7e92d49cd39530ac67f76ec99f58dab45c05713e423e273f054998",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "eddy",
+          "size": 95647108,
+          "id": "a5009c59b1e0289e54c5630fe6d7c95c95879455fe2e7a209eea250dc59afcfb",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "eddy",
+          "size": 74337648,
+          "id": "8189c21196999260edd5fef3394603d283a099f49637fe206eb6464ae8687a92",
+          "after": "audit"
+        }
+      }
+    },
+    "glint": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/glint.cpp",
+            "id": "e5541e4adf796285849405de4d07f51b31f5ab6b6a888ceb048f4216c8529d13"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/glint.out",
+            "id": "f980c05c561f1f6b0b74e33d92d2c96ac6a4db11bfe9fbf5bcd80f7d74510a96"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/glint-audit.cpp",
+            "id": "2edeeae3cbd1b278c0c2e8f5d7431781deafca626c2d10f80b115f709303b160"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/glint-audit.out",
+            "id": "6ce424b2b06aceb47482858d7548bad64dea65322e89383fc2dee78490b95e9f"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "surf",
+          "size": 15825020,
+          "id": "b5c2b31fcd36e7fdb995dc270fb4f05332863f06ce71cd8a36a0bf18bed7e9d5",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "eddy",
+          "size": 74337648,
+          "id": "8189c21196999260edd5fef3394603d283a099f49637fe206eb6464ae8687a92",
+          "after": "audit"
+        },
+        "V_67_114_121_138_60_1": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "glint",
+          "size": 11136636,
+          "id": "3b8bfc888251ff59976beed7dbc02a5dce241075a56c1639fadf2a3b24eda218",
+          "after": "source"
+        },
+        "ground.port": {
+          "key": "glint",
+          "size": 4113984,
+          "id": "1feddfd504c5927daa211a6475708330779f895b0c289483443ab5665d776e09",
+          "after": "audit"
+        },
+        "west": {
+          "key": "glint",
+          "size": 2490688,
+          "id": "9da28b1fccea6dec67233c77621749f4aa59f76c7e1cb1de6f224146fde42656",
+          "after": "audit"
+        }
+      }
+    },
+    "foam": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/foam.cpp",
+            "id": "5bccdec6d3270340d5891418a91dc3668c325559f839279e7736ead73b373451"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/foam.out",
+            "id": "ed7185840713fcddf5898863600a689612b07717c77ee0537e7be7499a4bd73f"
+          },
+          "args": [
+            "ground",
+            "24",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/foam-audit.cpp",
+            "id": "44c2c00999ca53c5ba60f8a2938db9ce978a6ea9c5b8065bd2177b8f89247ce7"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/foam-audit.out",
+            "id": "fa59ca930390d711ef1da53b1b96da67367884eb3c858fbcf864cb9f97b552c1"
+          },
+          "args": [
+            "ground",
+            "24",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "eddy",
+          "size": 95647108,
+          "id": "a5009c59b1e0289e54c5630fe6d7c95c95879455fe2e7a209eea250dc59afcfb",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "union90",
+          "size": 126266280,
+          "id": "1fe26c5558c726e034f5cf9d0f09247caa7c23f0a215d55e1ec0a0a8a7399dcc",
+          "after": "source"
+        },
+        "buyer": {
+          "key": "tide",
+          "size": 69256124,
+          "id": "607fbb5e6f7e92d49cd39530ac67f76ec99f58dab45c05713e423e273f054998",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "foam",
+          "size": 184778756,
+          "id": "2a2087dbe0947b45b4ed4e4daf4cb513e2dac80caf575745c6304dc35d5ca68c",
+          "after": "source"
+        },
+        "ground.outgoing": {
+          "key": "foam",
+          "size": 140980728,
+          "id": "96eacae8a7b420be6eef73ec6be2155d3a2bfebc2ec0e54f9c344e8c75e462e2",
+          "after": "audit"
+        }
+      }
+    },
+    "frost": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/frost.cpp",
+            "id": "73add66d72ddbbe996ba21a7ebddda4aae9e11a1edc720c7cd9676bf2308b14e"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/frost.out",
+            "id": "828c689b5a430c3d765a15f65b7deed792061aa10168ce3921687df0c9af595a"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/strake6a/units/frost-audit.cpp",
+            "id": "c7ff07cc7fdc7fa7c4b23904b6054a585e45d3c1665882b3cb4052101a52627c"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/frost-audit.out",
+            "id": "463a78b780f923ec5f4435b216f9cce0ddabb04685cafa9b84750d5189c6938c"
+          },
+          "args": [
+            "ground",
+            "30",
+            "64",
+            "0",
+            "warrant",
+            "-",
+            "prior",
+            "init"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "previous": {
+          "key": "glint",
+          "size": 11136636,
+          "id": "3b8bfc888251ff59976beed7dbc02a5dce241075a56c1639fadf2a3b24eda218",
+          "after": "source"
+        },
+        "ground.origin": {
+          "key": "foam",
+          "size": 140980728,
+          "id": "96eacae8a7b420be6eef73ec6be2155d3a2bfebc2ec0e54f9c344e8c75e462e2",
+          "after": "audit"
+        },
+        "V_67_114_121_138_60_1": {
+          "key": "V_67_114_121_138_60_1",
+          "size": 2267968,
+          "id": "4905b8c8f104332cfc933f3d5aded1ef8652409b4123d3bf3debd212ae9834e0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "ground": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        }
+      },
+      "outputs": {
+        "warrant": {
+          "key": "frost",
+          "size": 5522556,
+          "id": "2c69eed39d0e1d061abe7c9bacc11dca43063a29ba23efb6f94a8e5633e9610c",
+          "after": "source"
+        },
+        "ground.port": {
+          "key": "frost",
+          "size": 589568,
+          "id": "ab816495cc1e1c726fcf3561ed101fdaecbc9205c4f580e59196c81839dbb7f0",
+          "after": "audit"
+        },
+        "west": {
+          "key": "frost",
+          "size": 228928,
+          "id": "14f85417af2d2b10735053163fd4fbc8541e365cb528da7e631da35f883bd065",
+          "after": "audit"
+        }
+      }
+    },
+    "Es": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Es.cpp",
+            "id": "4d741fb71b8c5b8de920837fc69faceea4fed145a9696786ccd623ae6dfbefe2"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Es.out",
+            "id": "a34f4d02fb50a646130d2e38acf2f48facf9e7d078c9deca732c78c19efd2fed"
+          },
+          "args": [
+            "grid",
+            "46",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Zs": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Zs.cpp",
+            "id": "c9b78550c7935097d1cf6b87e9627e272bce8282a573b5876c63686aff8c90da"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Zs.out",
+            "id": "a00e0ee020a5bebc9558472cc84f1341841a0be0b877388c6e1018f3376ea6c3"
+          },
+          "args": [
+            "grid",
+            "45",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "As": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/As.cpp",
+            "id": "c625778da2922a99790a5f4ac53d1703f70e919f32b446bc60b942e0c9e65a86"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/As.out",
+            "id": "77bba3b987806906643ca1d386cf134b99253e118a801bffe22b54682025e91c"
+          },
+          "args": [
+            "grid",
+            "62",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Bs": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Bs.cpp",
+            "id": "7f6aaa916e22f59b48411d9c4e6616fc68349074661542987d5c4299dbce4978"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Bs.out",
+            "id": "01e9e9ead881e035a1e4cafd9d31e68ae4009761d33de200ef0c9ff84ce3f1b8"
+          },
+          "args": [
+            "grid",
+            "46",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Hs": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Hs.cpp",
+            "id": "ae78aa187cd5f8ecb6525e2872e72561e3c22772181684aa85fd09d7b9b88539"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Hs.out",
+            "id": "655b43be6aab4cf77ebbd91a3a55b1607f99f7c1c9070dd6ea54215fcdef1976"
+          },
+          "args": [
+            "grid",
+            "21",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Vs": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Vs.cpp",
+            "id": "3103d3a3613d933ce0dc17bfe91a818b4691cda2ae7d74c79d1b5b6da8a5f5bc"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Vs.out",
+            "id": "09a6bf773aa0b8cea5046c62db4ba012c9e821a13a72a79d064546c29bcfa9f2"
+          },
+          "args": [
+            "grid",
+            "32",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Ae": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Ae.cpp",
+            "id": "dab4a7a75e1d59201351257cea97e4572a89d33e6304151f409f88737b9d90c6"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Ae.out",
+            "id": "57324f78368290a3908f3b436f4ef6a6570154a20e4aba7a12d45fa79a35e213"
+          },
+          "args": [
+            "grid",
+            "62",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "sea",
+          "size": 53953728,
+          "id": "30eec92b9947c1ca98b86b4fb81d1bc67f8d6ca0b6e614bf40cb247c9f35d7be",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Be": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Be.cpp",
+            "id": "98d9dde76e5b7827af69628ced5f147d9336712e4be6104a21920c454038ac68"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Be.out",
+            "id": "fd795f6dea34086a68b954463630552a26faf8cf5b708831266a4f7fa14d6bba"
+          },
+          "args": [
+            "grid",
+            "46",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "sea",
+          "size": 53953728,
+          "id": "30eec92b9947c1ca98b86b4fb81d1bc67f8d6ca0b6e614bf40cb247c9f35d7be",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Ve3": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Ve3.cpp",
+            "id": "ae72a270c6e49e71d79577293ebaa83f470611f903843ae240c4a58760e608e4"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Ve3.out",
+            "id": "b91eb655fa87f9ec7d70a08f512feedf6dc9d677871f975976fcb08b0180300e"
+          },
+          "args": [
+            "grid",
+            "32",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "sea",
+          "size": 53953728,
+          "id": "30eec92b9947c1ca98b86b4fb81d1bc67f8d6ca0b6e614bf40cb247c9f35d7be",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Aw0": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Aw0.cpp",
+            "id": "1cca22eefe9bde9fb60c5d5b23c3d106a784f027addf370fb6eedb5fef7a6d07"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Aw0.out",
+            "id": "3f7474fd2646af4ce8e1b73040de9b1a1149c0a3ee730fc7c0b41830e4ac8fa1"
+          },
+          "args": [
+            "grid",
+            "61",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "watch",
+          "size": 35143424,
+          "id": "5ebcb72aa8b52afa47ee3c4a001eeb97993091791f738defdf70a8230e5111c0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Bw0": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Bw0.cpp",
+            "id": "ae9a957374c98dabb661f0c1eccd7693491645aa70815001a123d0a87cf795a2"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Bw0.out",
+            "id": "20790e9edc276a939cf477c1a3b348903978c33d2a4b7c44b6a03404f4b34fb6"
+          },
+          "args": [
+            "grid",
+            "45",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "watch",
+          "size": 35143424,
+          "id": "5ebcb72aa8b52afa47ee3c4a001eeb97993091791f738defdf70a8230e5111c0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Vw0": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Vw0.cpp",
+            "id": "c6279173d983410147e5bb6cedbc1ed6da4af8ef88bef82d00acd98cabf8f915"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Vw0.out",
+            "id": "6ad9bf7c23f5b458a3739dd2c49102e6b0fddd68fd819706ccf5e6fcd9d1abf4"
+          },
+          "args": [
+            "grid",
+            "32",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "watch",
+          "size": 35143424,
+          "id": "5ebcb72aa8b52afa47ee3c4a001eeb97993091791f738defdf70a8230e5111c0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Aco": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Aco.cpp",
+            "id": "39e0cba0f24f7b01c0e2d3460ade6064a70eba22657c0aedfc67c2ba44cf817f"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Aco.out",
+            "id": "327d64cfdfb470f8b9e4bd524c6bcb6552fde0d9f34385bf270d38f0a8ba2c8e"
+          },
+          "args": [
+            "grid",
+            "61",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Bco": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Bco.cpp",
+            "id": "e9328713aa97beeb9de169e86d30439736b01238b05fc8b0917eb972379c24e9"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Bco.out",
+            "id": "35e816e8dbb3e06456b3e9b9555e7c1a5c6d9e008afee534ff369cab76dda043"
+          },
+          "args": [
+            "grid",
+            "45",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "Vfrost": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/Vfrost.cpp",
+            "id": "fe1fb95d3dc5169a44b1fa6c51a852b7d9e32df76cd0dffb232df102e2f8ff26"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/Vfrost.out",
+            "id": "5ece9b4114210735320f864cc14116ad0c9c530666ac4d8c92ccd46276d74cc5"
+          },
+          "args": [
+            "grid",
+            "32",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "frost",
+          "size": 228928,
+          "id": "14f85417af2d2b10735053163fd4fbc8541e365cb528da7e631da35f883bd065",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "whole": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/whole.cpp",
+            "id": "79a1ca4fa1d2c59a292097ea35ec79b9830647e8d17a1cc77abb562615755f4d"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/whole.out",
+            "id": "acf4b3fe3a8a97b145edd33e8b4e39808e3b39d0583531af1fd9b8cde3d16f3c"
+          },
+          "args": [
+            "grid",
+            "22",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {
+        "grid.riders": {
+          "key": "whole",
+          "size": 15601024,
+          "id": "7c6611ac91db43c421dd99f815356a03b2f1a0c2a8b0afad47b48165eb965242",
+          "after": "source"
+        }
+      }
+    },
+    "ship": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/ship.cpp",
+            "id": "a8f0238ebaaf0fd24493bea536c9f05c0c4fbe611e85b07063a4d1ccaeec51f0"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/ship.out",
+            "id": "0ecc04ac478ae020f2b2eb33be20d5c1dd83a41bed93fad11f994093413e469c"
+          },
+          "args": [
+            "grid",
+            "21",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "sea",
+          "size": 53953728,
+          "id": "30eec92b9947c1ca98b86b4fb81d1bc67f8d6ca0b6e614bf40cb247c9f35d7be",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {
+        "grid.riders": {
+          "key": "ship",
+          "size": 5572992,
+          "id": "801d693ee12fdcf9383900043ed5fef9cd6c85e0f21888213e913b21fd021528",
+          "after": "source"
+        }
+      }
+    },
+    "wout": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/wout.cpp",
+            "id": "ca51ed06328f08607b2fc444d0cda1090482e1086342e7eb7dee29db7eabadf8"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/wout.out",
+            "id": "f77cae9bc55984e5a9cfee9d4592565e2bc2f826627dc2ce5a9b79789d0f76fa"
+          },
+          "args": [
+            "grid",
+            "19",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "watch",
+          "size": 35143424,
+          "id": "5ebcb72aa8b52afa47ee3c4a001eeb97993091791f738defdf70a8230e5111c0",
+          "after": "audit"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {
+        "grid.riders": {
+          "key": "wout",
+          "size": 321728,
+          "id": "593b7b7e825884ffbd6c3ff92f9f6b5a4a0badc9d179ec284125070aac31ef9f",
+          "after": "source"
+        }
+      }
+    },
+    "quay": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/quay.cpp",
+            "id": "5c1f9c8af509d07060ec9a7a7886b881999470933814e76ed829fea8d63cc5ff"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/quay.out",
+            "id": "4038e521fd84c266f55c990dfcb9cee6f80a530aca2e723c66538aac7eaf92cb"
+          },
+          "args": [
+            "grid",
+            "12",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "whole",
+          "size": 15601024,
+          "id": "7c6611ac91db43c421dd99f815356a03b2f1a0c2a8b0afad47b48165eb965242",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "topsail": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/topsail.cpp",
+            "id": "9a5b463f53080293ce6f7c3f907c2a37d89433d51bd310b1190e147bcee71897"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/topsail.out",
+            "id": "ccaaf003952c5a10857ecbf79934ed06db6c86d3298be0ff62e1fdfa60c672dd"
+          },
+          "args": [
+            "grid",
+            "16",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "ship",
+          "size": 5572992,
+          "id": "801d693ee12fdcf9383900043ed5fef9cd6c85e0f21888213e913b21fd021528",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "yard": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/yard.cpp",
+            "id": "97b20ab530bfdb56256ba889b3eb46e82aabf3d3159d67ce5b996dd1676d8752"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/yard.out",
+            "id": "ef159a22bd54759ee77b1ae1579ee8c243af7a022f36f4dd2c3e00091a40027a"
+          },
+          "args": [
+            "grid",
+            "15",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "ship",
+          "size": 5572992,
+          "id": "801d693ee12fdcf9383900043ed5fef9cd6c85e0f21888213e913b21fd021528",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "gib": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/gib.cpp",
+            "id": "d3566d7d70752135ea00004c977d3066b900021a7ac7067ac717f571cb435953"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/gib.out",
+            "id": "4b5d7cdf206ee0578e7eb2ee69d31145976074a4eda087967e43ab2111d62964"
+          },
+          "args": [
+            "grid",
+            "14",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "ship",
+          "size": 5572992,
+          "id": "801d693ee12fdcf9383900043ed5fef9cd6c85e0f21888213e913b21fd021528",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "rook": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/rook.cpp",
+            "id": "b29b2b0462315f086eab8715cb98c68cadf95440459edcebb189965bfc75f865"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/rook.out",
+            "id": "0489325be5983d1481080d5366d91b8e893b82803f11485c4b5fccab1cb78b17"
+          },
+          "args": [
+            "grid",
+            "15",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "wout",
+          "size": 321728,
+          "id": "593b7b7e825884ffbd6c3ff92f9f6b5a4a0badc9d179ec284125070aac31ef9f",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "fore": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/fore.cpp",
+            "id": "acebd76abdab6bdd3f301a2ab1639351e160623e757802363de32508f3c51924"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/fore.out",
+            "id": "b8131319c1937853e11cc628c1926d3d842231fdf7a5f84d6bcd2aecaa613190"
+          },
+          "args": [
+            "grid",
+            "19",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.arm": {
+          "key": "year",
+          "id": "b37f88110f3d4834516781ab2da58bb35a95ece2e07f6235dc7d310a5c45e180",
+          "size": 40555392
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {
+        "grid.riders": {
+          "key": "fore",
+          "size": 46400,
+          "id": "3a6e6a7af413da4a2454866a3b828cb53a714a2c00df1ad18e24be9dce068732",
+          "after": "source"
+        }
+      }
+    },
+    "aft": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/aft.cpp",
+            "id": "d3566d7d70752135ea00004c977d3066b900021a7ac7067ac717f571cb435953"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/aft.out",
+            "id": "46b98de9cd7f41197ab0d16a08f1bd2ea29c3eb93211272776a250e77daa16b4"
+          },
+          "args": [
+            "grid",
+            "14",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "fore",
+          "size": 46400,
+          "id": "3a6e6a7af413da4a2454866a3b828cb53a714a2c00df1ad18e24be9dce068732",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "floatquay": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/floatquay.cpp",
+            "id": "368937fa6e5eb8c9b9b2c4ef7847bd0315b379c40957b633e5ed1ed5c2c02cfc"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/floatquay.out",
+            "id": "cb1c86159b503a9c6690380948834f28d767a0579d5803776191a17c400b0ccf"
+          },
+          "args": [
+            "grid",
+            "12",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "whole",
+          "size": 15601024,
+          "id": "7c6611ac91db43c421dd99f815356a03b2f1a0c2a8b0afad47b48165eb965242",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "floattopsail": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/floattopsail.cpp",
+            "id": "97c9412bea27d32c3dcb44dad2c9c9ec66a44971f95bbdb933220a59a9725737"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/floattopsail.out",
+            "id": "ccaaf003952c5a10857ecbf79934ed06db6c86d3298be0ff62e1fdfa60c672dd"
+          },
+          "args": [
+            "grid",
+            "16",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "ship",
+          "size": 5572992,
+          "id": "801d693ee12fdcf9383900043ed5fef9cd6c85e0f21888213e913b21fd021528",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "floatyard": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/floatyard.cpp",
+            "id": "62f2264284e13a21d317919008308d4691bb257b548d71496abbfe768fd8e544"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/floatyard.out",
+            "id": "ef159a22bd54759ee77b1ae1579ee8c243af7a022f36f4dd2c3e00091a40027a"
+          },
+          "args": [
+            "grid",
+            "15",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "ship",
+          "size": 5572992,
+          "id": "801d693ee12fdcf9383900043ed5fef9cd6c85e0f21888213e913b21fd021528",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "floatgib": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/floatgib.cpp",
+            "id": "ae03d5b12fb5ff2195639936d431522564e3b18cf3ee4467ed0e312dde2e8eea"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/floatgib.out",
+            "id": "4b5d7cdf206ee0578e7eb2ee69d31145976074a4eda087967e43ab2111d62964"
+          },
+          "args": [
+            "grid",
+            "14",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "ship",
+          "size": 5572992,
+          "id": "801d693ee12fdcf9383900043ed5fef9cd6c85e0f21888213e913b21fd021528",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "floatrook": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/floatrook.cpp",
+            "id": "5c8b09ec44a8b9abfab7ec637d1c2826915526e8a71fe7dd01cdcc68add767b1"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/floatrook.out",
+            "id": "0489325be5983d1481080d5366d91b8e893b82803f11485c4b5fccab1cb78b17"
+          },
+          "args": [
+            "grid",
+            "15",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "wout",
+          "size": 321728,
+          "id": "593b7b7e825884ffbd6c3ff92f9f6b5a4a0badc9d179ec284125070aac31ef9f",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    },
+    "floataft": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/strake6a/units/floataft.cpp",
+            "id": "ae03d5b12fb5ff2195639936d431522564e3b18cf3ee4467ed0e312dde2e8eea"
+          },
+          "ledger": {
+            "file": "derivations/strake6a/units/floataft.out",
+            "id": "4d8a2f1515a098d31fc1837a37cdfae7db9d239d55f42164934e70ba1c70601a"
+          },
+          "args": [
+            "grid",
+            "14",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      },
+      "parents": {
+        "grid.riders": {
+          "key": "fore",
+          "size": 46400,
+          "id": "3a6e6a7af413da4a2454866a3b828cb53a714a2c00df1ad18e24be9dce068732",
+          "after": "source"
+        }
+      },
+      "inputs": {
+        "grid": {
+          "file": "tables/74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa.grid",
+          "id": "74451d7188384d813ab442ce5360d4eaa255072f756708a723291f1a953607aa"
+        }
+      },
+      "outputs": {}
+    }
+  },
+  "import": {
+    "foundry6": "72ae7e50ede3c651f7e1101c6f94786fbc7c2d09cbf8bb9821f9990f97981a68",
+    "parapet6a": "8008ed4f41aa0ac85ffbeb3337db5f482abee0194f47756ee083868a5a247aaa"
+  }
+}

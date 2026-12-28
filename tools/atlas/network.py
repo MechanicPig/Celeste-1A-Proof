@@ -158,6 +158,18 @@ def run_one(group,key,j,store):
         from .dove import prefix, riders, negative
     if group=="casement6":
         from .quotes import rerun
+    if group=="watershed6":
+        from .valley import intake, emit
+        from .echo import check as echo
+    if group=="arbor6":
+        from .valley import arbor_buy, verify_output
+        from .toll6 import flip
+    if group in ("arbor6","watershed6"):
+        from .valley import paired
+    if group=="strake6a":
+        from .dock import supply, release
+        from .account6 import issue as inspect6, reject as control6
+        from .toll6 import rail_headroom
     if group=="gondola8":
         from .cable import prepare, issue
     if group=="gable4":
@@ -171,6 +183,12 @@ def run_one(group,key,j,store):
             write(local(work,label),spec)
         for label,recipe in j["parents"].items():
             load_frontier(store,recipe,local(work,label))
+        if group=="arbor6" and j["parents"]:
+            arbor_buy(work,key)
+        if group=="watershed6" and not j["outputs"]:
+            intake(work,key)
+        if group=="strake6a":
+            supply(work,key)
         if group=="gondola8":
             prepare(work,key)
         for role,prog in j["programs"].items():
@@ -197,9 +215,25 @@ def run_one(group,key,j,store):
                         prefix(work,f,r)
                     if group=="gondola8":
                         issue(work,key,name)
+                    if group=="watershed6":
+                        emit(work,key)
+                        if key=="echoA":
+                            print("Spring return",echo(f.read_bytes()),flush=True)
+                    if group=="arbor6":
+                        verify_output(work,key)
+                        flip(key,f.read_bytes())
+                    if group in ("arbor6","watershed6"):
+                        paired(work,group,key)
+                    if group=="strake6a":
+                        release(work,key,name)
+                        inspect6(key,name,work)
+                        if key=="year":
+                            rail_headroom(f.read_bytes())
                     save_frontier(store,r,f)
                     if group=="gable4":
                         inspect(key,name,f)
+            if group=="strake6a" and role=="audit":
+                control6(key,work,exe,args)
             if group=="gable4" and key in ("chart","five") and role=="audit":
                 gable_probe(key,exe,work,prog)
             if group=="dovetail5":
