@@ -1,0 +1,277 @@
+{
+  "name": "vault6",
+  "witness": "7e10a395a48a0d613fce6569897882d8e330d9bd40778751ad8ff3ea1190290b",
+  "jobs": {
+    "rise0": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/251829699b3de6f0c5bbecc37164a5e769a10c8cf5fa420e5baab62fb702582a.lx",
+          "id": "251829699b3de6f0c5bbecc37164a5e769a10c8cf5fa420e5baab62fb702582a",
+          "lens": 104,
+          "stamps": 5288175,
+          "size": 21153116,
+          "compressed": "4fb2a7110354d7d880fa24cd267abc8575ad39f9dc352dbd27a9cf8f203bb345"
+        },
+        "keep": {
+          "file": "tables/b4788b0ccb9d0ae0f66107efca4a80db1af7b3caa59300544cf47452a5ff6dff.lx",
+          "id": "b4788b0ccb9d0ae0f66107efca4a80db1af7b3caa59300544cf47452a5ff6dff",
+          "lens": 110,
+          "stamps": 5428142,
+          "size": 21713008,
+          "compressed": "c28285f15cb1f10fedf72786401d3974de6d84901d3f48dfa40ef72e1960b313"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/vault6/units/rise0.cpp",
+            "id": "ab007ca485341e2f900dd1bea722912c135043282aa149d9ee04e510c2abb6e6"
+          },
+          "ledger": {
+            "file": "derivations/vault6/units/rise0.out",
+            "id": "d85f665ca106259c4268de13af29e584149119ab8e58d9cc6008732460163c47"
+          },
+          "args": [
+            "city",
+            "104",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "rise1": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/f1dc0b755238faaadf3b6232426175aa58cf58d6973e39518f8298835d2ab6f6.lx",
+          "id": "f1dc0b755238faaadf3b6232426175aa58cf58d6973e39518f8298835d2ab6f6",
+          "lens": 104,
+          "stamps": 4732570,
+          "size": 18930696,
+          "compressed": "311297030f36191715c2b0b7040fb02f4102fc5997e7375d3c3183e56762a0a2"
+        },
+        "keep": {
+          "file": "tables/251829699b3de6f0c5bbecc37164a5e769a10c8cf5fa420e5baab62fb702582a.lx",
+          "id": "251829699b3de6f0c5bbecc37164a5e769a10c8cf5fa420e5baab62fb702582a",
+          "lens": 104,
+          "stamps": 5288175,
+          "size": 21153116,
+          "compressed": "4fb2a7110354d7d880fa24cd267abc8575ad39f9dc352dbd27a9cf8f203bb345"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/vault6/units/rise1.cpp",
+            "id": "cb39854d174550b4629a3d326d6250385365f7b01f92c1da470a59d2e91a2f05"
+          },
+          "ledger": {
+            "file": "derivations/vault6/units/rise1.out",
+            "id": "4093ff619c54e36c99d7301f55f8a684a2de2b7cb2e4cc8dbf76140943360004"
+          },
+          "args": [
+            "city",
+            "104",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "rise2": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/389abd8d6acedb3113529252dd49a313af9432d8207db726b0fc8a8eaad3d849.lx",
+          "id": "389abd8d6acedb3113529252dd49a313af9432d8207db726b0fc8a8eaad3d849",
+          "lens": 104,
+          "stamps": 4339421,
+          "size": 17358100,
+          "compressed": "710d19d1fb169a834c047d4c76dcea56f2250bf756dd7b546b8df784a3adac2c"
+        },
+        "keep": {
+          "file": "tables/f1dc0b755238faaadf3b6232426175aa58cf58d6973e39518f8298835d2ab6f6.lx",
+          "id": "f1dc0b755238faaadf3b6232426175aa58cf58d6973e39518f8298835d2ab6f6",
+          "lens": 104,
+          "stamps": 4732570,
+          "size": 18930696,
+          "compressed": "311297030f36191715c2b0b7040fb02f4102fc5997e7375d3c3183e56762a0a2"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/vault6/units/rise2.cpp",
+            "id": "9b6acedae480d7e3120d2c54679f2e88d3b1853174ad1f524777bc93f0399acf"
+          },
+          "ledger": {
+            "file": "derivations/vault6/units/rise2.out",
+            "id": "91a0999742eddccc1638ca6fd836b3188119f7109795466f5105ef6c226d2c3c"
+          },
+          "args": [
+            "city",
+            "104",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "rise3": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/e835b821d792c2601b90d6455ff42afd3b759b9b4e2b9e0864d20f7c317b68ae.lx",
+          "id": "e835b821d792c2601b90d6455ff42afd3b759b9b4e2b9e0864d20f7c317b68ae",
+          "lens": 104,
+          "stamps": 2564870,
+          "size": 10259896,
+          "compressed": "f0ad8aba92d2a8807201c85166a99b29cee744ffe55eca8128e668cbf74f0d2d"
+        },
+        "keep": {
+          "file": "tables/389abd8d6acedb3113529252dd49a313af9432d8207db726b0fc8a8eaad3d849.lx",
+          "id": "389abd8d6acedb3113529252dd49a313af9432d8207db726b0fc8a8eaad3d849",
+          "lens": 104,
+          "stamps": 4339421,
+          "size": 17358100,
+          "compressed": "710d19d1fb169a834c047d4c76dcea56f2250bf756dd7b546b8df784a3adac2c"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/vault6/units/rise3.cpp",
+            "id": "72255811dd01f73fdae8708703a5103c35c425c4477ed782b28843cb6f63341f"
+          },
+          "ledger": {
+            "file": "derivations/vault6/units/rise3.out",
+            "id": "61a07ca27e6f1635eddf76f8346febafdf937a83d46a4698214a372ee52cca4f"
+          },
+          "args": [
+            "city",
+            "104",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "rise4": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/60fc2c3cced5684512e246a9a9138603d5260bd45983afc1dc719db3e3819ec3.lx",
+          "id": "60fc2c3cced5684512e246a9a9138603d5260bd45983afc1dc719db3e3819ec3",
+          "lens": 104,
+          "stamps": 968232,
+          "size": 3873344,
+          "compressed": "a3dd3ad76364697f7fffe53f55ae4cf334ed774cb09e724601fe28453f976210"
+        },
+        "keep": {
+          "file": "tables/e835b821d792c2601b90d6455ff42afd3b759b9b4e2b9e0864d20f7c317b68ae.lx",
+          "id": "e835b821d792c2601b90d6455ff42afd3b759b9b4e2b9e0864d20f7c317b68ae",
+          "lens": 104,
+          "stamps": 2564870,
+          "size": 10259896,
+          "compressed": "f0ad8aba92d2a8807201c85166a99b29cee744ffe55eca8128e668cbf74f0d2d"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/vault6/units/rise4.cpp",
+            "id": "4662422a5ad7010e17bdaf0a3a39dc89bd75f48bb5c8a713e67c0820e71316f7"
+          },
+          "ledger": {
+            "file": "derivations/vault6/units/rise4.out",
+            "id": "a31849960f8ec1a4afa9549ac5f01f1e7ee8d66404368dfe0026d2f2b3736c14"
+          },
+          "args": [
+            "city",
+            "104",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "rise5": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "keep": {
+          "file": "tables/60fc2c3cced5684512e246a9a9138603d5260bd45983afc1dc719db3e3819ec3.lx",
+          "id": "60fc2c3cced5684512e246a9a9138603d5260bd45983afc1dc719db3e3819ec3",
+          "lens": 104,
+          "stamps": 968232,
+          "size": 3873344,
+          "compressed": "a3dd3ad76364697f7fffe53f55ae4cf334ed774cb09e724601fe28453f976210"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/vault6/units/rise5.cpp",
+            "id": "0fb07b60b8240defdf4cd29e6ab214758be06cd7e49ea45b42a894cf0d0902a6"
+          },
+          "ledger": {
+            "file": "derivations/vault6/units/rise5.out",
+            "id": "515fdad61577551cbb8c0c6a41cbabc9dfcd01ff1eda13247b4a954af3423d4a"
+          },
+          "args": [
+            "city",
+            "104",
+            "64",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    }
+  },
+  "import": {
+    "@north": "ridge6c"
+  }
+}

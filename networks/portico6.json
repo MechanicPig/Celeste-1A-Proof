@@ -1,0 +1,345 @@
+{
+  "name": "portico6",
+  "witness": "c02c0d124d878620b173325086370f7c288313bc69e688080b6d926cc6b68c08",
+  "jobs": {
+    "early0": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/be16b8481082018a9e3b986e551e5afe1e5f00e75ff1c6c3c398099f60f110f3.lx",
+          "id": "be16b8481082018a9e3b986e551e5afe1e5f00e75ff1c6c3c398099f60f110f3",
+          "lens": 109,
+          "stamps": 13120973,
+          "size": 52484328,
+          "compressed": "a8ef992866ae79841d86de199327af4e133f6230e4ba17416436344f3a9f3d1d"
+        },
+        "keep": {
+          "file": "tables/71c7064f6f7dc2858e39196992b8174d905970551ff7d4d6ee24ae894a845302.lx",
+          "id": "71c7064f6f7dc2858e39196992b8174d905970551ff7d4d6ee24ae894a845302",
+          "lens": 115,
+          "stamps": 18114264,
+          "size": 72457516,
+          "compressed": "2ac018983f43dbbd1033d660946504ca87a4d8f311cf47e63dc5eaefa8eadb9a"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/early0.cpp",
+            "id": "ed82f43efe11131f90309ba6e3aa75141f1f741c9b869ac51cce9505dbe1cf2a"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/early0.out",
+            "id": "2dabd13db2d65622b479c18cf1613ed752b66f26105bcd34789c58e212b25520"
+          },
+          "args": [
+            "city",
+            "109",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "early1": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/0648439ecd042f0cc448a1685e85f9a249db8fa65b4a040ab9ad99a1d95e688b.lx",
+          "id": "0648439ecd042f0cc448a1685e85f9a249db8fa65b4a040ab9ad99a1d95e688b",
+          "lens": 109,
+          "stamps": 9610312,
+          "size": 38441684,
+          "compressed": "d39a05f5928932a4dc5673d715f8faa821f0dc0207936299acccbd31879b8d9b"
+        },
+        "keep": {
+          "file": "tables/be16b8481082018a9e3b986e551e5afe1e5f00e75ff1c6c3c398099f60f110f3.lx",
+          "id": "be16b8481082018a9e3b986e551e5afe1e5f00e75ff1c6c3c398099f60f110f3",
+          "lens": 109,
+          "stamps": 13120973,
+          "size": 52484328,
+          "compressed": "a8ef992866ae79841d86de199327af4e133f6230e4ba17416436344f3a9f3d1d"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/early1.cpp",
+            "id": "765cbf4b2eb85804444755dff59d8c18b673b87eac7183a281c615b008f3e075"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/early1.out",
+            "id": "a275ef03903d9e7fecee13e11529a170f5049b27796f126c51fb634ab2d4b781"
+          },
+          "args": [
+            "city",
+            "109",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "early2": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/681b98c73ca91888424e4321e8f199e64764fb6814867bbec07cff3df05e433f.lx",
+          "id": "681b98c73ca91888424e4321e8f199e64764fb6814867bbec07cff3df05e433f",
+          "lens": 109,
+          "stamps": 6395176,
+          "size": 25581140,
+          "compressed": "f4bbce904841d0013f9807fe27d9e49291f485b5b192c9034e9545f5ac8594be"
+        },
+        "keep": {
+          "file": "tables/0648439ecd042f0cc448a1685e85f9a249db8fa65b4a040ab9ad99a1d95e688b.lx",
+          "id": "0648439ecd042f0cc448a1685e85f9a249db8fa65b4a040ab9ad99a1d95e688b",
+          "lens": 109,
+          "stamps": 9610312,
+          "size": 38441684,
+          "compressed": "d39a05f5928932a4dc5673d715f8faa821f0dc0207936299acccbd31879b8d9b"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/early2.cpp",
+            "id": "2ab7f80c15b6c9c415adfa1ad948eebba05d12b1ce8d0266dffb0b701967aa30"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/early2.out",
+            "id": "24979691075835d059d3255e8dd9c2788394d40cf9d32c3f1dfa23eef711d67f"
+          },
+          "args": [
+            "city",
+            "109",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "early3": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/3beed7be494acf39da50037051b59ced7b31253275fd46f004405897a1943599.lx",
+          "id": "3beed7be494acf39da50037051b59ced7b31253275fd46f004405897a1943599",
+          "lens": 109,
+          "stamps": 4403880,
+          "size": 17615956,
+          "compressed": "8e6755efe1dc9212745394c65fc16bd073056bb6f36b15fc94f40e74d1d2db44"
+        },
+        "keep": {
+          "file": "tables/681b98c73ca91888424e4321e8f199e64764fb6814867bbec07cff3df05e433f.lx",
+          "id": "681b98c73ca91888424e4321e8f199e64764fb6814867bbec07cff3df05e433f",
+          "lens": 109,
+          "stamps": 6395176,
+          "size": 25581140,
+          "compressed": "f4bbce904841d0013f9807fe27d9e49291f485b5b192c9034e9545f5ac8594be"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/early3.cpp",
+            "id": "b9138a97df3e562b3056ecc51d34f1b1c25eb74fc843e047e46845e8c9ba2bb7"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/early3.out",
+            "id": "2262758ff61d682f749088c1d1ff9cc6e25fdf6839f27bfcdf1e378644588e06"
+          },
+          "args": [
+            "city",
+            "109",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "early4": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "test": {
+          "file": "tables/af9d85ab16389a4db46000abb885dcb89ef09778e6e7d24f00a025229dec29cd.lx",
+          "id": "af9d85ab16389a4db46000abb885dcb89ef09778e6e7d24f00a025229dec29cd",
+          "lens": 109,
+          "stamps": 1756600,
+          "size": 7026836,
+          "compressed": "84c95fc042736718a6f2a6df7c4e99857440c6108b4d51ed6a8f9a34c1ec3312"
+        },
+        "keep": {
+          "file": "tables/3beed7be494acf39da50037051b59ced7b31253275fd46f004405897a1943599.lx",
+          "id": "3beed7be494acf39da50037051b59ced7b31253275fd46f004405897a1943599",
+          "lens": 109,
+          "stamps": 4403880,
+          "size": 17615956,
+          "compressed": "8e6755efe1dc9212745394c65fc16bd073056bb6f36b15fc94f40e74d1d2db44"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/early4.cpp",
+            "id": "055243d28727a6d98d6ae69ac9fafbbe47f75e056aaea22b3f17733607264b0c"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/early4.out",
+            "id": "e43b68d017c916595b8aee915f0aab4489dff0868cbc340269efeb9a30e87849"
+          },
+          "args": [
+            "city",
+            "109",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "early5": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "keep": {
+          "file": "tables/af9d85ab16389a4db46000abb885dcb89ef09778e6e7d24f00a025229dec29cd.lx",
+          "id": "af9d85ab16389a4db46000abb885dcb89ef09778e6e7d24f00a025229dec29cd",
+          "lens": 109,
+          "stamps": 1756600,
+          "size": 7026836,
+          "compressed": "84c95fc042736718a6f2a6df7c4e99857440c6108b4d51ed6a8f9a34c1ec3312"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/early5.cpp",
+            "id": "3b5673546680bec95aa57c3f40ed57211a1fa0dd002239706ce27717e3f97a5f"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/early5.out",
+            "id": "68255c3c2b979a41b9d33d6fd82dfbfdd62141181d0b99d72225212d5e8264a2"
+          },
+          "args": [
+            "city",
+            "109",
+            "64",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "late": {
+      "inputs": {
+        "city": {
+          "file": "tables/5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6.grid",
+          "id": "5fc6ec3390712fe4e86cfa585cd562a61565094ecef18783ec5d466ff40af5a6"
+        },
+        "keep": {
+          "file": "tables/bbe79815a80e6fbda54273ead9f52857aefed3097f9a94d61a1276e8b12b89df.lx",
+          "id": "bbe79815a80e6fbda54273ead9f52857aefed3097f9a94d61a1276e8b12b89df",
+          "lens": 123,
+          "stamps": 62373122,
+          "size": 249492980,
+          "compressed": "1bd169e2a98b758832ce088f80e533aaebb7cf279bff31fa134d6acafedd50df"
+        }
+      },
+      "outputs": {},
+      "parents": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/late.cpp",
+            "id": "8fbac8a1e1427c591c6a38a588cdb456a86bb3457a040f7b30755233598e4e0e"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/late.out",
+            "id": "a1248742bf08fda427160e208ad6f62d0fa8a3298be6b68077a0e03b467b2eea"
+          },
+          "args": [
+            "city",
+            "118",
+            "64",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "AL": {
+      "inputs": {
+        "city": {
+          "file": "tables/856e1b4a79d2a85696b621298ebf1018f9d5e0d740575c7c1cae57e4fb2d3a22.grid",
+          "id": "856e1b4a79d2a85696b621298ebf1018f9d5e0d740575c7c1cae57e4fb2d3a22"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/portico6/units/AL.cpp",
+            "id": "2dc950cbc02445390f752a721b2d1cb8c27abcda81fdd11aad6a0d734d7fe4da"
+          },
+          "ledger": {
+            "file": "derivations/portico6/units/AL.out",
+            "id": "3cd3e61fe3549222a6c6e2d11c890ab4b2b64b730ab71a12f4bca163f645a54e"
+          },
+          "args": [
+            "city",
+            "15",
+            "0",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    }
+  },
+  "import": {
+    "@north": "ridge6c"
+  }
+}

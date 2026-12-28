@@ -1,0 +1,70 @@
+{
+  "name": "chicane6c",
+  "witness": "9d9152fc14d239e02b41461220940a60eb449de050cc7cbfa98a19560e22156e",
+  "jobs": {
+    "top": {
+      "inputs": {
+        "cells": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "top",
+          "id": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+          "size": 80,
+          "both": true
+        },
+        "dye": {
+          "key": "top",
+          "id": "3fcbde6e146d042b9d4a6d20bb24f634f1705b18a48c49fc5cc4b8bbe7189530",
+          "size": 665039
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/chicane6c/units/top-pull.cpp",
+            "id": "23d881a5758794f3e96a80b4cb069d134a7734f537c143f07caf004f3243fe81",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/chicane6c/units/top-pull.out",
+            "id": "4607fab66c6baf12bc785a3e3a211c7aad3a710e2f8358f89e6a53e8e31b0aee"
+          },
+          "args": [
+            "cells",
+            "20",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/chicane6c/units/top-push.cpp",
+            "id": "79fab500f569571a52a0765c121bf6500325ec891415d9f54d504139d0e0de28"
+          },
+          "ledger": {
+            "file": "derivations/chicane6c/units/top-push.out",
+            "id": "6edbcfef52b65ccce6d3a8b46e4446e0ec470127dd178cc6e30c55d70c701ffb"
+          },
+          "args": [
+            "cells",
+            "20",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "quarry6",
+  "witness": "4c440fb11757d49f36ce495bf90cee28cdbe00459ed6a669ea62c0949755ac95",
+  "jobs": {
+    "bands": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/quarry6/units/bands.cpp",
+            "id": "50eed18a5f872fbf1b17a128d2978a8fa768b56f86ce8609035b0ab5b51aafe5"
+          },
+          "ledger": {
+            "file": "derivations/quarry6/units/bands.out",
+            "id": "6631b375d04806339bef3000cf1292d8496aa55f7ec2bb82dcd3da16e0e32610"
+          },
+          "args": [
+            "land",
+            "136",
+            "spare"
+          ]
+        }
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/quarry6/units/lens.inc",
+          "id": "592b4eb6a4e53fd43fb151e816feadbb3548b16b900d1fee751d1f8537301c2d",
+          "pad": {
+            "393": 8,
+            "484": 20,
+            "585": 12
+          }
+        },
+        "land": {
+          "file": "tables/d7835844818fc511de7d8279e723e0a96cf07b00a0c3244851e9316ee15f907c.grid",
+          "id": "d7835844818fc511de7d8279e723e0a96cf07b00a0c3244851e9316ee15f907c"
+        }
+      },
+      "outputs": {},
+      "parents": {}
+    },
+    "total": {
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/quarry6/units/total.cpp",
+            "id": "aef5748eea5917b86750bb33b56e7b31baf8aca6dbdcc2772d2e2c778ce3c2c4"
+          },
+          "ledger": {
+            "file": "derivations/quarry6/units/total.out",
+            "id": "5903a3b532e637a4f7641c52cca4c65b6289877c589284c4cb56516fd0c6eb6c"
+          },
+          "args": [
+            "land",
+            "224",
+            "spare"
+          ]
+        }
+      },
+      "inputs": {
+        "t.inc": {
+          "file": "derivations/quarry6/units/lens.inc",
+          "id": "592b4eb6a4e53fd43fb151e816feadbb3548b16b900d1fee751d1f8537301c2d",
+          "pad": {
+            "393": 8,
+            "484": 20,
+            "585": 12
+          }
+        },
+        "land": {
+          "file": "tables/d7835844818fc511de7d8279e723e0a96cf07b00a0c3244851e9316ee15f907c.grid",
+          "id": "d7835844818fc511de7d8279e723e0a96cf07b00a0c3244851e9316ee15f907c"
+        }
+      },
+      "outputs": {},
+      "parents": {}
+    }
+  },
+  "import": {
+    "vault6": "7e10a395a48a0d613fce6569897882d8e330d9bd40778751ad8ff3ea1190290b"
+  }
+}

@@ -1,0 +1,1407 @@
+{
+  "name": "foundry6",
+  "witness": "72ae7e50ede3c651f7e1101c6f94786fbc7c2d09cbf8bb9821f9990f97981a68",
+  "jobs": {
+    "cap0": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/213436955b09c6232e43f393276ce30bf95603e066d81ff706a3ba055d724394.lx",
+          "id": "213436955b09c6232e43f393276ce30bf95603e066d81ff706a3ba055d724394",
+          "lens": 30,
+          "stamps": 218493,
+          "size": 874092,
+          "compressed": "92df1dce6a07b3c3570dd3ca3baf019ac71c93949f5e1eafdb31438e84541594"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/cap0.cpp",
+            "id": "b6042bb94b68e18f8af3f70cded34cb14505c5014ac2f95be51256c5428cfbda"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/cap0.out",
+            "id": "3c7f08b47a77928032dc28e426b4e1bfce7297512ef1581eb6c7509e46afd619"
+          },
+          "args": [
+            "city",
+            "30",
+            "67",
+            "0",
+            "test",
+            "-"
+          ]
+        }
+      }
+    },
+    "cap1": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "keep": {
+          "file": "tables/213436955b09c6232e43f393276ce30bf95603e066d81ff706a3ba055d724394.lx",
+          "id": "213436955b09c6232e43f393276ce30bf95603e066d81ff706a3ba055d724394",
+          "lens": 30,
+          "stamps": 218493,
+          "size": 874092,
+          "compressed": "92df1dce6a07b3c3570dd3ca3baf019ac71c93949f5e1eafdb31438e84541594"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/cap1.cpp",
+            "id": "db8587c92df9352d44f6750e0c6781ef87b31a2db037e8d52558331e7f593b5d"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/cap1.out",
+            "id": "e4110a672cd423759ae68f728aee39894a7392e0e0a2d2fffa3b5b1ffded7332"
+          },
+          "args": [
+            "city",
+            "28",
+            "67",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "arcCA": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb.pack",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960,
+          "compressed": "0f5c76f589debe2a3fabad189859638b1866a9c38b038a6bb788c6473c8d032d"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcCA",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcCA.cpp",
+            "id": "2b392a9cddd4c3036af14223c02d6f9b43a048cda5503dcacea600f80ae00151",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcCA.out",
+            "id": "b89a072558c5d9817a745301b80011c68bd2059f73dbe1612b1bd00a3da222a8"
+          },
+          "args": [
+            "city",
+            "57",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcCB": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/30c3ac3f5908f87d9b84d9c8bb530bd541a7a6f590d6fc263a45183dd09aba3a.pack",
+          "id": "30c3ac3f5908f87d9b84d9c8bb530bd541a7a6f590d6fc263a45183dd09aba3a",
+          "size": 14635328,
+          "compressed": "4d5723a8ac6cfce12167c570283461d5fcf9d51b7136e379dbd9cbf4034972bf"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcCB",
+          "id": "30c3ac3f5908f87d9b84d9c8bb530bd541a7a6f590d6fc263a45183dd09aba3a",
+          "size": 14635328
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcCB.cpp",
+            "id": "883c7fc37749d5e4740f3cadca3cd9be1340cdb874202ec2761a87c179ccc1f6",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcCB.out",
+            "id": "d6d38b3cd13ebb866044a2f4bacf063b154e6e8680ca59a6d22d50f492f7b372"
+          },
+          "args": [
+            "city",
+            "73",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcM": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa.pack",
+          "id": "c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa",
+          "size": 6464896,
+          "compressed": "5b888167ab3d2b55bbc1cc1af645153d39f8553e80ecedcd2f6e7ea720f9ac4b"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcM",
+          "id": "c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa",
+          "size": 6464896
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcM.cpp",
+            "id": "d364e24f4533cfefe2d25d05ebcffded51212ef639ccb07a247c0430c484666a",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcM.out",
+            "id": "0ea28f49e647d4e3395e61bab60df5014359b21763a1b16533d01edf2a343a27"
+          },
+          "args": [
+            "city",
+            "59",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcVA": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/8dc03ccb2a795920a1dfffc2ed69af74a852b2ffb90224c562f6e0d7eb831b18.pack",
+          "id": "8dc03ccb2a795920a1dfffc2ed69af74a852b2ffb90224c562f6e0d7eb831b18",
+          "size": 13799488,
+          "compressed": "6480d20df6c7f34acf08b59f61bc233ce5151035affadd37cc632089b144df79"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcVA",
+          "id": "8dc03ccb2a795920a1dfffc2ed69af74a852b2ffb90224c562f6e0d7eb831b18",
+          "size": 13799488
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcVA.cpp",
+            "id": "c2c2fa1796515678cbf293cd22c2fdfc95ae4411b794b5f03a8a203f45a1b718",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcVA.out",
+            "id": "838fde73494e6bb2345581ab932d7aa5e239a5dff1c1ff9488a65258268211db"
+          },
+          "args": [
+            "city",
+            "45",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcA78": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/e0b26c184dffc59bc4a8868696f14b4322b4d0b50ed7164ede35c32955e0e645.pack",
+          "id": "e0b26c184dffc59bc4a8868696f14b4322b4d0b50ed7164ede35c32955e0e645",
+          "size": 31634432,
+          "compressed": "1faf7c5d92931c02446a5f0a7dcb2e914d66ef99cca6fb219ff71dd93b463bb6"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcA78",
+          "id": "e0b26c184dffc59bc4a8868696f14b4322b4d0b50ed7164ede35c32955e0e645",
+          "size": 31634432
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcA78.cpp",
+            "id": "79553eb9ad22f1b0e79abeab31f5a113e78cda56dd64d07374df768385751988",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcA78.out",
+            "id": "8c77ee1cd0d3c90505f99b26dbac2fa89ae3fd0f4008509e6abd3809547c7cfb"
+          },
+          "args": [
+            "city",
+            "45",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcD6": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37.pack",
+          "id": "be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37",
+          "size": 12729472,
+          "compressed": "5b9a0770319e4f0b98bc271190d9fdfddc3ba6998112cc153adbd6dea2556950"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcD6",
+          "id": "be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37",
+          "size": 12729472
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcD6.cpp",
+            "id": "2234cf44ed1151542c9ea4c4782fb17d80d165bf0643eef622a1ae17f1894992",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcD6.out",
+            "id": "cbe0ee99233dfc3e8ae26b6332672454aeb1bde7bd1692d287dc42e8a18af023"
+          },
+          "args": [
+            "city",
+            "55",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcD7": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c.pack",
+          "id": "baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c",
+          "size": 13287040,
+          "compressed": "fbfbd6a0d10916912c13ffb4e617aea074c27f96491f9a8055717724949d1441"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcD7",
+          "id": "baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c",
+          "size": 13287040
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcD7.cpp",
+            "id": "1b1d04f4ea2951a6c776e0a3d9b615f1b85b1d2937e54661a15ef7b303b438a8",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcD7.out",
+            "id": "170c41c230b5ee04c7d6ddd6116912e18bee1c98b274f215d8b2293927c527cd"
+          },
+          "args": [
+            "city",
+            "52",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcY8": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a.pack",
+          "id": "c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a",
+          "size": 12936448,
+          "compressed": "21f964354617d8c6126c13a0c0195fcde136a173f06d17ac14017a6c901e83da"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcY8",
+          "id": "c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a",
+          "size": 12936448
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcY8.cpp",
+            "id": "ba76b135984e8513ec3ace66819b6d7d7de1afbdfd208931ec96be19dbc494c5",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcY8.out",
+            "id": "c8e6a90858aeb4ac6b8b57a380313b34c897fb182a2c4ad9f29e72f736c7de95"
+          },
+          "args": [
+            "city",
+            "55",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcY9": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e.pack",
+          "id": "5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e",
+          "size": 12553088,
+          "compressed": "8b9ffeddb2ce3d765f4f9f03de25960c5ae74eaa735c5fec29a90055fff8eda2"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcY9",
+          "id": "5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e",
+          "size": 12553088
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcY9.cpp",
+            "id": "c3e106f707cccde4e880b1bea87ce96a3f63066c2e3552503c7a0a34d1ca787c",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcY9.out",
+            "id": "fe8365f8bd2e9185af13de8f2b9fe5a41dcd32faa506756af39feb0b191181b2"
+          },
+          "args": [
+            "city",
+            "52",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcF10": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab.pack",
+          "id": "95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab",
+          "size": 12212608,
+          "compressed": "ba4f8450b1853581a860d65e19869b1a8e16c4d052c74303474221edaaed757d"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcF10",
+          "id": "95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab",
+          "size": 12212608
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcF10.cpp",
+            "id": "f23e5248ce1aa63619155ee026c29c5c8209d3e3a541021ad56c600d76ba7031",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcF10.out",
+            "id": "5552b43d62883834f94d660e16db92493f56c261e28e6726a2e5cc477aaf4736"
+          },
+          "args": [
+            "city",
+            "50",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "arcF11": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f.pack",
+          "id": "f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f",
+          "size": 10062144,
+          "compressed": "c9ece036c954c86a804fcdec86dd19cfd4cc669db9c5f82f20193e316472e4e2"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "arcF11",
+          "id": "f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f",
+          "size": 10062144
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/arcF11.cpp",
+            "id": "a0fb1d153e9de7420ea68acf0682e2f438fb3c0179f7217374f9bcbea755ab6f",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/arcF11.out",
+            "id": "8bb89ae42a8a276d8e46de885d544261da32d5bed8dbde8305c529f9bd0d6353"
+          },
+          "args": [
+            "city",
+            "48",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "blue": {
+      "inputs": {
+        "city": {
+          "file": "tables/5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9.grid",
+          "id": "5516b8aea5d47c58b26db85bd80faf991a5c8f14d56c50096975554eac1248d9"
+        },
+        "city.arm": {
+          "file": "tables/71061a36be581527ec4a8d4f69109e063e56b888ab3b78bce77d854dc79b5beb.pack",
+          "id": "71061a36be581527ec4a8d4f69109e063e56b888ab3b78bce77d854dc79b5beb",
+          "size": 22497408,
+          "compressed": "fad500c497862f810ab5b2bb8faf1f24a70248abbf5e606914abe74508b155aa"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "city.arm": {
+          "key": "blue",
+          "id": "71061a36be581527ec4a8d4f69109e063e56b888ab3b78bce77d854dc79b5beb",
+          "size": 22497408
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/blue.cpp",
+            "id": "55b3d182923612c7ddc819cf43ef5738d5c488274a099247165d417351642f45",
+            "pad": {
+              "366": 4
+            }
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/blue.out",
+            "id": "66e28db3869459084ff7515bc83ec505d40a0727fd9a59124f36b7bf9d69b5b2"
+          },
+          "args": [
+            "city",
+            "45",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "lowA0": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/48091df1e56b2c8d4c573f0cfcd802be56b14f88a6222578df7393ebc1dd6610.lx",
+          "id": "48091df1e56b2c8d4c573f0cfcd802be56b14f88a6222578df7393ebc1dd6610",
+          "lens": 62,
+          "stamps": 2997954,
+          "size": 11992064,
+          "compressed": "11f4946656ea0d5a25ff33ff97b5731e028ce1f75b690b93d18dd7d665e5f024"
+        }
+      },
+      "parents": {
+        "arcCA": {
+          "key": "arcCA",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/lowA0.cpp",
+            "id": "d54ed500462d6d9c22fbb5854ff2493fcf5b58103f870bbaf3ba429de4f422ad"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/lowA0.out",
+            "id": "82f04f1006b4fde91ab3a323a235ee7825bc71730c1a166805fb7b44fb739e6d"
+          },
+          "args": [
+            "city",
+            "62",
+            "67",
+            "0",
+            "test",
+            "-"
+          ]
+        }
+      }
+    },
+    "lowA1": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/c846a81573efb76aeefccff35430f23333c8bb5bacc72304c53e4815410fccdf.lx",
+          "id": "c846a81573efb76aeefccff35430f23333c8bb5bacc72304c53e4815410fccdf",
+          "lens": 62,
+          "stamps": 1008812,
+          "size": 4035496,
+          "compressed": "622326cbfae06e6238a219523841d9c0db387138c1864490ee52d4d12f94c952"
+        },
+        "keep": {
+          "file": "tables/48091df1e56b2c8d4c573f0cfcd802be56b14f88a6222578df7393ebc1dd6610.lx",
+          "id": "48091df1e56b2c8d4c573f0cfcd802be56b14f88a6222578df7393ebc1dd6610",
+          "lens": 62,
+          "stamps": 2997954,
+          "size": 11992064,
+          "compressed": "11f4946656ea0d5a25ff33ff97b5731e028ce1f75b690b93d18dd7d665e5f024"
+        }
+      },
+      "parents": {
+        "arcCA": {
+          "key": "arcCA",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/lowA1.cpp",
+            "id": "a716b805749ce3ebe530c7518a5f6044307b7143060e791729e91f0178e29d3b"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/lowA1.out",
+            "id": "6969a838b7ed89268fff4c6a75d590983d871660e60d1ca46767fe6ac99897e3"
+          },
+          "args": [
+            "city",
+            "62",
+            "67",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "lowA2": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/d272499367514f97aeea69a464e0af2ad396c6e220cd9c9cc38a75a296387f53.lx",
+          "id": "d272499367514f97aeea69a464e0af2ad396c6e220cd9c9cc38a75a296387f53",
+          "lens": 62,
+          "stamps": 152418,
+          "size": 609920,
+          "compressed": "0d1f16aa6977cea7dd8e4ec878e0974fc28f4905424b87afe31c5c10c6eb3ff0"
+        },
+        "keep": {
+          "file": "tables/c846a81573efb76aeefccff35430f23333c8bb5bacc72304c53e4815410fccdf.lx",
+          "id": "c846a81573efb76aeefccff35430f23333c8bb5bacc72304c53e4815410fccdf",
+          "lens": 62,
+          "stamps": 1008812,
+          "size": 4035496,
+          "compressed": "622326cbfae06e6238a219523841d9c0db387138c1864490ee52d4d12f94c952"
+        }
+      },
+      "parents": {
+        "arcCA": {
+          "key": "arcCA",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/lowA2.cpp",
+            "id": "22b2f06fa028e1d659d72f19ab23f1eb73213d6237cf23476b014810074e1c6e"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/lowA2.out",
+            "id": "b7772a25705736ea3542d49491d78a740f90dbf0e3317ddfa73561f321676cfc"
+          },
+          "args": [
+            "city",
+            "62",
+            "67",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "lowA3": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/466bbe06aa41467612436aef921c0b0d3e644b55368dcc72fcf179c0642030b0.lx",
+          "id": "466bbe06aa41467612436aef921c0b0d3e644b55368dcc72fcf179c0642030b0",
+          "lens": 62,
+          "stamps": 44673,
+          "size": 178940,
+          "compressed": "c7e0a7308f422b9027fd817a2b26d821c4d6e58eb590a8a647f331d929edf4a8"
+        },
+        "keep": {
+          "file": "tables/d272499367514f97aeea69a464e0af2ad396c6e220cd9c9cc38a75a296387f53.lx",
+          "id": "d272499367514f97aeea69a464e0af2ad396c6e220cd9c9cc38a75a296387f53",
+          "lens": 62,
+          "stamps": 152418,
+          "size": 609920,
+          "compressed": "0d1f16aa6977cea7dd8e4ec878e0974fc28f4905424b87afe31c5c10c6eb3ff0"
+        }
+      },
+      "parents": {
+        "arcCA": {
+          "key": "arcCA",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/lowA3.cpp",
+            "id": "79ab837d5e6e0f9ed07df83729599f151d8f6c25fc98cb0643d9d81b3b75f93c"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/lowA3.out",
+            "id": "5155842777f1a3792d3d7dd272dbd368efb8b852e5f691e2065064ba35cdb83e"
+          },
+          "args": [
+            "city",
+            "62",
+            "67",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "lowA4": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "keep": {
+          "file": "tables/466bbe06aa41467612436aef921c0b0d3e644b55368dcc72fcf179c0642030b0.lx",
+          "id": "466bbe06aa41467612436aef921c0b0d3e644b55368dcc72fcf179c0642030b0",
+          "lens": 62,
+          "stamps": 44673,
+          "size": 178940,
+          "compressed": "c7e0a7308f422b9027fd817a2b26d821c4d6e58eb590a8a647f331d929edf4a8"
+        }
+      },
+      "parents": {
+        "arcCA": {
+          "key": "arcCA",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/lowA4.cpp",
+            "id": "dfdc3775db217d9bb88902c032b2b4c58f3ddcec8f90e86280c1ddafca7c7a0d"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/lowA4.out",
+            "id": "47a1bbf5179d434fde74c809a41be45a3388786674593fa5ce6c31edfcf87dad"
+          },
+          "args": [
+            "city",
+            "61",
+            "67",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "lowB": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        }
+      },
+      "parents": {
+        "arcCB": {
+          "key": "arcCB",
+          "id": "30c3ac3f5908f87d9b84d9c8bb530bd541a7a6f590d6fc263a45183dd09aba3a",
+          "size": 14635328
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/lowB.cpp",
+            "id": "1b1f9bad7552d4fac31049704931e246ccc787fdb2628d7c824d5d9d383d0ff4"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/lowB.out",
+            "id": "2e265f487c67b62568e09b9a7017ed2cf0e7e089f252fa3a176160f2fa51273a"
+          },
+          "args": [
+            "city",
+            "72",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "highB0": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/7058f2ea169f847242c11cd4a02ebba24b0379eb9d651d1f1f75bb0b2ca1e6ce.lx",
+          "id": "7058f2ea169f847242c11cd4a02ebba24b0379eb9d651d1f1f75bb0b2ca1e6ce",
+          "lens": 69,
+          "stamps": 3703925,
+          "size": 14815976,
+          "compressed": "70f7302dde013f33bfa92b7a4a2e485b3a07c06449a9cd3bd5f2e470e84253c9"
+        }
+      },
+      "parents": {
+        "arcD6": {
+          "key": "arcD6",
+          "id": "be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37",
+          "size": 12729472
+        },
+        "arcY8": {
+          "key": "arcY8",
+          "id": "c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a",
+          "size": 12936448
+        },
+        "arcM": {
+          "key": "arcM",
+          "id": "c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa",
+          "size": 6464896
+        },
+        "arcD7": {
+          "key": "arcD7",
+          "id": "baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c",
+          "size": 13287040
+        },
+        "arcY9": {
+          "key": "arcY9",
+          "id": "5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e",
+          "size": 12553088
+        },
+        "arcF10": {
+          "key": "arcF10",
+          "id": "95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab",
+          "size": 12212608
+        },
+        "arcF11": {
+          "key": "arcF11",
+          "id": "f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f",
+          "size": 10062144
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/highB0.cpp",
+            "id": "6224ca7b1329c3e882403a7c92e1423799ca5657a8ed3650da58d8bba0808556"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/highB0.out",
+            "id": "c670a3ac43c3745447937f3d89f39849f0b4c2d7891ffbe7ae0bd276520d412a"
+          },
+          "args": [
+            "city",
+            "69",
+            "67",
+            "0",
+            "test",
+            "-"
+          ]
+        }
+      }
+    },
+    "highB1": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/a8abdc2888759df70a4ba90dd11a480a88d78fc64093e73b304da9d76fd26ff3.lx",
+          "id": "a8abdc2888759df70a4ba90dd11a480a88d78fc64093e73b304da9d76fd26ff3",
+          "lens": 69,
+          "stamps": 1536169,
+          "size": 6144952,
+          "compressed": "436cb049ec9438ff49b00db4a8a872cb19830ab33ab5e873fe6ceec7a54f5025"
+        },
+        "keep": {
+          "file": "tables/7058f2ea169f847242c11cd4a02ebba24b0379eb9d651d1f1f75bb0b2ca1e6ce.lx",
+          "id": "7058f2ea169f847242c11cd4a02ebba24b0379eb9d651d1f1f75bb0b2ca1e6ce",
+          "lens": 69,
+          "stamps": 3703925,
+          "size": 14815976,
+          "compressed": "70f7302dde013f33bfa92b7a4a2e485b3a07c06449a9cd3bd5f2e470e84253c9"
+        }
+      },
+      "parents": {
+        "arcD6": {
+          "key": "arcD6",
+          "id": "be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37",
+          "size": 12729472
+        },
+        "arcY8": {
+          "key": "arcY8",
+          "id": "c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a",
+          "size": 12936448
+        },
+        "arcM": {
+          "key": "arcM",
+          "id": "c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa",
+          "size": 6464896
+        },
+        "arcD7": {
+          "key": "arcD7",
+          "id": "baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c",
+          "size": 13287040
+        },
+        "arcY9": {
+          "key": "arcY9",
+          "id": "5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e",
+          "size": 12553088
+        },
+        "arcF10": {
+          "key": "arcF10",
+          "id": "95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab",
+          "size": 12212608
+        },
+        "arcF11": {
+          "key": "arcF11",
+          "id": "f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f",
+          "size": 10062144
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/highB1.cpp",
+            "id": "fc960681f991e731956c5cdc36930ba6790047398b4c63a53406553db27295e2"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/highB1.out",
+            "id": "1ea8ed7c1c5be98388d84671585bd3bf0b53ecab417001b5b8c9a22fd5d9138a"
+          },
+          "args": [
+            "city",
+            "69",
+            "67",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "highB2": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "test": {
+          "file": "tables/2ab26b72b5f0780e6da51af02e9b0a77fee8f986e2ec1085f1e9fc37c09743e6.lx",
+          "id": "2ab26b72b5f0780e6da51af02e9b0a77fee8f986e2ec1085f1e9fc37c09743e6",
+          "lens": 69,
+          "stamps": 347201,
+          "size": 1389080,
+          "compressed": "9340f13ffe3258910881af34d17d3264aff8b1b01c7acb7177ced26d7f008304"
+        },
+        "keep": {
+          "file": "tables/a8abdc2888759df70a4ba90dd11a480a88d78fc64093e73b304da9d76fd26ff3.lx",
+          "id": "a8abdc2888759df70a4ba90dd11a480a88d78fc64093e73b304da9d76fd26ff3",
+          "lens": 69,
+          "stamps": 1536169,
+          "size": 6144952,
+          "compressed": "436cb049ec9438ff49b00db4a8a872cb19830ab33ab5e873fe6ceec7a54f5025"
+        }
+      },
+      "parents": {
+        "arcD6": {
+          "key": "arcD6",
+          "id": "be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37",
+          "size": 12729472
+        },
+        "arcY8": {
+          "key": "arcY8",
+          "id": "c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a",
+          "size": 12936448
+        },
+        "arcM": {
+          "key": "arcM",
+          "id": "c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa",
+          "size": 6464896
+        },
+        "arcD7": {
+          "key": "arcD7",
+          "id": "baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c",
+          "size": 13287040
+        },
+        "arcY9": {
+          "key": "arcY9",
+          "id": "5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e",
+          "size": 12553088
+        },
+        "arcF10": {
+          "key": "arcF10",
+          "id": "95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab",
+          "size": 12212608
+        },
+        "arcF11": {
+          "key": "arcF11",
+          "id": "f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f",
+          "size": 10062144
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/highB2.cpp",
+            "id": "d99ba7e9f65aa85ce4c76c9a7a89576e0a47f60982db48658d681be05119a79c"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/highB2.out",
+            "id": "04be53dd62160390b93e1414edc8dfe74a7af9dc800d73b607a79af450cec399"
+          },
+          "args": [
+            "city",
+            "69",
+            "67",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "highB3": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        },
+        "keep": {
+          "file": "tables/2ab26b72b5f0780e6da51af02e9b0a77fee8f986e2ec1085f1e9fc37c09743e6.lx",
+          "id": "2ab26b72b5f0780e6da51af02e9b0a77fee8f986e2ec1085f1e9fc37c09743e6",
+          "lens": 69,
+          "stamps": 347201,
+          "size": 1389080,
+          "compressed": "9340f13ffe3258910881af34d17d3264aff8b1b01c7acb7177ced26d7f008304"
+        }
+      },
+      "parents": {
+        "arcD6": {
+          "key": "arcD6",
+          "id": "be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37",
+          "size": 12729472
+        },
+        "arcY8": {
+          "key": "arcY8",
+          "id": "c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a",
+          "size": 12936448
+        },
+        "arcM": {
+          "key": "arcM",
+          "id": "c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa",
+          "size": 6464896
+        },
+        "arcD7": {
+          "key": "arcD7",
+          "id": "baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c",
+          "size": 13287040
+        },
+        "arcY9": {
+          "key": "arcY9",
+          "id": "5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e",
+          "size": 12553088
+        },
+        "arcF10": {
+          "key": "arcF10",
+          "id": "95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab",
+          "size": 12212608
+        },
+        "arcF11": {
+          "key": "arcF11",
+          "id": "f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f",
+          "size": 10062144
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/highB3.cpp",
+            "id": "bf86ab9e690d6aa40c9fd3e131c5e0092af55e672e53ad277afc2e1f51cb17d8"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/highB3.out",
+            "id": "3e65a53b2b120e6349b344bf47c40b73b1f4278baf3d328c915c7e55a05e1f47"
+          },
+          "args": [
+            "city",
+            "69",
+            "67",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "highA": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        }
+      },
+      "parents": {
+        "blue": {
+          "key": "blue",
+          "id": "71061a36be581527ec4a8d4f69109e063e56b888ab3b78bce77d854dc79b5beb",
+          "size": 22497408
+        },
+        "arcVA": {
+          "key": "arcVA",
+          "id": "8dc03ccb2a795920a1dfffc2ed69af74a852b2ffb90224c562f6e0d7eb831b18",
+          "size": 13799488
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/highA.cpp",
+            "id": "cc323e8a0b25c7a0c3354e9843207804cb789da23e4e61cc6d638e1b6e03d36e"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/highA.out",
+            "id": "6969d198c6e2c6ccc1dfc4fb1be33f19dc2c961f5911d2790861a9c6f6d41734"
+          },
+          "args": [
+            "city",
+            "52",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "westC": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        }
+      },
+      "parents": {
+        "arcCA": {
+          "key": "arcCA",
+          "id": "d9f01a653497a53afb6d34efa9b6c741153a5187e07ccfcf53c7dbe727b660eb",
+          "size": 27504960
+        },
+        "arcCB": {
+          "key": "arcCB",
+          "id": "30c3ac3f5908f87d9b84d9c8bb530bd541a7a6f590d6fc263a45183dd09aba3a",
+          "size": 14635328
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/westC.cpp",
+            "id": "814941591968abef45b50d241b7e9e761ae5a0aa5da1baf1391f2b621248ef71"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/westC.out",
+            "id": "0732c5c1aa5322e42f1249ddc0319a83fbecc8c136ca711b8d043206e0e57605"
+          },
+          "args": [
+            "city",
+            "43",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "westB": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        }
+      },
+      "parents": {
+        "arcD6": {
+          "key": "arcD6",
+          "id": "be94f870c795b4576896e57cd9e4fc59233f14f33a485f07574ce9f41743ce37",
+          "size": 12729472
+        },
+        "arcY8": {
+          "key": "arcY8",
+          "id": "c585a05d9545f641ab13f095932395ee573d10d24a449139ff439b7a2aa3351a",
+          "size": 12936448
+        },
+        "arcM": {
+          "key": "arcM",
+          "id": "c3c6e77816a3417271d477c857649d0e72c1c44a523fd729de65bf69f4cc9faa",
+          "size": 6464896
+        },
+        "arcD7": {
+          "key": "arcD7",
+          "id": "baad39ebdaab89c119f84360a753065c2648583afdb6ea7dd4e153ccab54db4c",
+          "size": 13287040
+        },
+        "arcY9": {
+          "key": "arcY9",
+          "id": "5f022fc59370d6a37ac5c9b3c901a6e2473f10bc52df7eb35080f764e11f024e",
+          "size": 12553088
+        },
+        "arcF10": {
+          "key": "arcF10",
+          "id": "95470a3bb1b9dd033906c8231bbbfe3ac058fa45745290ee40a2374c362cfcab",
+          "size": 12212608
+        },
+        "arcF11": {
+          "key": "arcF11",
+          "id": "f1b35643fe30422560555c0d95f03d99323b5a0370628e295ec7c0445c33482f",
+          "size": 10062144
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/westB.cpp",
+            "id": "4c697abe0489205f6408b2d8a21b8b73395f27baadf33ac2abad9b06a6831996"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/westB.out",
+            "id": "24ebfe379ffef5207b6231f2844736232f984c442a31343a9c01a9b3e3edcc28"
+          },
+          "args": [
+            "city",
+            "43",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "westA": {
+      "inputs": {
+        "city": {
+          "file": "tables/9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d.grid",
+          "id": "9a1c662b7906aa131ca4139ec44f755e480febb263c4ce87731cb0f2458cb54d"
+        }
+      },
+      "parents": {
+        "arcVA": {
+          "key": "arcVA",
+          "id": "8dc03ccb2a795920a1dfffc2ed69af74a852b2ffb90224c562f6e0d7eb831b18",
+          "size": 13799488
+        },
+        "arcA78": {
+          "key": "arcA78",
+          "id": "e0b26c184dffc59bc4a8868696f14b4322b4d0b50ed7164ede35c32955e0e645",
+          "size": 31634432
+        }
+      },
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/foundry6/units/westA.cpp",
+            "id": "afd5a111dfe770604f9612ac762a0e5b0332912571f9d4282dd578f224322112"
+          },
+          "ledger": {
+            "file": "derivations/foundry6/units/westA.out",
+            "id": "140315ed75ffdca7250e300aaeb98cc4ed04bbb979f3da96587656fdf25b2d92"
+          },
+          "args": [
+            "city",
+            "31",
+            "67",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    }
+  },
+  "import": {
+    "vault6": "7e10a395a48a0d613fce6569897882d8e330d9bd40778751ad8ff3ea1190290b",
+    "quarry6": "4c440fb11757d49f36ce495bf90cee28cdbe00459ed6a669ea62c0949755ac95"
+  }
+}

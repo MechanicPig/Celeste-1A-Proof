@@ -20,7 +20,7 @@ python3 flow.py casement6 --all          # 连同不在上述路径上的任务
 
 [5 → K₆](socket.md)的完整顺序为 [escapement5](../networks/escapement5.json)、[dovetail5](../networks/dovetail5.json)、[casement6](../networks/casement6.json)。在同一固定版本运行。每个 `--all` **只覆盖指定组**，并不过界续算，不覆盖 `audit.py` 里的基础任务。完整的物理核查还要在[入口列表](controllers.md)里跑相应前件。某道题输出非空有时是预期的，不能忽略后继或只数通过的命令。
 
-[K₆ → 7](locks.md) 的主计算先跑 `strake6a`，再跑 `arbor6` 和 `watershed6`。每组分别 `python3 flow.py 组名 --all`。它们用相同的年龄和日期口径，不是用第一组的某个坐标启动后面两组。旧宽价前件及其覆盖范围在该页单列。
+[K₆ → 7](locks.md) 先跑[入场和宽价](locks-input.md)的 `ridge6c`、`portico6`、`vault6`、`quarry6`、`chicane6c` 和 `foundry6`。主计算再跑 `strake6a`，再跑 `arbor6` 和 `watershed6`。每组分别 `python3 flow.py 组名 --all`。它们用相同的年龄和日期口径，不是用第一组的某个坐标启动后面两组。旧宽价前件及其覆盖范围在该页单列。
 
 [7 → 9](viaduct.md) 在 `audit.py` 的 `derrick7` 和 `ramp8` 之外还有 `flow.py` 的 `viaduct8`、`gondola8`。后一组有次序恢复文件，但必须从实际生成的车体记录恢复，请勿用一次摘要核对替代实际传递。另行运行 `python3 -m tools.atlas.beam8`、`python3 -m tools.atlas.perturb7`。
 

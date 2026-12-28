@@ -158,6 +158,8 @@ def run_one(group,key,j,store):
         from .dove import prefix, riders, negative
     if group=="casement6":
         from .quotes import rerun
+    if group=="foundry6" and j["parents"]:
+        from .ferry6 import deliver
     if group=="watershed6":
         from .valley import intake, emit
         from .echo import check as echo
@@ -183,6 +185,8 @@ def run_one(group,key,j,store):
             write(local(work,label),spec)
         for label,recipe in j["parents"].items():
             load_frontier(store,recipe,local(work,label))
+        if group=="foundry6" and j["parents"]:
+            deliver(work,key)
         if group=="arbor6" and j["parents"]:
             arbor_buy(work,key)
         if group=="watershed6" and not j["outputs"]:
