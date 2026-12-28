@@ -1,0 +1,1114 @@
+{
+  "name": "gantry12a",
+  "witness": "d5dd4d1240e8f28e0937a1c571db4363b1cf089c3caf43bf7c3cb8b0ec5b851e",
+  "jobs": {
+    "A130_20_10": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "A130_20_10",
+          "id": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+          "size": 80,
+          "both": true
+        },
+        "dye": {
+          "key": "A130_20_10",
+          "id": "11e3c86f47080258618dbbb34b02dd07619314ea8fef53f33026a22037e17321",
+          "size": 1347148
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/A130_20_10-pull.cpp",
+            "id": "6d543821c1dd78dbf12dbe642602199d4099cd9272fca30d4167d2e554bd77b1",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/A130_20_10-pull.out",
+            "id": "22c10e2a6daa3482557af8c6e50e4a124fbc7906d7435b06244f86a66c4e40d1"
+          },
+          "args": [
+            "cells",
+            "20",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/A130_20_10-push.cpp",
+            "id": "acf9fd3984022ac2f2f33da4310b7069c576e496b01dc59c770f6e02bb53860e"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/A130_20_10-push.out",
+            "id": "8be3fefd0521cb010bbe82dade8cf91f5f8f4e86ca75422949e9319ce5644bd3"
+          },
+          "args": [
+            "cells",
+            "20",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "G70_30_-6": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "G70_30_-6",
+          "id": "6edd9f6f9cc92cded36e6c4a580933f9c9f1b90562b46903b806f21902a1a54f",
+          "size": 120,
+          "both": true
+        },
+        "dye": {
+          "key": "G70_30_-6",
+          "id": "70837c61dc5708993425a49d9cf22383a9db57e694d9fc56e4f8f1cc04b44f35",
+          "size": 2543560
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G70_30_-6-pull.cpp",
+            "id": "7c2eced2ca0b72bab0c89e8624cc637dd25f4739cf3bdc27fe394415cb8ec050",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G70_30_-6-pull.out",
+            "id": "64e909d57d3bac86c7afb1306174659826215171640985f153a8be56cace6626"
+          },
+          "args": [
+            "cells",
+            "30",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G70_30_-6-push.cpp",
+            "id": "08378552393c2083dd9cbdafd94cfeb71d834ca5bf828d4586805396288b0c2b"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G70_30_-6-push.out",
+            "id": "9bb1e52d86d3c39958786d4ce196c1955441bfc7679da5b5c72beec756c32ac7"
+          },
+          "args": [
+            "cells",
+            "30",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "G110_29_-4": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "G110_29_-4",
+          "id": "5b517952cbe9c4c147bc3f3434f9d82409e76d09ea58905aefe7fb5415912d9a",
+          "size": 116,
+          "both": true
+        },
+        "dye": {
+          "key": "G110_29_-4",
+          "id": "7810c62ec04255e25db2b5007c652a9bdd65b10ab43255ec037cb53f4059eb14",
+          "size": 3594518
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G110_29_-4-pull.cpp",
+            "id": "b88c941e22197db6e7ee5cb1d25dcfc70311538bd144e52c30ec54a69df1acfc",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G110_29_-4-pull.out",
+            "id": "5ef71f29b03a1b72f8817d7210902fbf4b4551851e2a6d4b1a29b07bfe4f350f"
+          },
+          "args": [
+            "cells",
+            "29",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G110_29_-4-push.cpp",
+            "id": "8fb166414d6c1cf3a01d13db5e181a43d0e62004508c9f6efde3aa346a1298b0"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G110_29_-4-push.out",
+            "id": "b55227ff486317632f53fa72cc358752cb23ed61a00745d68913b55e5119eb46"
+          },
+          "args": [
+            "cells",
+            "29",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "G130_28_0": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "G130_28_0",
+          "id": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa",
+          "size": 112,
+          "both": true
+        },
+        "dye": {
+          "key": "G130_28_0",
+          "id": "c345aa6b4aa18cf5d07a0874e68009f8571fed6f0084c4de4130db0a7620de80",
+          "size": 4496050
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G130_28_0-pull.cpp",
+            "id": "2b46c384e2dff451394cc4e01c84a9836c6e487d7851c7b274fb4cba077c5722",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G130_28_0-pull.out",
+            "id": "cf4d8502ffe3e4d8e78d71849ca2bb0fd121e78d683e9a893a4e87aca3551c70"
+          },
+          "args": [
+            "cells",
+            "28",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G130_28_0-push.cpp",
+            "id": "159ddde6586bc0b6461c067bf309e5a65c0fe8cbe7c7e5c3fc817d83bc258665"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G130_28_0-push.out",
+            "id": "af4810cb76128a7723eb502b6353f47a1122dab4a41243bbe37f2b807da2ee72"
+          },
+          "args": [
+            "cells",
+            "28",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "G130_26_10": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "G130_26_10",
+          "id": "39f37f8d1931b3bdf767e7510dd69509fbf23af1f7654933d0a4d291cbdd4418",
+          "size": 104,
+          "both": true
+        },
+        "dye": {
+          "key": "G130_26_10",
+          "id": "4abf855052ce39f0ce6d9823adccfeed60557c28b79697108bd849bfeaec5d11",
+          "size": 3724745
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G130_26_10-pull.cpp",
+            "id": "4bc812ccc967eeb589bc2186a3110c5bb87bfe0e8029415e303260c9f3d5a2ac",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G130_26_10-pull.out",
+            "id": "a22db449657c51138064be7c871c19d228520f80e1ee4e2c5d3acc390e23b200"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/G130_26_10-push.cpp",
+            "id": "3c75a806a1d9d0a7c900185b814f9ea994bb2bd5c19e861490bcec19255f9529"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/G130_26_10-push.out",
+            "id": "1c6d537bbccd1ab235a887dd9ec62fe3ddd98086a11061ddd42579c757e83c14"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "N50_33_-6": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "N50_33_-6",
+          "id": "115bad14f1c9f2c027a84de21b107015722cb76be8d0abf3760ad8e00d6c24a5",
+          "size": 132,
+          "both": true
+        },
+        "dye": {
+          "key": "N50_33_-6",
+          "id": "ee636c4c3d82d8b8185a0a9167e3f826fc5a97d35f13ed7b067705d77d64b2ef",
+          "size": 2625499
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N50_33_-6-pull.cpp",
+            "id": "2f32bf4a90b6c43b6458d03983ada8b399ed048514878bc35e70cf088cfac47d",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N50_33_-6-pull.out",
+            "id": "06ef52eee3418b8d60641c0b2f684f3c48950ea642786aed66d4a2d93f93a2bc"
+          },
+          "args": [
+            "cells",
+            "33",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N50_33_-6-push.cpp",
+            "id": "73bed8464da934425bd2788080f8cec4c30727ec8aab014bf7de8bc004568645"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N50_33_-6-push.out",
+            "id": "4b1e62452f6cb4a1d1900d59f60ccd767b6688ab8e76858ea159b8db9ab34a7c"
+          },
+          "args": [
+            "cells",
+            "33",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "N90_30_-4": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "N90_30_-4",
+          "id": "6edd9f6f9cc92cded36e6c4a580933f9c9f1b90562b46903b806f21902a1a54f",
+          "size": 120,
+          "both": true
+        },
+        "dye": {
+          "key": "N90_30_-4",
+          "id": "063ec92e77b3318cf80935e47ae17b85999549d2971737cc5597c79ddcfea5dc",
+          "size": 2085170
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N90_30_-4-pull.cpp",
+            "id": "c1a7339d92b2f37479ccd135738e42f859a575480f54dc574c562ae6619b96d4",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N90_30_-4-pull.out",
+            "id": "d81097d335f9fca96fef4af5181be287e320d61b81230e2df1d66a7117ec0556"
+          },
+          "args": [
+            "cells",
+            "30",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N90_30_-4-push.cpp",
+            "id": "058f42b33a5a7c6cec0ec8ed03207692e3026037e27c02e68948ebef10f42cab"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N90_30_-4-push.out",
+            "id": "130ce1eb5cbb9b669452dce54ca0cc2a9e33a7bbc2359c43104c11e081c7937e"
+          },
+          "args": [
+            "cells",
+            "30",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "N125_29_-3": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "N125_29_-3",
+          "id": "5b517952cbe9c4c147bc3f3434f9d82409e76d09ea58905aefe7fb5415912d9a",
+          "size": 116,
+          "both": true
+        },
+        "dye": {
+          "key": "N125_29_-3",
+          "id": "90a62f71f5c2987e4891356147857793647adedaa83bb03587251ef586be7109",
+          "size": 2424349
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N125_29_-3-pull.cpp",
+            "id": "4fec46c24d36f9d79a1a89efbc9b2edfaa2c2f4e3633734a2e803b7c467ce7ac",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N125_29_-3-pull.out",
+            "id": "5acb1161858cf110478c1d594b0302630ab0ce19a377b8d4bae489b4a43182ca"
+          },
+          "args": [
+            "cells",
+            "29",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N125_29_-3-push.cpp",
+            "id": "bd7aaaf0bea2225ce857863d7d3ba3175f67564238407c71bd436ab75fda852b"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N125_29_-3-push.out",
+            "id": "7e92e25d97ae00af2467d380d1eb9a2ea76ebb49c90f0eaccf156bbd91c69af6"
+          },
+          "args": [
+            "cells",
+            "29",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "N130_27_0": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "N130_27_0",
+          "id": "77133f431d5e12dd850002c0d3d4e0fecbe3a7a699d604dc8c5eae9976e1d260",
+          "size": 108,
+          "both": true
+        },
+        "dye": {
+          "key": "N130_27_0",
+          "id": "347f664e94ecab1d4dd72b948cab26a719165806a1a95edbc89fbfdd3b1dc8f1",
+          "size": 2271940
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N130_27_0-pull.cpp",
+            "id": "9590bbdeef25ca889d200d024e45e91e15dfd5f9f37107626e7e51b67d2c0e0c",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N130_27_0-pull.out",
+            "id": "204133bfcf29afef00652280f53b0d4d80c51e375ad4e537428a9a1b827ba23f"
+          },
+          "args": [
+            "cells",
+            "27",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N130_27_0-push.cpp",
+            "id": "a941b00c1da041edaf288b2296eb109211694f78dbef46c88d2e602a521fd415"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N130_27_0-push.out",
+            "id": "2d96e0abc205470fd3d1e4e0afc431b23df0739339d67c36d998c7f9bf6b9ea7"
+          },
+          "args": [
+            "cells",
+            "27",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "N130_26_10": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "N130_26_10",
+          "id": "39f37f8d1931b3bdf767e7510dd69509fbf23af1f7654933d0a4d291cbdd4418",
+          "size": 104,
+          "both": true
+        },
+        "dye": {
+          "key": "N130_26_10",
+          "id": "81adf1ee5fa5194331e20302157db5802d7aa1a4fef3c1c49cfeba5b7f3d90ce",
+          "size": 2204817
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N130_26_10-pull.cpp",
+            "id": "6e7c5517147f5151d888e8ffebe05465ba2c440df6413f3ac66f7e483b01256a",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N130_26_10-pull.out",
+            "id": "6c50f64a3ca27484700c8250362137892891b8bf651d5a79eb69c8d26a49657d"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/N130_26_10-push.cpp",
+            "id": "26b84868cfd865346bb69b930b792081fe4b9e41d0187c17bd85bb0091933485"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/N130_26_10-push.out",
+            "id": "42c049ea557b06c67c3316d5cabd582c536ec7a5bc7655eafa63a4eb390074a1"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "H80_33_-3_3986": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "H80_33_-3_3986",
+          "id": "115bad14f1c9f2c027a84de21b107015722cb76be8d0abf3760ad8e00d6c24a5",
+          "size": 132,
+          "both": true
+        },
+        "dye": {
+          "key": "H80_33_-3_3986",
+          "id": "69ba26ce2336e022115c541ebdcd619957ca0d32a8d3a7e51231028ba6a1b673",
+          "size": 713751
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/H80_33_-3_3986-pull.cpp",
+            "id": "d814f4ceae39762688c4073a2e49dccd7e4cadb43934b0575f5121a2f39bd2c4",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/H80_33_-3_3986-pull.out",
+            "id": "62cc43116de9fe385d55f7dbaa2b580bbb2bd102a977c1db57b6867713a8439f"
+          },
+          "args": [
+            "cells",
+            "33",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/H80_33_-3_3986-push.cpp",
+            "id": "6dc436ed9b28336b2c42ff6900810fafe834d2a49df8edd5bbc4e702ffd1c990"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/H80_33_-3_3986-push.out",
+            "id": "aa7dedd5ab7f88de3c4e23f6d145a3578560d5a6e8b1e56912401d7e571e7df6"
+          },
+          "args": [
+            "cells",
+            "33",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "H130_31_5_3998": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "H130_31_5_3998",
+          "id": "7b8ec8dd836b564f0c85ad088fc744de820345204e154bc1503e04e9d6fdd9f1",
+          "size": 124,
+          "both": true
+        },
+        "dye": {
+          "key": "H130_31_5_3998",
+          "id": "7710d21133dda8ec5ce9c59316fca5d12884f629b58c1cbab3ee7a09f4a570f4",
+          "size": 1322497
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/H130_31_5_3998-pull.cpp",
+            "id": "8da952444170298ebdc53643500664596569dc06b32ff1fa8f3b4d3bfbce1dad",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/H130_31_5_3998-pull.out",
+            "id": "ad38458cb4b1f1eef534739859cb34eaf1905282f17a4fa5269a0ea8fbbc1eeb"
+          },
+          "args": [
+            "cells",
+            "31",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/H130_31_5_3998-push.cpp",
+            "id": "5f15919d266c8cd0fd27799dfe0d1b5884abb8a2c81d715660d9c699108e29fd"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/H130_31_5_3998-push.out",
+            "id": "3be25a840198bfa04d06b25985ec0d89c63170fbf55fc27415bc588ef8f00ebd"
+          },
+          "args": [
+            "cells",
+            "31",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "H130_26_10_3960": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "H130_26_10_3960",
+          "id": "39f37f8d1931b3bdf767e7510dd69509fbf23af1f7654933d0a4d291cbdd4418",
+          "size": 104,
+          "both": true
+        },
+        "dye": {
+          "key": "H130_26_10_3960",
+          "id": "7a903a0ab097a9d1629583279d81354532bb3be70b9e4953882a0ee2279457c8",
+          "size": 810803
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/H130_26_10_3960-pull.cpp",
+            "id": "2c86d0b099d0b8599d4c3657a60cac8120334ad58160c4dde125a23f45ead7ae",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/H130_26_10_3960-pull.out",
+            "id": "ca2c8dbbd5d44f7b109bf356ef1ad5b2e7bdb20de74b296e5a313852fb1f7598"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/H130_26_10_3960-push.cpp",
+            "id": "cb94804e024f29ef2d9386c36572f98a915e9706c460a6de9e3c511bd252f8ba"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/H130_26_10_3960-push.out",
+            "id": "88a006d058f06b93cf7038914193242900d645bb4bb1069317ce807a1ad69732"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "J26_2924": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "J26_2924",
+          "id": "39f37f8d1931b3bdf767e7510dd69509fbf23af1f7654933d0a4d291cbdd4418",
+          "size": 104,
+          "both": true
+        },
+        "dye": {
+          "key": "J26_2924",
+          "id": "6db92e98dca67e8446649d6844b121db9f18a9cd54a33a10d93729cc033a2f7a",
+          "size": 816703
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J26_2924-pull.cpp",
+            "id": "feda67682bda31ccf5f140d1f4043c7d88e83488a70d9acf8a813644ef4924b3",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J26_2924-pull.out",
+            "id": "19f1bf24230b837c50f532c21453464c1dd8b8f028e937fb9dab4fdea207d393"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J26_2924-push.cpp",
+            "id": "253993a3a21095809ad05729aaad55fb312fe6da467cafa5fc60865f185425b2"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J26_2924-push.out",
+            "id": "8e8bd64cc9c4ea3953c200ce91e4276103804ef5c89f43193258d4dc2c90e9d2"
+          },
+          "args": [
+            "cells",
+            "26",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "J22_2938": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "J22_2938",
+          "id": "10eef285deef7a4b7c82b22aa53589b7833df29de3814649c772bbd5c832f365",
+          "size": 88,
+          "both": true
+        },
+        "dye": {
+          "key": "J22_2938",
+          "id": "816e92e892eec76dac383462d95a6d0b5f27fffa1b5585d9e65c28670cf45b3a",
+          "size": 870369
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J22_2938-pull.cpp",
+            "id": "271ba14c73d2d27f9cdf49c7763803c884f1c38364a0d46e9ad56402f805243d",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J22_2938-pull.out",
+            "id": "1a15166d7885749e44418cdcad9ad3c3d3ac8d4644818df1daefcbb68622613d"
+          },
+          "args": [
+            "cells",
+            "22",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J22_2938-push.cpp",
+            "id": "258c5e1e648c3c008b101a2a37fc12b30f73640997c261625bc61e28735cddac"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J22_2938-push.out",
+            "id": "1e22de891135bbcb39c960d54a483def79b261568e87ab7c068c81194dd96cae"
+          },
+          "args": [
+            "cells",
+            "22",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "J18_2949": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "J18_2949",
+          "id": "834a709ba2534ebe3ee1397fd4f7bd288b2acc1d20a08d6c862dcd99b6f04400",
+          "size": 72,
+          "both": true
+        },
+        "dye": {
+          "key": "J18_2949",
+          "id": "e7fa72075100a6c1b226d13c976a382e439143775b20573996f62f19379f0819",
+          "size": 611905
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J18_2949-pull.cpp",
+            "id": "81c63a7107df6ac9239db8b773da40794d4253a99b59d49b89caaa217b913e81",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J18_2949-pull.out",
+            "id": "5f916b15d90b8da27e30d01ca5e4cc4259abbea94b6b79ff83be9a232fe25fc5"
+          },
+          "args": [
+            "cells",
+            "18",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J18_2949-push.cpp",
+            "id": "23f0519386c66c3d7705b8f8a610ded30393685b40affce5933b0e09cd9bf5c1"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J18_2949-push.out",
+            "id": "ab2c3ffc0ecf34047b51cab960abe0792de3440c00d1efa8b1fe46629b70af1e"
+          },
+          "args": [
+            "cells",
+            "18",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    },
+    "J16_2966E": {
+      "inputs": {
+        "cells": {
+          "file": "tables/e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4.grid",
+          "id": "e4cf5a2ac768898834d78cf5d65ae37fd444ef07d18d9af2ac5870573ff113e4"
+        }
+      },
+      "parents": {},
+      "outputs": {
+        "bank": {
+          "key": "J16_2966E",
+          "id": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+          "size": 64,
+          "both": true
+        },
+        "dye": {
+          "key": "J16_2966E",
+          "id": "a01849c807f8059ae3f67de03efcc702c11691a6b515ff7a431afbc1707f2669",
+          "size": 248184
+        }
+      },
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J16_2966E-pull.cpp",
+            "id": "56bb8d3031e66468fe00f30eadeda08ae740ae838d962f986ce9bb225e20cf51",
+            "pad": {
+              "210": 12
+            }
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J16_2966E-pull.out",
+            "id": "18825cadbfe27cc84e1a7e511e9e2e4dc318def1d137314bc7102c56b89aaa30"
+          },
+          "args": [
+            "cells",
+            "16",
+            "1",
+            "0",
+            "bank",
+            "-",
+            "dye"
+          ]
+        },
+        "audit": {
+          "kernel": {
+            "file": "derivations/gantry12a/units/J16_2966E-push.cpp",
+            "id": "1a9a840fa109fb770eb2cf842122a902548c56ed4043ba587f196af9cbea3f33"
+          },
+          "ledger": {
+            "file": "derivations/gantry12a/units/J16_2966E-push.out",
+            "id": "9936632541b8869f523a903da582fc2b11ab491e35943d9bfa3f30a7a0148d28"
+          },
+          "args": [
+            "cells",
+            "16",
+            "1",
+            "bank",
+            "-",
+            "dye"
+          ]
+        }
+      }
+    }
+  },
+  "logic": {
+    "extra": {
+      "left": 474,
+      "top": -346,
+      "columns": 46,
+      "rows": [
+        61572651155456,
+        61572651155456,
+        61572651155456,
+        61572651155456,
+        61572651156224,
+        61572651156224,
+        61572651156479,
+        61572651156479,
+        61572651155967,
+        61572651155967,
+        61572651155967
+      ]
+    }
+  }
+}

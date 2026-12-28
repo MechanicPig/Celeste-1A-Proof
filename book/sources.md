@@ -90,6 +90,8 @@ K₆ 是 6a 西区的最后一次合格低穿，依据是[过口](../derivations
 <a id="pair"></a>
 ## 7　12 → 首次 end
 
+[从低割到三重条件、四种供给、重建与 110 条非直达短词的推导及重算](chamber.md)
+
 [Fairlead](../derivations/fairlead12/LOOP.md) 先排除三种便宜的假门序；普通历史只能直达或在中间插入可计费的返回。设 L、r 为 12 和 12a 的身体计费，k 是后房首次达到 H≥2797 的动作，a 是首次实际成为竖车乘客的动作，没上车就不用第三项。[Slalom 的用时](../derivations/slalom12/TIME.md)、[石头](../derivations/slalom12/STONES.md) 和[宽限](../derivations/slalom12/SHOCK.md) 同时给 L≥120、L+k≥135、有 a 时 L+a≥143。
 
 若 L+r≤224，同一历史必有 r≤104、r−k≤89、有 a 时 r−a≤81。[Needle](../derivations/needle12a/README.md) 分无车力的[冷段](../derivations/needle12a/COLD.md)、[西侧竖车](../derivations/needle12a/WEST.md) 和[回返](../derivations/needle12a/RETURN.md)。冷段要 r−k≥90；涉及车的相应分支要 r−a≥82，另有高度截止。三项不能同时满足。这里用的是 Needle 的**局部拒绝命题**，不是它当时的全局总价 297。可对照 [42 份任务](../packages/needle12a.json)、[下间证书](../derivations/slalom12/certificate.json)和[分段日历](../derivations/needle12a/certificate.json)。

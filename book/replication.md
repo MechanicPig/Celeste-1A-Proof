@@ -57,8 +57,8 @@ python3 reproduce.py --all
 |[archway10](../packages/archway10.json)|12|低口、梯子对照、重建、9 级直接链。时限和水晶领取前提见 [CUT](../derivations/archway10/CUT.md)|
 |[harp11](../packages/harp11.json)|11|原始 11:E 时间界及 `XA/XB` 两份首次感应全包|
 |[vernier11](../packages/vernier11.json)|25|分时接力和重建控制器，`ordered`、`XA`、`XB` 都按各自时窗交接|
-|[oriel12](../packages/oriel12.json)|44|12 区上游的 112 种日期交接及静态分支；不是 Slalom 全部计算|
-|[needle12a](../packages/needle12a.json)|42|后房冷、热、初动和回落。使用已有的入口域，另查 [Needle](../derivations/needle12a/README.md)|
+|[oriel12](../packages/oriel12.json)|44|12 区上游的 112 种日期交接及静态分支；前房另见 [Slalom](chamber.md)|
+|[needle12a](../packages/needle12a.json)|42|后房冷、热、初动和回落。使用已有的入口域，另查[分支交接](chamber.md)|
 |[mull](../packages/mull.json)|5|普通末房的四组全井拒绝及一个带轨迹数值的保留对照。不重放原生录像，也不将固定木板结论偷换为所有入口|
 
 另见[如何复核 69、43、12、36 和 41](shaft.md)，包括来自不同章节的同一高度表和完整发车日期。精确到程序和输出文件的路径可从[计算目录](controllers.md)按任务名查。
@@ -79,7 +79,7 @@ python3 reproduce.py --all
 
 ### 逐日交接与真正的起点
 
-[跨进程大表](flow.md)不能靠保存一个坐标或成品总数来重开。`flow.py` 对照整个状态流，`verify.py` 另算每组预算、输入域、错误传播与收口所需的短窗。参照 [章首的 627](opening.md)、[5→K₆ 的 319](socket.md)，再按 [执行图](../networks/) 重跑。这里和上面基础控制器可以复用同一个程序，不能把它们的工作量相加说成独立验证次数。
+[跨进程大表](flow.md)不能靠保存一个坐标或成品总数来重开。`flow.py` 对照整个状态流，`verify.py` 另算每组预算、输入域、错误传播与收口所需的短窗。参照 [章首的 627](opening.md)、[5→K₆ 的 319](socket.md)、[12 到登记室的 305](chamber.md)，再按 [执行图](../networks/) 重跑。这里和上面基础控制器可以复用同一个程序，不能把它们的工作量相加说成独立验证次数。
 
 ## 第四层：仍需审查什么
 

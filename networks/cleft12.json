@@ -1,0 +1,396 @@
+{
+  "name": "cleft12",
+  "witness": "43ebff95a3c464f7470476d6321e49ff719f7f146e72ef44e4c559d59395d699",
+  "jobs": {
+    "Rfirst": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/Rfirst.cpp",
+            "id": "a4f2b7bc476ad5006f064f15ac33072b6df2257aa571b3fbae953aa31345633f"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/Rfirst.out",
+            "id": "ebc2993e6287b69198323229f9a043b5c3ae2a88bd92503251d2f39f80fcd79b"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "54",
+            "64",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "A0": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        },
+        "test": {
+          "file": "tables/f19af6030a32c09223a5def112ecd9c7118d8edb1753b3175ff3b6797ed0f1d5.lx",
+          "id": "f19af6030a32c09223a5def112ecd9c7118d8edb1753b3175ff3b6797ed0f1d5",
+          "lens": 80,
+          "stamps": 11059696,
+          "size": 44239104,
+          "compressed": "4add650c6818780e6c1e4063fe3d76b436a909ece387d62acae8a6a0a4e8ce2b"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/A0.cpp",
+            "id": "2f26964733d9e6d9fb47feb00f48f3e9c760062f2953968ff0ed42783fbd88ac"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/A0.out",
+            "id": "a5d2d1820acad9b2c52df86e01a5147b48d7fb5f5016f9a222e1317e2400e523"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "80",
+            "64",
+            "0",
+            "test",
+            "-"
+          ]
+        }
+      }
+    },
+    "A1": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        },
+        "test": {
+          "file": "tables/86db2085b633fbad6df24cb8730335e64d08dc6cf06ffe121126afe6b5b26113.lx",
+          "id": "86db2085b633fbad6df24cb8730335e64d08dc6cf06ffe121126afe6b5b26113",
+          "lens": 80,
+          "stamps": 8000242,
+          "size": 32001288,
+          "compressed": "18c1e36b9877925f097ba8b47066a5b62c5006fb3a3da3dae531cd1805941b86"
+        },
+        "keep": {
+          "file": "tables/f19af6030a32c09223a5def112ecd9c7118d8edb1753b3175ff3b6797ed0f1d5.lx",
+          "id": "f19af6030a32c09223a5def112ecd9c7118d8edb1753b3175ff3b6797ed0f1d5",
+          "lens": 80,
+          "stamps": 11059696,
+          "size": 44239104,
+          "compressed": "4add650c6818780e6c1e4063fe3d76b436a909ece387d62acae8a6a0a4e8ce2b"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/A1.cpp",
+            "id": "131b05f2882cf293749a5e33c6bb8f99a94b6d3ec41b13ce5779108ed6e68a4b"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/A1.out",
+            "id": "96336268c8e309b3acc539fe3c8552748c8d33a21ec559e3dc1b689b296c11bc"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "80",
+            "64",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "A2": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        },
+        "keep": {
+          "file": "tables/86db2085b633fbad6df24cb8730335e64d08dc6cf06ffe121126afe6b5b26113.lx",
+          "id": "86db2085b633fbad6df24cb8730335e64d08dc6cf06ffe121126afe6b5b26113",
+          "lens": 80,
+          "stamps": 8000242,
+          "size": 32001288,
+          "compressed": "18c1e36b9877925f097ba8b47066a5b62c5006fb3a3da3dae531cd1805941b86"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/A2.cpp",
+            "id": "7a213ee7a25d61adb7e96c8d37ae60a358b0eb59691f8ff73af88b5a545ce3e9"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/A2.out",
+            "id": "e3ab53e43a45cb59d98d9b4dd72070fe21f5c65d959d22f0fe6a5ce5c6456d5c"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "80",
+            "64",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "LR": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/LR.cpp",
+            "id": "5c5588ee54958c870ff56d45469bc85bca10b5f3b31971fc83abccbd17dac95b"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/LR.out",
+            "id": "b51eb20bbe25893ba8acb40107904d2c621d49bb692499e77a0404dbf73578d4"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "22",
+            "64",
+            "0",
+            "-",
+            "-"
+          ]
+        }
+      }
+    },
+    "L0": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        },
+        "test": {
+          "file": "tables/514ed9be72f3b056a7954adf2089cd408f8050da59521bdf3e62231aa15ef6f4.lx",
+          "id": "514ed9be72f3b056a7954adf2089cd408f8050da59521bdf3e62231aa15ef6f4",
+          "lens": 48,
+          "stamps": 1945384,
+          "size": 7781728,
+          "compressed": "8e90c4db50988d193464633ea5e92c7fc604004fe23e37c9ce7e8cf70eafb2a1"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/L0.cpp",
+            "id": "f63d5211afb3bc10290470ae77aca7eafa8134af81750a64dda331341c5a2a77"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/L0.out",
+            "id": "75c8b776744aaf6fbae89aa5332a34e6ff453384a51cb9ff91f98317e47ca016"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "48",
+            "64",
+            "0",
+            "test",
+            "-"
+          ]
+        }
+      }
+    },
+    "L1": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        },
+        "test": {
+          "file": "tables/c9e1aca19142531bead5aa7b34ff669e15ddab7ae6122caafefac5b596079c99.lx",
+          "id": "c9e1aca19142531bead5aa7b34ff669e15ddab7ae6122caafefac5b596079c99",
+          "lens": 48,
+          "stamps": 1223630,
+          "size": 4894712,
+          "compressed": "d882c5444e9f5f4ea7c9b69571d4a87ea356956a3ee864cd09c2b1f929540256"
+        },
+        "keep": {
+          "file": "tables/514ed9be72f3b056a7954adf2089cd408f8050da59521bdf3e62231aa15ef6f4.lx",
+          "id": "514ed9be72f3b056a7954adf2089cd408f8050da59521bdf3e62231aa15ef6f4",
+          "lens": 48,
+          "stamps": 1945384,
+          "size": 7781728,
+          "compressed": "8e90c4db50988d193464633ea5e92c7fc604004fe23e37c9ce7e8cf70eafb2a1"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/L1.cpp",
+            "id": "f63d5211afb3bc10290470ae77aca7eafa8134af81750a64dda331341c5a2a77"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/L1.out",
+            "id": "585ebde5fbc69d1b86dd57515ffee65a1a7c4a79da46c383a97dae7689546013"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "48",
+            "205",
+            "0",
+            "test",
+            "keep"
+          ]
+        }
+      }
+    },
+    "L2": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        },
+        "keep": {
+          "file": "tables/c9e1aca19142531bead5aa7b34ff669e15ddab7ae6122caafefac5b596079c99.lx",
+          "id": "c9e1aca19142531bead5aa7b34ff669e15ddab7ae6122caafefac5b596079c99",
+          "lens": 48,
+          "stamps": 1223630,
+          "size": 4894712,
+          "compressed": "d882c5444e9f5f4ea7c9b69571d4a87ea356956a3ee864cd09c2b1f929540256"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/L2.cpp",
+            "id": "65fc35ce4f73d334377a0703fb4474faefb0cf331f2a35c92612ed97df4e2200"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/L2.out",
+            "id": "8093dd28079c6aa463d3d6ecffde2013c38578112bc672ab602acaf8e83c0861"
+          },
+          "flags": [],
+          "args": [
+            "cells",
+            "48",
+            "253",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "drip": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        },
+        "keep": {
+          "file": "tables/86db2085b633fbad6df24cb8730335e64d08dc6cf06ffe121126afe6b5b26113.lx",
+          "id": "86db2085b633fbad6df24cb8730335e64d08dc6cf06ffe121126afe6b5b26113",
+          "lens": 80,
+          "stamps": 8000242,
+          "size": 32001288,
+          "compressed": "18c1e36b9877925f097ba8b47066a5b62c5006fb3a3da3dae531cd1805941b86"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/drip.cpp",
+            "id": "cb25b18653ba6fbde4c45a07d8faabf56aad51b43521fcba4b572aba23ff1188"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/drip.out",
+            "id": "cabe21c961ab5bc748cf0a51aad266603d54f3ad413cce19d342039264e9ad6a"
+          },
+          "flags": [
+            "-fopenmp",
+            "-ffp-contract=off",
+            "-march=x86-64-v3",
+            "-DLANES=8"
+          ],
+          "args": [
+            "cells",
+            "80",
+            "64",
+            "0",
+            "-",
+            "keep"
+          ]
+        }
+      }
+    },
+    "radius": {
+      "inputs": {
+        "cells": {
+          "file": "tables/51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec.grid",
+          "id": "51cc5bd712b641a7f3db2ba76fa8f275b8241ea09f1337edba17dfd935c4d1ec"
+        }
+      },
+      "parents": {},
+      "outputs": {},
+      "programs": {
+        "source": {
+          "kernel": {
+            "file": "derivations/cleft12/units/radius.cpp",
+            "id": "8c5139d2e7a320b63769586f5d28b260ab18f0697fe7fd5ce86c29b8148bb286"
+          },
+          "ledger": {
+            "file": "derivations/cleft12/units/radius.out",
+            "id": "8c7be5a09e3af9a4054674c75ece952a982c41626be931599669bc40686858db"
+          },
+          "args": [
+            "cells",
+            "37",
+            "64",
+            "0",
+            "-",
+            "-"
+          ],
+          "flags": []
+        }
+      }
+    }
+  },
+  "import": {
+    "slalom12": "816580caf53ed2e799da442ac72af913d234c731430d52146fc4c96bc5178c54"
+  }
+}

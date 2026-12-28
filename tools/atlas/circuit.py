@@ -6,7 +6,8 @@ from .validate import check_index
 
 SOCKET={"escapement5":6,"dovetail5":10,"casement6":8}
 OPEN={"prism2":6,"helix3":7,"shatter3b":6,"skylift4":1,"lamina":21,"gable4":33}
-GROUPS={**SOCKET,**OPEN}
+RIDGE={"cleft12":10,"gantry12a":17,"slalom12":28}
+GROUPS={**SOCKET,**OPEN,**RIDGE}
 
 
 def inventory(sections,deep,expected):
@@ -43,7 +44,7 @@ def inventory(sections,deep,expected):
 
 
 def check(deep=False):
-    from . import dove,exchange,receiver
+    from . import dove,exchange,receiver,return12
     groups=networks()
     counts=inventory(groups,deep,GROUPS)
     first=exchange.opening(groups,deep)
@@ -55,4 +56,7 @@ def check(deep=False):
     require(first["earliest5"]==ledger["bill"]["first5"] and
             first["earliest5"]+socket["minimum"]==ledger["bill"]["firstK"],
             "opening and chapter ledger disagree")
-    return {"jobs/programs/packed":counts,"1-5":first,"rise":entry,"5-K6":socket}
+    ridge=return12.check(groups,manifests())
+    return12.chapters(ledger,min(ridge["prices"]))
+    return {"jobs/programs/packed":counts,"1-5":first,"rise":entry,
+            "5-K6":socket,"12-end":ridge}
