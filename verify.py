@@ -13,12 +13,13 @@ from tools.atlas.validate import check as portfolios
 from tools.atlas.circuit import check as circuits
 from tools.atlas.sources import check as sources
 from tools.atlas.timebase import check as timebase
+from tools.atlas.west9 import check as first_west
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lean", nargs="?", const="lean", metavar="EXECUTABLE",
-                        help="type-check both files using Lean 4.24.0")
+                        help="type-check the price and branch proofs using Lean 4.24.0")
     parser.add_argument("--tables", action="store_true",
                         help="also decode and compare all upstream grids and lens prefixes")
     args = parser.parse_args()
@@ -36,8 +37,12 @@ def main():
     print("Lean:", {k:len(v) for k,v in laws.items()},
           "kernel checked" if args.lean else "source check only", flush=True)
     print("Towpath:", validate(), "front checks:", check_sweeps(), flush=True)
+    west = first_west()
+    print("First-west certificate:", west)
     print(f"Conditional lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
-          f" = {z['lower']} ({z['ms']/1000:.3f} s); west-first >= {z['west']}.")
+          f" = {z['lower']} ({z['ms']/1000:.3f} s); frozen west-first >= {z['west']}.")
+    print(f"With the 9b west gate cover: west-first >= {west['west']} "
+          f"({west['west_ms']/1000:.3f} s). Overall lower unchanged.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {z['gap']}. Optimality OPEN.")
     print("This command checks the evidence, not a full C++ rerun. See reproduce.py, audit.py and flow.py.")
 

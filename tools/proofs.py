@@ -1,6 +1,11 @@
 """Deterministically emit then type-check the finite price argument."""
+import os
+from pathlib import Path
 import re
 import subprocess
+import tempfile
+
+from .atlas.proofs import inspect_source, library
 
 from .prices import read_ledger
 from .towpath import ROOT, certificate, require, sha
@@ -16,12 +21,31 @@ def chapter():
 
 
 def check_files(lean=None):
+    with tempfile.TemporaryDirectory(prefix='1a-conditional-') as directory:
+        return compile_all(lean, Path(directory))
+
+
+def compile_all(lean, tmp):
     result = {}
     folder = ROOT / "lean"
     require(chapter() == (folder / "Chapter.lean").read_bytes(), "Lean ledger drift")
     require(sha((folder / "Towpath.lean").read_bytes()) == certificate()["files"]["Towpath.lean"],
             "Lean case drift")
-    for name in ("Towpath", "Chapter"):
+    require(sha((folder/'West.lean').read_bytes()) ==
+            '1c9d63a49afd68d29a01d9c21d4c20e0970d25f67f2fb1f0104e9582197203ca',
+            'changed west corollary')
+    key = 'gantry/Gantry.lean'
+    info = library()[key]
+    gantry = inspect_source(key, info)
+    # Import only newly compiled oleans from a private temporary directory.
+    env = {**os.environ, 'LEAN_PATH': str(tmp)}
+    if lean:
+        base = subprocess.run([lean, '-j3', '-DwarningAsError=true', '--root='+str(gantry.parent),
+                               '-o', str(tmp/'Gantry.olean'), gantry], env=env,
+                              capture_output=True, timeout=300, text=True, encoding='utf8')
+        require(not base.returncode and not base.stderr, base.stderr+base.stdout)
+        require(sha((base.stdout.strip()+'\n').encode()) == info['report'], 'Gantry kernel')
+    for name in ("Towpath", "Chapter", "West"):
         f = folder / (name + ".lean")
         s = f.read_text(encoding="utf-8")
         names = re.findall(r"^theorem (\w+)", s, re.M)
@@ -31,7 +55,9 @@ def check_files(lean=None):
         result[name] = names
         if not lean:
             continue
-        proc = subprocess.run([lean, "-j3", "-DwarningAsError=true", f],
+        flags = ["-o", str(tmp/"Chapter.olean")] if name == "Chapter" else []
+        proc = subprocess.run([lean, "-j3", "-DwarningAsError=true", "--root="+str(folder),
+                               *flags, f], env=env,
                               capture_output=True, timeout=180, text=True, encoding="utf8")
         require(not proc.returncode and not proc.stderr, proc.stderr + proc.stdout)
         lines = proc.stdout.splitlines()
