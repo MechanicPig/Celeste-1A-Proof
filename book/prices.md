@@ -1,6 +1,6 @@
 # 03　把所有路线放在同一本账上
 
-> 本页为旧的 2671 底账。新增的 [Pier](pier.md) 与 [Rise](rise.md) 将共同前段合计提高 3，得到 2674，先西 2729。
+> 本页为旧的 2671 底账。新增的 [Pier](pier.md)、[Rise](rise.md) 与 [Skew](skew.md) 将共同前段合计提高 4，得到 2675，先西 2730。
 
 [账本](../data/ledger.json) · [独立复算](../tools/prices.py) · [Lean 条件定理](../lean/Chapter.lean) · [哪些前件另证](assumptions.md)
 

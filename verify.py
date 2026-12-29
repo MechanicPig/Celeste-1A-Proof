@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise
+from tools.atlas import pier, rise, skew
 
 
 def main():
@@ -49,16 +49,19 @@ def main():
     print("Pier receipts:", pier.check(), flush=True)
     previous = pier.bill(z, west)
     print("Rise receipts:", rise.check(), flush=True)
-    current = rise.bill(previous)
+    r3 = rise.bill(previous)
+    print("Skew receipts:", skew.check(), flush=True)
+    current = skew.bill(r3)
     print(f"Frozen base lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); frozen west-first >= {z['west']}.")
     print(f"With the 9b west gate cover: west-first >= {west['west']} "
           f"({west['west_ms']/1000:.3f} s), before Pier.")
     print(f"With Pier alone: {previous['lower']} ({previous['ms']/1000:.3f} s).")
-    print(f"With the cost-dependent opening and R3: {current['firstK']} + {z['K9']} + {z['after9'][0]}"
+    print(f"With Rise: {r3['lower']} ({r3['ms']/1000:.3f} s).")
+    print(f"With Skew: {current['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier and Rise.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise and Skew.")
 
 
 if __name__ == "__main__":

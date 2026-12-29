@@ -1,0 +1,326 @@
+{
+  "lineA": {
+    "source": {
+      "kernel": "8dd5056943fe8700712b44fefce895b5a175217bc6b5a92c372d8da01e15ff88",
+      "ledger": {
+        "file": "cases/skew/along/lineA-source.out",
+        "id": "538a83a0bf1844224d04b1cf125785531036e31015e6a5643824549565eaf6f9"
+      }
+    },
+    "audit": {
+      "kernel": "b621156a4ad96a24568f249dd147f99614b3321afbece3a180fd08eb9d0e9680",
+      "ledger": {
+        "file": "cases/skew/along/lineA-audit.out",
+        "id": "91a89144e8e5cb7a6bc6117d4ea78422158089c3b3cf133e0b5aec71414a996b"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineA",
+        "id": "228beeffbd2aafcc78e025039da34056d88c65700e09747ff6ce3302a4d459d1",
+        "size": 273981476
+      }
+    }
+  },
+  "lineB": {
+    "source": {
+      "kernel": "3cbdeae5a34f13f1258ad6f62f3921611c0fd23d312a1568684e328a55983499",
+      "ledger": {
+        "file": "cases/skew/along/lineB-source.out",
+        "id": "a91567b47cd21c7f91b5be1c52ae0e7df327e48b4dd25ee36a68736aeef5868b"
+      }
+    },
+    "audit": {
+      "kernel": "1aa7bb0759cd10aa083261c5847a66694965f1887c439e8202cb02d80fa7b42f",
+      "ledger": {
+        "file": "cases/skew/along/lineB-audit.out",
+        "id": "48439c44c583b869fe708f05fd874948297f9a8cf459881c1a71caa5bacaf024"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineB",
+        "id": "f5768ee01e7274b4656be872d4b432bea9b9e315f05fe39b9e94ba1a6ec67350",
+        "size": 358306404
+      }
+    }
+  },
+  "lineC": {
+    "source": {
+      "kernel": "ac67c838918ff831f4c20b79e6728f293b38ff6969a2a78d7893a3ca0997c49c",
+      "ledger": {
+        "file": "cases/skew/along/lineC-source.out",
+        "id": "96ff5617f864d86f46db08854bf8f67e3d9d39260349b7e49b35e69ed6e6f95c"
+      }
+    },
+    "audit": {
+      "kernel": "3a31c7dfcd12df4b1c0c692c6f2e9208ab72a8717b1d13cba8f7338658efde6a",
+      "ledger": {
+        "file": "cases/skew/along/lineC-audit.out",
+        "id": "fd2b30650deda01e060aa2a4c2ce818ee1095b88769234e38c3a22fba97ba955"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineC",
+        "id": "ea5dff66adef46a3b8c29dfb8587cc7956ed17d52684a4ac00fb5465810ced88",
+        "size": 252808036
+      }
+    }
+  },
+  "lineD": {
+    "source": {
+      "kernel": "ea07406e783927f8b2d7221a5dc9a0ac81f3f0317b1a621c65c9a69f8e3ff438",
+      "ledger": {
+        "file": "cases/skew/along/lineD-source.out",
+        "id": "0cda0c69abd3637b5a96f64fc12ab9da8ad12cb1fb233b86fdacddf2052c6ef4"
+      }
+    },
+    "audit": {
+      "kernel": "5d0d91a4c6de8607e793f489e490c1478fa33fa351c23387cc36d6212407b570",
+      "ledger": {
+        "file": "cases/skew/along/lineD-audit.out",
+        "id": "241eec0d1082f9d811e6efc0cd379bb99d03ce58ebea4b3425147a6f87c62dac"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineD",
+        "id": "975bab842d75be9b89ea43452e0a79dfafde47a6cacabc301d45284ae95a083e",
+        "size": 92519072
+      }
+    }
+  },
+  "lineE": {
+    "source": {
+      "kernel": "c8519cabc277dd4bd1bc4d6151db8f6120338887cd4cf6da483176b51043bcca",
+      "ledger": {
+        "file": "cases/skew/along/lineE-source.out",
+        "id": "da557527ad2e79629efdf1cbabd0ea34f2b6e73ac67f3681e0a41e9bf8638cb7"
+      }
+    },
+    "audit": {
+      "kernel": "d319a137a7f1fc82c043157726b1d2002552999498d9c52da75f2d9d502a9723",
+      "ledger": {
+        "file": "cases/skew/along/lineE-audit.out",
+        "id": "fbddfd68ee640444afc44b28954694efe40074bf5f326b6597cef5aae0673ad5"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineE",
+        "id": "07b2e9c2847013d246d59a2e1196591ece984353e6527e08a94a394acd0a4e78",
+        "size": 76019136
+      }
+    }
+  },
+  "lineF": {
+    "source": {
+      "kernel": "ecfb83b050fd0db80f38ca35f55071c3affd94b2384c208ed581efb1a27de73e",
+      "ledger": {
+        "file": "cases/skew/along/lineF-source.out",
+        "id": "5e9d481486a57c029e83dde9d51736c98031191f2dada281f7d5d654b9054ce2"
+      }
+    },
+    "audit": {
+      "kernel": "ab7da0767ee71075d75aff60fd91e4fe1494469b64304167e3dbb37cac5c467b",
+      "ledger": {
+        "file": "cases/skew/along/lineF-audit.out",
+        "id": "f746432705e089ba98eda1716467b4e9e6760f839744c5e8467ca149471ab8cc"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineF",
+        "id": "e284c0043daf26d6df6adcdd05c6c1f135590a73ff04a9b410454ac937d3ea1f",
+        "size": 51160576
+      }
+    }
+  },
+  "lineG": {
+    "source": {
+      "kernel": "38ea2e56f0859577962657594be81f51f46b49cd695f36d8a340df4b4517d1d8",
+      "ledger": {
+        "file": "cases/skew/along/lineG-source.out",
+        "id": "170372908183c65364cba0710853beff2a5d78482ea1588ce5329c2cd1c9bad5"
+      }
+    },
+    "audit": {
+      "kernel": "ab2d779e3284c23114a464c38e6a1185befb129ee37f2e26cb51ffb58fb0d6a5",
+      "ledger": {
+        "file": "cases/skew/along/lineG-audit.out",
+        "id": "1cf0f6d1ef1121646626c4f156922098be91194a95463217d0d4d0b2e9759e07"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineG",
+        "id": "d862e384b03123e32d28a0c8c19741b928ea72e36bf60d3226bb4ae66540bf8a",
+        "size": 24821088
+      }
+    }
+  },
+  "lineH": {
+    "source": {
+      "kernel": "36e7beba5b5564b06433e13d04bd6cc02493c88bf0a559dc4e13eab58517328a",
+      "ledger": {
+        "file": "cases/skew/along/lineH-source.out",
+        "id": "eaa74e3120939b57d666fdcef65a5a0ee1118dba413277a5249fde1f64582e9e"
+      }
+    },
+    "audit": {
+      "kernel": "4f195bff7f8e5fb3eb34eb0976c29cc1bd95648a0d8fe8d61fd5e5bcda74dee2",
+      "ledger": {
+        "file": "cases/skew/along/lineH-audit.out",
+        "id": "00be4c950619c30556aeacfe273b5810c94dc9a38f25126069223eb40b35b52d"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineH",
+        "id": "9d7cd3ee777ac3c97dd6635b6671097aeb325731d686ee50fd384146b182447c",
+        "size": 8815872
+      }
+    }
+  },
+  "lineI": {
+    "source": {
+      "kernel": "3794118fdae1e43406d3626174a714b8cd050204eca110f1ab7b79250f2a3549",
+      "ledger": {
+        "file": "cases/skew/along/lineI-source.out",
+        "id": "e8017950398916e2a620fc15e9e53ea49038748264bfce96ac4b52b706d5d223"
+      }
+    },
+    "audit": {
+      "kernel": "2937afb8b315a9564f5a77b743d9e95e57599f0193599dc635459d12026d34f7",
+      "ledger": {
+        "file": "cases/skew/along/lineI-audit.out",
+        "id": "aac283dd4cc47e043db7aa6ee7dba6430060e7e3b7e4f887aab401216da56d07"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineI",
+        "id": "235d7a0e8792075fc21c917b84de35e642e6e4d1f1e6550251e7860a08ac231a",
+        "size": 6593824
+      }
+    }
+  },
+  "lineJ": {
+    "source": {
+      "kernel": "513c4d9bb7e9c652fcaaa9d1c39dd383d38ba86442e3c41daf8ee64dbca321ab",
+      "ledger": {
+        "file": "cases/skew/along/lineJ-source.out",
+        "id": "cf9b1cac21bf3d859cbf42d42847ee9b5157a1b6406845c13ccb931471112584"
+      }
+    },
+    "audit": {
+      "kernel": "cdf8c7677da63666ede68b91d4855ef6f2d093e4bf4ade4d045eb65a352689be",
+      "ledger": {
+        "file": "cases/skew/along/lineJ-audit.out",
+        "id": "2e6f349d41382caecdfb3b61b0ce85044d204009fa979794aaff2ca729050e22"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineJ",
+        "id": "da99890c0cd0c73075b0519bdc89abbda8d1d8db4ba59c90623ac9242a5200f3",
+        "size": 4478816
+      }
+    }
+  },
+  "lineK": {
+    "source": {
+      "kernel": "a5b3ab2a9d2bedac6b0932f7c1fc4695a6351ab5b93b1c88ec2f535b54ee606e",
+      "ledger": {
+        "file": "cases/skew/along/lineK-source.out",
+        "id": "186b3d59e8516f9d5c93846cf36dd1b89ee010d5391527c40582409c3cf08d3c"
+      }
+    },
+    "audit": {
+      "kernel": "2ed66340286bf5e3ba8181e6e0596cf60762c566d8d06ea19d22a013d966ec11",
+      "ledger": {
+        "file": "cases/skew/along/lineK-audit.out",
+        "id": "96e235170649f1c27adf01e258b6c75cebb86cf505d82d5be065e2163f9e533e"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineK",
+        "id": "342f54d7ef89bc711f48212072f22bb540a7a70c8cf5dfeb360ee4d38f968a5d",
+        "size": 3099328
+      }
+    }
+  },
+  "lineL": {
+    "source": {
+      "kernel": "b2fe8a103cbb14dff131f11c5ff8d6c4ec96cb9497798a1e95034138125430df",
+      "ledger": {
+        "file": "cases/skew/along/lineL-source.out",
+        "id": "f83fe1de46d279b5716da5fe463be45a5c27fe8024744cc5f9b0dab786e192f3"
+      }
+    },
+    "audit": {
+      "kernel": "b9e3435cf65d1f6b35778bec6bd3228ce37f77529743efa0ffa417fd508a7631",
+      "ledger": {
+        "file": "cases/skew/along/lineL-audit.out",
+        "id": "504be6789acc7d6141d8b8d76f0116f0b0288bcc4cc93c2d6bc6b33b1cd09743"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineL",
+        "id": "f16864d4f6c02a79a27a69c1f4ca4d83d053358d41967b62780cdf515e768720",
+        "size": 1915968
+      }
+    }
+  },
+  "lineM": {
+    "source": {
+      "kernel": "7414c48a0c0b30c3a6d9029018a4b1e9e1954acf542e3fad3e25dc01f85f53b7",
+      "ledger": {
+        "file": "cases/skew/along/lineM-source.out",
+        "id": "2738c65e411257c5552267fb308d98127c4e77b774edceacd9805c143d3b9dea"
+      }
+    },
+    "audit": {
+      "kernel": "88332284c361b6520fe732a4ba36958acceddbef19c6af044d78d9af4edd2f44",
+      "ledger": {
+        "file": "cases/skew/along/lineM-audit.out",
+        "id": "fc61610bb17d98a9c92d3fe8a3811d92cad05e3f05847958b03579830ad9386d"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "lineM",
+        "id": "b08703a7772b0327a3e3f0e16462404d6b06adc1480c0c2106507daf03c09f4f",
+        "size": 1761248
+      }
+    }
+  },
+  "loose": {
+    "source": {
+      "kernel": "38ea2e56f0859577962657594be81f51f46b49cd695f36d8a340df4b4517d1d8",
+      "ledger": {
+        "file": "cases/skew/along/loose-source.out",
+        "id": "0d8c750ccf4f8a915993777e20e97accc97223ab1e195b6bd3d474af343739e0"
+      }
+    }
+  },
+  "leanRay": {
+    "source": {
+      "kernel": "5d99eb39ebacaf265432381468c2cdba68fbcd0748404a4256c3ac613e9e2f5e",
+      "ledger": {
+        "file": "cases/skew/along/leanRay-source.out",
+        "id": "579b72399a193f49e2897a25ab8fc82427474fead350024b128b913786fff9d3"
+      }
+    },
+    "audit": {
+      "kernel": "fed68685cba17dcc7d7d2fa3d8cbf25611ce177b7a152f3b79af88de0d851d2f",
+      "ledger": {
+        "file": "cases/skew/along/leanRay-audit.out",
+        "id": "efe80713caf852f387084f02e41321efed31a23190eca886684039ba71d16dc0"
+      }
+    }
+  }
+}

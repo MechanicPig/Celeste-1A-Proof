@@ -1,17 +1,17 @@
 # Celeste 1A 最短原生章节时间：证明工作簿
 
-**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2674…2887** 个计时更新，即 **45.458…49.079 秒**。
+**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2675…2887** 个计时更新，即 **45.475…49.079 秒**。
 
 | 量 | 计时更新 | 秒 | 证据 |
 |---|---:|---:|---|
-| 整章条件下界 | 2674 | 45.458 | [最新推导](book/rise.md) · [组合定理](lean/Rise.lean) · [原账](book/prices.md) |
-| 先去 10 而非 10a | **2729** | 46.393 | [先西的条件加强](book/west.md)和[章首合价](book/rise.md)；不能用作一般下界 |
+| 整章条件下界 | 2675 | 45.475 | [最新推导](book/skew.md) · [组合定理](lean/Skew.lean) · [原账](book/prices.md) |
+| 先去 10 而非 10a | **2730** | 46.410 | [先西的条件加强](book/west.md)和[章首合价](book/skew.md)；不能用作一般下界 |
 | 既有正式通关上界 | 2887 | 49.079 | [原生计时摘要](data/native-summary.json)，不含录像与按键 |
-| 待排除的更短时长 | 213 | 3.621 | 2674…2886 内有无合法整章通关？ |
+| 待排除的更短时长 | 212 | 3.604 | 2675…2886 内有无合法整章通关？ |
 
 ## 只拿到仓库，从这里开始
 
-**[底账复算](book/replay.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
+**[底账复算](book/replay.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
 
 ~~~sh
 python3 replicate.py --plan              # 不运行，只列九段分工
@@ -23,6 +23,7 @@ python3 replicate.py 47                  # 按数字点名一段或几段
 python3 replicate.py --all --work /var/tmp/one-a   # 774 个底账命令，长时，先读资源说明
 python3 -m tools.atlas.pier --run --direct --cache /var/tmp/one-a/cache/lamina
 TMPDIR=/var/tmp python3 -m tools.atlas.rise --run --cache /var/tmp/one-a/cache/lamina
+TMPDIR=/var/tmp python3 -m tools.atlas.skew --run --cache /var/tmp/one-a/cache/lamina
 ~~~
 
 未指定 `--lean` 不会调用 Lean。`--all` 可加 `--work` 指定新目录；中断时保留日志，可按[恢复说明](book/replay.md)核实后续算。
@@ -33,7 +34,7 @@ TMPDIR=/var/tmp python3 -m tools.atlas.rise --run --cache /var/tmp/one-a/cache/l
 
 |段和条件价|本库可复算|仍需人工核对|
 |---|---|---|
-|[章首→5 · 630](book/rise.md)|[原 627](book/opening.md) 的 28 项和 74 个交接节点；[Pier](book/pier.md) 和 Rise 各 9 个含对照的节点，264+133+233|脚位余数、标记、未付墙速、初次攀入与固定车分支的覆盖|
+|[章首→5 · 631](book/skew.md)|[原 627](book/opening.md) 的 28 项和 74 个交接节点；[Pier](book/pier.md) 和 [Rise](book/rise.md) 各 9 个节点、Skew 20 个节点（含对照），265+133+233|脚位余数、标记、未付墙速、初次攀入与固定车分支的覆盖|
 |[5→K₆ · 319](book/socket.md)|两类乘客及板尾，上游基础表和 24 个交接节点|末次低穿、余速跨房条件|
 |[K₆→7 · 396](book/locks.md)|[51 个前件](book/locks-input.md)与 133 个主节点；核对两种最小支撑的另 9 项|末次 K₆、旧指针、夹墙与热跳覆盖|
 |[7→9 · 379](book/viaduct.md)|22 份基础表、44 个交接节点、双车次序；另有[6 个低口试验和 4 个西口节点](book/switches.md)|6c 余力、冷入口与早期墙速的覆盖；侧入口不能借用直达价|
@@ -51,7 +52,7 @@ TMPDIR=/var/tmp python3 -m tools.atlas.rise --run --cache /var/tmp/one-a/cache/l
 
 ## 查一笔费用的证据
 
-先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md) 和 [Rise](book/rise.md) 把章首的 627 换成 630：630 + 319 + (396 + 379) + 209 + 210 + 179 + 305 + 47 = 2674。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
+先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md)、[Rise](book/rise.md) 和 [Skew](book/skew.md) 把章首的 627 换成 631：631 + 319 + (396 + 379) + 209 + 210 + 179 + 305 + 47 = 2675。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
 
 - [从开口和障碍重建 38 室、180 边及 11 东西分区](book/geometry.md)。[9、9b 的主要时间条件](book/shaft.md)另有从 252 列开始的反向核查。
 - [章首到 5 的 627](book/opening.md)：从第一个起点、末段脚位和上切日期，算到活动车与固定车的两个分支，包含交给 3b 的整批资源。
