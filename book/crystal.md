@@ -1,6 +1,6 @@
 # 10a 到 11 东：210 怎样得到，为什么不能给任意来路
 
-> [Plumb](plumb.md) 新增西井余程 ≥49、重建和回访分支 ≥219。下表仍给旧的充足前件。
+> [Plumb](plumb.md) 新增西井余程 ≥49、重建和回访分支 ≥219。[Span](span.md) 接着把直行身体价提高到 172，先东 10a 至 11 东变为 212。下表仍给旧的充足前件。
 
 [主账](prices.md) · [几何与计时程序](../tools/atlas/crystal10.py) · [上切重放](../tools/atlas/spool10.py) · [西线](../tools/atlas/key10.py) · [控制器表](../packages/archway10.json)
 

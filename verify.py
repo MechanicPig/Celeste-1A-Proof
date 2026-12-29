@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb
+from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span
 
 
 def main():
@@ -79,11 +79,17 @@ def main():
     print(f"With Arch: {corner['lower']} ({corner['ms']/1000:.3f} s).")
     print(f"With Relay: {opening['lower']} ({opening['ms']/1000:.3f} s).")
     print(f"With Fret: {previous_fret['lower']} ({previous_fret['ms']/1000:.3f} s).")
-    print(f"Without the extra R4 condition on day 81: {partial['lower']}.")
+    bound = span.check(isolated)
+    print("Span receipts:", bound, flush=True)
+    lower = span.bill(current, bound["amount"])
+    other = span.bill(partial, bound["amount"])
+    print(f"Without the extra R4 condition on day 81: {other['lower']}.")
     print(f"With Weir: {current['firstK']} + {z['K9']} + {min(fret.tail(high['amount'])[0])}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir and Plumb.")
+    print(f"With Span: {lower['firstK']} + {z['K9']} + {min(bound['tails'][0])}"
+          f" = {lower['lower']} ({lower['ms']/1000:.3f} s); west-first >= {lower['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {lower['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb and Span.")
 
 
 if __name__ == "__main__":

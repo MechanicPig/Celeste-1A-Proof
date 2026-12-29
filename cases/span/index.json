@@ -1,0 +1,162 @@
+{
+  "plan": [
+    [
+      "mistb",
+      178,
+      46,
+      "pair"
+    ],
+    [
+      "velvetb",
+      178,
+      46,
+      "pair"
+    ],
+    [
+      "ribb",
+      178,
+      46,
+      "pair"
+    ],
+    [
+      "weaveb",
+      178,
+      49,
+      "pair"
+    ],
+    [
+      "silverb",
+      178,
+      49,
+      "pair"
+    ],
+    [
+      "alpineb",
+      178,
+      49,
+      "pair"
+    ],
+    [
+      "rimeb",
+      178,
+      49,
+      "pair"
+    ],
+    [
+      "irisbb",
+      178,
+      49,
+      "pair"
+    ],
+    [
+      "dew",
+      170,
+      49,
+      "closed"
+    ]
+  ],
+  "proof": {
+    "alpineb": {
+      "check": [
+        "fa9c5a8a42b0b7f2905e62628ffd04d5fb989cf86f0710853bcc04fa724dc1c5",
+        "bbd33ad851b6e07b1e21b7b0f78ee662a7cc3e68d4025f223feb48cd7cb0e767"
+      ],
+      "first": 170,
+      "mask": "54383ce4f498219326344e767dc4f7c633dc5245bfd1db3ce49992a81cbc3de4",
+      "offer": [
+        "d063752fc4a845050b8463db167a23acbdff7bc1f52f60144cab76a3d4a7473b",
+        "b323447db3c18f1cdb735706d4553fb12f3df8fcb6d7d772b171e6b11fbe38ba"
+      ]
+    },
+    "dew": {
+      "close": [
+        "1f4e6dc67070f8ed19d75be666e71b40a13cdf4551f1b465131590e171cda966",
+        "651976920c5e4f37a652f0c75a15b4b2dd262990867c99f0969467c09d94c3fc"
+      ]
+    },
+    "irisbb": {
+      "check": [
+        "c3ccbd34937900c536f0ff27c5e0fb0bbd292e6b06d8bffef1eddf6436899fa1",
+        "f1b3344640bc3e59bdb51fa36bfa048d1e1578c1e185b1a1688ff71a7682f38c"
+      ],
+      "first": 171,
+      "mask": "475cf00d01ab79d6c2deb38434872f165bfc5c53c23099763b5f2512ff55f305",
+      "offer": [
+        "b7112c4ea5321a4ad7be818ad4f4628ba34f96f93dc9e1699f724c9710b4994a",
+        "09d036255a4f586212dff9c3ca1b3495ebdd081f327986e35998dea00118d0bd"
+      ]
+    },
+    "mistb": {
+      "check": [
+        "3823db3d8a879949aeebdde761f3918e7cb1b2ce605ee02f917023b1bedbb751",
+        "6c8816581648e11a4872d11dd81cc0533ed6095c679b14aeda787c6912d24bdf"
+      ],
+      "first": 151,
+      "mask": "d82a5307ac7dd5aa2865caa5dc169e248a890e58decebf538c9d8637fd200ac6",
+      "offer": [
+        "6e5b7c73eaca27595af8db355aa3f908859f1116608db5523def9dcb6eadd2ce",
+        "f60b0821e05d7c63ced2527043176e9ab10a88319d79ae6dd198ec64f5b315c7"
+      ]
+    },
+    "ribb": {
+      "check": [
+        "ecd2dbf6ad6996f282d0370bb98b24d1d1d8f02dac9dcf3747d39a35f0f95bd9",
+        "78d8092eeabe40b00209a1147263651b03843d1694086d83138a64e0f223a3db"
+      ],
+      "first": 160,
+      "mask": "d2620849e62c009920be19a86c205f2e0499f116bc4e16f6c198202625010bc4",
+      "offer": [
+        "571e1b49522a7dcac1365361728386ee22aecb6530f0f156811677542c998cd9",
+        "0f2a07a89a1eedec0a6d6802443597a50e68fc4214b4b52e3f59600694a8fb07"
+      ]
+    },
+    "rimeb": {
+      "check": [
+        "aaad07d10d65c973e001c718903d91fc83e3caca1b802dfa5f01b82709c7dbae",
+        "ba22564c6ed02eea15ee4128c8b8c98a8235e55349c93508e3cfac47d8b67f12"
+      ],
+      "first": 171,
+      "mask": "6ecfc32a59ac62643d7f234e3f8e6bb53487ba07332bf574e972ae259bd3e36d",
+      "offer": [
+        "707fbf75bb1029df76e7507d4978849bfa959cee95b3d05353bd52747e8640dd",
+        "1b462bc77654a14c6312deb0ab909eb4ea1cb43c230331ca49d970f7f7afb66f"
+      ]
+    },
+    "silverb": {
+      "check": [
+        "6786f105ae378973b480e7681cd351d3f4305bef6ce9151cad723411d379fd73",
+        "c668c523ad19f75f1e7d22b2308fcc66ce4ee1f8464d00d7829b331123358686"
+      ],
+      "first": 167,
+      "mask": "6129e8ff03597578209be57335a1b32f95f82a44f841a1b312f34c21cee315d0",
+      "offer": [
+        "bbbd849283cf3ac244eb14b538245650645473d789a2c62d7912df69d60b1c32",
+        "6039fc7142a54e3e9ff21ff4e2e1cdf1c9034a6176a7f6c80b210f56d540fa98"
+      ]
+    },
+    "velvetb": {
+      "check": [
+        "624cee03f8bdd178af0469b5a2996ecefdb33f4331f520ceeee2b95ae31ca9d0",
+        "2ce62097540f20b36255c77dd31fc9c2d496c12341090aec1eaa7d60610b147e"
+      ],
+      "first": 153,
+      "mask": "a85f2d5260380900fb5710c113819c7d1b29253d78c02501723f397e925ceae5",
+      "offer": [
+        "cab8ca438e6e786240c14fefbdcc93fc3fab4e5d8691057344ae96d3c235c482",
+        "4ae9566f9f2b7c1fb3df7043981ab65bb8bd0f08f11383a7785c771928f36e62"
+      ]
+    },
+    "weaveb": {
+      "check": [
+        "d44dd1787eeaf4e934a9f54cc43318eca113d743950ab51e9ce7695e050f5e18",
+        "50698724d97a2980d437d0a4a107eb471a4e3fd0b7b618808c15d763db787941"
+      ],
+      "first": 164,
+      "mask": "9601b89d907677553b540a5007d281b53327b17b1a239ac9ab1f01532c16c9bf",
+      "offer": [
+        "af3b39ae8dbd74831a68a762780551323a1ce0831426bd096f4fc8d4a0d0d487",
+        "8bf0c11d9b6f50bcbb43edd48152a8bea96c2c90955a9cec54c72fe6e4c054a1"
+      ]
+    }
+  }
+}
