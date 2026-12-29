@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
+from tools.atlas import dory, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
 
 def main():
@@ -109,8 +109,13 @@ def main():
     current = tide.settlement(paid, deposits[-1])
     print(f"With Shoal: {current['first9']} + {current['lower']-current['first9']}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal and Tide.")
+    print("Dory receipts:", dory.check(), flush=True)
+    direct = dory.bill(paid)
+    print(f"Dory without the extra R4 condition: {dory.bill(reserve)['lower']}.")
+    print(f"With Dory: {direct['first9']} + {direct['lower']-direct['first9']}"
+          f" = {direct['lower']} ({direct['ms']/1000:.3f} s); west-first >= {direct['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {direct['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide and Dory.")
 
 
 if __name__ == "__main__":
