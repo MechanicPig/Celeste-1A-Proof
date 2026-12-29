@@ -1,6 +1,6 @@
 # 在新副本重做九段计算
 
-> 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md)、[Rise](rise.md)、[Skew](skew.md)、[Sill](sill.md)、[Arch](arch.md)、[Relay](relay.md)、[Fret](fret.md) 和 [Weir](weir.md)，再跑 [Plumb](plumb.md) 和 [Span](span.md) 核对 10a 西井、回访和直行报价。新版各项均单列，不计入这 774 条。[Ford](ford.md) 的两张中段势表由 `verify.py` 同时重建和核对，不替换旧监视器。其北返分支的 8b 站点可用 `python3 flow.py gondola8 reset` 单独重放。
+> 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md)、[Rise](rise.md)、[Skew](skew.md)、[Sill](sill.md)、[Arch](arch.md)、[Relay](relay.md)、[Fret](fret.md) 和 [Weir](weir.md)，再跑 [Plumb](plumb.md) 和 [Span](span.md) 核对 10a 西井、回访和直行报价。再跑 [Vault](vault.md) 核对 11 东的额外日期和回门。新版各项均单列，不计入这 774 条。[Ford](ford.md) 的两张中段势表由 `verify.py` 同时重建和核对，不替换旧监视器。其北返分支的 8b 站点可用 `python3 flow.py gondola8 reset` 单独重放。
 
 [本页入口](../replicate.py) · [完整运行记录、一次中断和一处时钟异常](runs/README.md) · [逐项推导](sources.md) · [底层工具](replication.md) · [哪些仍是前提](assumptions.md)
 
@@ -43,6 +43,8 @@ python3 -m tools.atlas.weir --cache "$TMPDIR/city-run/cache/casement6"
 # 以下是 10a 的额外分支，顺序执行。Plumb 单项另留 6 GB；Span 另留 30 GiB 临时磁盘
 python3 -m tools.atlas.plumb --run --control
 python3 -m tools.atlas.span --run --control
+# 11 东 39 次计算；另留 32 GiB 临时磁盘
+TMPDIR=/var/tmp python3 -m tools.atlas.vault --run --cache /var/tmp/one-a/cache/vault
 ~~~
 
 **整批远比测试昂贵**。按之前分散重跑的耗时相加，仅前两种任务就约 15 小时；这不是承诺的墙钟时长，机器、并行和内存都会影响结果。所有交接文件在压缩前合计约 15.4 GB，另需程序工作空间；建议工作盘和临时盘合计留 30 GB 以上。默认串行。一台空闲的多核机器可加 `--jobs 2` 或 `--jobs 3`（最多 4）。调度器会按旧表层宽估计相对用量，**不是**保证不会耗尽内存；只调度运行顺序，不裁剪任何状态。不会同时写同一组交接缓存。
