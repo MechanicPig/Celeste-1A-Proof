@@ -1,5 +1,7 @@
 # 在新副本重做九段计算
 
+> 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md)：`python3 -m tools.atlas.pier --run --direct --cache /var/tmp/one-a/cache/lamina`。这里假定 `--work /var/tmp/one-a`，实际路径按需替换。
+
 [本页入口](../replicate.py) · [逐项推导](sources.md) · [底层工具](replication.md) · [哪些仍是前提](assumptions.md)
 
 问题分两层：

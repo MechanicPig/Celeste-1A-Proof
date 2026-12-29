@@ -1,0 +1,327 @@
+{
+  "ink0": {
+    "source": {
+      "kernel": "92aefd048697c26fb977c46bad44ee3d5bdeabe82608cdfd6ebe743fbf02116c",
+      "ledger": {
+        "id": "fa5e094df001a2d50f89b914b85d47cf7aa749b4565e073c7e69182646780fc2",
+        "file": "cases/pier/ink0-source.out",
+        "pad": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "22": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "27": 1,
+          "28": 1,
+          "29": 1,
+          "30": 1,
+          "31": 1,
+          "32": 1,
+          "33": 1,
+          "34": 1,
+          "35": 1,
+          "36": 1,
+          "37": 1,
+          "38": 1,
+          "39": 1,
+          "40": 1,
+          "41": 1,
+          "42": 1,
+          "43": 1,
+          "44": 1,
+          "45": 1,
+          "46": 1,
+          "47": 1,
+          "48": 1,
+          "49": 1,
+          "50": 1,
+          "51": 1,
+          "52": 1,
+          "53": 1,
+          "54": 1,
+          "55": 1,
+          "56": 1,
+          "57": 1,
+          "58": 1,
+          "59": 1,
+          "60": 1,
+          "61": 1,
+          "62": 1,
+          "63": 1,
+          "64": 1,
+          "65": 1,
+          "66": 1,
+          "67": 1,
+          "68": 1,
+          "69": 1,
+          "70": 1,
+          "71": 1,
+          "72": 1,
+          "73": 1,
+          "74": 1,
+          "75": 1,
+          "76": 1,
+          "77": 1,
+          "78": 1,
+          "80": 1
+        }
+      }
+    },
+    "audit": {
+      "kernel": "4cd7a989300839b8a3bc314107b2ad23675b0468edd3570112d51c7b945ca568",
+      "ledger": {
+        "id": "2da435200c509aae5ad313a9d80c7c3073634c587fbfa62b1700b689d71307d5",
+        "file": "cases/pier/ink0-audit.out"
+      }
+    },
+    "exports": {
+      "bits": {
+        "key": "ink0",
+        "id": "cf77f162331e3145e64e2ec2642b28d3ba4adce93e84dd9ab948e6c895cfe625",
+        "size": 14013524,
+        "both": true
+      },
+      "colors": {
+        "key": "ink0",
+        "id": "b837191234b18a64e273987643183ef66b3d0df401545c0d4e8ead59fc264087",
+        "size": 10260263
+      }
+    }
+  },
+  "ink1": {
+    "source": {
+      "kernel": "92aefd048697c26fb977c46bad44ee3d5bdeabe82608cdfd6ebe743fbf02116c",
+      "ledger": {
+        "id": "2b510f7daea07796d2bbb68732caf347d7ec8f92829349163cc3afb3512fc4b5",
+        "file": "cases/pier/ink1-source.out",
+        "pad": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "22": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "27": 1,
+          "28": 1,
+          "29": 1,
+          "30": 1,
+          "31": 1,
+          "32": 1,
+          "33": 1,
+          "34": 1,
+          "35": 1,
+          "36": 1,
+          "37": 1,
+          "38": 1,
+          "39": 1,
+          "40": 1,
+          "41": 1,
+          "42": 1,
+          "43": 1,
+          "44": 1,
+          "45": 1,
+          "46": 1,
+          "47": 1,
+          "48": 1,
+          "49": 1,
+          "50": 1,
+          "51": 1,
+          "52": 1,
+          "53": 1,
+          "54": 1,
+          "55": 1,
+          "56": 1,
+          "57": 1,
+          "58": 1,
+          "59": 1,
+          "60": 1,
+          "61": 1,
+          "62": 1,
+          "63": 1,
+          "64": 1,
+          "65": 1,
+          "66": 1,
+          "67": 1,
+          "68": 1,
+          "69": 1,
+          "70": 1,
+          "71": 1,
+          "72": 1,
+          "73": 1,
+          "74": 1,
+          "75": 1,
+          "76": 1,
+          "77": 1,
+          "78": 1,
+          "79": 1
+        }
+      }
+    },
+    "audit": {
+      "kernel": "4cd7a989300839b8a3bc314107b2ad23675b0468edd3570112d51c7b945ca568",
+      "ledger": {
+        "id": "8d6e6f51772c54922e9b5084109d0608162a12f6ba7b7c8bd748d2cb7491db1b",
+        "file": "cases/pier/ink1-audit.out"
+      }
+    },
+    "exports": {
+      "bits": {
+        "key": "ink1",
+        "id": "7b6436b0c98f62380866d9432c2af0ee08ce16a171bda6951aecd95ee1307d61",
+        "size": 320,
+        "both": true
+      },
+      "colors": {
+        "key": "ink1",
+        "id": "c6ebe5f15de243d7014c0b4b2550e84583456846f23c8d63fd0d1682c43443ad",
+        "size": 4595353
+      }
+    }
+  },
+  "foil": {
+    "source": {
+      "kernel": "092c037b7be11085427d4ea7a994e6c9f81a898ca0ec0d60fccf2ed0f081e136",
+      "ledger": {
+        "id": "7d28c450011dc4024808e802593e6c5eb6f780d3ff52d7593beab2bf6af96c7e",
+        "file": "cases/pier/foil-source.out"
+      }
+    }
+  },
+  "lip": {
+    "source": {
+      "kernel": "99698b52e541c99ae8c66df7dd1f1d6c86766264800a28a13f0fc7946d0497ed",
+      "ledger": {
+        "id": "b339a2f967571a73f8b1d2214c1ba106132ec56907f9602ecc85fa13bb914e0e",
+        "file": "cases/pier/lip-source.out"
+      }
+    },
+    "audit": {
+      "kernel": "6690cd4df89fa712d626ae64743ec35e1b98a6a097da6c356095871332e8b826",
+      "ledger": {
+        "id": "1bec4efa5257820e9b2fe14b76ddf0fd06fa4a5008eefb684bd4a00df05d02b7",
+        "file": "cases/pier/lip-audit.out"
+      }
+    }
+  },
+  "wake": {
+    "source": {
+      "kernel": "b692c5794dc86bbb0251a9a13ff053d634f4587c11c29ad4ae4e460edf0a51e4",
+      "ledger": {
+        "id": "0ac9aa05106463a77dfa18a495038d546290919819db9659e42d135ab1be7600",
+        "file": "cases/pier/wake-source.out"
+      }
+    },
+    "audit": {
+      "kernel": "4ff8f37434dc732e739c70d63db041474c5c7c90898ad2f97a6fb6671411aa24",
+      "ledger": {
+        "id": "fe13325725ca5a267f2ca1c689168865fea6410eb583ec6c161eb0dbe8e4c016",
+        "file": "cases/pier/wake-audit.out"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "wake",
+        "id": "9ad8a536e98f5db8f44f2847da9bf38c6989f7612d98d94c4f3da3f737a2372e",
+        "size": 19795644
+      }
+    }
+  },
+  "wind": {
+    "source": {
+      "kernel": "c14ee5d412e68ff75bf075f6eb84d64275d3036b8be8c584bc0703eb5b85777f",
+      "ledger": {
+        "id": "1b8d04ffeb7a8b02a1e1832714f653f67f2680a9f3ef7ed423b8b98ba63fdc5a",
+        "file": "cases/pier/wind-source.out"
+      }
+    },
+    "audit": {
+      "kernel": "f6a7c8ade72f7869bef39e38dca259ace7b82c2260106075e88eddd1669c41eb",
+      "ledger": {
+        "id": "db12653df9be577787ee8eaf46100fcc0ea36fdda6bdafcea76b5f3515452918",
+        "file": "cases/pier/wind-audit.out"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "wind",
+        "id": "01683031f45cf41135208fdfdd48cb3e9044da7a8ba3bf1c041c162cc63ca360",
+        "size": 6663036
+      }
+    }
+  },
+  "turn": {
+    "source": {
+      "kernel": "50f8df819507bcf8fc40fc533f2e71f526a0487a51326b13acfae2e528022111",
+      "ledger": {
+        "id": "7525d86ab2e6d712eb66a8c2f1a7f3807a2f4b869259ff7aa47f30f83670afbe",
+        "file": "cases/pier/turn-source.out"
+      }
+    },
+    "audit": {
+      "kernel": "61ab3e97b78ada0f258de7baf8a527db97457575a97f48f2892e97bc4ab7ac2d",
+      "ledger": {
+        "id": "a4b9da1eeb99222bd95b4cf943f5017df4daad561a5a762f9c28b4f4c4c85bb6",
+        "file": "cases/pier/turn-audit.out"
+      }
+    }
+  },
+  "raw": {
+    "source": {
+      "kernel": "21ef7cf58d7c5b3384ff98402f19566b4eeb4663d82127b38866bcdf8a912d9c",
+      "ledger": {
+        "id": "e3c928ebf58ec2f2e3ade8161e537124d6c405a8ebb8b192a884422a35b28d03",
+        "file": "cases/pier/raw-source.out"
+      }
+    },
+    "audit": {
+      "kernel": "e371fea480f701325e7f8f055fff3b51a4051a5c02a59e582b70b63ca681d159",
+      "ledger": {
+        "id": "5b1e7c006bd43f13c0bea24c3044cebbc701dad527a8705bce95607aea4498fe",
+        "file": "cases/pier/raw-audit.out"
+      }
+    }
+  }
+}

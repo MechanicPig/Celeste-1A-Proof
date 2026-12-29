@@ -100,7 +100,13 @@ def save_frontier(store,recipe,path):
 def compile_program(prog,work):
     src=work/"law.cc"
     exe=work/"law"
-    write(src,prog["kernel"])
+    kernel=prog["kernel"]
+    if isinstance(kernel,bytes):
+        # A locally reconstructed, digest-checked source. JSON manifests
+        # cannot select this branch; their file verification is unchanged.
+        src.write_bytes(kernel)
+    else:
+        write(src,kernel)
     flags=prog.get("flags",[])
     require(all(f in ("-fopenmp","-ffp-contract=off","-march=x86-64-v3",
                       "-Wno-unused-variable","-Wno-unused-parameter") or
