@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill, arch, relay, fret
+from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir
 
 
 def main():
@@ -60,8 +60,12 @@ def main():
     opening = relay.bill(corner)
     high = fret.check(joined["12-end"])
     print("Fret receipts:", high, flush=True)
-    partial = fret.bill(relay.bill(arch.bill(sill.bill(start, use_east=False))), high["amount"])
-    current = fret.bill(opening, high["amount"])
+    previous_fret = fret.bill(opening, high["amount"])
+    gap6 = weir.check()
+    print("Weir receipts:", gap6, flush=True)
+    partial = weir.bill(fret.bill(relay.bill(arch.bill(sill.bill(start, use_east=False))),
+                                  high["amount"]), gap6["seams"])
+    current = weir.bill(previous_fret, gap6["seams"])
     print(f"Frozen base lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); frozen west-first >= {z['west']}.")
     print(f"With the 9b west gate cover: west-first >= {west['west']} "
@@ -72,11 +76,12 @@ def main():
     print(f"With Sill: {ledge['lower']} ({ledge['ms']/1000:.3f} s).")
     print(f"With Arch: {corner['lower']} ({corner['ms']/1000:.3f} s).")
     print(f"With Relay: {opening['lower']} ({opening['ms']/1000:.3f} s).")
+    print(f"With Fret: {previous_fret['lower']} ({previous_fret['ms']/1000:.3f} s).")
     print(f"Without the extra R4 condition on day 81: {partial['lower']}.")
-    print(f"With Fret: {current['firstK']} + {z['K9']} + {min(fret.tail(high['amount'])[0])}"
+    print(f"With Weir: {current['firstK']} + {z['K9']} + {min(fret.tail(high['amount'])[0])}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay and Fret.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret and Weir.")
 
 
 if __name__ == "__main__":
