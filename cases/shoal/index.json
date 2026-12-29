@@ -1,0 +1,432 @@
+{
+  "jobs": {
+    "bank": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "62",
+            "191",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "cecd941ed701150982a97e7998f94e4f71ef3bdbd332035149b8c54a0def4145",
+          "source": "fba2b29a85a94165b0e877ecd5761c0837add0a0751d47f736fd4d29cda2a88c"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "62",
+            "191",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "f93fa84bc82c42d6e77a7f35f58aef6d7024a2a07638b1ce54f902baa0b63300",
+          "source": "7b056e6b5d285c815f11ce69cd66b54bfcf9e8633432fa5754ce970b56278f9e"
+        }
+      },
+      "bid": "ef51d5eb7fc2d56003a46587ffdc6104b4da3f37b6bd82971c30ce8fb3b6e89d",
+      "first": 57,
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "82eb602e2f6d5336f07c7d7f56bb7589c658396a781e3a803ed71d5d81275ed5",
+      "length": 1143440,
+      "n": 62
+    },
+    "cold": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "46",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "087d04d4a21c92e96be8d35fe6ebf90b5c535bfaa936f5170dee24babafabe9c",
+          "source": "088749611986d643945cad7fa03b9d482f369629606d69c4e6dab8ea904b15c4"
+        }
+      },
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "ac1f494a13a7c0ab18de79555609cf5355d5e7b8b28d7b4717b5b65f6834fa5e",
+      "n": 46,
+      "seats": {
+        "byDate": [
+          [
+            23,
+            124
+          ],
+          [
+            24,
+            27
+          ]
+        ],
+        "id": "526f13551ba4633fcf009f4058db2e6e57837359711f493d41d4d9055d7094db",
+        "multiset": "7cc6df67c3978f3cd1c33c271e07e483f1b75f2a88bc828857a966152f2169f5"
+      }
+    },
+    "dark": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "34",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=4"
+          ],
+          "log": "33c3f7b8ba15befb19c1eb40cbb78e2e3efcaedf398f934b92baf4b4bd5edff5",
+          "source": "430fd1dd69d6ab6fc5901e8892ae5607d0bcf495554aa4f73d6583268b26b6b1"
+        }
+      },
+      "grid": "1f273635be3ab0bbc3dd18b2da5479346415d904d1eae806abebe721a5df4706",
+      "issuer": "fe47679d386c3025da36134f9e43d0578fa8feb288f104b63070616ce744bca0",
+      "n": 34
+    },
+    "dawn": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "66",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=5"
+          ],
+          "log": "bbd6bae5726105e5343fab9b0d9b4f0c09291d0c43f0a2333547f46683693b9b",
+          "source": "cc6ab52f27aeecb531de8bd4490224d928de916466eb6eada654bb9d51a8cd20"
+        }
+      },
+      "grid": "1f273635be3ab0bbc3dd18b2da5479346415d904d1eae806abebe721a5df4706",
+      "issuer": "7c84450227ccbb25e32be94d22f8ac6f936637b5d73ccac1db3004d56318b0ae",
+      "n": 66
+    },
+    "east": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "51",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=5"
+          ],
+          "log": "4ea0ef6b30171d7b65b079600b62a247cd5b816f262b2568c7a5792b265a8037",
+          "source": "4777c4dcd9b691ef55a8a01d3946652a070b0a532ba58ce7c6dc4da37a178e23"
+        }
+      },
+      "grid": "1f273635be3ab0bbc3dd18b2da5479346415d904d1eae806abebe721a5df4706",
+      "issuer": "48bc3c4ce601e2d238708f3102e684bd19e8150d1d78f2e6b7bcb6af18c0f662",
+      "n": 51
+    },
+    "full": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "36",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=3"
+          ],
+          "log": "2a5ce0bd15e99d6ff53ebd94eb6fa75be9c804181d8fac29ac7870fe10c975d3",
+          "source": "030261059bea19ea716d3324bc8d5306a458e971cf3add1f7dbc75154ffc991c"
+        }
+      },
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "cdccf09841dbad17770e0eda78bb2f09aebc5435420457955d3bd221d933217b",
+      "n": 36
+    },
+    "rim": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "40",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=5"
+          ],
+          "log": "46b556f13e95d04db94e60b2dbca3185c29b52797c41d04a3d5abde3bdd1f592",
+          "source": "0672a5be494f64da4feda9e4addcf0e02aa05a8526b7a47491373747bbf53163"
+        }
+      },
+      "grid": "1f273635be3ab0bbc3dd18b2da5479346415d904d1eae806abebe721a5df4706",
+      "issuer": "3305dbc26efa04aa1bd8080ed0209b8225ee9928c9d041e1f50776f5ed93869f",
+      "n": 40
+    },
+    "short": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "35",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=3"
+          ],
+          "log": "fde5442fe215455fc0bf7218f16ffaf9eb0f4799af3a6454ccc4182282944d3e",
+          "source": "201258513511e34fba46c910dc89cfc8079ecd8268d7629e5457bb1f049ad6d4"
+        }
+      },
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "3b67af977a1346478018c3daee387595e501653538e25c831eb94f23662acab6",
+      "n": 35
+    },
+    "small": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "43",
+            "0",
+            "0",
+            "-",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=6"
+          ],
+          "log": "c5cf6e1a25cde324324315776902c5086a2df800b7dfb43b3385ec5f5a68b88f",
+          "source": "5bade586e79d1a2d612e9f752b0ed81925c0de15a6b2b9c4b44bea7fdfea964d"
+        }
+      },
+      "grid": "1f273635be3ab0bbc3dd18b2da5479346415d904d1eae806abebe721a5df4706",
+      "issuer": "3305dbc26efa04aa1bd8080ed0209b8225ee9928c9d041e1f50776f5ed93869f",
+      "n": 43
+    },
+    "wave": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "62",
+            "0",
+            "0",
+            "bid",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "544d94e3a134f6ef57de123890f01461b5ec5ecf61fd98442eecae3f5b29d068",
+          "source": "64a0cb5c5ea3c5ed76b6989b2cbb9355f2ec83a78831adf5498d9e9b5d6645bf"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "62",
+            "0",
+            "0",
+            "bid",
+            "-"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "0dbab95e7256f191d9ba7adffa7d42341e35e885d95ec795fa0014f44a5b0318",
+          "source": "f944689fde8d4f31fde86bcd3b6983884b485bcab191fdc101310cd8c56b0c18"
+        }
+      },
+      "bid": "a41a52ac9e81b6074c95af891f5e31780f95e01d51ab637d6210cf37e9f250f4",
+      "first": 55,
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "82eb602e2f6d5336f07c7d7f56bb7589c658396a781e3a803ed71d5d81275ed5",
+      "length": 3219337,
+      "n": 62,
+      "seats": {
+        "byDate": [
+          [
+            23,
+            1791
+          ],
+          [
+            24,
+            1651
+          ],
+          [
+            25,
+            1480
+          ],
+          [
+            26,
+            1156
+          ],
+          [
+            27,
+            901
+          ],
+          [
+            28,
+            761
+          ],
+          [
+            29,
+            692
+          ],
+          [
+            30,
+            542
+          ],
+          [
+            31,
+            473
+          ],
+          [
+            32,
+            336
+          ],
+          [
+            33,
+            300
+          ],
+          [
+            34,
+            225
+          ],
+          [
+            35,
+            182
+          ],
+          [
+            36,
+            50
+          ]
+        ],
+        "id": "0505378c4598af120c1d8476525df479b26e894d6679a2082ac5d474ce7e65cb",
+        "multiset": "7a89fb2600bb03c9ed8de80bbb10f1e2950ef52174da5cc73b9b14623e7b1159"
+      }
+    }
+  }
+}

@@ -126,7 +126,7 @@ class Integration(unittest.TestCase):
         self.assertEqual(check_sweeps(), 151039)
 
     def test_kernel_sources(self):
-        self.assertEqual({k:len(v) for k,v in check_files().items()}, {"Towpath":21,"Chapter":13,"West":9,"Shadow":33,"Pier":13,"Rise":8,"Skew":11,"Sill":13,"Arch":13,"Relay":17,"Fret":17,"Weir":11,"Plumb":14,"Span":17,"Ford":12,"Vault":17,"Chime":18})
+        self.assertEqual({k:len(v) for k,v in check_files().items()}, {"Towpath":21,"Chapter":13,"West":9,"Shadow":33,"Pier":13,"Rise":8,"Skew":11,"Sill":13,"Arch":13,"Relay":17,"Fret":17,"Weir":11,"Plumb":14,"Span":17,"Ford":12,"Vault":17,"Chime":18,"Shoal":24})
 
 
 if __name__ == "__main__":

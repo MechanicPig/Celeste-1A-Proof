@@ -1,0 +1,146 @@
+{
+  "jobs": {
+    "control": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "58",
+            "0",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "3668f71d066ba81437b4084df8df60a14ba457c073b20c29bb3fb10059f25d8e",
+          "source": "a8c77e7d133e429632abda5b4c808b40ef3d4e971384a606d97ad43991cea9e6"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "58",
+            "0",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "be764a4464d04774b1dec6706ef3aa795daa46b8b9350f0e3e77f3727a02d068",
+          "source": "d54d77a39a11702766ce98802e4ac37e699d10564dc6dd617fd29d886a722a9c"
+        }
+      },
+      "bid": "7059100b25b71bb3d9b0c4d4789fa796b65adb352cb571830659183f360cfa2a",
+      "claims": "8768ef4d28e0d4ec2c3851dabae5ef64e658e708dd177a9757b4392b1e71b37e",
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "8d5f788e96eca9700b43f26fb663dde669def0c264fb59b2ae147b9e9c659c94",
+      "length": 1541,
+      "n": 58
+    },
+    "due": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "60",
+            "0",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "beb45ee33c2984b3be7dd5889307d9411c3ae0c3bc067c5dc53623d3464e737f",
+          "source": "b1f74a7452684f3e321848a744208c7a67826426fe0d6457268e70140897e1c8"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "60",
+            "0",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "c2bcb04fd1e912141b9399ee7b04bb9f20a6785aa411a52f5e49ecf23b9c708b",
+          "source": "6338421e495eade553a440eb2406313433d099cfcd09736ef865c5882b47d4e4"
+        }
+      },
+      "bid": "415236e30bf0868a31dd4c884926a818147a53acac0fafa755d2d8e0f08d1f6d",
+      "claims": "0d8a81b477bdd461edeac53c384821b6c22618cd83dc9c3ae6a53744e1bc17a7",
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "82eb602e2f6d5336f07c7d7f56bb7589c658396a781e3a803ed71d5d81275ed5",
+      "length": 55875,
+      "n": 60
+    },
+    "west": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "58",
+            "0",
+            "0",
+            "-",
+            "prev"
+          ],
+          "compiler": [
+            "-std=c++20",
+            "-O3",
+            "-march=x86-64-v3",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-fopenmp",
+            "-DLANES=1"
+          ],
+          "log": "298e590ac09a867e4cc90ce88b404deeb4a0193f19a7ff4f09543202644ff07d",
+          "source": "9c27ecbedba4d0d32d05fa267e01b2427f8e4dc7f9c53273baf7cf69aaf2ef98"
+        }
+      },
+      "grid": "a6d53c221412cbf429c07dfde9daa56dbf7007ed602ddbf8f8ff8678255d9ba1",
+      "issuer": "8d5f788e96eca9700b43f26fb663dde669def0c264fb59b2ae147b9e9c659c94",
+      "n": 58
+    }
+  }
+}

@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime
+from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
 
 def main():
@@ -101,8 +101,16 @@ def main():
     paid = chime.settlement(last, steps["middle"])
     print(f"With Chime: {paid['firstK']} + {paid['K9']} + {min(roof['tails'][0])}"
           f" = {paid['lower']} ({paid['ms']/1000:.3f} s); west-first >= {paid['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {paid['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault and Chime.")
+    print("Shoal receipts:", shoal.check(), flush=True)
+    deposits = tide.check()
+    print("Tide receipts:", deposits, flush=True)
+    shadow = tide.settlement(reserve, deposits[-1])
+    print(f"Shoal without the extra R4 condition: {shadow['lower']}.")
+    current = tide.settlement(paid, deposits[-1])
+    print(f"With Shoal: {current['first9']} + {current['lower']-current['first9']}"
+          f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal and Tide.")
 
 
 if __name__ == "__main__":
