@@ -11,6 +11,8 @@
 
 若不采用 Sill 对房间 4 第 81 读存速的额外界，其余条件单独给出 **2685**。若保留 Sill 但撤去 Span 的末段制动论证，也是 **2685**。`verify.py` 同时核对这两种分账。
 
+**[中段门序的必要条件](book/ford.md)**：若 K′ 至首次 9 的计时少于 779，从首次 6c 后只能走 `7 → 8 → 8b → 9`。这不限定 K′ 到第一次进入 6c 的走法，也不声称所有整章最优路线都得在这段低于 779。
+
 ## 只拿到仓库，从这里开始
 
 **[底账复算](book/replay.md) · [774 项运行记录及异常](book/runs/README.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md) · [穿井的速度与日期](book/sill.md) · [抓跳后的高度债](book/arch.md) · [延迟退款与过门时钟](book/relay.md) · [高板与竖车](book/fret.md) · [6a 的可移动接缝](book/weir.md) · [10a 西井的分档](book/plumb.md) · [10a 终结日与制动](book/span.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)

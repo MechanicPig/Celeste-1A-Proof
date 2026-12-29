@@ -1,6 +1,6 @@
 # 在新副本重做九段计算
 
-> 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md)、[Rise](rise.md)、[Skew](skew.md)、[Sill](sill.md)、[Arch](arch.md)、[Relay](relay.md)、[Fret](fret.md) 和 [Weir](weir.md)，再跑 [Plumb](plumb.md) 和 [Span](span.md) 核对 10a 西井、回访和直行报价。新版各项均单列，不计入这 774 条。
+> 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md)、[Rise](rise.md)、[Skew](skew.md)、[Sill](sill.md)、[Arch](arch.md)、[Relay](relay.md)、[Fret](fret.md) 和 [Weir](weir.md)，再跑 [Plumb](plumb.md) 和 [Span](span.md) 核对 10a 西井、回访和直行报价。新版各项均单列，不计入这 774 条。[Ford](ford.md) 的两张中段势表由 `verify.py` 同时重建和核对，不替换旧监视器。其北返分支的 8b 站点可用 `python3 flow.py gondola8 reset` 单独重放。
 
 [本页入口](../replicate.py) · [完整运行记录、一次中断和一处时钟异常](runs/README.md) · [逐项推导](sources.md) · [底层工具](replication.md) · [哪些仍是前提](assumptions.md)
 

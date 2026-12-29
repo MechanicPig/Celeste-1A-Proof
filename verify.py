@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span
+from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford
 
 
 def main():
@@ -39,6 +39,7 @@ def main():
     print("Physics receipts:", portfolios(args.tables), flush=True)
     joined = circuits(args.tables)
     print("Transfers:", joined, flush=True)
+    print("Ford (K6 to 9, main and all alternatives):", ford.check(joined), flush=True)
     laws = check_files(args.lean)
     print("Lean:", {k:len(v) for k,v in laws.items()},
           "kernel checked" if args.lean else "source check only", flush=True)
