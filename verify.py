@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier
+from tools.atlas import pier, rise
 
 
 def main():
@@ -47,15 +47,18 @@ def main():
     print("First-west certificate:", west)
     print("Cassette/revisit terms:", detours(), flush=True)
     print("Pier receipts:", pier.check(), flush=True)
-    current = pier.bill(z, west)
+    previous = pier.bill(z, west)
+    print("Rise receipts:", rise.check(), flush=True)
+    current = rise.bill(previous)
     print(f"Frozen base lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); frozen west-first >= {z['west']}.")
     print(f"With the 9b west gate cover: west-first >= {west['west']} "
           f"({west['west_ms']/1000:.3f} s), before Pier.")
-    print(f"With the cost-dependent opening: {current['firstK']} + {z['K9']} + {z['after9'][0]}"
+    print(f"With Pier alone: {previous['lower']} ({previous['ms']/1000:.3f} s).")
+    print(f"With the cost-dependent opening and R3: {current['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md and book/pier.md.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier and Rise.")
 
 
 if __name__ == "__main__":

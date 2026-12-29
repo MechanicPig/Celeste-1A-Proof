@@ -1,0 +1,174 @@
+{
+  "upA": {
+    "source": {
+      "kernel": "b0170b14bb2083206b4f3597d78d7746c07118b276fd4a1bf376f9397f17a450",
+      "ledger": {
+        "file": "cases/rise/upA-source.out",
+        "id": "21a07e7058d829cbc18a1d1090ac96100170125b5814756a0ad89895d75bfe19"
+      }
+    },
+    "audit": {
+      "kernel": "e5b145622cf01a9ed71ff283ff4234ba6fdee83bec82647ad13a0c973cdc3d07",
+      "ledger": {
+        "file": "cases/rise/upA-audit.out",
+        "id": "0253c8b7d952baf81c6bd1bd878a477c48b3461b4c29c5b33190024e00bd8058"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "upA",
+        "id": "4fe515d72a04fc57b3b8f6af188604d67c8d8844fe572578a608ae9f51422995",
+        "size": 321625776
+      }
+    }
+  },
+  "upB": {
+    "source": {
+      "kernel": "d144c6c2feecf7a3b1de5ebb48c3583d4b4a28fc03c29dcbd993ea9dfe01a8a5",
+      "ledger": {
+        "file": "cases/rise/upB-source.out",
+        "id": "a41692974a04d97f000c98a5636e5899873ba7ada369e6817662636f008affd8"
+      }
+    },
+    "audit": {
+      "kernel": "1d66843b19aed78d3449ed26d301835cf2dd90b05dd88688f1b4c2c8a32d0036",
+      "ledger": {
+        "file": "cases/rise/upB-audit.out",
+        "id": "403e825af4a8d92c7bb1696e1192b1e01df43f31638af361ab229be07052298b"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "upB",
+        "id": "6e425192318a33cd55d7530c26eb8d44fdd031c7a9e837979d95dd59a9909263",
+        "size": 222289072
+      }
+    }
+  },
+  "upC": {
+    "source": {
+      "kernel": "cda4fa294843d6fcd3b13e5ed4e457f30d6744d4fe7354a094fd55c2a379e6c2",
+      "ledger": {
+        "file": "cases/rise/upC-source.out",
+        "id": "6824beab62b0b7a1c4cd7b3d4a25ed7d29122fa26749fe16efc0e0453c34e05f"
+      }
+    },
+    "audit": {
+      "kernel": "b657928c82458bdfd59977c8758f840d5a7a3a20e0c82f15d910a98a82ae9a37",
+      "ledger": {
+        "file": "cases/rise/upC-audit.out",
+        "id": "cc185d7d9b1b70490c3dc4b4f1a3a4a1d43d6ca41b6012e501cb3fb079f812c3"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "upC",
+        "id": "c46d75b3dab26ac5878f125a62fcf68f11265992283d1147e6d3745ada81168b",
+        "size": 19250768
+      }
+    }
+  },
+  "upD": {
+    "source": {
+      "kernel": "e8c2d817ddc86dc1016b695b3c5eb2b1806fd789b4c66f193d53c9b9c89b597a",
+      "ledger": {
+        "file": "cases/rise/upD-source.out",
+        "id": "d612e12c069b4d7c547b7c00751ece3f1d3b1344a7d1fabfd2aeb8caff57a8f6"
+      }
+    },
+    "audit": {
+      "kernel": "73d32269309c2b4781a4be484e517d2bc4476bf103df0bdb11d712ab632b614c",
+      "ledger": {
+        "file": "cases/rise/upD-audit.out",
+        "id": "cbad5af8cb5b75801650655c3eefa6b3f11efefecf2aadcc17259c3cb32d2e78"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "upD",
+        "id": "5cb7dd8965cf4e960c6a8cddf8fc2d6b33100164d662125e964f01580684f8e1",
+        "size": 9297936
+      }
+    }
+  },
+  "upE": {
+    "source": {
+      "kernel": "ef21e0070432abea5f96c3a53140fd72540603ef20bd06c7f736167eaeb102c7",
+      "ledger": {
+        "file": "cases/rise/upE-source.out",
+        "id": "981b7213cc653565402d802fcef8bbe15bd133129b2e6be6cff87d4ed16fc353"
+      }
+    },
+    "audit": {
+      "kernel": "451469ceabd3d62d06b2dbdd14cb35c150c486a13ecdab697ca9dfab2b4dfa93",
+      "ledger": {
+        "file": "cases/rise/upE-audit.out",
+        "id": "aabf38844c2172ec346e10e2bf3152241a8266882a87742a80d0933599c9266e"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "upE",
+        "id": "9374e385f9f7960a17eb096efd4aa8772a3ea617708180ff9643a6d93b8bfa10",
+        "size": 2524560
+      }
+    }
+  },
+  "upF": {
+    "source": {
+      "kernel": "19136c637981f95dfcd5251f3cd3b42e0fb265b520f4518171b8498fd23b6492",
+      "ledger": {
+        "file": "cases/rise/upF-source.out",
+        "id": "f1bc86da7013ce48103be971c4e97039ef647e4f922a501bcac4c532bf8a42f7"
+      }
+    },
+    "audit": {
+      "kernel": "7b6b6375e401320b7acc5535f614433eded31a4c65896d0c31e6e13e31b0d790",
+      "ledger": {
+        "file": "cases/rise/upF-audit.out",
+        "id": "f8fb2d04349ba6cf75701a8e05cd7e21b3f49367557e189e490cf7cec2579dd8"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "upF",
+        "id": "6f03b6f6e36279655a6997df7b10e7b9f23dea997e2d9526af4858a2d3cc3f1c",
+        "size": 398000
+      }
+    }
+  },
+  "noLock": {
+    "source": {
+      "kernel": "66bcf7d265fb182e7fbd400a584ee98f45fdaf56ddd99670cbf0ce7c9cb3e31a",
+      "ledger": {
+        "file": "cases/rise/noLock-source.out",
+        "id": "d232cfafa3979481ac0598da7d16320b864c8ad8e0a909d5329e75826bf5a159"
+      }
+    }
+  },
+  "noSign": {
+    "source": {
+      "kernel": "45d567346204991f0d7613413150a8f112c67d11dcc5c5081c63e0958d12ab21",
+      "ledger": {
+        "file": "cases/rise/noSign-source.out",
+        "id": "77689feb7acc52b6a21a7d5fe605feaa8becd509cd9023b7b825c296426b81c6"
+      }
+    }
+  },
+  "rise": {
+    "source": {
+      "kernel": "97c8137e0aaa74e4c52c784d207483b422c44ec5c835fdcaff0568d8a776d32f",
+      "ledger": {
+        "file": "cases/rise/rise-source.out",
+        "id": "16777d37f097963748380e335c44e11151b86e81942c02677e3db3c7ce84fff4"
+      }
+    },
+    "audit": {
+      "kernel": "58f55bb2392afd83638f45578f48878ec9ec5e0c88169425f4e4fd9183aef525",
+      "ledger": {
+        "file": "cases/rise/rise-audit.out",
+        "id": "ce63ef653b8cba207b41dcd30ad033da9b9d56f1df03c777b6cd407cbf4b20f2"
+      }
+    }
+  }
+}

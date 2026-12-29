@@ -1,6 +1,6 @@
 # 在新副本重做九段计算
 
-> 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md)：`python3 -m tools.atlas.pier --run --direct --cache /var/tmp/one-a/cache/lamina`。这里假定 `--work /var/tmp/one-a`，实际路径按需替换。
+> 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md) 和 [Rise](rise.md)，即下方长命令的最后两行。
 
 [本页入口](../replicate.py) · [逐项推导](sources.md) · [底层工具](replication.md) · [哪些仍是前提](assumptions.md)
 
@@ -32,6 +32,8 @@ python3 replicate.py --smoke                # 轻量核查 + 三个真正的 C++
 python3 replicate.py 47                     # 一整段，含宽攻击和重建
 python3 replicate.py 209 210                # 两段，含前件、对照和车体计算
 python3 replicate.py --all --work "$TMPDIR/city-run"
+python3 -m tools.atlas.pier --run --direct --cache "$TMPDIR/city-run/cache/lamina"
+python3 -m tools.atlas.rise --run --cache "$TMPDIR/city-run/cache/lamina"
 ~~~
 
 **整批远比测试昂贵**。按之前分散重跑的耗时相加，仅前两种任务就约 15 小时；这不是承诺的墙钟时长，机器、并行和内存都会影响结果。所有交接文件在压缩前合计约 15.4 GB，另需程序工作空间；建议工作盘和临时盘合计留 30 GB 以上。默认串行。一台空闲的多核机器可加 `--jobs 2` 或 `--jobs 3`（最多 4）。调度器会按旧表层宽估计相对用量，**不是**保证不会耗尽内存；只调度运行顺序，不裁剪任何状态。不会同时写同一组交接缓存。
