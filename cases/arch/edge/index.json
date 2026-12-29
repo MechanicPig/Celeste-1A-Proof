@@ -1,0 +1,48 @@
+{
+  "edge0": {
+    "source": {
+      "kernel": "fd9b4d9e99d5421055613cdb75428eeaf40d5e481374665c5ced23a94fef9e19",
+      "ledger": {
+        "file": "cases/arch/edge/edge0-source.out",
+        "id": "92bc170b1ed389ee886dc50c5e2540bdac74fadfbd0c9a909b8cc6da3955ea53"
+      }
+    },
+    "audit": {
+      "kernel": "6bc63b736285729a345bdea5496d3c5b69a9b7b2100ce8f557821f3d7e435d97",
+      "ledger": {
+        "file": "cases/arch/edge/edge0-audit.out",
+        "id": "fcd9ce94b6132e10c2890bc931e083ca8aa015c4ca7a34c7d5c22ccc32b204ab"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "edge0",
+        "id": "965bb5d41dd15684ae3b04084d0fb656a71f7f94f2e380dd3e49334cc28bd807",
+        "size": 1457460
+      }
+    }
+  },
+  "edge1": {
+    "source": {
+      "kernel": "2579218078aca7bbd618b237e0db1dab5bb008550cf10a31f69b05ff12fc527e",
+      "ledger": {
+        "file": "cases/arch/edge/edge1-source.out",
+        "id": "a62b9af76643297e0f59feb831896472e34c3d4c6ddcb10067f888fb6f9a719a"
+      }
+    },
+    "audit": {
+      "kernel": "adc5e678162cb4e417ebb97481cba7762c9adbc942f4c91f0e77d900a5aa059d",
+      "ledger": {
+        "file": "cases/arch/edge/edge1-audit.out",
+        "id": "1f01ca975151cf9285efa92dd24117033e3d0741d27a003dd327cfa4f0e4f302"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "edge1",
+        "id": "3efddf6dfe905d7626ce129093eba0c053415057485f175ae47fbd9f5781644b",
+        "size": 372
+      }
+    }
+  }
+}

@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill
+from tools.atlas import pier, rise, skew, sill, arch
 
 
 def main():
@@ -53,8 +53,10 @@ def main():
     print("Skew receipts:", skew.check(), flush=True)
     start = skew.bill(r3)
     print("Sill receipts:", sill.check(), flush=True)
-    partial = sill.bill(start, use_east=False)
-    current = sill.bill(start)
+    ledge = sill.bill(start)
+    print("Arch receipts:", arch.check(), flush=True)
+    partial = arch.bill(sill.bill(start, use_east=False))
+    current = arch.bill(ledge)
     print(f"Frozen base lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); frozen west-first >= {z['west']}.")
     print(f"With the 9b west gate cover: west-first >= {west['west']} "
@@ -62,11 +64,12 @@ def main():
     print(f"With Pier alone: {previous['lower']} ({previous['ms']/1000:.3f} s).")
     print(f"With Rise: {r3['lower']} ({r3['ms']/1000:.3f} s).")
     print(f"With Skew: {start['lower']} ({start['ms']/1000:.3f} s).")
+    print(f"With Sill: {ledge['lower']} ({ledge['ms']/1000:.3f} s).")
     print(f"Without the extra R4 condition on day 81: {partial['lower']}.")
-    print(f"With Sill: {current['firstK']} + {z['K9']} + {z['after9'][0]}"
+    print(f"With Arch: {current['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew and Sill.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill and Arch.")
 
 
 if __name__ == "__main__":

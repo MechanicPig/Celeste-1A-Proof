@@ -1,0 +1,64 @@
+{
+  "loose0": {
+    "source": {
+      "kernel": "2d90db89b9dc1ce4b36f958d6e6e77208b23dbb654f46e5b153c49e72c337203",
+      "ledger": {
+        "file": "cases/arch/width/loose0-source.out",
+        "id": "ae9fb5c80fa80e06c7480290237ee0f4973a9ca551149da994acb3d89fb51d63"
+      }
+    },
+    "audit": {
+      "kernel": "ea320dd456918f737e8624acaf3ac794134fd162b7c645cd8196a4af345f1072",
+      "ledger": {
+        "file": "cases/arch/width/loose0-audit.out",
+        "id": "3858e903442bbf842ba1757f6f063d6e1d4df6fe371405afd4ab24a7e7f7a8a6"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "loose0",
+        "id": "61e3615107ba07b3810fe76b1f067cd5582c15264907c9c9c7b16a3c365e26c3",
+        "size": 10363332
+      }
+    }
+  },
+  "loose1": {
+    "source": {
+      "kernel": "f980541ed40b7e37f6dc3d29e32936f2c95a5dbeb26792f72e514f36bb7b4864",
+      "ledger": {
+        "file": "cases/arch/width/loose1-source.out",
+        "id": "a4c3d139f9b3a69424b28715113a84bb8c9f608d4db7c23b1618f22e518d72fa"
+      }
+    },
+    "audit": {
+      "kernel": "7b01f2af865f25071fa60d53f872a842f2658acf917b04888539ed2aa58add31",
+      "ledger": {
+        "file": "cases/arch/width/loose1-audit.out",
+        "id": "c6815ad71af4f79eef24ce147f0e887cd429e31882fc11f3ddffd463f590d996"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "loose1",
+        "id": "a85e8952a959ac76a1caa24020ecd7c0115aecb1818ace3adb3424ffb470a2bb",
+        "size": 3976260
+      }
+    }
+  },
+  "loose2": {
+    "source": {
+      "kernel": "2e5bd317505e223a46275c49c1cbdd0e670f0602bd2213c36cdc059714b88558",
+      "ledger": {
+        "file": "cases/arch/width/loose2-source.out",
+        "id": "3e9b24df0256b9b26a44ccfd373dbb5a661753f85a314873cc0db62182b699e3"
+      }
+    },
+    "audit": {
+      "kernel": "c1594767172bac3309459bab01fea8a1b3255b2505b599a893c4b9dc69fa6567",
+      "ledger": {
+        "file": "cases/arch/width/loose2-audit.out",
+        "id": "443cd01c54a72dc0cd4d2ff0c4d3301d0f148789cf6e093a17481e7110e866ee"
+      }
+    }
+  }
+}

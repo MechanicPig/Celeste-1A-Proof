@@ -1,0 +1,186 @@
+{
+  "flight0": {
+    "source": {
+      "kernel": "501d2fe2ac3603c02017f9e09a43c27912ac9a233894dc6df0f23f322db9bbf1",
+      "ledger": {
+        "file": "cases/arch/upper/flight0-source.out",
+        "id": "304e3505cc6435ec3bb0133113cdb04aff5776fb6589515792bcc8c4f4e91de6"
+      }
+    },
+    "audit": {
+      "kernel": "8720b75e40552859c61a01ffb8e8da1d609e571db93848caa37bfe588ede6776",
+      "ledger": {
+        "file": "cases/arch/upper/flight0-audit.out",
+        "id": "611aa90bb6ed4a515b545fd21d6c0990889bdff8591985b882827ea0b0362003"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight0",
+        "id": "98e5755f5364418ea1abcd70bd9543287bc36b1c030dde3755d523d43767095f",
+        "size": 552074296
+      }
+    }
+  },
+  "flight1": {
+    "source": {
+      "kernel": "f9acb4393f6f2fb3715b9b5121d195c0e06bd0a05786a3f70c71f51070607203",
+      "ledger": {
+        "file": "cases/arch/upper/flight1-source.out",
+        "id": "b67bbb30a1b39c1a5c51b43f9b18caa37feb81cd3316dff330650aa4c669eef1"
+      }
+    },
+    "audit": {
+      "kernel": "e5b145622cf01a9ed71ff283ff4234ba6fdee83bec82647ad13a0c973cdc3d07",
+      "ledger": {
+        "file": "cases/arch/upper/flight1-audit.out",
+        "id": "f47890e11222e8df5492d0f1514f9ba6dd8b23ba68e1ab6b273c6f06393c57ae"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight1",
+        "id": "634e97fa4621f71bcecb216c621fdc175f1e41708894e6c852abbde95da751b4",
+        "size": 420911416
+      }
+    }
+  },
+  "flight2": {
+    "source": {
+      "kernel": "d144c6c2feecf7a3b1de5ebb48c3583d4b4a28fc03c29dcbd993ea9dfe01a8a5",
+      "ledger": {
+        "file": "cases/arch/upper/flight2-source.out",
+        "id": "3deddfea4e259ed849b01a3d0579363ceb547ce088d2cab8d57836088fab31e5"
+      }
+    },
+    "audit": {
+      "kernel": "1d66843b19aed78d3449ed26d301835cf2dd90b05dd88688f1b4c2c8a32d0036",
+      "ledger": {
+        "file": "cases/arch/upper/flight2-audit.out",
+        "id": "2bd0185faa78a7d863fe76eb1f128977effa0de713eb8b13b048e3d982998a0c"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight2",
+        "id": "893ef1d1c42c9b77195fc9bf8f8c213b9407e2b13865775ea8ed83da3b3e037e",
+        "size": 293486616
+      }
+    }
+  },
+  "flight3": {
+    "source": {
+      "kernel": "df7bf22c9f58652e8ef8be32c64011a29f85f5dabc0998b960afb1479986c599",
+      "ledger": {
+        "file": "cases/arch/upper/flight3-source.out",
+        "id": "5ca1b6106ad8aeb6b38ee81a48d696ba0bcf376f664cecd00f99d47f01f21bac"
+      }
+    },
+    "audit": {
+      "kernel": "b657928c82458bdfd59977c8758f840d5a7a3a20e0c82f15d910a98a82ae9a37",
+      "ledger": {
+        "file": "cases/arch/upper/flight3-audit.out",
+        "id": "8aa583f6a3952ab066c91f2d25ee8aca1c8f9bab73ce0d40f8f75e4f40b391da"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight3",
+        "id": "a587af5c4c1013ef026ed378f36c7729f732e89f60a9e1ea06ad86672dce9aeb",
+        "size": 38823032
+      }
+    }
+  },
+  "flight4": {
+    "source": {
+      "kernel": "47ae948ea1a17c8ef9ff6541ddbab05f7fa0da4fe5105eacb1bed02ea50c663c",
+      "ledger": {
+        "file": "cases/arch/upper/flight4-source.out",
+        "id": "684f7b86acd6e6047f207f0acd249553036730309dee5ab01113e93a6bd4479d"
+      }
+    },
+    "audit": {
+      "kernel": "73d32269309c2b4781a4be484e517d2bc4476bf103df0bdb11d712ab632b614c",
+      "ledger": {
+        "file": "cases/arch/upper/flight4-audit.out",
+        "id": "ae31044817b2f1b306294c0c3cffc573ca6f8b54e44dba8d44e261fb91803199"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight4",
+        "id": "4e86a2981203741c8354b1e09dc08c6cf2fe485bd2a6b944ac13daeeb360dd34",
+        "size": 18379096
+      }
+    }
+  },
+  "flight5": {
+    "source": {
+      "kernel": "2b7e746a386849241713610657b073241be73b93d687280f95d95bdbdbf7cf71",
+      "ledger": {
+        "file": "cases/arch/upper/flight5-source.out",
+        "id": "ea56207a7115d801e3f19ff93968d7a2f66e25dbbc2dfe5a86250f96a84797e8"
+      }
+    },
+    "audit": {
+      "kernel": "cee4ff3d966218ab97a54eec8f8d8b0fc9f58b72ab6d4c3f3c36b58ce75facf3",
+      "ledger": {
+        "file": "cases/arch/upper/flight5-audit.out",
+        "id": "c6ab732b17f7c353dd8ec3a4cc0963e8aa23b7f20dcf9c86feb1939b4cf8974e"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight5",
+        "id": "260cebdef637c9f3e7ce31c415e2e5f38809906e1eb9db035dc46d41776c16ce",
+        "size": 16577528
+      }
+    }
+  },
+  "flight6": {
+    "source": {
+      "kernel": "ef29bcd5c799961f1f2b9657574aa6cdf6693dcc2845bf2f8d6352394f7a14c9",
+      "ledger": {
+        "file": "cases/arch/upper/flight6-source.out",
+        "id": "13d386fedf633486b26d343f5726fed63f0388a5692696a419f4ee95a92302e5"
+      }
+    },
+    "audit": {
+      "kernel": "7b6b6375e401320b7acc5535f614433eded31a4c65896d0c31e6e13e31b0d790",
+      "ledger": {
+        "file": "cases/arch/upper/flight6-audit.out",
+        "id": "b94c648cf4a589b7323ebf1476af2c861dd97ea5707c7a48b63fa0085f0981df"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight6",
+        "id": "3a812d5c31571a5832e351b2ce96a610a7b4aab03fc5d82f8177631423f548f0",
+        "size": 5251448
+      }
+    }
+  },
+  "flight7": {
+    "source": {
+      "kernel": "28f327b73ffc3ab5ee5696a2dbe75c12a35b864c0744e4e8055bb3b7e8ea5697",
+      "ledger": {
+        "file": "cases/arch/upper/flight7-source.out",
+        "id": "4f8135dfb4add91552894fd588769840efa7d0a528a1f55115abab2950bba9c7"
+      }
+    },
+    "audit": {
+      "kernel": "2cb96aab064ca65eea4a03693a3ad23330c13461eb5a983e286c9a2f67a8420c",
+      "ledger": {
+        "file": "cases/arch/upper/flight7-audit.out",
+        "id": "132c4caf9cf2160cecb0dd8b139b411b78ab8a1900aec4b6c96be5118317c286"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "flight7",
+        "id": "b750c939bb378a836e8d8961a1a7f8b7218a711a94ac0eaf58166a855470f1e9",
+        "size": 2942552
+      }
+    }
+  }
+}

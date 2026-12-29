@@ -1,0 +1,71 @@
+{
+  "deck0": {
+    "source": {
+      "kernel": "16eef829fd9cc485b05ff82557854ff164e5fae8b2138b9713e7bb9ad534a32d",
+      "ledger": {
+        "file": "cases/arch/pillar/deck0-source.out",
+        "id": "a5e9508e56b9e4ee8f07a92d02ce4bc44d609aa93847cfdd0495fee0a26c2657"
+      }
+    },
+    "audit": {
+      "kernel": "261904cabca44da8c3e26f94441cc3ecd4a045941bd42866bfacfaab9cc6ff11",
+      "ledger": {
+        "file": "cases/arch/pillar/deck0-audit.out",
+        "id": "87da5963dc379cbc72e8c292636e6f4683688f84cd95ddef6e09dff2ee26e6a4"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "deck0",
+        "id": "a6e17886756e28924671940d013cd34030c01eb98672f8e852862f893e91c07c",
+        "size": 60877348
+      }
+    }
+  },
+  "deck1": {
+    "source": {
+      "kernel": "92c065f37869e9acb38866cc50ab4343db50092d355120bf375856d123408df0",
+      "ledger": {
+        "file": "cases/arch/pillar/deck1-source.out",
+        "id": "5ffb2e915d712ce42abbb739e101067d057bfdd1fab626985d6207a732ad30e2"
+      }
+    },
+    "audit": {
+      "kernel": "a6330e0d6a32b1d30f3f7ae9b84bfec4224f55dbc09c1cc0406c5607b61be564",
+      "ledger": {
+        "file": "cases/arch/pillar/deck1-audit.out",
+        "id": "20ad0ba960d6aea4813d304b070a97636ceccf3aac262474fa9b6afab3c3f8b0"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "deck1",
+        "id": "7d03524afa6777b5ec8829fbe6f05414f377acbaaeb55c64a42da5cd8f48c038",
+        "size": 49162724
+      }
+    }
+  },
+  "deck2": {
+    "source": {
+      "kernel": "f1d1ba9b6f541b932aa75429f70e2a7b18d78939befbbbf57b397b8ff00290c7",
+      "ledger": {
+        "file": "cases/arch/pillar/deck2-source.out",
+        "id": "a8d3d8aa41cba1f3e9d9dcb1bae1c6b9eb626d3b6fe2de17150de0ff81ba3240"
+      }
+    },
+    "audit": {
+      "kernel": "41c4eaba369b809659f410b48bac4248b103ed88456995f3928c287f8fae15ed",
+      "ledger": {
+        "file": "cases/arch/pillar/deck2-audit.out",
+        "id": "31620c481e323d119f7e2e295dab5f4b20124ab5d6ec22292a42949b0e5b7140"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "deck2",
+        "id": "557f4874f767bd39b1f437191423a32bd9c208d5a9de953dad6e7e34dd79fade",
+        "size": 24749732
+      }
+    }
+  }
+}
