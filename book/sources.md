@@ -1,6 +1,6 @@
 # 2671 的每一笔：从分段费用往回查
 
-> 此处列冻结底账。最新价还需[首两室配对](pier.md)、[短入口重计](rise.md)、[整段斜冲速度的分带](skew.md)、[上井日期与墙速](sill.md)、[最早交接的脚位和速度](arch.md)及[按日期排除过晚的退款](relay.md)，没有把新条件倒推到旧的宽入口。另按[竖车供给和高板返回](fret.md)在 12a 重新计价。[Weir](weir.md) 沿用原低口首次穿越的两种时钟，但将交给中段的实际起点换成 K′。10a 先用 [Plumb](plumb.md) 的局部界，再用 [Span](span.md) 排除连续通行 ≤171，重算末段的七类。[Vault](vault.md) 另把 11 东的普通直行价换为 181。
+> 此处列冻结底账。最新价还需[首两室配对](pier.md)、[短入口重计](rise.md)、[整段斜冲速度的分带](skew.md)、[上井日期与墙速](sill.md)、[最早交接的脚位和速度](arch.md)及[按日期排除过晚的退款](relay.md)，没有把新条件倒推到旧的宽入口。另按[竖车供给和高板返回](fret.md)在 12a 重新计价。[Weir](weir.md) 沿用原低口首次穿越的两种时钟，但将交给中段的实际起点换成 K′。10a 先用 [Plumb](plumb.md) 的局部界，再用 [Span](span.md) 排除连续通行 ≤171，重算末段的七类。[Vault](vault.md) 另把 11 东的普通直行价换为 181。以 [Ford](ford.md) 的门序分类和 [Chime](chime.md) 的 92 读替代 7 的 90，一般中段≥777。
 
 [整章和分支表](prices.md) · [原版规则与未决前件](assumptions.md) · [实际可执行范围](replication.md) · [研究索引](../derivations/README.md)
 
@@ -57,7 +57,7 @@ K₆ 是 6a 西区的最后一次合格低穿，依据是[过口](../derivations
 [后半 379 的完整日期、物理程序和图边核对](viaduct.md)
 
 - [396 的逐段核算](locks.md)和[它的输入与七种返回价](locks-input.md)。通过 [Parapet 的修正交接](../derivations/parapet6a/HANDOFF.md)、[Strake 的门序](../derivations/strake6a/DOOR.md) 和 [Arbor 的借力范围](../derivations/arbor6/LIFT.md) 给直接上井分组。[Watershed](../derivations/watershed6/POCKET.md) 区分早热、晚热和是否曾到上腔，[上升论证](../derivations/watershed6/ASCENT.md) 要求热量与变跳余期能在同一天兑现。直通五组动作必要价为 276、276、287、277、276；加两次镜头 80 得 356。[重建和迂回](../derivations/watershed6/DETOURS.md) 在同一终点前也逐类不低于 356。再加**离开** 6c 的镜头 40，才是 396。见 [costs 和 returns.prices](../derivations/watershed6/certificate.json)。
-- [低于 779 的中段割](ford.md)在相同的 92 状态上重验两种收费及 470 条边，先得两个带前缀的必选入口，再把其余完整词一并抬到 779。原来的 775 仍是直达价格。
+- [低于 779 的中段割](ford.md)在相同的 92 状态上重验两种收费及 470 条边，先得两个带前缀的必选入口，再把其余完整词一并抬到 779。单用门图割时 775 仍是直达价格；[入口动力学](chime.md)排除了多付不到两读的直达历史，取 min(396+92+169+120,779)=777。
 - 匹配直接词时，[Derrick](../derivations/derrick7/CHECK.md) 按最后过井和两块落石给 7 收 90；[Viaduct](../derivations/viaduct8/MOTION.md) 给 8 收 89；[Gondola 的交接](../derivations/gondola8/RELAY.md) 要求在接手时的资源确能在这个日期买到，8 和 8b 合计 169，扣除已收 89 后，监视器记 80。**联合价不能拆来对任意侧入口征收**。含三次镜头即 379。
 - [97 个条目的逐项来源](rates.md) 区分原价、可降价、绕路、空前缀及最低费用支撑。逐边只取最大，不累加同一读的不同条件。监视器还允许任意回环和免费回 1，所以直接词不是假设。这给出首次 9 ≥946+775=1721。
 

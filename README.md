@@ -1,21 +1,21 @@
 # Celeste 1A 最短原生章节时间：证明工作簿
 
-**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2688…2887** 个计时更新，即 **45.696…49.079 秒**。
+**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2690…2887** 个计时更新，即 **45.730…49.079 秒**。
 
 | 量 | 计时更新 | 秒 | 证据 |
 |---|---:|---:|---|
-| 整章条件下界 | 2688 | 45.696 | [最新推导](book/vault.md) · [组合定理](lean/Vault.lean) · [原账](book/prices.md) |
-| 先去 10 而非 10a | **2739** | 46.563 | [先西的条件加强](book/west.md)、[后程合价](book/fret.md)与[低口重切](book/weir.md)；不能用作一般下界 |
+| 整章条件下界 | 2690 | 45.730 | [最新推导](book/chime.md) · [组合定理](lean/Chime.lean) · [原账](book/prices.md) |
+| 先去 10 而非 10a | **2741** | 46.597 | [先西的条件加强](book/west.md)、[后程合价](book/fret.md)、[低口重切](book/weir.md)与[中段提价](book/chime.md)；不能用作一般下界 |
 | 既有正式通关上界 | 2887 | 49.079 | [原生计时摘要](data/native-summary.json)，不含录像与按键 |
-| 待排除的更短时长 | 199 | 3.383 | 2688…2886 内有无合法整章通关？ |
+| 待排除的更短时长 | 197 | 3.349 | 2690…2886 内有无合法整章通关？ |
 
-若不采用 Sill 对房间 4 第 81 读存速的额外界，其余条件单独给出 **2687**。保留 Sill 而只算到 Span 是 **2686**。`verify.py` 同时核对这两种分账。
+若不采用 Sill 对房间 4 第 81 读存速的额外界，其余条件单独给出 **2689**。保留 Sill 而只算到 Vault 是 **2688**。`verify.py` 同时核对这两种分账。
 
-**[中段门序的必要条件](book/ford.md)**：若 K′ 至首次 9 的计时少于 779，从首次 6c 后只能走 `7 → 8 → 8b → 9`。这不限定 K′ 到第一次进入 6c 的走法，也不声称所有整章最优路线都得在这段低于 779。
+**[中段门序的必要条件](book/ford.md)**：若 K′ 至首次 9 的计时少于 779，从首次 6c 后只能走 `7 → 8 → 8b → 9`。这不限定 K′ 到第一次进入 6c 的走法，也不声称所有整章最优路线都得在这段低于 779。[对照十二读入口](book/chime.md)把这个词的费用提高到 777，所以不论门序，中段都至少付 777。
 
 ## 只拿到仓库，从这里开始
 
-**[底账复算](book/replay.md) · [774 项运行记录及异常](book/runs/README.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md) · [穿井的速度与日期](book/sill.md) · [抓跳后的高度债](book/arch.md) · [延迟退款与过门时钟](book/relay.md) · [高板与竖车](book/fret.md) · [6a 的可移动接缝](book/weir.md) · [10a 西井的分档](book/plumb.md) · [10a 终结日与制动](book/span.md) · [11 东首触和过门](book/vault.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
+**[底账复算](book/replay.md) · [774 项运行记录及异常](book/runs/README.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md) · [穿井的速度与日期](book/sill.md) · [抓跳后的高度债](book/arch.md) · [延迟退款与过门时钟](book/relay.md) · [高板与竖车](book/fret.md) · [6a 的可移动接缝](book/weir.md) · [10a 西井的分档](book/plumb.md) · [10a 终结日与制动](book/span.md) · [11 东首触和过门](book/vault.md) · [7 的短程动力学](book/chime.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
 
 ~~~sh
 python3 replicate.py --plan              # 不运行，只列九段分工
@@ -38,6 +38,7 @@ TMPDIR=/var/tmp python3 -m tools.atlas.plumb --run
 TMPDIR=/var/tmp python3 -m tools.atlas.span --run --control
 # 以下追加 11 东的 39 次，建议临时盘留 32 GiB
 TMPDIR=/var/tmp python3 -m tools.atlas.vault --run --cache /var/tmp/one-a/cache/vault
+TMPDIR=/var/tmp python3 -m tools.atlas.chime --run --cache /var/tmp/one-a/cache/chime
 ~~~
 
 未指定 `--lean` 不会调用 Lean。`--all` 可加 `--work` 指定新目录；中断时保留日志，可按[恢复说明](book/replay.md)核实后续算。
@@ -51,7 +52,7 @@ TMPDIR=/var/tmp python3 -m tools.atlas.vault --run --cache /var/tmp/one-a/cache/
 |[章首→5 · 636](book/relay.md)|[原 627](book/opening.md) 的 28 项和 74 个交接节点；[Pier](book/pier.md) 和 [Rise](book/rise.md) 各 9 个节点、[Skew](book/skew.md) 20 个、Sill 25 个、[Arch](book/arch.md) 18 个、Relay 20 个（含对照），400+236|脚位余数、标记、未付墙速、初次攀入与固定车分支的覆盖|
 |[5→K′ · 320](book/weir.md)|[原 319](book/socket.md)，两类乘客及板尾，上游基础表和 24 个交接节点；另验同日的两种入口|低穿后换接、带刺板、余速跨房条件|
 |[K′→7 · 396](book/locks.md)|[51 个前件](book/locks-input.md)与 133 个主节点；核对两种最小支撑的另 9 项|从 K₆ 到 K′ 的适用性、旧指针、夹墙与热跳覆盖|
-|[7→9 · 379](book/viaduct.md)|22 份基础表、44 个交接节点、双车次序；另有[6 个低口试验和 4 个西口节点](book/switches.md)|6c 余力、冷入口与早期墙速的覆盖；侧入口不能借用直达价|
+|[7→9 · 381](book/chime.md)|[原 379](book/viaduct.md)、[图的支撑](book/switches.md)，另验两组十二读约束、落石时钟及完整的末层价表|6c 余力、冷入口、上切姿态、舍入与延迟墙速的覆盖；侧入口不能借用直达价|
 |[9→10a · 209](book/shaft.md)|69、43、12、36、41 的来源，高度逆表和 [71 项联合检查](cases/towpath/CHECK.md)|车体接触、上井切面、回访覆盖；41 是截止|
 |[10a→11 东 · 212](book/span.md)|[原 210](book/crystal.md)、[井内 49 与重建、回访 219](book/plumb.md)，另验 8 层终结日报价、1 个收尾、22 页取等条件和单点破坏对照|旧车力的最后写入、井口动作、库存互斥、重建覆盖及转身后的水平制动|
 |[11 东→12 · 181](book/vault.md)|[原 179](book/tower.md)、2 个宽入口；另算 24 层、15 组价格和交接、短回程|实际乘客与检测时间、亚像素回程、跨日替代和首段退房的物理覆盖|
@@ -66,13 +67,13 @@ TMPDIR=/var/tmp python3 -m tools.atlas.vault --run --cache /var/tmp/one-a/cache/
 
 ## 查一笔费用的证据
 
-先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md)、[Rise](book/rise.md)、[Skew](book/skew.md)、[Sill](book/sill.md)、[Arch](book/arch.md) 和 [Relay](book/relay.md) 把章首的 627 换成 636，用 [Fret](book/fret.md) 把 305 换成 308，再用 [Weir](book/weir.md) 在 6a 延后计费切口，[Span](book/span.md) 与 [Vault](book/vault.md) 替换先东直行价：636 + 320 + (396 + 379) + 209 + 212 + 181 + 308 + 47 = 2688。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
+先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md)、[Rise](book/rise.md)、[Skew](book/skew.md)、[Sill](book/sill.md)、[Arch](book/arch.md) 和 [Relay](book/relay.md) 把章首的 627 换成 636，用 [Fret](book/fret.md) 把 305 换成 308，再用 [Weir](book/weir.md) 在 6a 延后计费切口，[Span](book/span.md) 与 [Vault](book/vault.md) 替换先东直行价，[Ford](book/ford.md) 和 [Chime](book/chime.md) 重新合并中段：636 + 320 + (396 + 381) + 209 + 212 + 181 + 308 + 47 = 2690。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
 
 - [从开口和障碍重建 38 室、180 边及 11 东西分区](book/geometry.md)。[9、9b 的主要时间条件](book/shaft.md)另有从 252 列开始的反向核查。
 - [章首到 5 的 627](book/opening.md)：从第一个起点、末段脚位和上切日期，算到活动车与固定车的两个分支，包含交给 3b 的整批资源。
 - [5 → K₆ 的 319](book/socket.md)：从最早乘客日、两类上切分别算到板尾，含 [24 项交接计算](book/flow.md)及故意删格、改价对照。[Weir](book/weir.md) 另验旧日取等者下一步的去向。
 - [K₆→7 的 396](book/locks.md)：从[旧门票和返回宽价](book/locks-input.md)开始，分离首次 6c、上切、第一次回退；重建双车动作和分时的收费，复核短词和再次上井的分摊。
-- [7→9 的 379](book/viaduct.md)：从 7 的出口期限，到 8 和 8b 的联合入场、两车启动和返回 7a 的分摊。
+- [7→9 的 379](book/viaduct.md)：从 7 的出口期限，到 8 和 8b 的联合入场、两车启动和返回 7a 的分摊。再[检查最快门序的入口](book/chime.md)得到 381。
 - [10a 的 210](book/crystal.md)：重新切出高脊和低梁，按时钟判断水晶是否可能用两次，再分别给直接、重建和回访计价。
 - [11 东的 179](book/tower.md)：逐批核对感应日期和余期，另给一条不用旧 86 读运动表的回返证明。[普通直行的 181](book/vault.md) 另核初次退房、回程和原入口。
 - [12 与 12a 的 305](book/chamber.md) 和[上区加强至 308](book/fret.md)：从三个同时成立的条件推到直通、重建、绕行，含[损坏对照](tools/atlas/perturb12.py)。
@@ -87,7 +88,7 @@ TMPDIR=/var/tmp python3 -m tools.atlas.vault --run --cache /var/tmp/one-a/cache/
 
 1. [命题与计时](book/problem.md)：什么叫一次有效结果，为什么 2887 不是按 60 除。
 2. [合并原则](book/method.md)：什么时候可删慢前缀，什么时候只能取区间外包。一个拼接会死的反例。
-3. [整章推导](book/prices.md)：三段付费，如何同时覆盖回环与先西后东。核心式是 **946 + 775 + min(950,989)**。
+3. [整章推导](book/prices.md)：三段付费，如何同时覆盖回环与先西后东。冻结底账的核心式是 **946 + 775 + min(950,989)**，不是本页上方的更新值。
 4. [前件与欠账](book/assumptions.md)：可重算的检查、人工对应、历史数表与撤回项。
 5. [完整案例](cases/towpath/CHECK.md)：从一个警报开始，追查哪个输入真的必须到达那一格。
 

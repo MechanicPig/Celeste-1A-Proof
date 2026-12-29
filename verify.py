@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault
+from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime
 
 
 def main():
@@ -87,7 +87,10 @@ def main():
     roof = vault.check()
     print("Vault receipts:", roof, flush=True)
     side = vault.settlement(other, roof["body"])
-    print(f"Without the extra R4 condition on day 81: {side['lower']}.")
+    steps = chime.check()
+    print("Chime receipts:", steps, flush=True)
+    reserve = chime.settlement(side, steps["middle"])
+    print(f"Without the extra R4 condition on day 81: {reserve['lower']}.")
     print(f"With Weir: {current['firstK']} + {z['K9']} + {min(fret.tail(high['amount'])[0])}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
     print(f"With Span: {lower['firstK']} + {z['K9']} + {min(bound['tails'][0])}"
@@ -95,8 +98,11 @@ def main():
     last = vault.settlement(lower, roof["body"])
     print(f"With Vault: {last['firstK']} + {z['K9']} + {min(roof['tails'][0])}"
           f" = {last['lower']} ({last['ms']/1000:.3f} s); west-first >= {last['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {last['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span and Vault.")
+    paid = chime.settlement(last, steps["middle"])
+    print(f"With Chime: {paid['firstK']} + {paid['K9']} + {min(roof['tails'][0])}"
+          f" = {paid['lower']} ({paid['ms']/1000:.3f} s); west-first >= {paid['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {paid['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault and Chime.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,648 @@
+{
+  "calendar": {
+    "a0": [
+      "primeA",
+      92,
+      34,
+      null,
+      0
+    ],
+    "a1": [
+      "phaseA",
+      92,
+      17,
+      "a0",
+      0
+    ],
+    "a2": [
+      "pivotA",
+      92,
+      17,
+      "a1",
+      0
+    ],
+    "ap": [
+      "pivotA",
+      91,
+      17,
+      "a2",
+      1
+    ],
+    "aq": [
+      "pivotA",
+      91,
+      17,
+      "ar",
+      3
+    ],
+    "ar": [
+      "pivotA",
+      91,
+      17,
+      "ap",
+      2
+    ],
+    "as": [
+      "pivotA",
+      91,
+      17,
+      "aq",
+      4
+    ],
+    "cold": [
+      "fresh",
+      66,
+      1,
+      null,
+      0
+    ],
+    "ta": [
+      "touchA",
+      43,
+      34,
+      null,
+      0
+    ],
+    "tw": [
+      "touchW",
+      44,
+      68,
+      null,
+      0
+    ],
+    "w0": [
+      "primeW",
+      92,
+      68,
+      null,
+      0
+    ],
+    "w1": [
+      "phaseW",
+      92,
+      68,
+      "w0",
+      0
+    ],
+    "w2": [
+      "pivotW",
+      92,
+      68,
+      "w1",
+      0
+    ],
+    "w3": [
+      "shutter",
+      92,
+      68,
+      "w2",
+      0
+    ],
+    "wk": [
+      "shutter",
+      91,
+      68,
+      "wp",
+      2
+    ],
+    "wp": [
+      "shutter",
+      91,
+      68,
+      "w3",
+      1
+    ],
+    "wq": [
+      "shutter",
+      91,
+      68,
+      "wk",
+      3
+    ],
+    "wr": [
+      "shutter",
+      91,
+      68,
+      "wq",
+      4
+    ]
+  },
+  "jobs": {
+    "a0": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "-"
+          ],
+          "log": "ea57a6bca6738d7e2fac44969091d7197f0a489ce938f96031dbc4cde5188289",
+          "src": "29ec26166b73a646dda7123aaa3770e99b53d5ee66b62e59bf17637cfae0cd94"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "-"
+          ],
+          "log": "f0b6243f3265becc1d61b0cc8b15ed8e194cf64fc398ea1f6c2fee275a65b6a1",
+          "src": "c27ad9e2fbb12ed028fcdbbde366824fe8335c0b11fb9e8597d3e748e5c86f3c"
+        }
+      },
+      "bid": "d1f0fbd5f2a4ce422aab0d34ebf0c17d1c952ff2b51d0d2c4fa8a5b49690b182",
+      "first": 83,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "a1": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "d3ad85afb2d42637dab34867925d90f80e3f505da4daa72f4e07471ae89836ac",
+          "src": "0b613d6ccfd7b84c6a785d764684181583e2213e4cecb221c3e30febc4ba394f"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "f749aa65b5cfb759b6a15e47a0a03a714455549805853b913d83284a213cd6b9",
+          "src": "1904858c4dfba54ac11718a2cd5c7d20f8744304fa2ae016407b6d35590f07ac"
+        }
+      },
+      "bid": "f862d324ad8132e62357e15526453e81506df76ae2b6451c2cc74d158dacdfac",
+      "first": 87,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "a2": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "7de25432abeb35189515a44fea783bd4c78440275ddc6172a5475bdaa4481e6f",
+          "src": "a5023470ebf0e79d0ca8fc2ff59541daaf3cdf45173976bed3ed5cd4e2913247"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "f7d9ac24609d657ac429480871747ed3d6700c8c48162155bd1169d81e54c721",
+          "src": "5b3dae10c891503276a70a0fb4126ceff2ceebdc10c3b4c694ab793fca979693"
+        }
+      },
+      "bid": "3c97847b01987600496ec85ec3142484b2294824a3f5b80d2b9e86b41319de06",
+      "first": 90,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "ap": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "d309bab7829898470032b3250a81148633185d8b482411d87f483d075f838db3",
+          "src": "be2510fc0ca149dda8f1357d87054e062655c5e62c4a646b929d7fbe7c329c36"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "f0203e63e6b38876892554c35da2aba2f0e3e6fd6141c15bd5fc047d0b12fcf3",
+          "src": "a762ba445746cdc20c14e51d5b5e9cd097da5bee8e89c6e97b37cf9588f8138c"
+        }
+      },
+      "bid": "9382d78fd598fbf6168482e87c6f030094f48b904ad9b494a448d89d35fcf002",
+      "first": 90,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "aq": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "dfee2e049e5fd7fab9dcac85fe683c7d93e043dd4ca65a3bfbf69db6856c8659",
+          "src": "573a1c575493c3f5aa13dc950ad98c9c467f4f8b8a7d0a4cc8f888b8a9512b78"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "c8b2b9bab325458bcae31586114c698f24e8ad32e3a53e3f714710e2e87e4fc4",
+          "src": "662c16d5451f5e32939d5724e3797d71ce99ec29e07ba8f315a23137c0d994e1"
+        }
+      },
+      "bid": "394000486a49071487b9799281ff901ef4645e09f527692653c45d991f4714c0",
+      "first": 90,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "ar": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "6a4fef746221a1595f598a6991396885e30cb40eaa5b484e25dc2e31dcda30ce",
+          "src": "c724e9a003e5d94812ab510309af2c5a3a714e858e78f9d280387440f876330c"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "b15ebb277e36b4eb165ab2075aaa3ed33b7f73f6c7d85c041dbf8317b0f04fa5",
+          "src": "219c662027de010dd07818aace01bf3467a25b359934b941041742782e9c0f90"
+        }
+      },
+      "bid": "65a3f51fe206b5a69cc07c61c556f2d0d5a67471245c86fff6beb84d8dc8ac04",
+      "first": 90,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "as": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "b7a928a7c225ca7f25723417c4539d146b5c07ddca353e8d1e452750462e0a41",
+          "src": "7bd4c0f5dbab7c9dc7aa357c91107a7c0a54d8a8ccf081f4ea4a390c4631be4a"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "da0dda8a5e1524cb16e4d710daf4546c2edb69319fee41887a9f2e0693ffc4c5",
+          "src": "fc5578cc1d473f6571a7e373b2a937a4161eff09f30cd37d1db00bacfe6d6209"
+        }
+      },
+      "bid": "38f5c5ad1dc314db4a7d45b1eabd840086d220df22b205129720959f1a964c33",
+      "first": 90,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "cold": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "66",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "log": "3984e20b2f414aa6671c4ddb6aa0ac98a766e7caedc2924b3ea529504c2a298d",
+          "src": "c3b1e5788f4aa0e6af7a033bc71315e38d167935e2928e92c0e2e2b5f2689137"
+        }
+      },
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "ta": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "43",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "log": "0eabf67b617ec6b3f4ae95fb985bf7d1d4930f2bc9d38930794a1fe778ac4507",
+          "src": "3d741fd3cf9bd1d3ba527439330f4a642922e3be6e1707dd97cc67b4e9f5be39"
+        }
+      },
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "tw": {
+      "apps": {
+        "close": {
+          "args": [
+            "g",
+            "44",
+            "67",
+            "0",
+            "-",
+            "-"
+          ],
+          "log": "81f62da61c482d817e34f60a85432f01d72db03c8771c33906f7400330a962c4",
+          "src": "c0c6ad9cda2d99fd5ce5c10fa14c97f766cd8ddee8e5bf4fa6d998c5598c42a9"
+        }
+      },
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "w0": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "-"
+          ],
+          "log": "536676dfad5cf8d6b44c7601b04dfba585e7509bf1e77e7040e4c5816bd26bc4",
+          "src": "ee6e2611a50fa25957a489da0eb726776a8a12ca87675c9346f226874490ce9a"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "-"
+          ],
+          "log": "3504e9067e5790c0188b02f1f01405123a1952d2e818ea4487dd99c3eb948398",
+          "src": "b0c36df1598466f31010c26c64ed97e8750a86b0bf2472c177df5c83b74e77e5"
+        }
+      },
+      "bid": "40090480869529ec244801221e1538358c01196b88a96a2d8d1c5eeeaa4a9382",
+      "first": 85,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "w1": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "944f6cade56d8e5cbe8daa01605f754956df73017724e2d62d5fb779d1df59d5",
+          "src": "0b19767e5da9764d018dbb9ebcab6a6988b1d275382b42533e85d26069aed236"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "25b702eae7e42880871b13508c65c2f7657fbea57e9d2f24bee730410d7a09e3",
+          "src": "c626073621761e9a803b44a0ea7559fdb2352ffc5a2b9f81746d1194f4e4bb2b"
+        }
+      },
+      "bid": "de0a5c2c2e9603a4ad7dc0cd568a83420c080d154dd7a2ae8af0681653e7773a",
+      "first": 86,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "w2": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "1ab0d6658f2a3e7d6008f2f22ad836f3f07d48ac5ae378253a7829a6c0480979",
+          "src": "02408446afbe10ece302db45e4769db9eee0dde48287e4d7f02a8e1b6ea24c69"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "853b6b7f656d8e8e1839424f46fdd07b96ae22a3714679f27cff9e8ddb32e322",
+          "src": "16a898bee030d22d92f32e09d7a8996acb846e4f78b77ef7a0b2675eb3f7e57d"
+        }
+      },
+      "bid": "8070cf3ac42bf5f33fd958f24075227bf010aea690a4429f9a2172486763aff0",
+      "first": 88,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "w3": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "4f8ad34421c44ddaf56ee3020c2c20a9567892ab199fb7404533d2bc69d34f71",
+          "src": "6d1fd30a687f4752f6775bcafb8eb95c222eec9fd258ed1c6c01af8e4fb5e261"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "92",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "35746c7a305a9247d9493cc025e0f948600f528426eb46cc1f8c0db3da2dc934",
+          "src": "ad7ec1291836c3f66f4d4f79a99417c4be86a10e2e46c9704616e6860738d61a"
+        }
+      },
+      "bid": "5bf7ca85f3ae060c74b150d0221c293d2c3b7e77a80b771a8b92c582e1e496f1",
+      "first": 90,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "wk": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "6fc0248321dc844e0cce824a6cc6516fff484d298387e4fccf197a45e41babd8",
+          "src": "19ad5cf0b1caac0445680ce4e6a93057e9f2ddd99c179385803028aadadb8dd8"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "8530e1ea860f4dc81a46928bc70667f0b83c494453bc9fc74116d65519014adf",
+          "src": "3a1f3a4b66825f0ffb85f07a7e5de25606f371f8cc7dd24ff8acd0a1cc336ce7"
+        }
+      },
+      "bid": "38f8de31de12a794e69f36349d6e072fa69426cc5ec27545fb9c71f1f8fdff40",
+      "first": 91,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "wp": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "b7af982eb925f5e6a27c30589bac3338aa46c4d476f4414106bcf93f9643fc6d",
+          "src": "3346d0a636ef09f26226ecf41d6577531d53cd8e0fc0fc0ff431d12ad9fa5dde"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "50ca378ebd75a1c8cf8432ca605ad0c98b20fa0a1354459c20972d2452aca216",
+          "src": "f6ead803ddb2a73c6c74db8136180f1235d91d6697b24b5fcf09c4229d3069e3"
+        }
+      },
+      "bid": "656413da6cea0dea791a74aeb5ebffc5d763cd87fa7a83c283520afe088183ff",
+      "first": 90,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "wq": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "a736977217a1c1def43fa29d50546ec906ca241b60964704fdf5a2d5c94778a0",
+          "src": "e4fe2439725bef81f46b52e9ce1bb0961705161700780c6d97252efa48a17191"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "2a03e392abb4afdd2e8ab826f4bb0be68401192840abdcb7a4e17dc84b28a396",
+          "src": "adf2eab93609ae0a6c5bae75f6b4448a822ef84df71ae173a403ac6333ba9f8d"
+        }
+      },
+      "bid": "ffdd1187c6243da6ac90ad7fae2df299b7e3cc5f309112fcfb8549b45967ead7",
+      "first": 91,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    },
+    "wr": {
+      "apps": {
+        "check": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "ce6c28b5b6741c95b8e9d033aa7ee2c87754063a7ec41f0cba7401d840ae8593",
+          "src": "1d8f8cc26f44a705f34bae48dc22b9e7eafdd35a106ea480929f182d41293294"
+        },
+        "offer": {
+          "args": [
+            "g",
+            "91",
+            "67",
+            "0",
+            "bid",
+            "prev"
+          ],
+          "log": "e0174bfcbc026f6737d0aa276adff4b029c64adb604b3e21fcb3576d24883e53",
+          "src": "10e17afb4c7d8f8a7061e5555e5469dea901ecd215f63aca46c1907a3d9ed965"
+        }
+      },
+      "bid": "0a1569c7686b92b52ec6fb903ba66ae91bd9a6da72af668ba12e5605cb3c832c",
+      "first": 91,
+      "grid": "5155b7448aaa7737a0ca660d3115ff87faa84416ecaa81257f4a2a77aed44103"
+    }
+  }
+}
