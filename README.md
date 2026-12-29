@@ -13,7 +13,7 @@
 
 ## 只拿到仓库，从这里开始
 
-**[底账复算](book/replay.md) · [774 项运行记录及异常](book/runs/README.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md) · [穿井的速度与日期](book/sill.md) · [抓跳后的高度债](book/arch.md) · [延迟退款与过门时钟](book/relay.md) · [高板与竖车](book/fret.md) · [6a 的可移动接缝](book/weir.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
+**[底账复算](book/replay.md) · [774 项运行记录及异常](book/runs/README.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md) · [穿井的速度与日期](book/sill.md) · [抓跳后的高度债](book/arch.md) · [延迟退款与过门时钟](book/relay.md) · [高板与竖车](book/fret.md) · [6a 的可移动接缝](book/weir.md) · [10a 西井的分档](book/plumb.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
 
 ~~~sh
 python3 replicate.py --plan              # 不运行，只列九段分工
@@ -31,6 +31,7 @@ TMPDIR=/var/tmp python3 -m tools.atlas.arch --run --cache /var/tmp/one-a/cache/l
 TMPDIR=/var/tmp python3 -m tools.atlas.relay --run --cache /var/tmp/one-a/cache/lamina
 TMPDIR=/var/tmp python3 -m tools.atlas.fret --run
 TMPDIR=/var/tmp python3 -m tools.atlas.weir --cache /var/tmp/one-a/cache/casement6
+TMPDIR=/var/tmp python3 -m tools.atlas.plumb --run
 ~~~
 
 未指定 `--lean` 不会调用 Lean。`--all` 可加 `--work` 指定新目录；中断时保留日志，可按[恢复说明](book/replay.md)核实后续算。
@@ -46,7 +47,7 @@ TMPDIR=/var/tmp python3 -m tools.atlas.weir --cache /var/tmp/one-a/cache/casemen
 |[K′→7 · 396](book/locks.md)|[51 个前件](book/locks-input.md)与 133 个主节点；核对两种最小支撑的另 9 项|从 K₆ 到 K′ 的适用性、旧指针、夹墙与热跳覆盖|
 |[7→9 · 379](book/viaduct.md)|22 份基础表、44 个交接节点、双车次序；另有[6 个低口试验和 4 个西口节点](book/switches.md)|6c 余力、冷入口与早期墙速的覆盖；侧入口不能借用直达价|
 |[9→10a · 209](book/shaft.md)|69、43、12、36、41 的来源，高度逆表和 [71 项联合检查](cases/towpath/CHECK.md)|车体接触、上井切面、回访覆盖；41 是截止|
-|[10a→11 东 · 210](book/crystal.md)|Archway 12 项、低口与水晶期限、3 种入口重放、121 的西线折返|旧车力的最后写入、井口动作与重建覆盖|
+|[10a→11 东 · 210](book/crystal.md)|Archway 12 项、低口与水晶期限、3 种入口重放、121 的西线折返；[Plumb](book/plumb.md) 补 49 的井内界与 219 的重建、回访分支，尚未改变直行价|旧车力的最后写入、井口动作、库存互斥与重建覆盖|
 |[11 东→12 · 179](book/tower.md)|Harp、Vernier 共 36 项；另跑 2 个宽入口和退房的新分账|实际乘客与检测时间、跨日替代的物理覆盖|
 |[12→end · 308](book/fret.md)|[原 305](book/chamber.md) 的 55 个交接节点、86 个基础任务、13 组对照与 110 个短绕行词，另加 Fret 42 项|末次低穿、移动物时序、回落后旧跳和攀入锁的覆盖|
 |[end→登记 · 47](book/crest.md)|17 列、升力到期、全井四项拒绝、一项正对照、加宽攻击及重建|转场状态、存速分组与读数、中断的原生语义|

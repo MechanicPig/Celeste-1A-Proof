@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir
+from tools.atlas import pier, rise, skew, sill, arch, relay, fret, weir, plumb
 
 
 def main():
@@ -66,6 +66,8 @@ def main():
     partial = weir.bill(fret.bill(relay.bill(arch.bill(sill.bill(start, use_east=False))),
                                   high["amount"]), gap6["seams"])
     current = weir.bill(previous_fret, gap6["seams"])
+    isolated = plumb.check()
+    print("Plumb (shaft and reentry, not a chapter increment):", isolated, flush=True)
     print(f"Frozen base lower price: {z['firstK']} + {z['K9']} + {z['after9'][0]}"
           f" = {z['lower']} ({z['ms']/1000:.3f} s); frozen west-first >= {z['west']}.")
     print(f"With the 9b west gate cover: west-first >= {west['west']} "
@@ -81,7 +83,7 @@ def main():
     print(f"With Weir: {current['firstK']} + {z['K9']} + {min(fret.tail(high['amount'])[0])}"
           f" = {current['lower']} ({current['ms']/1000:.3f} s); west-first >= {current['west']}.")
     print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {current['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret and Weir.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir and Plumb.")
 
 
 if __name__ == "__main__":

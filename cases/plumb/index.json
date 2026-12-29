@@ -1,0 +1,66 @@
+{
+  "reset": {
+    "mistb": {
+      "check": [
+        "fd59ae619b8cf7227a23235d27b19db495a00ec92c0115f2ef9f1e68e041ad77",
+        "6fd0d9acfd4ff0140e73e9a98ea29b7a0770383bfacad2fa4ae3a1a508adc86b"
+      ],
+      "first": 150,
+      "mask": "bda50bf228acca9ab95e408c51b1c09c6eb32534ce41014cb302f3eb45355026",
+      "offer": [
+        "d947cee6cd845b99c5b7536fb0685ae8110d949b6d6e89e613ec19a1bec83a97",
+        "3026ebac9b7a92faa2688adaa2d55467592fad9cae7b859e3c0507092e96bb1c"
+      ]
+    },
+    "ribb": {
+      "close": [
+        "bc737cad2754295c252bfb1ada9167af92292a15aec1a27438a82f6dd4d32f4a",
+        "440bb25f7891bd672e4fb2304bbc4766351648b31c0ff4a4436f109d9e3b7760"
+      ]
+    },
+    "velvetb": {
+      "check": [
+        "6cea0651168b403259dbf060a6b43cadade48fc01373ce3ec5c685bc6e888fad",
+        "04b0255a122d631a8df1fe7144b44aa348c763694d9af8bb82dc41b3c4cee14f"
+      ],
+      "first": 151,
+      "mask": "4ff6c5b5c0da6c0a77c0e779dbe0be69739f682f4ac04a8a4f87e910ac01546e",
+      "offer": [
+        "1a7f94c94aeaa00a35187b38ab83647e39efbb458a1d6d1f1726c0e45fa6d061",
+        "2999d69aa7ed18d5bd7157f363d8c98461b82d235fb48ed674f5a8b6e5ee0459"
+      ]
+    }
+  },
+  "shaft": {
+    "mouth": {
+      "check": [
+        "97015eaed27c4a448fc3b9e95742139dd952857e8ccf0400196a670ac426ec8c",
+        "626cdbba63a73b8ef4f1cd0c8dbf7f67246106ebcfddd8d9a30fd3af4c739cb8"
+      ],
+      "first": 48,
+      "mask": "7f418194df33f062b618b2defad491b573136b7298bacb8b79da19f75139507e",
+      "offer": [
+        "167b39172782eadb553cc8b479520ccaa9e7b648e5a4e79d08d36396f5cfda91",
+        "bd8a81f94b7a0723ea3c0462791f61486f9d3b53d18933b68dfbe4ed61765578"
+      ]
+    },
+    "steeple": {
+      "close": [
+        "4a72b1dd56f49efd0123e664b6cb680960caf9b280a1eefb190ce4eefa427bf2",
+        "71ed8b8bb798c1fa0d37c2864a0dcc63549fc9b6009647d0866d6398e03ee984"
+      ]
+    },
+    "wide": {
+      "check": [
+        "2492ce0608fd20a5d3687bcc53400c085125e64de40e9d784d89e600460dfa2e",
+        "2e4e613e756b6fa89c173b51e3bf858b634c4b571567cc99c253a21279789d55"
+      ],
+      "first": 46,
+      "mask": "4f7186800f8abc9c8d5be88035e94ac7df8eaf4af1fef3974e1ed8ee8656eb27",
+      "offer": [
+        "8468fef9aa7573f09a06c0742f72369f8ec5c97860d3a409f77bded29b6737df",
+        "deb907e7e9d944259d0b8f05cb2a861c728dce9c322aff202a74afb9d85138ce"
+      ]
+    }
+  }
+}
