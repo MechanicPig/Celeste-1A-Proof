@@ -1,0 +1,140 @@
+{
+  "cap0": {
+    "source": {
+      "kernel": "a74afc67106721a0b6a1a376dfe9901569d3f32001731b9fc912043830eb93e4",
+      "ledger": {
+        "file": "cases/sill/cap/cap0-source.out",
+        "id": "e9e0f9111a23bc758c6fef7bb6f7f70d7c2ccfbbdcff2e423020d5514382fc52"
+      }
+    },
+    "audit": {
+      "kernel": "3c6c7d7d5d67303f11bf5f1f2eff2722f3e52ff548d0089e8e2079492bc19037",
+      "ledger": {
+        "file": "cases/sill/cap/cap0-audit.out",
+        "id": "481fc5ba3df17d14e8699fb6482cff1246ef1a63a4cd7838433c8c3544ae78ec"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "cap0",
+        "id": "2b80c344e26172baa9329b4c9a1572a31b615f444ee39b2f2d58e999bc5e87ad",
+        "size": 20581336
+      }
+    }
+  },
+  "cap1": {
+    "source": {
+      "kernel": "177bec7d3dd94673fa1861f2c1c069f1edaa46d4e6cd591d2b94755e784f9a78",
+      "ledger": {
+        "file": "cases/sill/cap/cap1-source.out",
+        "id": "596dbb6305ffd17512d58226ec82fe1ed3c2a182ac6859164971fb12d653690d"
+      }
+    },
+    "audit": {
+      "kernel": "b6fe4dc81d8105d223bf898b35012798a2df0837fb4209a5f96952e74aae99a6",
+      "ledger": {
+        "file": "cases/sill/cap/cap1-audit.out",
+        "id": "7efe0c45387fe8a326d7498804c1ecb8916914e073292cf61e9a311ff0658faa"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "cap1",
+        "id": "815a94517cc21feca974fd032099b36f810d848986d948f67e1111ae88b7e83b",
+        "size": 2205688
+      }
+    }
+  },
+  "cap2": {
+    "source": {
+      "kernel": "399e9293f916d637424367966d965340e9d204dd4aed9d1f4f05c72d4707fdc1",
+      "ledger": {
+        "file": "cases/sill/cap/cap2-source.out",
+        "id": "0457acc4eaf4c1d0a35b6b4595a305977c99d5fd19fc83f22bd39e629452b6c8"
+      }
+    },
+    "audit": {
+      "kernel": "24284dfa3eed32580d92c4a5989b2b7df812057b71776efc3b04ec4c8f5cc2b4",
+      "ledger": {
+        "file": "cases/sill/cap/cap2-audit.out",
+        "id": "ed44dee1bd1e10e693ffc670f65f12a87cef2f35aa3710067e7626da47b75554"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "cap2",
+        "id": "2e88d9ad100802faabe205a289711eadbb662a295d4766cf8ad059c9ef9e3e22",
+        "size": 979192
+      }
+    }
+  },
+  "cap3": {
+    "source": {
+      "kernel": "2102bfb31d7c8b3e4450c7f8d0230d5c0e7e38ce7e5565cce4c5be93c6f9c359",
+      "ledger": {
+        "file": "cases/sill/cap/cap3-source.out",
+        "id": "f008ae063780370e6dce470dcaae94ef4da9cbd8964518baceae305ba02225b5"
+      }
+    },
+    "audit": {
+      "kernel": "d069cc723d0d5e1c15eca0b2c0e19d4bd53dcaf7ee8a49de5d973f6c462f447d",
+      "ledger": {
+        "file": "cases/sill/cap/cap3-audit.out",
+        "id": "5f8f63946ed71ed6816d45479087de667b93c5abbac8fa033eec551d72fa9b61"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "cap3",
+        "id": "367f84ad62b8fd25d6c9d395c41823a6baa53e69bfec7e15dc54f8f43e9cb84e",
+        "size": 236952
+      }
+    }
+  },
+  "cap4": {
+    "source": {
+      "kernel": "5d6b448ee60862eedb17327c1eb5cc8831acc1226ccc86eee58ded703928cf52",
+      "ledger": {
+        "file": "cases/sill/cap/cap4-source.out",
+        "id": "f2cb5e7a74e4ebdfe830ab9bc94ac750f8ae6d46f5290b14e7d637975c73b23a"
+      }
+    },
+    "audit": {
+      "kernel": "7c59d1345e887c2ad2edab699f6f0adad61039384f9c1729bc5ae24179406cd6",
+      "ledger": {
+        "file": "cases/sill/cap/cap4-audit.out",
+        "id": "1ef73073468f12f305afb47d2ca698769f1987dc99e24aa537449f6e71c20fd7"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "cap4",
+        "id": "a47f2ebd3192e5d01b169245ba5d21a575df44f78eab9f6ff5486ea7879c7b77",
+        "size": 213912
+      }
+    }
+  },
+  "cap5": {
+    "source": {
+      "kernel": "7e3c8d6a0ed40e50822fd23b441502860f5f2aa674379bc7685906a40dfd2799",
+      "ledger": {
+        "file": "cases/sill/cap/cap5-source.out",
+        "id": "9183e1a7eb73117c2edde142fe7c1ea729411b429ec1a0dde7bf1d183630bb3e"
+      }
+    },
+    "audit": {
+      "kernel": "77802b8d039f2847ecc8398cdef44263e9c46a725dd90df9e1df06a4173bf74d",
+      "ledger": {
+        "file": "cases/sill/cap/cap5-audit.out",
+        "id": "7767f37cee83654f0bab5a971b938603487171016627932a57d951bb5c8c1e54"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "cap5",
+        "id": "6287e17fe5efcb191aec8a2578e685d0a1040a0ab53bd1f02c7f49cc6c8fced7",
+        "size": 312
+      }
+    }
+  }
+}

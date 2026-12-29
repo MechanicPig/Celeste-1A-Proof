@@ -45,6 +45,9 @@ def compile_all(lean, tmp):
     require(sha((folder/'Skew.lean').read_bytes()) ==
             '90d4b7e6accc3500bae293eceefe863030c9550cfe1646877d54d77440b3f799',
             'changed Skew corollary')
+    require(sha((folder/'Sill.lean').read_bytes()) ==
+            '84d1e8f0f69662b792dd74e7f55673c44fa8c0501598a873f01d410e57ffd994',
+            'changed Sill corollary')
     key = 'gantry/Gantry.lean'
     info = library()[key]
     gantry = inspect_source(key, info)
@@ -56,7 +59,7 @@ def compile_all(lean, tmp):
                               capture_output=True, timeout=300, text=True, encoding='utf8')
         require(not base.returncode and not base.stderr, base.stderr+base.stdout)
         require(sha((base.stdout.strip()+'\n').encode()) == info['report'], 'Gantry kernel')
-    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew"):
+    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew", "Sill"):
         f = folder / (name + ".lean")
         s = f.read_text(encoding="utf-8")
         names = re.findall(r"^theorem (\w+)", s, re.M)
@@ -66,7 +69,7 @@ def compile_all(lean, tmp):
         result[name] = names
         if not lean:
             continue
-        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise") else []
+        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise", "Skew") else []
         proc = subprocess.run([lean, "-j3", "-DwarningAsError=true", "--root="+str(folder),
                                *flags, f], env=env,
                               capture_output=True, timeout=180, text=True, encoding="utf8")

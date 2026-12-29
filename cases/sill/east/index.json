@@ -1,0 +1,48 @@
+{
+  "east0": {
+    "source": {
+      "kernel": "85514a603745ee9452ec70eab7adfccbd5c0daac290e8910f9872482eac83809",
+      "ledger": {
+        "file": "cases/sill/east/east0-source.out",
+        "id": "5f5530a978c72a54147e8a0ad2d04d5cf7f7ddaf48d2c50a2c766f696ff0b2bf"
+      }
+    },
+    "audit": {
+      "kernel": "02c4b0c13feaeb83003f42f2a904ea67883dc2ebffff8308023ce9557c3b17e3",
+      "ledger": {
+        "file": "cases/sill/east/east0-audit.out",
+        "id": "045cd9491aca906f26f8d8003162c91bff4cb9d214a0fdeb45804d8ed615e341"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "east0",
+        "id": "cc62d89976b7b8f5fab0df09db22087f8699ba7f63e3474e68399e411b6b0b71",
+        "size": 19543080
+      }
+    }
+  },
+  "east1": {
+    "source": {
+      "kernel": "3a9384fba250efcb2efc7a494018ae5a7401aae714e093f2ca04c1fc0ae01e1a",
+      "ledger": {
+        "file": "cases/sill/east/east1-source.out",
+        "id": "78a63ce88af36dd67c945a2598b343e9f5da7305d1015e6ac3a9e19d4217e649"
+      }
+    },
+    "audit": {
+      "kernel": "9421109958adadabcd69bfa1efe91f262039b451eb7232f0929e82a6a824fd6b",
+      "ledger": {
+        "file": "cases/sill/east/east1-audit.out",
+        "id": "4d509f16f98f17b6263a4e872ab1f14adf6a493851c8c3cc102c24aa7d71f820"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "east1",
+        "id": "250f52cb2d6f1966a29f6ac771fa1cd185b8f8531396c8a4026c0fe635617e0c",
+        "size": 296
+      }
+    }
+  }
+}

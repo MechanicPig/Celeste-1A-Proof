@@ -1,0 +1,186 @@
+{
+  "apex0": {
+    "source": {
+      "kernel": "01ac7fe64fe60b4820e505e0269880030e653aff922fffd8dbaaf32df2745e3c",
+      "ledger": {
+        "file": "cases/sill/apex/apex0-source.out",
+        "id": "86e1c07e0accad6e6f617f7a9a7663c2b8b686b5899e2070cd91987fbe803248"
+      }
+    },
+    "audit": {
+      "kernel": "6083b86145febac4d594afa087b7cf0948af17906baf109187d61e1af30c9a1d",
+      "ledger": {
+        "file": "cases/sill/apex/apex0-audit.out",
+        "id": "3d290a6ed744cf5c912ee2b25c558859ddaecaee8ad745ec9f3ce1e9a0f30987"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex0",
+        "id": "960b2d100f0ceafd4d616a423c60d9215da0cac54fee6ba03a091424de67da6a",
+        "size": 28602400
+      }
+    }
+  },
+  "apex1": {
+    "source": {
+      "kernel": "6fa698b300d9262c1b3edeb37404604042c724eb0d86ee5b966d3e27273e5ade",
+      "ledger": {
+        "file": "cases/sill/apex/apex1-source.out",
+        "id": "0e2174e473920d80f269822cc6132571ffa03c203385b6dd6202c39b3454e1b1"
+      }
+    },
+    "audit": {
+      "kernel": "f57e9e5b8212dac84f5a9c47f898c18e75086530330c5bbc7a9f196b29b658ad",
+      "ledger": {
+        "file": "cases/sill/apex/apex1-audit.out",
+        "id": "46b8bd9a7f3f4016b567154d32d14b45f03beafdf71886b0fe24e1b3b06289cc"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex1",
+        "id": "7f34ecef214b9ecf35ff4842a635fa74ee5ffcf98f1c8d8ad870790442c3b7d7",
+        "size": 3280960
+      }
+    }
+  },
+  "apex2": {
+    "source": {
+      "kernel": "df493e0a37e4ec733d0862e48687ae9245db81b4e99b5ed0a27d935c83344ff4",
+      "ledger": {
+        "file": "cases/sill/apex/apex2-source.out",
+        "id": "5638a8392bc8bfe63bf042710806d0eb1b085fda84d0f10adf870e7b0c23376c"
+      }
+    },
+    "audit": {
+      "kernel": "af1c08c9967d4e3fd068164811c2283a44900378208198f039ef113e437d8648",
+      "ledger": {
+        "file": "cases/sill/apex/apex2-audit.out",
+        "id": "8834fce03b9fbf51ce1e471935e0043b91fd384da24eda67d8f9cc5a94eaab80"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex2",
+        "id": "5a7f6f098e9ae9701418cdc08b7e193dfe228fce8c92b20245c70f87d222d726",
+        "size": 1821216
+      }
+    }
+  },
+  "apex3": {
+    "source": {
+      "kernel": "1e7da70ac5007404a4160c50f21fcf4ca2fd5a1cc1e9105153c255cc9169609a",
+      "ledger": {
+        "file": "cases/sill/apex/apex3-source.out",
+        "id": "7b5f488104bd06fc45815282b8ba97c3e9831dbabee64a00af22e326c7d3cd81"
+      }
+    },
+    "audit": {
+      "kernel": "67bb0005cd03841270738c934a3a7e6b36e6d99c5b7bc0f51946d51d5d68c212",
+      "ledger": {
+        "file": "cases/sill/apex/apex3-audit.out",
+        "id": "524d99f6ba5550430de67583bd3cdbe1788ff2602c1af3dd298e5588454a5902"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex3",
+        "id": "f67e5f165d08c531940e49206e77c55e990748e755a964aa1308512fb2e36bbd",
+        "size": 603360
+      }
+    }
+  },
+  "apex4": {
+    "source": {
+      "kernel": "b09669f0c2c6ec62db62264c328c79ab7a3ad2e19fe13a5ed8e68985fc842699",
+      "ledger": {
+        "file": "cases/sill/apex/apex4-source.out",
+        "id": "7362a3f9dc3f984439dc20c9c1cc73c49df1cc3ed564af15271521449c89ee6a"
+      }
+    },
+    "audit": {
+      "kernel": "78692c72f0a2cae369da57655689edfd6766c1186a07fa2631e2c3369eab02bc",
+      "ledger": {
+        "file": "cases/sill/apex/apex4-audit.out",
+        "id": "816dd464f7a7bf0d2f63f0d6383c6ab4985c40c8ed189850138fea7dea47dd63"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex4",
+        "id": "04dadd24d3e2ac01b31f62e5e9755d75360b0f8b89b08b5b7a00ecb0f966087c",
+        "size": 550368
+      }
+    }
+  },
+  "apex5": {
+    "source": {
+      "kernel": "6f25e56f7b1a851011d9b5956093920d699e1de12d4d065beb0838a6efafba63",
+      "ledger": {
+        "file": "cases/sill/apex/apex5-source.out",
+        "id": "bfae0f4c664ff422c2c416b57dd47af35e6e675137c2bae7110b4bf98683e4f7"
+      }
+    },
+    "audit": {
+      "kernel": "3d0866c28c46a64dcb00e2740910e4ac3da2a03dc4267b17ff263feacd4b19cb",
+      "ledger": {
+        "file": "cases/sill/apex/apex5-audit.out",
+        "id": "f6e8e588283ba7b7d71c76e5b951ddef030fdbc7d6f4eaad0b6b3568bc2db973"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex5",
+        "id": "1162538c32a0a738358a9f1cc6e66bdb697996ac217686264efe872e38483afd",
+        "size": 419616
+      }
+    }
+  },
+  "apex6": {
+    "source": {
+      "kernel": "c248fb85d2e75c2eb5876d77f6a1717d219ba83286ad04310435b4080dfb19ff",
+      "ledger": {
+        "file": "cases/sill/apex/apex6-source.out",
+        "id": "4784f3e0d278b0e3094f3a9efe3262bce3d17ae1ae7780360a20259a8b5bfb08"
+      }
+    },
+    "audit": {
+      "kernel": "5bdfad6c68b4470a7891c600cb92f540a9e604d2284a177d6c09284f1ff6c02f",
+      "ledger": {
+        "file": "cases/sill/apex/apex6-audit.out",
+        "id": "5db2eb14dd1f2dc33af33ff64b2102c2be0a9436e1837bf24affdabdc25629a2"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex6",
+        "id": "d400be65fa03ee9de5fc02048c18439212c33a4e69c5049819f37f00c7a268ae",
+        "size": 328064
+      }
+    }
+  },
+  "apex7": {
+    "source": {
+      "kernel": "3253ad65b80258903ff253ac1a5978d6f54bd103871559b55ac6dbe423319d1f",
+      "ledger": {
+        "file": "cases/sill/apex/apex7-source.out",
+        "id": "c089de5756c9f7e7bb9fb1e9d93d52619f5318b4c15832d26173b242ed145d89"
+      }
+    },
+    "audit": {
+      "kernel": "0ef112e67d2a9b77421b43c905c55f3f0b913d80d179881268c227e9a9102507",
+      "ledger": {
+        "file": "cases/sill/apex/apex7-audit.out",
+        "id": "827881d973953a6343ee7a43ac708200cd8c0424c91932500c38abc0a51e4820"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "apex7",
+        "id": "7b6436b0c98f62380866d9432c2af0ee08ce16a171bda6951aecd95ee1307d61",
+        "size": 320
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "free0": {
+    "source": {
+      "kernel": "595a0ac1a98d0eb18d812041f000dea38f62e169e3f61c26b828a01073767c64",
+      "ledger": {
+        "file": "cases/sill/free/free0-source.out",
+        "id": "dffe6d9b8ecf4aac4ac3088720c638bfd8a225751cfd5db8241f72508e74b6e5"
+      }
+    },
+    "audit": {
+      "kernel": "ec1917f554753ac676f8ece20e9108aa715ba4f7fdb8a435a897d7c24921084e",
+      "ledger": {
+        "file": "cases/sill/free/free0-audit.out",
+        "id": "cce9a884b7f8e26425b5ba72ebb5bcc4881892015e95d9bbbf4ecb8118edf5a6"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "free0",
+        "id": "4f71981e028be7806f180a795e17aa52ff3c1db33b383fadd477832f87f64a8e",
+        "size": 46844140
+      }
+    }
+  },
+  "free1": {
+    "source": {
+      "kernel": "595a0ac1a98d0eb18d812041f000dea38f62e169e3f61c26b828a01073767c64",
+      "ledger": {
+        "file": "cases/sill/free/free1-source.out",
+        "id": "7a39f5c5ab64c3e58249924f4c09aff1f28a53f9fd4e21b8e9dfef4c66b176cf"
+      }
+    },
+    "audit": {
+      "kernel": "ec1917f554753ac676f8ece20e9108aa715ba4f7fdb8a435a897d7c24921084e",
+      "ledger": {
+        "file": "cases/sill/free/free1-audit.out",
+        "id": "81a783505a3101c33308acbeefb226146523b6b523900f8eea11fbf57931da05"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "free1",
+        "id": "bd9e768fadac7e8bba1441fcba4e5250152729fe36b36434a426ddfbefa50cc0",
+        "size": 12830820
+      }
+    }
+  },
+  "free2": {
+    "source": {
+      "kernel": "f1179b2ccba863d2fa0b9ce1ecf2ef7efcdbb8e7a579c70b85c0c081764dfd82",
+      "ledger": {
+        "file": "cases/sill/free/free2-source.out",
+        "id": "60ccf5c3d657181599194dfce5fbc5718f32065c6040d262c12410072f610d29"
+      }
+    },
+    "audit": {
+      "kernel": "c7671ed184ae565350e5adb6d6ee98962c42be7f6da7d27b1badd0963398cded",
+      "ledger": {
+        "file": "cases/sill/free/free2-audit.out",
+        "id": "7a803b8a155d991f11bc00d854fc2da8cf6c6a3cc76d129053cd6ebb6dd1b292"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "free2",
+        "id": "3453f578e4f10a1cafd84b6500620ae42aeb9b31d700b3b9c3ef5498062a25d4",
+        "size": 292
+      }
+    }
+  }
+}
