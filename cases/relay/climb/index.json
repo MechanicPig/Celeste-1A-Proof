@@ -1,0 +1,71 @@
+{
+  "pilaster0": {
+    "source": {
+      "kernel": "867327793afcb7c229a44cd95b61fabfc8d83cdb19003d5a20e04bf52fca2384",
+      "ledger": {
+        "file": "cases/relay/climb/pilaster0-source.out",
+        "id": "2197a5ea6568ac5eddf4ad1e35f4f294210436a079b62e8af0fc470d9aff141a"
+      }
+    },
+    "audit": {
+      "kernel": "f0d0c2e8d46b04dda1e4b37754a2d4714efa9ceeda077a5e1ecf0773a197d7f1",
+      "ledger": {
+        "file": "cases/relay/climb/pilaster0-audit.out",
+        "id": "e8db72dce621e829d33f4d76d24cee80a80b99845a751631ab45d1870cfaa1de"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "pilaster0",
+        "id": "9e4d1ca18c59ab5ea2f37d05a75d64d3cf589e22b02fc0dfc9f5e6dab3a1c804",
+        "size": 1371704
+      }
+    }
+  },
+  "pilaster1": {
+    "source": {
+      "kernel": "2579218078aca7bbd618b237e0db1dab5bb008550cf10a31f69b05ff12fc527e",
+      "ledger": {
+        "file": "cases/relay/climb/pilaster1-source.out",
+        "id": "8c36b7ce80eccba5e2b42c19da6fdeb2fc7eede9db781c59659871401a33be8d"
+      }
+    },
+    "audit": {
+      "kernel": "adc5e678162cb4e417ebb97481cba7762c9adbc942f4c91f0e77d900a5aa059d",
+      "ledger": {
+        "file": "cases/relay/climb/pilaster1-audit.out",
+        "id": "15ef04e9c7505bcb9c0187f57994e1c4630e71c920a69e94591076c3b92af297"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "pilaster1",
+        "id": "d982eb8bffd6a085b61e0dca9790fad1c29861ec1db44330ca16605e5e70c3f1",
+        "size": 1032344
+      }
+    }
+  },
+  "pilaster2": {
+    "source": {
+      "kernel": "0b90b1597fc9fcf359110f6adeffe17ec4cef7eab00ae9aa956b092ea3c5c560",
+      "ledger": {
+        "file": "cases/relay/climb/pilaster2-source.out",
+        "id": "ead77abf81dfdd6a803a2f50087d1800fd5a7c4155753093e7003e3890135d72"
+      }
+    },
+    "audit": {
+      "kernel": "827b9c022c503d21d899990212bbbaf53bbe6a6bc4d6a97a79f876c01d3f07c8",
+      "ledger": {
+        "file": "cases/relay/climb/pilaster2-audit.out",
+        "id": "9ca81efa5083ad7e4275bd059316ad7057315642774af3f3fee69b5471f2e1bd"
+      }
+    },
+    "exports": {
+      "bank": {
+        "key": "pilaster2",
+        "id": "70d6aad73b9cfd0facdee81f4aac5bbf30d603300653623c57f7c26e1c376271",
+        "size": 376
+      }
+    }
+  }
+}
