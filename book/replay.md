@@ -2,7 +2,7 @@
 
 > 本页的 774 条命令只算冻结底账。最新合价还须在底账完成后跑 [Pier](pier.md)、[Rise](rise.md)、[Skew](skew.md)、[Sill](sill.md) 和 [Arch](arch.md)，即下方长命令的最后五行。
 
-[本页入口](../replicate.py) · [逐项推导](sources.md) · [底层工具](replication.md) · [哪些仍是前提](assumptions.md)
+[本页入口](../replicate.py) · [完整运行记录、一次中断和一处时钟异常](runs/README.md) · [逐项推导](sources.md) · [底层工具](replication.md) · [哪些仍是前提](assumptions.md)
 
 问题分两层：
 
