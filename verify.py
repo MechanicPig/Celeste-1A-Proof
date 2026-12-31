@@ -17,6 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
+from tools.atlas import diadem, diadem_clock
 from tools.atlas import cleat, dory, jib, keel, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
 
@@ -130,8 +131,13 @@ def main():
     tighter = cleat.bill(joint, deposit[-1])
     print(f"With Cleat: {tighter['first9']} + {tighter['lower']-tighter['first9']}"
           f" = {tighter['lower']} ({tighter['ms']/1000:.3f} s); west-first >= {tighter['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {tighter['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib and Cleat.")
+    finish = diadem.check(joined["12-end"], high, joined["end"])
+    print("Diadem receipts:", finish, flush=True)
+    result = diadem_clock.bill(tighter, finish["amount"])
+    print(f"With Diadem: {result['first9']} + {result['lower']-result['first9']}"
+          f" = {result['lower']} ({result['ms']/1000:.3f} s); west-first >= {result['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {result['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat and Diadem.")
 
 
 if __name__ == "__main__":

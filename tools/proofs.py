@@ -90,6 +90,9 @@ def compile_all(lean, tmp):
     require(sha((folder/'Cleat.lean').read_bytes()) ==
             'f830c306475b2cf16de79ffb1b6ccef9b27c8002cbb8220904d5483a51c22211',
             'changed Cleat corollary')
+    require(sha((folder/'Diadem.lean').read_bytes()) ==
+            '5b6373fd848b45b019560b745316972bf8ba559f1280fc4683bb4ecb75df59e9',
+            'changed Diadem corollary')
     key = 'gantry/Gantry.lean'
     info = library()[key]
     gantry = inspect_source(key, info)
@@ -101,7 +104,7 @@ def compile_all(lean, tmp):
                               capture_output=True, timeout=300, text=True, encoding='utf8')
         require(not base.returncode and not base.stderr, base.stderr+base.stdout)
         require(sha((base.stdout.strip()+'\n').encode()) == info['report'], 'Gantry kernel')
-    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib", "Cleat"):
+    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib", "Cleat", "Diadem"):
         f = folder / (name + ".lean")
         s = f.read_text(encoding="utf-8")
         names = re.findall(r"^theorem (\w+)", s, re.M)
@@ -111,7 +114,7 @@ def compile_all(lean, tmp):
         result[name] = names
         if not lean:
             continue
-        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib") else []
+        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib", "Cleat") else []
         proc = subprocess.run([lean, "-j3", "-DwarningAsError=true", "--root="+str(folder),
                                *flags, f], env=env,
                               capture_output=True, timeout=180, text=True, encoding="utf8")

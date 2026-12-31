@@ -1,0 +1,28 @@
+{
+  "east": {
+    "args": [
+      "47",
+      "7",
+      "0",
+      "0",
+      "1"
+    ],
+    "code": "981c256a9dfa3e450069a957c90fbef1dfd5693f78914ad814a85a0318f4090b",
+    "frontier": null,
+    "input": "db4da7d1404c394ef3ef089bb80a90b36c2e66dddae30bb57f63b7304a7c451b",
+    "stdout": "1f534991ed87a5f9177ab4bef01dabb9b343ca9ddf8f5e9c80bc918a47ddc185"
+  },
+  "far": {
+    "args": [
+      "47",
+      "7",
+      "0",
+      "0",
+      "1"
+    ],
+    "code": "7d4314e96796b399c954687973f92c4cf7318a7e701a904df85068dd4150285a",
+    "frontier": null,
+    "input": "bc4dc45b9fdb31e49279fe2e3d93100fca86ea1ebed0e7ba06c4ba13af0fc3ed",
+    "stdout": "d73aa30166705008d9c1c26a964f525c03abddb21611aaea6bef1fc4af3e4f51"
+  }
+}

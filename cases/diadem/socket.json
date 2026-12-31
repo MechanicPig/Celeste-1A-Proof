@@ -1,0 +1,54 @@
+{
+  "eastMark": {
+    "args": [
+      "47",
+      "7",
+      "0",
+      "0",
+      "1"
+    ],
+    "code": "981c256a9dfa3e450069a957c90fbef1dfd5693f78914ad814a85a0318f4090b",
+    "frontier": null,
+    "input": "387fe24685ae15ceb0e80cb3fe0c1f235f06ac27033a8e28696f146fe2d074e4",
+    "stdout": "0d33ba843a1464a6e97966897bd1fb20e912648f7a2353341d401ac65c1d6c5b"
+  },
+  "lease": {
+    "args": [
+      "47",
+      "7",
+      "0",
+      "0",
+      "1"
+    ],
+    "code": "981c256a9dfa3e450069a957c90fbef1dfd5693f78914ad814a85a0318f4090b",
+    "frontier": null,
+    "input": "505316cbec239c2eec5357478fa0541ff3589b5908e20842f4340728b7cfb32b",
+    "stdout": "e2587333454ec5884d959c7adb1d4f6e6deb2355aa1e2ab4529f1ca3c5bcaca3"
+  },
+  "upper": {
+    "args": [
+      "47",
+      "7",
+      "-2",
+      "0",
+      "1"
+    ],
+    "code": "bb616a7357ea604c37542a7fd656a75c3df4c6b93c5a0f357947695281482d4d",
+    "frontier": null,
+    "input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "1698a33c8aa94e50a4bdd1733144859797d74f50fc01372998309023b1af3d76"
+  },
+  "westMark": {
+    "args": [
+      "47",
+      "7",
+      "0",
+      "0",
+      "1"
+    ],
+    "code": "981c256a9dfa3e450069a957c90fbef1dfd5693f78914ad814a85a0318f4090b",
+    "frontier": null,
+    "input": "730e961a3738be966a59bfae5456c5fb394f6956a4916eee776dc786e7c4111c",
+    "stdout": "3508b0a9fb955e3c88653d149e90ed6a8a60b933555fda978015b4f163658e28"
+  }
+}
