@@ -1,13 +1,15 @@
 # Celeste 1A 最短原生章节时间：证明工作簿
 
-**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2706…2887** 个计时更新，即 **46.002…49.079 秒**。
+**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2709…2887** 个计时更新，即 **46.053…49.079 秒**。
 
 | 量 | 计时更新 | 秒 | 证据 |
 |---|---:|---:|---|
-| 整章条件下界 | 2706 | 46.002 | [跨时刻覆盖](book/crossbar.md) · [组合定理](lean/Crossbar.lean) · [原账](book/prices.md) |
-| 先去 10 而非 10a | **2754** | 46.818 | [先西的条件加强](book/west.md)、[后程合价](book/fret.md)、[低口联合计价](book/crossbar.md)、[中段提价](book/chime.md)、[4→5 交接](book/cleat.md)、[末段合价](book/reed.md)与[车井双切面](book/cantor.md)；不能用作一般下界 |
+| 整章条件下界 | 2709 | 46.053 | [剩余分支续证](book/sundial.md) · [组合定理](lean/Sundial.lean) · [原账](book/prices.md) |
+| 先去 10 而非 10a | **2757** | 46.869 | [先西的条件加强](book/west.md)、[后程合价](book/fret.md)、[低口联合计价](book/sundial.md)、[中段提价](book/chime.md)、[4→5 交接](book/cleat.md)、[末段合价](book/reed.md)与[车井双切面](book/cantor.md)；不能用作一般下界 |
 | 既有正式通关上界 | 2887 | 49.079 | [原生计时摘要](data/native-summary.json)，不含录像与按键 |
-| 待排除的更短时长 | 181 | 3.077 | 2706…2886 内有无合法整章通关？ |
+| 待排除的更短时长 | 178 | 3.026 | 2709…2886 内有无合法整章通关？ |
+
+[Sundial](book/sundial.md) 把 **5→9** 从 1103 提到 **1106**。把绕路费用按首次入口分开，再把旧证明来不及覆盖的 434 个状态包单独推进到相关出口的截止时刻。它们不必和某个旧状态等价；只要证明来不及改变这项费用就够了。
 
 [Crossbar](book/crossbar.md) 把 **5→9** 从 1099 提到 **1103**。不再追问“原切点本身能不能推迟”。让早到的整批状态继续活动，只在旧后程能覆盖**全部相关能力**时才停。不同历史可在不同时刻被接住，既不要求最优余时相同，也不把后来碰到的整数位置当成原入口。
 
@@ -65,6 +67,8 @@ python3 -m tools.atlas.reed --run    # 27 份必要条件核验、33 份收束�
 python3 -m tools.atlas.reed_control  # 只删中间一遍时间位 63 的一个编号
 python3 -m tools.atlas.cantor_play --run --control  # 25 项、首触多重集及删格对照
 python3 -m tools.atlas.cross_play --run --control   # 30 项；另按 Crossbar 的 --parents 核对父表摘录
+python3 -m tools.atlas.sun_play --run --control     # 延期与转交；另按 Sundial 核对完整父表
+python3 -m tools.atlas.sun_end --run --control      # 434 包的余程及删去一项的反检验
 ~~~
 
 未指定 `--lean` 不会调用 Lean。`--all` 可加 `--work` 指定新目录；中断时保留日志，可按[恢复说明](book/replay.md)核实后续算。
@@ -78,6 +82,7 @@ python3 -m tools.atlas.cross_play --run --control   # 30 项；另按 Crossbar �
 |[章首→5 · 638](book/cleat.md)|[原 627](book/opening.md) 的 28 项和 74 个交接节点；[Pier](book/pier.md) 和 [Rise](book/rise.md) 各 9 个节点、[Skew](book/skew.md) 20 个、Sill 25 个、[Arch](book/arch.md) 18 个、[Relay](book/relay.md) 20 个（含对照），Jib 32 层和 Cleat 16 层，400+238|体力与侧墙、脚位余数、标记、未付墙速、初次攀入与固定车分支的覆盖|
 |[5→K′ · 320](book/weir.md)|[原 319](book/socket.md)，两类乘客及板尾，上游基础表和 24 个交接节点；另验同日的两种入口|低穿后换接、带刺板、余速跨房条件|
 |[5→K′ · 323](book/cantor.md)（替代 320）|静场与晚启动、观察回查、两个速度门槛和最后一次横扫|上切旧墙速与退款、挤压顺序、物理到分案的覆盖|
+|[5→9 · 1106](book/sundial.md)|分入口改算绕路与重建、延期、未接手者的必要条件和余程|早窗适用范围、继承能力、未触发补充和原有车钟|
 |[5→9 · 1103](book/crossbar.md)（改为联合价）|首次低穿逐日、26 个有条件的包含、独立延期宽表|真实输入的逐步包容，原后程的投影与车钟假设|
 |[5→原 K · 322](book/plinth.md)（替代 323）|原低穿与推迟一帧的竖余数区别；单独从 5 的新交接重算|不对之前的整数带声明未证实的亚像素结论|
 |[K′→7 · 396](book/locks.md)|[51 个前件](book/locks-input.md)与 133 个主节点；核对两种最小支撑的另 9 项|从 K₆ 到 K′ 的适用性、旧指针、夹墙与热跳覆盖|
@@ -100,7 +105,7 @@ python3 -m tools.atlas.cross_play --run --control   # 30 项；另按 Crossbar �
 
 ## 查一笔费用的证据
 
-先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md)、[Rise](book/rise.md)、[Skew](book/skew.md)、[Sill](book/sill.md)、[Arch](book/arch.md) 和 [Relay](book/relay.md) 把章首的 627 换成 636，用 [Fret](book/fret.md) 把 305 换成 308，在 6a 保留原计费切口，[Span](book/span.md) 与 [Vault](book/vault.md) 替换先东直行价，[Ford](book/ford.md) 和 [Chime](book/chime.md) 重新合并中段，最后用 [Shoal](book/shoal.md)、[Dory](book/dory.md) 与 [Keel](book/keel.md) 加强 9→10a，另按 [Jib](book/jib.md) 和 [Cleat](book/cleat.md) 更新 4→5，用 [Diadem](book/diadem.md)、[Lancet](book/lancet.md)、[Ogee](book/ogee.md) 和 [Reed](book/reed.md) 替换最后三房，再用 [Cantor](book/cantor.md) 更新 5 号房，并依 [Plinth](book/plinth.md) 退回原切点；最后用 [Crossbar](book/crossbar.md) 整笔替换 5→9：638 + 1103 + 212 + 212 + 181 + 360 = 2706。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
+先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md)、[Rise](book/rise.md)、[Skew](book/skew.md)、[Sill](book/sill.md)、[Arch](book/arch.md) 和 [Relay](book/relay.md) 把章首的 627 换成 636，用 [Fret](book/fret.md) 把 305 换成 308，在 6a 保留原计费切口，[Span](book/span.md) 与 [Vault](book/vault.md) 替换先东直行价，[Ford](book/ford.md) 和 [Chime](book/chime.md) 重新合并中段，最后用 [Shoal](book/shoal.md)、[Dory](book/dory.md) 与 [Keel](book/keel.md) 加强 9→10a，另按 [Jib](book/jib.md) 和 [Cleat](book/cleat.md) 更新 4→5，用 [Diadem](book/diadem.md)、[Lancet](book/lancet.md)、[Ogee](book/ogee.md) 和 [Reed](book/reed.md) 替换最后三房，再用 [Cantor](book/cantor.md) 更新 5 号房，并依 [Plinth](book/plinth.md) 退回原切点；最后用 [Crossbar](book/crossbar.md) 和 [Sundial](book/sundial.md) 整笔替换 5→9：638 + 1106 + 212 + 212 + 181 + 360 = 2709。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
 
 - [从开口和障碍重建 38 室、180 边及 11 东西分区](book/geometry.md)。[9、9b 的主要时间条件](book/shaft.md)另有从 252 列开始的反向核查。
 - [章首到 5 的 627](book/opening.md)：从第一个起点、末段脚位和上切日期，算到活动车与固定车的两个分支，包含交给 3b 的整批资源。

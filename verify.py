@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import cantor, cantor_word, plinth, crossbar
+from tools.atlas import cantor, cantor_word, plinth, crossbar, sundial
 from tools.atlas import diadem, diadem_clock, lancet, lancet_clock, ogee, ogee_clock, reed, reed_clock
 from tools.atlas import cleat, dory, jib, keel, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
@@ -168,8 +168,14 @@ def main():
                            (plain["lower"]-plain["first9"],plain["west"]-plain["first9"]),plain["upper"])
     print(f"Crossbar conditional bound: {bridge['first9']} + {bridge['lower']-bridge['first9']}"
           f" = {bridge['lower']} ({bridge['ms']/1000:.3f} s); west-first >= {bridge['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {bridge['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat, Diadem, Lancet, Ogee, Reed, Cantor and Crossbar.")
+    sundata = sundial.check(args.tables)
+    print("Sundial transfer and residuals:", sundata)
+    sun = sundial.bill(sundata,transit["starts"],plain["first5"],plain["first9"]-plain["firstK"],
+                       (bridge["lower"]-bridge["first9"],bridge["west"]-bridge["first9"]),z["upper"])
+    print(f"Sundial conditional bound: {sun['first9']} + {sun['lower']-sun['first9']}"
+          f" = {sun['lower']} ({sun['ms']/1000:.3f} s); west-first >= {sun['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {sun['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat, Diadem, Lancet, Ogee, Reed, Cantor, Crossbar and Sundial.")
 
 
 if __name__ == "__main__":

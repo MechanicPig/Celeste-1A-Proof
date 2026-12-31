@@ -1,0 +1,28 @@
+{
+  "trunk": {
+    "file": "cases/sundial/trunk.xz",
+    "compressed": "4ba2fdf99bc5a163417b69eae21cf137fffa03b6dc3aa506261fa20b5a3322ef",
+    "id": "e40ee232c679103ab4b5fdc2678354c333ef7daeb83d3d8a0dea18b30c0e5a76",
+    "size": 34720
+  },
+  "seq": {
+    "file": "cases/sundial/seq.xz",
+    "compressed": "8ceb185ff5038c9ab70f0f9a8073e32277b64b3986d6bfca2b268867fbe3b3ca",
+    "id": "6819cf105117736b3fb8d6d9d65742e1833d8317a95ea2a0d0fdfd64db22dd1a",
+    "size": 42479368
+  },
+  "tags": {
+    "file": "cases/sundial/tags.xz",
+    "compressed": "f8fbcfc4e6a1795023351502838da912c1c30085aeb6524581e9789ad01c7f89",
+    "id": "31d648dc468e85ff70f84ecb46ec099f878fa2966ba0fe5e16222b12cdadaf1f",
+    "size": 2929760
+  },
+  "red": {
+    "code": "049d26085c002a64144a9f97368c78c2cb04f42e5ed98b855d85667f24c46e38",
+    "out": "13024dbca57f757d9c1ca2c3af52e8f53eab1e712b2a54fa761a27d3ced74303"
+  },
+  "fine": {
+    "code": "a7c1133353ba5b00637206f9a52f36c2907f75679c589c896bd216cca55131fe",
+    "out": "1277f6994631f97a89e07fdac0d6c9c9112fb88a35d663fad444bbb573ef57ce"
+  }
+}

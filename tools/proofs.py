@@ -111,6 +111,9 @@ def compile_all(lean, tmp):
     require(sha((folder/'Crossbar.lean').read_bytes()) ==
             '4cfa499375e09a3a0d7ae45a3adfc4e5df522c3f58c935fff652a255d4ee67c5',
             'changed Crossbar corollary')
+    require(sha((folder/'Sundial.lean').read_bytes()) ==
+            '84657194e224554c925154fc9d23780604dc05106386afe2f529add276a8d637',
+            'changed Sundial corollary')
     key = 'gantry/Gantry.lean'
     info = library()[key]
     gantry = inspect_source(key, info)
@@ -122,7 +125,7 @@ def compile_all(lean, tmp):
                               capture_output=True, timeout=300, text=True, encoding='utf8')
         require(not base.returncode and not base.stderr, base.stderr+base.stdout)
         require(sha((base.stdout.strip()+'\n').encode()) == info['report'], 'Gantry kernel')
-    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib", "Cleat", "Diadem", "Lancet", "Ogee", "Reed", "Cantor", "Plinth", "Crossbar"):
+    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib", "Cleat", "Diadem", "Lancet", "Ogee", "Reed", "Cantor", "Plinth", "Crossbar", "Sundial"):
         f = folder / (name + ".lean")
         s = f.read_text(encoding="utf-8")
         names = re.findall(r"^theorem (\w+)", s, re.M)
@@ -132,7 +135,7 @@ def compile_all(lean, tmp):
         result[name] = names
         if not lean:
             continue
-        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib", "Cleat", "Diadem", "Lancet", "Ogee", "Reed", "Cantor", "Plinth") else []
+        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel", "Jib", "Cleat", "Diadem", "Lancet", "Ogee", "Reed", "Cantor", "Plinth", "Crossbar") else []
         proc = subprocess.run([lean, "-j3", "-DwarningAsError=true", "--root="+str(folder),
                                *flags, f], env=env,
                               capture_output=True, timeout=180, text=True, encoding="utf8")
