@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import diadem, diadem_clock, lancet, lancet_clock, ogee, ogee_clock
+from tools.atlas import diadem, diadem_clock, lancet, lancet_clock, ogee, ogee_clock, reed, reed_clock
 from tools.atlas import cleat, dory, jib, keel, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
 
@@ -146,8 +146,13 @@ def main():
     screen = ogee_clock.bill(narrow, sieve["amount"])
     print(f"With Ogee: {screen['first9']} + {screen['lower']-screen['first9']}"
           f" = {screen['lower']} ({screen['ms']/1000:.3f} s); west-first >= {screen['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {screen['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat, Diadem, Lancet and Ogee.")
+    channels = reed.check(joined["12-end"], sieve)
+    print("Reed receipts:", channels, flush=True)
+    gate = reed_clock.bill(screen, channels["amount"])
+    print(f"With Reed: {gate['first9']} + {gate['lower']-gate['first9']}"
+          f" = {gate['lower']} ({gate['ms']/1000:.3f} s); west-first >= {gate['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {gate['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat, Diadem, Lancet, Ogee and Reed.")
 
 
 if __name__ == "__main__":

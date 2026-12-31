@@ -1,13 +1,15 @@
 # Celeste 1A 最短原生章节时间：证明工作簿
 
-**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2698…2887** 个计时更新，即 **45.866…49.079 秒**。
+**最优值仍未知。** 在下述游戏与计时前提下，目前把整数候选区间缩到 **2700…2887** 个计时更新，即 **45.900…49.079 秒**。
 
 | 量 | 计时更新 | 秒 | 证据 |
 |---|---:|---:|---|
-| 整章条件下界 | 2698 | 45.866 | [最新推导](book/ogee.md) · [组合定理](lean/Ogee.lean) · [原账](book/prices.md) |
-| 先去 10 而非 10a | **2746** | 46.682 | [先西的条件加强](book/west.md)、[后程合价](book/fret.md)、[低口重切](book/weir.md)、[中段提价](book/chime.md)、[4→5 交接](book/cleat.md)与[末段合价](book/ogee.md)；不能用作一般下界 |
+| 整章条件下界 | 2700 | 45.900 | [最新推导](book/reed.md) · [组合定理](lean/Reed.lean) · [原账](book/prices.md) |
+| 先去 10 而非 10a | **2748** | 46.716 | [先西的条件加强](book/west.md)、[后程合价](book/fret.md)、[低口重切](book/weir.md)、[中段提价](book/chime.md)、[4→5 交接](book/cleat.md)与[末段合价](book/reed.md)；不能用作一般下界 |
 | 既有正式通关上界 | 2887 | 49.079 | [原生计时摘要](data/native-summary.json)，不含录像与按键 |
-| 待排除的更短时长 | 189 | 3.213 | 2698…2886 内有无合法整章通关？ |
+| 待排除的更短时长 | 187 | 3.179 | 2700…2886 内有无合法整章通关？ |
+
+[Reed](book/reed.md) 把 **12→登记** 从 358 提高到 **360**。先查一条更快的路线在各帧必须满足的位置和冲刺阶段，再从同一入口重新算。每次都把“曾经漏过状态”这个标记传到底，不让不同的前史在合并时抵消。可独立检查[删去单个状态的负例](tools/atlas/reed_control.py)。
 
 [Ogee](book/ogee.md) 把 **12→登记** 从 357 提高到 **358**。按过门时间、列和攻击给末房续费。对竖车最后一次上托偏晚、仍带库存的一组，若还能少付一帧，就必须在指定时刻通过 X=3940 的四个脚位之一；单独细查这段，无法再走到下一个必经范围。这是分支内的必要条件，不是整章必经点。
 
@@ -21,7 +23,7 @@
 
 ## 只拿到仓库，从这里开始
 
-**[底账复算](book/replay.md) · [774 项运行记录及异常](book/runs/README.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md) · [穿井的速度与日期](book/sill.md) · [抓跳后的高度债](book/arch.md) · [延迟退款与过门时钟](book/relay.md) · [高板与竖车](book/fret.md) · [6a 的可移动接缝](book/weir.md) · [10a 西井的分档](book/plumb.md) · [10a 终结日与制动](book/span.md) · [11 东首触和过门](book/vault.md) · [7 的短程动力学](book/chime.md) · [9b 的延迟退款](book/shoal.md) · [反求触发帧](book/dory.md) · [双轴回传](book/keel.md) · [从必要观察排除残余候选](book/jib.md) · [墙速时限与过门](book/cleat.md) · [最后三房的资源交接](book/diadem.md) · [两列必要入口](book/lancet.md) · [按入口回传与必经窄口](book/ogee.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
+**[底账复算](book/replay.md) · [774 项运行记录及异常](book/runs/README.md) · [章首两次交接](book/pier.md) · [短入口的攀墙时钟](book/rise.md) · [斜冲速度分带](book/skew.md) · [穿井的速度与日期](book/sill.md) · [抓跳后的高度债](book/arch.md) · [延迟退款与过门时钟](book/relay.md) · [高板与竖车](book/fret.md) · [6a 的可移动接缝](book/weir.md) · [10a 西井的分档](book/plumb.md) · [10a 终结日与制动](book/span.md) · [11 东首触和过门](book/vault.md) · [7 的短程动力学](book/chime.md) · [9b 的延迟退款](book/shoal.md) · [反求触发帧](book/dory.md) · [双轴回传](book/keel.md) · [从必要观察排除残余候选](book/jib.md) · [墙速时限与过门](book/cleat.md) · [最后三房的资源交接](book/diadem.md) · [两列必要入口](book/lancet.md) · [按入口回传与必经窄口](book/ogee.md) · [逐帧必要条件和高台时钟](book/reed.md)** · [对照本机原版地图](book/map.md) · [时钟与源码版本](book/time.md) · [每个数怎么来的](book/sources.md) · [没有证明的前提](book/assumptions.md)
 
 ~~~sh
 python3 replicate.py --plan              # 不运行，只列九段分工
@@ -53,6 +55,8 @@ python3 -m tools.atlas.diadem --loose  # 单独复算放宽入口的反向对照
 python3 -m tools.atlas.lancet --run  # 43 份到达表、11 组终点交接和 1 项对照
 python3 -m tools.atlas.ogee --run    # 32 份到达与窄口检查、7 组终点交接和 3 项对照，另有 1 份越界检查
 python3 -m tools.atlas.ogee_screen   # 刻意封死四个脚位，核对越界报警
+python3 -m tools.atlas.reed --run    # 27 份必要条件核验、33 份收束和 7 组终点交接
+python3 -m tools.atlas.reed_control  # 只删中间一遍时间位 63 的一个编号
 ~~~
 
 未指定 `--lean` 不会调用 Lean。`--all` 可加 `--work` 指定新目录；中断时保留日志，可按[恢复说明](book/replay.md)核实后续算。
@@ -73,6 +77,7 @@ python3 -m tools.atlas.ogee_screen   # 刻意封死四个脚位，核对越界�
 |[12→end · 308](book/fret.md)|[原 305](book/chamber.md) 的 55 个交接节点、86 个基础任务、13 组对照与 110 个短绕行词，另加 Fret 42 项|末次低穿、移动物时序、回落后旧跳和攀入锁的覆盖|
 |[end→登记 · 47](book/crest.md)|17 列、升力到期、全井四项拒绝、一项正对照、加宽攻击及重建|转场状态、存速分组与读数、中断的原生语义|
 |[12→登记 · 356](book/diadem.md)（替代前两行之和）|42 次新求解、7,454 条到达记录、131 个末房入口及单字段对照|末次移动、上切残余权利、低处弹簧与高位折返的时序|
+|[12→登记 · 360](book/reed.md)（替代 358）|允许反复重分组的必要条件、旧冲时钟、首上高板的 46 种请求时间和整章组合|无力通道、板面与重力、供给相位、原核的覆盖和观测对应|
 |[12→登记 · 358](book/ogee.md)（替代 357）|逐列后续价格、过门时限及标志传播，外检与内检共用同一组矩形|最后一跳的宽限、竖车追及条件、存冲跨线高度与回落幅度|
 |[12→登记 · 357](book/lancet.md)（替代 356）|43 张新表、137 个末房入口，含单独的宽松分组对照|全井口延期翻沿、未兑现退款、早到但尚未过门的动作|
 
@@ -84,7 +89,7 @@ python3 -m tools.atlas.ogee_screen   # 刻意封死四个脚位，核对越界�
 
 ## 查一笔费用的证据
 
-先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md)、[Rise](book/rise.md)、[Skew](book/skew.md)、[Sill](book/sill.md)、[Arch](book/arch.md) 和 [Relay](book/relay.md) 把章首的 627 换成 636，用 [Fret](book/fret.md) 把 305 换成 308，再用 [Weir](book/weir.md) 在 6a 延后计费切口，[Span](book/span.md) 与 [Vault](book/vault.md) 替换先东直行价，[Ford](book/ford.md) 和 [Chime](book/chime.md) 重新合并中段，最后用 [Shoal](book/shoal.md)、[Dory](book/dory.md) 与 [Keel](book/keel.md) 加强 9→10a，另按 [Jib](book/jib.md) 和 [Cleat](book/cleat.md) 更新 4→5，用 [Diadem](book/diadem.md)、[Lancet](book/lancet.md) 和 [Ogee](book/ogee.md) 替换最后三房：638 + 320 + (396 + 381) + 212 + 212 + 181 + 358 = 2698。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
+先读 **[原九项逐笔推导](book/sources.md)**，再用 [Pier](book/pier.md)、[Rise](book/rise.md)、[Skew](book/skew.md)、[Sill](book/sill.md)、[Arch](book/arch.md) 和 [Relay](book/relay.md) 把章首的 627 换成 636，用 [Fret](book/fret.md) 把 305 换成 308，再用 [Weir](book/weir.md) 在 6a 延后计费切口，[Span](book/span.md) 与 [Vault](book/vault.md) 替换先东直行价，[Ford](book/ford.md) 和 [Chime](book/chime.md) 重新合并中段，最后用 [Shoal](book/shoal.md)、[Dory](book/dory.md) 与 [Keel](book/keel.md) 加强 9→10a，另按 [Jib](book/jib.md) 和 [Cleat](book/cleat.md) 更新 4→5，用 [Diadem](book/diadem.md)、[Lancet](book/lancet.md)、[Ogee](book/ogee.md) 和 [Reed](book/reed.md) 替换最后三房：638 + 320 + (396 + 381) + 212 + 212 + 181 + 360 = 2700。这个式子展示最便宜的普通分支，不能取代对所有其它门序的覆盖。9→10a 的前提（69、43、12、36、41 和高度表）在[同一页](book/sources.md#trunk)单列。
 
 - [从开口和障碍重建 38 室、180 边及 11 东西分区](book/geometry.md)。[9、9b 的主要时间条件](book/shaft.md)另有从 252 列开始的反向核查。
 - [章首到 5 的 627](book/opening.md)：从第一个起点、末段脚位和上切日期，算到活动车与固定车的两个分支，包含交给 3b 的整批资源。
