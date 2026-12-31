@@ -1,0 +1,2344 @@
+{
+ "cells": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f",
+ "cut": "56fba5ea5bfc0651470e80768d975b36e745abb036193c9985c34bf5d70f9dfe",
+ "bytes": [
+  7400000000,
+  550000000
+ ],
+ "steps": {
+  "roof": {
+   "horizon": 83,
+   "east6": 1430,
+   "roots": 50,
+   "parent": null,
+   "parts": "",
+   "layout": "first",
+   "first": 73,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "a48a0114f36d263b2b54c0339d9c549974e15f8555d830d54cc1f86d7b9373c2",
+     "size": 165552908
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "a47dccc96576f6e6a35a316db6bf4254217ef4fb52f0d75ad6b93add7f977eac",
+     "args": [
+      "cells",
+      "83",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "-"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/roof-source.out",
+      "id": "1049188ec459689e5cdaf7db8f6e340174d5b2a00b5bf3e66e2fc8df5f91d73e"
+     }
+    },
+    "audit": {
+     "code": "e3cf76ef4a1c00bf42748b10950125512a7a6de594a4c949652ce7c33082419a",
+     "args": [
+      "cells",
+      "83",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "-"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/roof-audit.out",
+      "id": "5031cd77059f3c827cd6acbfe629b78ecf964f2e7fd34d12883cf188ef63ddeb"
+     }
+    }
+   }
+  },
+  "surf": {
+   "horizon": 83,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "roof",
+   "parts": "",
+   "layout": "second",
+   "first": 74,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "3861c1181e8bb30736067ece83fd34f88289ebd3f5db11fd118cff2231fbef29",
+     "size": 234264236
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "d15ddb86ccfff78a26bcb2b35adf7d2d787978d301f8e1142a4c6592369bd6de",
+     "args": [
+      "cells",
+      "83",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/surf-source.out",
+      "id": "565800167d13d43581222fc0fb4ad163e7c40cdd562ec9e1499adb7cd7831b76"
+     }
+    },
+    "audit": {
+     "code": "0ae99ede09e0b1c274a2d3c743ed622e2e058adcf90bfdc003bd4cf10a891e96",
+     "args": [
+      "cells",
+      "83",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/surf-audit.out",
+      "id": "4840c0029e0a3654657471263549bb8b487ea42e09d16632412d1e796d8462fd"
+     }
+    }
+   }
+  },
+  "spray": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "surf",
+   "parts": "",
+   "layout": "plain",
+   "first": 76,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "2cceccf82b313a638dd70859c0529610aadaedd8db3e16989effadf0178db3ab",
+     "size": 61499784
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "2dd934c942da143079498eb622f038c2784f2c52645eb001d8f866f4c01e2c76",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/spray-source.out",
+      "id": "f2954df5ffcf4b844567488c5c9d8e7b0b81c863611dd8dbea4a7c17e1352496"
+     }
+    },
+    "audit": {
+     "code": "6e476f0dda06fb1bbd40dbc1ef6a91a30689c85ee5395a1765b32787dfc39ff0",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/spray-audit.out",
+      "id": "d5e0db724dda114456090ab5b9d4d78a1c38ea02cc220653158275470a53a7d5"
+     }
+    }
+   }
+  },
+  "r2": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "spray",
+   "parts": "a36:41 v42:55 x56:75",
+   "layout": "plain",
+   "first": 78,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "b002316b49db3b1b23fab25f2873d00106be933a7670e698cad195e89bee4701",
+     "size": 8641224
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "0c78fac92ef5ed0b72c71c9fe5f1ecc32a812ff14685ddf26174aa2da8e6e1b5",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/r2-source.out",
+      "id": "7a77258e51157f440fca3eee74954a10a8ace44f5395f6b50b4bdf176b81e133"
+     }
+    },
+    "audit": {
+     "code": "2378dea8a8537280dabb02b0f8c2cdef22ef3ce6453e0d4352ddb8a4e14d5ae4",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r2-audit.out",
+      "id": "03b11b88cf401632c35d3f7dc70a339ab69c9044ca031295f2db5098322c8c76"
+     }
+    }
+   }
+  },
+  "r3": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r2",
+   "parts": "p22:39 v40:54 x55:74",
+   "layout": "plain",
+   "first": 78,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "fabd45017f7a0012c18ccbd291a7383484ad0303f9e124108b4ec59fafe2c6ed",
+     "size": 6024744
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "8a24258dfda9e4d287922a9c5cab9e7c14035dd53edeaf1cd5e93dbacf4a6bfe",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/r3-source.out",
+      "id": "ad5b2a1a71569a5c669c217f40e2ce3ed6769229b0a01b102f4db6b057d345da"
+     }
+    },
+    "audit": {
+     "code": "a80a2055dab2ba746b136bc11b974a1d1632ca83d16f218a783a77f05bba6f34",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r3-audit.out",
+      "id": "0a701228ca800ae8e321a33a15dd49a3c2fa6813d67bab389eee8d4d607f2867"
+     }
+    }
+   }
+  },
+  "r4": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r3",
+   "parts": "t10:27 a28:46 p47:64 v65:75",
+   "layout": "plain",
+   "first": 78,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "bfedaf1704169b177faec1b25ea54a373585089e6a8a3ccbc721c8af073cb96e",
+     "size": 2857768
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "347854072501b9a3b0c0ef01e7cdf6fb0138842ec6d87c9fcd5bb7f62ffd2d2f",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/r4-source.out",
+      "id": "b0766bcd93179c4f108362401e701ca07e1eb7d681b7f35d6a62918a1eb6e387"
+     }
+    },
+    "audit": {
+     "code": "6972a63c547ba543c9b31484add8e4b258d693f6b436da974f92c90ea88961b7",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r4-audit.out",
+      "id": "a87b2c1b5b83bf232ca6cab93bc6e6c1bc190789c61e7c3873f50761301b2454"
+     }
+    }
+   }
+  },
+  "r5": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r4",
+   "parts": "f22:42 v44:48 x50:61 a62:72",
+   "layout": "plain",
+   "first": 78,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "b3ef4a233aa00e58c49189edd056743dc1934ccffc720a6f47c6c6df8f13b91d",
+     "size": 2685640
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "6656b04659caa6c5894d3679a8325799963ce349bcf7d5f331c7d55c42553884",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/r5-source.out",
+      "id": "8c36d4a8b54d16d98998d260c8b3d6189449b6b05fa9488ea5109fa1b2468d5e"
+     }
+    },
+    "audit": {
+     "code": "5e734da1228c8b2612ed802cfff636c8f84ff88163247f0cc540f850f9296478",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r5-audit.out",
+      "id": "67087fd81ef612cada9b9811d8d4a4c964ba0cb1faf4609197272a7c522015a2"
+     }
+    }
+   }
+  },
+  "r6": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r5",
+   "parts": "v13:36 l38:47 a48:66",
+   "layout": "plain",
+   "first": 79,
+   "live": 50,
+   "outputs": {
+    "bank": {
+     "id": "d5625897a84f9fece128f3367ec211f2bde238361fdef26efcfd571e0c058695",
+     "size": 2323048
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "b15c591bf3c8527934fabd78b822f1881af0388023d8ac0a3321f1a77ca2a6e1",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/r6-source.out",
+      "id": "17e47da6346edbc5d0e82381f30157247dd3899a5fcb200ae88b55bef5735714"
+     }
+    },
+    "audit": {
+     "code": "5f0c51f2e04a1fe18af800356b3c30a9c5c5eb81573bf6778c1b9a5d906c6a64",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r6-audit.out",
+      "id": "8e9c80b0b7545a62737bf658d491032348aed6a76da0dfcc5e404d0e47c98713"
+     }
+    }
+   }
+  },
+  "r7": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r6",
+   "parts": "v6:18 x19:32 v34:50 f51:66",
+   "layout": "plain",
+   "first": 79,
+   "live": 48,
+   "outputs": {
+    "bank": {
+     "id": "b5c3ddf344254bf58d23f0e6bb021cb07f3c29f567c78ac024c9ad15fede9e11",
+     "size": 2341832
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "9cdb3a0f9771114916d00ca9505b4a1ac44ce1350535d3573c18267ecaafb9ba",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/r7-source.out",
+      "id": "04a00044acb83a17d62b0e512d69f60a181c4ab5806f0829e199ce685cda94c2"
+     }
+    },
+    "audit": {
+     "code": "a238674e3d0b91f1cac7a0841dba8652f79c2fdf19033a7ca4ec820d7c481064",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r7-audit.out",
+      "id": "06074d4389a132ff8254f47537356671c3d2e5bf89c8d84708962c586a0ac9e3"
+     }
+    }
+   }
+  },
+  "r8": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r7",
+   "parts": "a10:27 p29:48 t50:63 f64:74",
+   "layout": "normal",
+   "first": 79,
+   "live": 48,
+   "outputs": {
+    "bank": {
+     "id": "c033695620eca534a97cbab1d6e71793ff3918bcfdea01be0b6a52f2a6e6a1de",
+     "size": 2041416
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "a4d4dde16641e630d9bf63ed790a8c713bb2b7ab93536ce315cfeebb78b36c44",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r8-source.out",
+      "id": "4fff265453bb1b43f682729bcc5ad4db85ffd5f7b29e1387b7dfc0b0c81f7eee"
+     }
+    },
+    "audit": {
+     "code": "82b3a7b811c79cff4dfb9be86327cbdf6397faac5eca083876f43bd4a8202d19",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r8-audit.out",
+      "id": "b996a943003ea7c5412323a15c9a36684a2d8973d88af847041b1f1f00649a2b"
+     }
+    }
+   }
+  },
+  "r9": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r8",
+   "parts": "f4:23 t25:32 p33:42 l43:60 x61:74",
+   "layout": "normal",
+   "first": 79,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "f874f23b43e4f6c245a90d01744e58cb43a447d02818682bcf4352e4efbce0c3",
+     "size": 1443336
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "081bdd4500e4383fb99e13dc3798ead6836536fb1390b3f58afe9f629b7ca1fd",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r9-source.out",
+      "id": "354039ce88dd728ba86a2c3f681616a0d9a2777090cf8bb670491c63524e72aa"
+     }
+    },
+    "audit": {
+     "code": "de7572fb700478d071e4347ba3168066418d54560dcf1c19df01a8dba5825706",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r9-audit.out",
+      "id": "efbc63b4059f1519f2a62242037e0a35690c55ab9f118dc907ceada0e24a6695"
+     }
+    }
+   }
+  },
+  "r10": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r9",
+   "parts": "x3:17 f18:32 v33:46 t47:55 p56:69",
+   "layout": "normal",
+   "first": 79,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "776c6d741587c5edf30d635db448040a049af74197fda9b355bef6123df5821b",
+     "size": 1426440
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "edbb906f16b7dcce7d0e57742c106e99386b85396c6737888fb61cce2f2fde9f",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r10-source.out",
+      "id": "3abc7b0b4c19a29528b701a3b1760e55527b638ea983e18a1f6606012d5dda0b"
+     }
+    },
+    "audit": {
+     "code": "55daf1ffee3b6065c14eae5aadf37b00097bda085701017d9a079f46376408c1",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r10-audit.out",
+      "id": "a5fe6092a44f2895a5b89f508d5179e3d16fd829b7043564ab91d413bd77656f"
+     }
+    }
+   }
+  },
+  "r11": {
+   "horizon": 82,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r10",
+   "parts": "f2:16 t17:39 x40:52 l53:67",
+   "layout": "normal",
+   "first": 79,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "6115b60938c507ea13f3580c3d712b912b496b5a562028d7745ad6257a0540df",
+     "size": 1384104
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "55e81d1c2d2bcb170549f3377bf742393842195f8e8f86d304dd0ed2c1e196cd",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r11-source.out",
+      "id": "29cdc469daa8d5bae7f17060663ea79140dd734d0e16bfc9dce34e61b06a06e1"
+     }
+    },
+    "audit": {
+     "code": "21261875762799325e52dc50febfab38bd722664b770e5450eb4a880a747d5d6",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/r11-audit.out",
+      "id": "cf5b0617ee4bf254e88ac7f0501cb82a3d1fecd15187b81ec4502838dd4c45eb"
+     }
+    }
+   }
+  },
+  "a0": {
+   "horizon": 82,
+   "east6": 1294,
+   "roots": 50,
+   "parent": "r11",
+   "parts": "f1:12 t13:25 p32:43 x44:57 v59:69",
+   "layout": "normal",
+   "first": 80,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "7cfd4a0531d27b69e958540ba95e3db55a80493cab005a45624d0b0acbbe1b6e",
+     "size": 645800
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "4f63df42f373f41a63fe251574f9836062b40da524737b4451f3fe2bf43c741e",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a0-source.out",
+      "id": "842e45c1064231061262fc74d024ad8ce8c23296b31e46fca8562d5bf8412e90"
+     }
+    },
+    "audit": {
+     "code": "9b509a70035ed66b7dc53f4096e2705b4c672b052e50191f53d0116522c95706",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a0-audit.out",
+      "id": "c930a683fe0fdf463ce7da0dae9151b654add2d28193ed8c19773555255ecb15"
+     }
+    }
+   }
+  },
+  "a1": {
+   "horizon": 82,
+   "east6": 1294,
+   "roots": 50,
+   "parent": "a0",
+   "parts": "x4:17 f18:32 v33:46 t47:55 p56:69",
+   "layout": "normal",
+   "first": 81,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "8d1fc77e928e29e407ea7994c0de7048c5daf204f51712252d90f4a0d9fa061e",
+     "size": 435784
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "6d9745e0329c2f2f92f335e2c7cc50ad210943ab42f44301de27bf1120ce5241",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a1-source.out",
+      "id": "263700f726e30749c50d2a80e3aeae413d0696a8ce27e0f560b3f651c1a4b027"
+     }
+    },
+    "audit": {
+     "code": "36b1eb2c36702440122636014ddf9d12d169d53d8d719493c644977736a5f84a",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a1-audit.out",
+      "id": "ff33a04592c5b60cbc00ef050ef2b30673eafad2c75b4d35fc6f83f8c988bd38"
+     }
+    }
+   }
+  },
+  "a2": {
+   "horizon": 81,
+   "east6": 1294,
+   "roots": 50,
+   "parent": "a1",
+   "parts": "t4:17 l19:28 p30:44 v46:64",
+   "layout": "normal",
+   "first": 81,
+   "live": 18,
+   "outputs": {
+    "bank": {
+     "id": "7b5e94cbebec5cbc0670b3bbdc0de73dda8e10e351e42dde2edcccbf280f9692",
+     "size": 94276
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "7df9730473df230997978d96ff7ab92b8963ccec45fb39d71ff9207952ffab4e",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a2-source.out",
+      "id": "d0e95de140cdd72311421590b8c7fd05e5f9caea5e2e3f6829d3d168536fd3e8"
+     }
+    },
+    "audit": {
+     "code": "dfcf013e1d72f37557155f199fe55099c8313ac9fcd6f112e7b4aac5040ed96b",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a2-audit.out",
+      "id": "f28df82310bcee4ffef217965dd7d0bf11a18924240316fb6686e6d33ef2cb92"
+     }
+    }
+   }
+  },
+  "a3": {
+   "horizon": 81,
+   "east6": 1294,
+   "roots": 50,
+   "parent": "a2",
+   "parts": "x3:18 f19:31 a32:46 v47:61 p62:70",
+   "layout": "normal",
+   "first": 81,
+   "live": 4,
+   "outputs": {
+    "bank": {
+     "id": "3b6f8117ebd18a456a05dc234a77aadd62c3ed832ae577bd56ecddef5f86a890",
+     "size": 34372
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "5584b5994b6fdcee42a47c89b9276ebe5d97e4826e7c68a862bd922a37ad0d63",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a3-source.out",
+      "id": "a56d3402649a34e39bb6b64c46403e88aaf1db7c7d999170825c7cd2aeba7f64"
+     }
+    },
+    "audit": {
+     "code": "fe23ea1da9110566fc0e0ea2b5e49fa0dfbb41acf2cfdff7699f962b704a4f3d",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/a3-audit.out",
+      "id": "9e821d7bfffe6e4119da8d597623c25c2de1c74dc9fadad65f2dd680bdb4a1fe"
+     }
+    }
+   }
+  },
+  "v0": {
+   "horizon": 81,
+   "east6": 1336,
+   "roots": 50,
+   "parent": "r11",
+   "parts": "f1:12 t13:25 p32:43 x44:57 v59:69",
+   "layout": "normal",
+   "first": 80,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "346e00da6d5bcac372c8046c2e79c3bf0e6c58903a90e697ed9805ca623cb5e0",
+     "size": 537732
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "5645c605d53f687e5d2ab9886d170fd8f766933d4fa5cff594799a9d9f24ac82",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/v0-source.out",
+      "id": "a5919f774a33c539c09ea93afc9860a0645ae687ae4f14a11c20e8e44358778e"
+     }
+    },
+    "audit": {
+     "code": "bf82b63b9ed816d383aef48da862445df92fd5084de8d420df19e88ad3da5259",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/v0-audit.out",
+      "id": "c487ee0b700be5984dfdee1d56135fe14d0109bef446503ce37bc9f8eabb21ba"
+     }
+    }
+   }
+  },
+  "v1": {
+   "horizon": 81,
+   "east6": 1336,
+   "roots": 50,
+   "parent": "v0",
+   "parts": "x4:17 f18:32 v33:46 t47:55 p56:69",
+   "layout": "normal",
+   "first": 81,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "e96386008d79ed6cacc051965350912832d66653e846f78e9f341e195b0730bc",
+     "size": 263844
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "059f70d7269ab950e4cf8bd8a1b12c66147c1a5be8ca76ccbf1965d695158115",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/v1-source.out",
+      "id": "d6488b5618946a211846ec0037c1d92444d7457aa55670e3f11528f7dab47a8f"
+     }
+    },
+    "audit": {
+     "code": "4c25f218b5764f84be7f8fcd42168d9c9cd5af32cfffb4588514806e9d469360",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/v1-audit.out",
+      "id": "59bdd466f005e76794be43b047c28f91c3093be43b91ebd59c5113122a055a10"
+     }
+    }
+   }
+  },
+  "v2": {
+   "horizon": 80,
+   "east6": 1336,
+   "roots": 50,
+   "parent": "v1",
+   "parts": "t4:17 l19:28 p30:44 v46:64",
+   "layout": "normal",
+   "first": 81,
+   "live": 0,
+   "outputs": {
+    "bank": {
+     "id": "7b6436b0c98f62380866d9432c2af0ee08ce16a171bda6951aecd95ee1307d61",
+     "size": 320
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "0bb975d872b47640b41b3f78eddefd841a77d7c1e5f78894ba14a8dddebf732a",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/v2-source.out",
+      "id": "e5d2b2aa2825aa95c3e74133f4e17b49b4e746692661bea9026758a4fbefa283"
+     }
+    },
+    "audit": {
+     "code": "572aafb8f9e8db7914d5e4983feffbbb38a3d426382415d72843a47119613451",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/v2-audit.out",
+      "id": "1a0a2b3fe7446858e698f70ba2fb31c89758196dde442c50ca490daaf29f0dbf"
+     }
+    }
+   }
+  },
+  "cv1": {
+   "horizon": 79,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "r11",
+   "parts": "x4:17 f18:32 v33:46 t47:55 p56:69",
+   "layout": "normal",
+   "first": 79,
+   "live": 4,
+   "outputs": {
+    "bank": {
+     "id": "66f5e3411098f98b0f2717c216cf3fca64399cf8319e666d5328cafb674c2c21",
+     "size": 141596
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "df46a3d5880c38d417c827cb06671673b7d7d083fdea489702758d882342e2f4",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv1-source.out",
+      "id": "b9a21372b83de66aacc32e25f656b8e920843ed2e688b168275747eedb4639ba"
+     }
+    },
+    "audit": {
+     "code": "7d2d7b615ba31add2572d2f239c73e45df58cb44a01ef79254741650b4802cd4",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv1-audit.out",
+      "id": "7ef44100d97efd1b720b0315e8f2d16acd541cb3980ac8d40644d97fccd6855e"
+     }
+    }
+   }
+  },
+  "cv2": {
+   "horizon": 79,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "cv1",
+   "parts": "f2:16 t17:39 x40:52 l53:67",
+   "layout": "normal",
+   "first": 79,
+   "live": 4,
+   "outputs": {
+    "bank": {
+     "id": "7c665014db97059c119ed4eadd10220584e483099b578b1d3197140d3ca0946c",
+     "size": 112476
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "55e81d1c2d2bcb170549f3377bf742393842195f8e8f86d304dd0ed2c1e196cd",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv2-source.out",
+      "id": "e62f7bb51fc7785bb7a9f8c4d7f64650c45ead4d59597d35ab9984ec0903bb40"
+     }
+    },
+    "audit": {
+     "code": "21261875762799325e52dc50febfab38bd722664b770e5450eb4a880a747d5d6",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv2-audit.out",
+      "id": "17f007b39c4cec0e22664c2ffbef63d4bb0919ceffe3234633f80287438e2d02"
+     }
+    }
+   }
+  },
+  "cv3": {
+   "horizon": 79,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "cv2",
+   "parts": "f4:23 t25:32 p33:42 l43:60 x61:74",
+   "layout": "normal",
+   "first": 79,
+   "live": 3,
+   "outputs": {
+    "bank": {
+     "id": "d75ea41571c38196f3a2b40953c17e8124de935323d42a07e901cb4bc00cc1ea",
+     "size": 20572
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "081bdd4500e4383fb99e13dc3798ead6836536fb1390b3f58afe9f629b7ca1fd",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv3-source.out",
+      "id": "af1767ccbafc0997fef2f444e866f45164f9cefefff36db2f491ad04aa353cbc"
+     }
+    },
+    "audit": {
+     "code": "de7572fb700478d071e4347ba3168066418d54560dcf1c19df01a8dba5825706",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv3-audit.out",
+      "id": "a86aaf8bd6982938a443ed9b93b34925c9ff676bea501e4dce3482e674b10e4a"
+     }
+    }
+   }
+  },
+  "cv4": {
+   "horizon": 79,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "cv3",
+   "parts": "x4:17 f18:32 v33:46 t47:55 p56:69",
+   "layout": "normal",
+   "first": 79,
+   "live": 3,
+   "outputs": {
+    "bank": {
+     "id": "351ceb3cf441aab90e1e5e3838765d2d2ada7e7b9264aeb7834a1267686f5d57",
+     "size": 15740
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "df46a3d5880c38d417c827cb06671673b7d7d083fdea489702758d882342e2f4",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv4-source.out",
+      "id": "fabe10801b41ec26e601aca7c2aae9b78ec9631656c6dcf8a95f9d26350f9b3f"
+     }
+    },
+    "audit": {
+     "code": "7d2d7b615ba31add2572d2f239c73e45df58cb44a01ef79254741650b4802cd4",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv4-audit.out",
+      "id": "241000859464c6b443d5a5b311f273951e5ef012c74e55fdf9aceceedc535247"
+     }
+    }
+   }
+  },
+  "cv5": {
+   "horizon": 79,
+   "east6": 1430,
+   "roots": 50,
+   "parent": "cv4",
+   "parts": "f2:16 t17:39 x40:52 l53:67",
+   "layout": "normal",
+   "first": 79,
+   "live": 2,
+   "outputs": {
+    "bank": {
+     "id": "844309fc595c9bbb209af26affb891a9b3a0c9f0b39ac454eb10d4448a2e68b1",
+     "size": 13276
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "55e81d1c2d2bcb170549f3377bf742393842195f8e8f86d304dd0ed2c1e196cd",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv5-source.out",
+      "id": "da96bab339532e40b3eb664a60deec564e2bfa8e7bba7a103a8cf8b4f08b5e4e"
+     }
+    },
+    "audit": {
+     "code": "21261875762799325e52dc50febfab38bd722664b770e5450eb4a880a747d5d6",
+     "args": [
+      "cells",
+      "79",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/cv5-audit.out",
+      "id": "a5d0fa28b7fa3197ca5bbe22647d81d70a18f5ec8b5bb32cfe1b2468ede029bc"
+     }
+    }
+   }
+  },
+  "z1": {
+   "horizon": 75,
+   "east6": 2640,
+   "roots": 75,
+   "parent": "g75",
+   "parts": "",
+   "layout": "normal",
+   "first": 74,
+   "live": 75,
+   "outputs": {
+    "bank": {
+     "id": "587a9af2f3aaafe69f29ecf073b15f96aa498c7186b5cdb87b0b4bc653488a25",
+     "size": 21820972
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "5f585f98b5bd0c6fa8b8207bd39a92d8d7a227969bef72180457f940c7fcebe7",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "cut",
+      "-"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z1-source.out",
+      "id": "2d0ff16910a96ef917128a2726f5d76ae361454cc8b35e0ff53bda73bb175675"
+     }
+    },
+    "audit": {
+     "code": "2d7e12fba306f10c055b3598775f519a90a3f32b2534627627f615d799b8e473",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "cut",
+      "-"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z1-audit.out",
+      "id": "0ba74c9f678b8602343b60f89322448e39d43de467a4bde490c7808989a7c816"
+     }
+    }
+   }
+  },
+  "z2": {
+   "horizon": 75,
+   "east6": 2640,
+   "roots": 75,
+   "parent": "z1",
+   "parts": "v32:49 p50:62",
+   "layout": "plain",
+   "first": 75,
+   "live": 30,
+   "outputs": {
+    "bank": {
+     "id": "42ba5e5da276fefaa080311b86c996074625addac408d8b9535b64c5f7528c96",
+     "size": 3287820
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "565384a5b19a297cd92be6d52b41a59b4f0a0e0600b8c51ad58362d05f9f1af3",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/z2-source.out",
+      "id": "f289b778d757dbd7060e086d7cd5e73c58639ea3a777ddd0c85c34b86ddd573b"
+     }
+    },
+    "audit": {
+     "code": "e00f23e296062bac4866ccaf687632b9e9793439502fcbd78722509ca7516f44",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z2-audit.out",
+      "id": "87420365217cab3682b78382f1383747270422a5f561a8d987f46764dfe95d64"
+     }
+    }
+   }
+  },
+  "z3": {
+   "horizon": 75,
+   "east6": 2640,
+   "roots": 75,
+   "parent": "z2",
+   "parts": "f1:12 t13:25 p32:43 x44:57 v59:69",
+   "layout": "plain",
+   "first": 75,
+   "live": 21,
+   "outputs": {
+    "bank": {
+     "id": "b789c27dc2ffda90fca90322716839eeb880350f69c568ea0deaf4f730d517b7",
+     "size": 2745452
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "98e59345531a52e195832261ca1621ef46aac6c2a999c85b086a6a3b156cbd16",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/z3-source.out",
+      "id": "117ec125bca5c20b9940672fb723db5e95a80e25643d92e5f5ceb300886fa9f9"
+     }
+    },
+    "audit": {
+     "code": "4e8c29c1f3d1ddf7098dda3b37c41422ea3fb6c58016ddf1337a13ddc8cee097",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z3-audit.out",
+      "id": "c6df0d5a69d769d013e186da29e64c133326fa3357df03d68c0b33c36be5842b"
+     }
+    }
+   }
+  },
+  "z5": {
+   "horizon": 75,
+   "east6": 2640,
+   "roots": 75,
+   "parent": "z3",
+   "parts": "p6:12 v14:23 x28:36 f38:58 t60:69",
+   "layout": "plain",
+   "first": 75,
+   "live": 21,
+   "outputs": {
+    "bank": {
+     "id": "857ab11bac64458a22ead20266f6faecfe8c90290e47d47ca7db5b7b0e9a8b84",
+     "size": 2058892
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "abe30da60d01ff22516e2719c8cba6f34459bc250b772269ace0b99f7f9cf329",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/z5-source.out",
+      "id": "fe95e7f5fb36b34d534adc7755234dc8602c11fcebdad9360bcdbd6d2fe6ca6e"
+     }
+    },
+    "audit": {
+     "code": "31b03d1609160d3d3ad9ef7db6ff2d58abe4503fc59313d27f2208d5550dd96c",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z5-audit.out",
+      "id": "363596248df5a9abb527671ed2960b41fd1d3fef39971ffc3ed13313c25d0d2e"
+     }
+    }
+   }
+  },
+  "z6": {
+   "horizon": 75,
+   "east6": 2640,
+   "roots": 75,
+   "parent": "z5",
+   "parts": "t4:17 l19:28 p30:44 v46:64",
+   "layout": "plain",
+   "first": 75,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "b67a48482f450ed9e5ff417f7c4ab30a2f7c25474d7c93e86692656f6e52246e",
+     "size": 319084
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "69d73acbfdeef35e9c223ded7440d3bb73dc408e30cdafc75f33dc3d7a3fb0bd",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/z6-source.out",
+      "id": "6c474501647c7bb23e19894578118524ee19c431efac7bd534d414eafd9d9e45"
+     }
+    },
+    "audit": {
+     "code": "749a12961781fbfc4dc2fa5b96433f0cb1ef4f3cf045c01bc6fed2855331b147",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z6-audit.out",
+      "id": "63c66c9eec36d05ef52c5664905a565a739d0725d0b55241de014e60b9f6d049"
+     }
+    }
+   }
+  },
+  "z7": {
+   "horizon": 75,
+   "east6": 2640,
+   "roots": 75,
+   "parent": "z6",
+   "parts": "a5:23 f29:38 v39:51 x53:61",
+   "layout": "plain",
+   "first": 75,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "b928605f76bf9e9a1fac5e027183e98d24f65a83b4b16d1b492b078ceef639e5",
+     "size": 139916
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "cd44b9eecb33f32c521a372b0c18d02cc03c9d6e2ed897aa2ef2aef5f5b550b7",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/z7-source.out",
+      "id": "d11ad0ce6f507441b07ea0cba2144cbbd08fbbc1f9d255fa4958c09ef2414f33"
+     }
+    },
+    "audit": {
+     "code": "e873393348f0bb7a29766095dd1755c59ecb32a9941d76ba1995d5355bbe33e9",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z7-audit.out",
+      "id": "9085369dc2267fdd674bea33b4901933485d69ca015b597fe377c0830d83e67b"
+     }
+    }
+   }
+  },
+  "z8": {
+   "horizon": 75,
+   "east6": 2640,
+   "roots": 75,
+   "parent": "z7",
+   "parts": "f1:12 t13:25 p32:43 x44:57 v59:69",
+   "layout": "plain",
+   "first": 76,
+   "live": 0,
+   "outputs": {
+    "bank": {
+     "id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+     "size": 300
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "98e59345531a52e195832261ca1621ef46aac6c2a999c85b086a6a3b156cbd16",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/jib/z8-source.out",
+      "id": "53c391bd3eaddaf0f02f9e9bc229e4970548e980c9e9981efed7d0e31209d31b"
+     }
+    },
+    "audit": {
+     "code": "4e8c29c1f3d1ddf7098dda3b37c41422ea3fb6c58016ddf1337a13ddc8cee097",
+     "args": [
+      "cells",
+      "75",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/jib/z8-audit.out",
+      "id": "1c910316e83612fdd672ece8f7b27ab3b87251d06b0f825a50f8f7e17ab0fe4c"
+     }
+    }
+   }
+  }
+ }
+}

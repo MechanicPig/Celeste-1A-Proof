@@ -1,6 +1,6 @@
 # 2671 的每一笔：从分段费用往回查
 
-> 此处列冻结底账。最新价还需[首两室配对](pier.md)、[短入口重计](rise.md)、[整段斜冲速度的分带](skew.md)、[上井日期与墙速](sill.md)、[最早交接的脚位和速度](arch.md)及[按日期排除过晚的退款](relay.md)，没有把新条件倒推到旧的宽入口。另按[竖车供给和高板返回](fret.md)在 12a 重新计价。[Weir](weir.md) 沿用原低口首次穿越的两种时钟，但将交给中段的实际起点换成 K′。10a 先用 [Plumb](plumb.md) 的局部界，再用 [Span](span.md) 排除连续通行 ≤171，重算末段的七类。[Vault](vault.md) 另把 11 东的普通直行价换为 181。以 [Ford](ford.md) 的门序分类和 [Chime](chime.md) 的 92 读替代 7 的 90，一般中段≥777。最后按 [Shoal](shoal.md)、[Dory](dory.md) 与 [Keel](keel.md) 将首次先东直达两门的 209 更新为 212；不反写本页的旧公式。
+> 此处列冻结底账。最新价还需[首两室配对](pier.md)、[短入口重计](rise.md)、[整段斜冲速度的分带](skew.md)、[上井日期与墙速](sill.md)、[最早交接的脚位和速度](arch.md)及[按日期排除过晚的退款](relay.md)，没有把新条件倒推到旧的宽入口。另按[竖车供给和高板返回](fret.md)在 12a 重新计价。[Weir](weir.md) 沿用原低口首次穿越的两种时钟，但将交给中段的实际起点换成 K′。10a 先用 [Plumb](plumb.md) 的局部界，再用 [Span](span.md) 排除连续通行 ≤171，重算末段的七类。[Vault](vault.md) 另把 11 东的普通直行价换为 181。以 [Ford](ford.md) 的门序分类和 [Chime](chime.md) 的 92 读替代 7 的 90，一般中段≥777。最后按 [Shoal](shoal.md)、[Dory](dory.md) 与 [Keel](keel.md) 将首次先东直达两门的 209 更新为 212。[Jib](jib.md) 另以 237 替换 4→5 的 236，不反写本页的旧公式。
 
 [整章和分支表](prices.md) · [原版规则与未决前件](assumptions.md) · [实际可执行范围](replication.md) · [研究索引](../derivations/README.md)
 
