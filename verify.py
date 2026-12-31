@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import diadem, diadem_clock, lancet, lancet_clock
+from tools.atlas import diadem, diadem_clock, lancet, lancet_clock, ogee, ogee_clock
 from tools.atlas import cleat, dory, jib, keel, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
 
@@ -141,8 +141,13 @@ def main():
     narrow = lancet_clock.bill(result, signature["amount"])
     print(f"With Lancet: {narrow['first9']} + {narrow['lower']-narrow['first9']}"
           f" = {narrow['lower']} ({narrow['ms']/1000:.3f} s); west-first >= {narrow['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {narrow['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat, Diadem and Lancet.")
+    sieve = ogee.check(joined["12-end"], signature)
+    print("Ogee receipts:", sieve, flush=True)
+    screen = ogee_clock.bill(narrow, sieve["amount"])
+    print(f"With Ogee: {screen['first9']} + {screen['lower']-screen['first9']}"
+          f" = {screen['lower']} ({screen['ms']/1000:.3f} s); west-first >= {screen['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {screen['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat, Diadem, Lancet and Ogee.")
 
 
 if __name__ == "__main__":
