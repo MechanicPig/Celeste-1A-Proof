@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import dory, jib, keel, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
+from tools.atlas import cleat, dory, jib, keel, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
 
 def main():
@@ -125,8 +125,13 @@ def main():
     joint = jib.bill(joined9, apertures[-1])
     print(f"With Jib: {joint['first9']} + {joint['lower']-joint['first9']}"
           f" = {joint['lower']} ({joint['ms']/1000:.3f} s); west-first >= {joint['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {joint['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel and Jib.")
+    deposit = cleat.check()
+    print("Cleat receipts:", deposit, flush=True)
+    tighter = cleat.bill(joint, deposit[-1])
+    print(f"With Cleat: {tighter['first9']} + {tighter['lower']-tighter['first9']}"
+          f" = {tighter['lower']} ({tighter['ms']/1000:.3f} s); west-first >= {tighter['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {tighter['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib and Cleat.")
 
 
 if __name__ == "__main__":

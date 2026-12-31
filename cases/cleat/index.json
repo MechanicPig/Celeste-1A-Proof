@@ -1,0 +1,1210 @@
+{
+ "cells": "4434667828ec753cba177ad9a8201fe3a7badf6ae1b5a3da53fd017f6de8617f",
+ "jib": "d934f4ccbe2435bc3d136908454d8a00f43ccd202b63a9d24199c48f169c6776",
+ "bytes": [
+  7400000000,
+  550000000
+ ],
+ "steps": {
+  "gasA": {
+   "horizon": 82,
+   "east6": 1294,
+   "model": "escrow",
+   "roots": 50,
+   "parent": "a1",
+   "parts": "x3:18 f19:31 a32:46 v47:61 p62:70",
+   "layout": "plain",
+   "first": 82,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "f6f97ca0e936e10ab0ad33e7a0e50a3d579062ed9bc1525c52057d3b8962182d",
+     "size": 322152
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "b344122744ca9d5e0131037053345daf11b16ff4f660cabdac37286d17330abb",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/gasA-source.out",
+      "id": "c9bdc04dbc7bab1a2b29addf41d548e6ab6c33e1bdc3f7d89a04efe0e529d1a4"
+     }
+    },
+    "audit": {
+     "code": "68edb3c8d5e1330cae4507634d9e29c88f7f23810bd2aab9318acec77ca72357",
+     "args": [
+      "cells",
+      "82",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/gasA-audit.out",
+      "id": "0ebd9bcd1f0f943dc405685744b14d0904104fc4251bdd0fb646797f9d2c23c6"
+     }
+    }
+   }
+  },
+  "gasB": {
+   "horizon": 81,
+   "east6": 1336,
+   "model": "escrow",
+   "roots": 50,
+   "parent": "v1",
+   "parts": "v4:21 x23:34 p39:50 f51:69",
+   "layout": "plain",
+   "first": 81,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "8ffaa546afd31327e25162f4ca60dc088e5657ce6d3251cebf2056624cd65fa6",
+     "size": 200484
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "aeadf601cb106df5f820ef5ef9b440f047387d83123278f4420935c1416bcc4f",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/gasB-source.out",
+      "id": "8fa983e81c20c76f469a2cd6fb4dd22225a0fdd58724c89305a525fb0747cb09"
+     }
+    },
+    "audit": {
+     "code": "c03b8f8ea42082a6d4666927ab3fd5e199b877939c5c6a8524a87781f5e09c03",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/gasB-audit.out",
+      "id": "204b3adbe9085638932e38399fef49cf0740e8a9c8a8f229724a48a2f7298009"
+     }
+    }
+   }
+  },
+  "gasB2": {
+   "horizon": 81,
+   "east6": 1336,
+   "model": "escrow",
+   "roots": 50,
+   "parent": "gasB",
+   "parts": "x3:18 f19:31 a32:46 v47:61 p62:70",
+   "layout": "plain",
+   "first": 82,
+   "live": 0,
+   "outputs": {
+    "bank": {
+     "id": "7119f314d3837dac54bf984118de657f6f1e6dfd2a2b2a20510454f762dddf11",
+     "size": 324
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "6904ecb0ab7af506d4b3c754ddb72c84623643afd4f654805d6b6b4a385bc71a",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/gasB2-source.out",
+      "id": "fc346b30b2c66c6b2b10e7d0f7c68a24663a6325478ead104ceaff0c8f742aba"
+     }
+    },
+    "audit": {
+     "code": "3754baa834e6d55aeb8ad58ea783b4aec4d410e60f6b248d9a6a7103fd2f279c",
+     "args": [
+      "cells",
+      "81",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/gasB2-audit.out",
+      "id": "25c5d3a4a220716de4bf6eae4bdfe43bfdd43db6848561554dc7cf5b3ac8bfe7"
+     }
+    }
+   }
+  },
+  "gasC": {
+   "horizon": 80,
+   "east6": 1416,
+   "model": "escrow",
+   "roots": 50,
+   "parent": "r11",
+   "parts": "f4:23 t25:32 p33:42 l43:60 x61:74",
+   "layout": "plain",
+   "first": 80,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "cd6890c3845a129bed35d5d56923baf3931342e54ea5e733dc5553b2e3044bb8",
+     "size": 734752
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "1be423025fc99575b45c19e31aa7743fc9ce11a869c27f118162d7f32063fbc2",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/gasC-source.out",
+      "id": "2ad8a4f27690436dfa47c801d21082a001d0290c7428f583cac555c3ec92251c"
+     }
+    },
+    "audit": {
+     "code": "38bac82a4880ba0fff0426253d7d4cfea6402f596710160fffdc928f6807b61c",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/gasC-audit.out",
+      "id": "0280c0309fe69d937bfa86fe74b6de62d99a4c0e0a9b9cb3aba43ef56c99ddca"
+     }
+    }
+   }
+  },
+  "cabC1": {
+   "horizon": 80,
+   "east6": 1416,
+   "model": "escrow",
+   "roots": 50,
+   "parent": "gasC",
+   "parts": "v4:21 x23:34 p39:50 f51:69",
+   "layout": "plain",
+   "first": 80,
+   "live": 16,
+   "outputs": {
+    "bank": {
+     "id": "bbc250aee66318f65178e496ed97770fc2aed3665b4157bec87f8119898454ea",
+     "size": 662752
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "2033643b96333c045291ce8d2a2ce39fc3731f3f8f4939607a264939ccf29eec",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/cabC1-source.out",
+      "id": "30022b934ec5c0eda04a0ff9e47265ab28fe6f4e3d4b25bfb75668b9cbecfe2f"
+     }
+    },
+    "audit": {
+     "code": "a8a9ccc5315064081f60db93d950ff6db611a60993ec1e1f5a074663973c04cd",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/cabC1-audit.out",
+      "id": "130cc354544b9a556ae33d1de3a35f74e71a708584490f38c448ddf4d50bb65c"
+     }
+    }
+   }
+  },
+  "cabC2": {
+   "horizon": 80,
+   "east6": 1416,
+   "model": "escrow",
+   "roots": 50,
+   "parent": "cabC1",
+   "parts": "x3:18 f19:31 a32:46 v47:61 p62:70",
+   "layout": "plain",
+   "first": 81,
+   "live": 0,
+   "outputs": {
+    "bank": {
+     "id": "7b6436b0c98f62380866d9432c2af0ee08ce16a171bda6951aecd95ee1307d61",
+     "size": 320
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "e10b0e53941f9b0e127cdf4d243187a234ed76cf9da124fa3f1c97d676c8904f",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/cabC2-source.out",
+      "id": "4cdfd18028d8638af529c79799697f6c52a0520503ee34c5164eb6881bf5ee59"
+     }
+    },
+    "audit": {
+     "code": "9a63ff3fc518e581e4b916fd965597e1bd835a36a1855e03a85ad423d5251802",
+     "args": [
+      "cells",
+      "80",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/cabC2-audit.out",
+      "id": "7b17c352012f2e7d0d5f523832772204f6b8c14b918836721f95b7854a48d054"
+     }
+    }
+   }
+  },
+  "rin0": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": null,
+   "parts": "",
+   "layout": "first",
+   "first": 69,
+   "live": 75,
+   "outputs": {
+    "bank": {
+     "id": "c7d3e4fc793d81911e70bee461ad9d18a3b0271dc121c141de89f92ad4d55051",
+     "size": 97923792
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "ac25a537512218bbfc85b7d27a60aaeffba1826ab86c1f59d7aff42a5305b90c",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "-"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin0-source.out",
+      "id": "9a2d973059a6acb83b4850e7f8005f93216f0616fdfc5957bc192ccac1505de7"
+     }
+    },
+    "audit": {
+     "code": "815599c5f866c2e69ea2a0f37c91d903f57e91bee054f9ade056c777c61f7b5b",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "-"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin0-audit.out",
+      "id": "f5bde97f96c997cd3ade9acc632f5f8a910f612b076aacb94e41c5f0c31c3e2c"
+     }
+    }
+   }
+  },
+  "rin1": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": "rin0",
+   "parts": "",
+   "layout": "second",
+   "first": 69,
+   "live": 75,
+   "outputs": {
+    "bank": {
+     "id": "deed94c72c57eee511d94b39e9e78963a269e4f9efcecb4bac5ebe1a77d97c4e",
+     "size": 151731568
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "b9ab5813e0a4b08a1ab7aa51276d6052a27df6cf5c4bfae7dbabeac45567beb6",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin1-source.out",
+      "id": "02d24235c117599fb3ef444513166d33d35eed4e812f665ff2908a02f996aeac"
+     }
+    },
+    "audit": {
+     "code": "b048eef386788bba26369e684c80b9824780aae31e100ff5c298e6e9f2773d74",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin1-audit.out",
+      "id": "9624148b32ac2f53473b9923beb6d11b676c8b75b23bcb274c4e4682673ba1eb"
+     }
+    }
+   }
+  },
+  "rin2": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": "rin1",
+   "parts": "",
+   "layout": "plain",
+   "first": 71,
+   "live": 75,
+   "outputs": {
+    "bank": {
+     "id": "a8febd63dd27a4206cf1ecc9caa0a02ebcb8cf8f34f945af034587d7d345fe12",
+     "size": 56463056
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "8e097ca6175d173c1a8be29ad6040d952cdb96ade7e7d8a54f6b72fb70c46b37",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin2-source.out",
+      "id": "61f8cf4127fe9f2e5e45f2a80de1fd0183cc4c588d8db5876c84e38a65194292"
+     }
+    },
+    "audit": {
+     "code": "2d7e12fba306f10c055b3598775f519a90a3f32b2534627627f615d799b8e473",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin2-audit.out",
+      "id": "6014a535547f2f3a121c96f856c697884961031a31b9ad02be4ba8484b96819a"
+     }
+    }
+   }
+  },
+  "rin3": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": "rin2",
+   "parts": "v32:49 p50:62",
+   "layout": "plain",
+   "first": 74,
+   "live": 45,
+   "outputs": {
+    "bank": {
+     "id": "b7bcf514a80a10c1d7e743205945d8348ed835fc4be0339fff14f2f3ef645025",
+     "size": 5506768
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "565384a5b19a297cd92be6d52b41a59b4f0a0e0600b8c51ad58362d05f9f1af3",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin3-source.out",
+      "id": "590c4d72e1bdd2cae671a99ca01084748ddb1f5575143082b57b70ef0cf90f5e"
+     }
+    },
+    "audit": {
+     "code": "e00f23e296062bac4866ccaf687632b9e9793439502fcbd78722509ca7516f44",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin3-audit.out",
+      "id": "0cc1343755183a0d7de61fb36d06fbc2de74a2c3fa143d794f9e8f21694dfa50"
+     }
+    }
+   }
+  },
+  "rin4": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": "rin3",
+   "parts": "f1:12 t13:25 p32:43 x44:57 v59:69",
+   "layout": "plain",
+   "first": 74,
+   "live": 23,
+   "outputs": {
+    "bank": {
+     "id": "5a1ec4ea55a2bf831885a12a6cadcd2c78a0780a16e58107c7b5323436d73c14",
+     "size": 4778320
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "98e59345531a52e195832261ca1621ef46aac6c2a999c85b086a6a3b156cbd16",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin4-source.out",
+      "id": "485d0ea18dc0d32b1adc0715a30f460c7c0678f807534cc7e26dc748980aae22"
+     }
+    },
+    "audit": {
+     "code": "4e8c29c1f3d1ddf7098dda3b37c41422ea3fb6c58016ddf1337a13ddc8cee097",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin4-audit.out",
+      "id": "08503f937d4fd9aa2b45f227a005bc5e2e3b65672d79b3aedc63d96a360423a8"
+     }
+    }
+   }
+  },
+  "rin5": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": "rin4",
+   "parts": "p6:12 v14:23 x28:36 f38:58 t60:69",
+   "layout": "plain",
+   "first": 74,
+   "live": 23,
+   "outputs": {
+    "bank": {
+     "id": "e42d0a9ae8e697c4ebafde717f53b97a77cf19e2c13452f3a38a446c73f921ef",
+     "size": 3679056
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "abe30da60d01ff22516e2719c8cba6f34459bc250b772269ace0b99f7f9cf329",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin5-source.out",
+      "id": "7ffe90e6b3832cc04e53011bfb85b05f0100a62ac01e2148819e17199dc72ac1"
+     }
+    },
+    "audit": {
+     "code": "31b03d1609160d3d3ad9ef7db6ff2d58abe4503fc59313d27f2208d5550dd96c",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin5-audit.out",
+      "id": "2b997602485a4acdda63a6a96939cc9240d7a37e0d03f86936675c1eb26682c3"
+     }
+    }
+   }
+  },
+  "rin6": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": "rin5",
+   "parts": "t4:17 l19:28 p30:44 v46:64",
+   "layout": "plain",
+   "first": 75,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "3fc014607581afb40b59960f36a8572991bd85e311715bc9a4f11ec31247f048",
+     "size": 1695312
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "69d73acbfdeef35e9c223ded7440d3bb73dc408e30cdafc75f33dc3d7a3fb0bd",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin6-source.out",
+      "id": "15a1f453a2b0775cdc4645ff175cb297de7949000f4bbc2734377e00a83d1672"
+     }
+    },
+    "audit": {
+     "code": "749a12961781fbfc4dc2fa5b96433f0cb1ef4f3cf045c01bc6fed2855331b147",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin6-audit.out",
+      "id": "e4027fe0d5af48d002e6a1e98829501dc6b54bb7f819f9de1d2b1c0c8a9a4a15"
+     }
+    }
+   }
+  },
+  "rin7": {
+   "horizon": 76,
+   "east6": 2640,
+   "model": "plain",
+   "roots": 75,
+   "parent": "rin6",
+   "parts": "a5:23 f29:38 v39:51 x53:61",
+   "layout": "plain",
+   "first": 75,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "ed5dafc9137eea6ac4eec0b197c8df2c7c635e62e147bcfd609debf55c4db7a6",
+     "size": 1275184
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "cd44b9eecb33f32c521a372b0c18d02cc03c9d6e2ed897aa2ef2aef5f5b550b7",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/rin7-source.out",
+      "id": "122e0424d780dd138c70f6102e2b7dd6ba12b8874000c0691878b1ea8e912c0e"
+     }
+    },
+    "audit": {
+     "code": "e873393348f0bb7a29766095dd1755c59ecb32a9941d76ba1995d5355bbe33e9",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/rin7-audit.out",
+      "id": "6ea71ca5aa1fbf3a0ddb82673f5023bccb0bd14abe3229161df91735c14477cd"
+     }
+    }
+   }
+  },
+  "harp1": {
+   "horizon": 76,
+   "east6": 2052,
+   "model": "escrow",
+   "roots": 75,
+   "parent": "rin7",
+   "parts": "f1:12 t13:25 p32:43 x44:57 v59:69",
+   "layout": "plain",
+   "first": 76,
+   "live": 14,
+   "outputs": {
+    "bank": {
+     "id": "462791ee8ec020c513bf454277efa73d5fd1f21798afeb33562d519b72251d69",
+     "size": 544528
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "eaf4e04324c063e08f17be10a7061926aef520b6ff4e8ea6c6944211bf308a57",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/harp1-source.out",
+      "id": "a551eb663e9dce373b430b257c01d4c34e9c25e99642cadc95a944bfd474a187"
+     }
+    },
+    "audit": {
+     "code": "18b7dddef49c88c0c0ddba656441c8504d7e041e32cf76620d9a08af9496a650",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/harp1-audit.out",
+      "id": "5101226399acf69c79de749ef7e96a25f28c8d9d20081d1120709e42ac421c2b"
+     }
+    }
+   }
+  },
+  "harp6": {
+   "horizon": 76,
+   "east6": 2052,
+   "model": "escrow",
+   "roots": 75,
+   "parent": "harp1",
+   "parts": "t5:21 p22:38 l39:52 x53:69",
+   "layout": "plain",
+   "first": 77,
+   "live": 0,
+   "outputs": {
+    "bank": {
+     "id": "e2fc162ed9124452d23c85e81d60a0c228f414c3214a5de635737e25fbd29ac1",
+     "size": 304
+    }
+   },
+   "programs": {
+    "source": {
+     "code": "1c0aebe6d8ff3669844d4fe4b3b73801fbffa97d570367bad20c5e82b6066ab3",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [
+      "-l:libzstd.so.1"
+     ],
+     "ledger": {
+      "file": "cases/cleat/harp6-source.out",
+      "id": "799cb4b595f1dc1e96224325682bcec36257bacc43ac051d5bfb99df33c14fce"
+     }
+    },
+    "audit": {
+     "code": "72739221dee72e65900bd6d54f8ae7f52974a24259885c288affbb54a2496596",
+     "args": [
+      "cells",
+      "76",
+      "320",
+      "0",
+      "bank",
+      "-",
+      "guide"
+     ],
+     "compiler": [
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-march=x86-64-v3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fmax-errors=3"
+     ],
+     "link": [],
+     "ledger": {
+      "file": "cases/cleat/harp6-audit.out",
+      "id": "21fa45e9fcda29adf983feb338d2d0014ba6094544551a023b659034706e9ad2"
+     }
+    }
+   }
+  }
+ }
+}
