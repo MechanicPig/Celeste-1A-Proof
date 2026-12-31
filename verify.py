@@ -17,7 +17,7 @@ from tools.atlas.west9 import check as first_west
 from tools.atlas.detours import check as detours
 from tools.atlas.mapcheck import inventory as boards
 from tools.atlas.pressure import check as pressure
-from tools.atlas import diadem, diadem_clock
+from tools.atlas import diadem, diadem_clock, lancet, lancet_clock
 from tools.atlas import cleat, dory, jib, keel, pier, rise, skew, sill, arch, relay, fret, weir, plumb, span, ford, vault, chime, shoal, tide
 
 
@@ -136,8 +136,13 @@ def main():
     result = diadem_clock.bill(tighter, finish["amount"])
     print(f"With Diadem: {result['first9']} + {result['lower']-result['first9']}"
           f" = {result['lower']} ({result['ms']/1000:.3f} s); west-first >= {result['west']}.")
-    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {result['gap']}. Optimality OPEN.")
-    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat and Diadem.")
+    signature = lancet.check(joined["12-end"], high, finish)
+    print("Lancet receipts:", signature, flush=True)
+    narrow = lancet_clock.bill(result, signature["amount"])
+    print(f"With Lancet: {narrow['first9']} + {narrow['lower']-narrow['first9']}"
+          f" = {narrow['lower']} ({narrow['ms']/1000:.3f} s); west-first >= {narrow['west']}.")
+    print(f"Recorded upper bound: {z['upper']} (49.079 s). Gap {narrow['gap']}. Optimality OPEN.")
+    print("This command checks the evidence, not a full C++ rerun. See book/replay.md for the base, Pier, Rise, Skew, Sill, Arch, Relay, Fret, Weir, Plumb, Span, Vault, Chime, Shoal, Tide, Dory, Keel, Jib, Cleat, Diadem and Lancet.")
 
 
 if __name__ == "__main__":
