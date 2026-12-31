@@ -81,6 +81,9 @@ def compile_all(lean, tmp):
     require(sha((folder/'Dory.lean').read_bytes()) ==
             '3e346e3f64fcadea869723ef1bfc4272f101c6eb253929821807b4362c91df59',
             'changed Dory corollary')
+    require(sha((folder/'Keel.lean').read_bytes()) ==
+            '6d7cfbb772b5ae38d3a5be41c7ee50bdbae9b69e4936c232900ed70e568335cf',
+            'changed Keel corollary')
     key = 'gantry/Gantry.lean'
     info = library()[key]
     gantry = inspect_source(key, info)
@@ -92,7 +95,7 @@ def compile_all(lean, tmp):
                               capture_output=True, timeout=300, text=True, encoding='utf8')
         require(not base.returncode and not base.stderr, base.stderr+base.stdout)
         require(sha((base.stdout.strip()+'\n').encode()) == info['report'], 'Gantry kernel')
-    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory"):
+    for name in ("Towpath", "Chapter", "West", "Shadow", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory", "Keel"):
         f = folder / (name + ".lean")
         s = f.read_text(encoding="utf-8")
         names = re.findall(r"^theorem (\w+)", s, re.M)
@@ -102,7 +105,7 @@ def compile_all(lean, tmp):
         result[name] = names
         if not lean:
             continue
-        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal") else []
+        flags = ["-o", str(tmp/(name+".olean"))] if name in ("Chapter", "West", "Pier", "Rise", "Skew", "Sill", "Arch", "Relay", "Fret", "Weir", "Plumb", "Span", "Ford", "Vault", "Chime", "Shoal", "Dory") else []
         proc = subprocess.run([lean, "-j3", "-DwarningAsError=true", "--root="+str(folder),
                                *flags, f], env=env,
                               capture_output=True, timeout=180, text=True, encoding="utf8")
