@@ -1,5 +1,7 @@
 # Cantor：在 5 的车井中间切两次，不拼接两种极值
 
+> **勘误。** 5→6 的 160、156 保留。下文记录的是引用 Weir 后移一步时的合价；按 [Plinth](plinth.md) 撤去该步后整章取 2702。
+
 **全章条件下界从 2700 变为 2703 个计时更新（45.951 秒）。** 保持 [Reed](reed.md) 的末段、[Weir](weir.md) 的切点 K′ 和两侧的所有费用。只把首次接手 5 至 K′ 从 320 提到 **323**。先西分支为 2751，上界仍是 2887，未证明最优。
 
 [可重复计算](../tools/atlas/cantor_play.py) · [命令与摘要](../cases/cantor/index.json) · [C++ 生成规则](../tools/atlas/cantor_code.py) · [收据检查](../tools/atlas/cantor.py) · [几何与日历](../tools/atlas/cantor_word.py) · [Lean](../lean/Cantor.lean)
