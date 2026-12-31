@@ -1,0 +1,822 @@
+{
+  "left": {
+    "out": "cac859495587f8f00625c84b2deac81d4cdae3645f98bb641323c80438ccb203",
+    "stream": "75b83f507dd1ec2f4b2858fc92a4f5b4bacdf9f40e5aa5764a4384a51998e5e0",
+    "volume": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14,
+      289,
+      974,
+      2110,
+      3692,
+      5578
+    ],
+    "job": {
+      "code": "59a36c04f375976c95f91ff549a065d0b7af996300012c07f305838b4208392e",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+      },
+      "args": [
+        "cells",
+        "20",
+        "320",
+        "0",
+        "-",
+        "-",
+        "-",
+        "riders"
+      ]
+    }
+  },
+  "leftCheck": {
+    "out": "ae4aea2b80b298941f7c9026c74727bd6bc5b5f32e34f1aaf2f54eb24d412aa1",
+    "stream": "e11bfa503bb85d11d30ddb4a3f8f569f840ad75072d1495722aa34b29249fe5e",
+    "volume": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14,
+      289,
+      974,
+      2110,
+      3692,
+      5578
+    ],
+    "job": {
+      "code": "1f8caa1d90703ff0aa3013495905a8e4db799c753574675a62440278a200726f",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+      },
+      "args": [
+        "cells",
+        "20",
+        "320",
+        "0",
+        "-",
+        "-",
+        "-",
+        "shadow"
+      ]
+    }
+  },
+  "normal": {
+    "out": "33dd2e04663dcdc55b42b62c3ed26913b0e3045ab7a3523f35d2de2890c4cbf9",
+    "stream": "f670d3109e93b0b8396ed3f08f655182775d3b6b4109bb94e4e0a4ff0bdaa78e",
+    "volume": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      511,
+      1591,
+      3008,
+      4810,
+      7096,
+      9558,
+      11172,
+      11862,
+      12874,
+      13848,
+      15339,
+      16326,
+      17148,
+      17490,
+      18028,
+      18655,
+      18834,
+      19174,
+      19110,
+      19238,
+      19453,
+      19677,
+      19884,
+      20026,
+      20227,
+      20328,
+      20450,
+      20567,
+      20647
+    ],
+    "job": {
+      "code": "738c89b88e98df75ee7c5cdaa654fab82f44122b631d79a7589f9dbda2b8c935",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+      },
+      "args": [
+        "cells",
+        "46",
+        "320",
+        "0",
+        "-",
+        "-",
+        "-",
+        "riders"
+      ]
+    }
+  },
+  "normalCheck": {
+    "out": "3fbb1733d5243f94ae149f62f612ffbce7788ebd631a46a690f19c1fb9f6d64a",
+    "stream": "75522448df37667e5a5f6f6a5bf182f3762a9b660d6ab6dee34f6fd780bd3664",
+    "volume": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      511,
+      1591,
+      3008,
+      4810,
+      7096,
+      9558,
+      11172,
+      11862,
+      12874,
+      13848,
+      15339,
+      16326,
+      17148,
+      17490,
+      18028,
+      18655,
+      18834,
+      19174,
+      19110,
+      19238,
+      19453,
+      19677,
+      19884,
+      20026,
+      20227,
+      20328,
+      20450,
+      20567,
+      20647
+    ],
+    "job": {
+      "code": "b85e9b62f8d43d8612fa5031701fd034a7374c5c3d49313a8ecb428c6a912a62",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+      },
+      "args": [
+        "cells",
+        "46",
+        "320",
+        "0",
+        "-",
+        "-",
+        "-",
+        "shadow"
+      ]
+    }
+  },
+  "root0": {
+    "out": "c42a6c2ffbb1deede1215e07df8798fda3081f1eb005169f96a5f91546c3c549",
+    "patch": {
+      "file": "cases/cantor/root0.lx",
+      "lens": 19,
+      "compressed": "f031ca8fffdb408962b5edf6b3744427eb7832e6ddc7b40dd89acff25d176ca8",
+      "size": 20508,
+      "id": "9de51abb034ff75785778931dcf85d89bc0bb98ee01ebd7072fba5f19896a43d"
+    },
+    "offer": "9de51abb034ff75785778931dcf85d89bc0bb98ee01ebd7072fba5f19896a43d",
+    "job": {
+      "code": "d41a7139d38532380db98884857edfec6c5c1e227cdecbb5948bd88c2028b81c",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7",
+        "test": "9de51abb034ff75785778931dcf85d89bc0bb98ee01ebd7072fba5f19896a43d"
+      },
+      "args": [
+        "cells",
+        "19",
+        "320",
+        "0",
+        "test",
+        "-"
+      ]
+    }
+  },
+  "root1": {
+    "out": "eb48300662bc8d12edac4382d1fc90d6227fce436c4423e2955432ac990594b6",
+    "patch": {
+      "file": "cases/cantor/root1.lx",
+      "lens": 19,
+      "compressed": "07e83e2930d526f2ff3abec352e04ced81aae54653bea289fca60d421dd6d660",
+      "size": 2116,
+      "id": "fa500f0882134e6b189b771cf80a5b2bb3670a048a5bc8c38fe0185c34fe3b19"
+    },
+    "offer": "fa500f0882134e6b189b771cf80a5b2bb3670a048a5bc8c38fe0185c34fe3b19",
+    "job": {
+      "code": "0529bd58417435152351f9fc4b9bf5280c51524391d626f626fb1ce7a919ba7d",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7",
+        "test": "fa500f0882134e6b189b771cf80a5b2bb3670a048a5bc8c38fe0185c34fe3b19",
+        "kept": "9de51abb034ff75785778931dcf85d89bc0bb98ee01ebd7072fba5f19896a43d"
+      },
+      "args": [
+        "cells",
+        "19",
+        "320",
+        "0",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "root2": {
+    "out": "4aaac81f505203bbbf46c212399263c67b5cb719d66940ebfec62b404e3eb4cc",
+    "patch": {
+      "file": "cases/cantor/root2.lx",
+      "lens": 19,
+      "compressed": "7350d5161e4eb34562ea8de3b55344cc8ec17417021b52497d2ed2c06e30f72d",
+      "size": 2036,
+      "id": "455c25f9d61fc7e099d44858aeb875c884ccc18c6c2fcb3b6a0c0223fcc38452"
+    },
+    "offer": "455c25f9d61fc7e099d44858aeb875c884ccc18c6c2fcb3b6a0c0223fcc38452",
+    "job": {
+      "code": "8e885f23429a1ce6f49834e1e0b115f69314b5c5664f4e89b3eaedd73b069be3",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7",
+        "test": "455c25f9d61fc7e099d44858aeb875c884ccc18c6c2fcb3b6a0c0223fcc38452",
+        "kept": "fa500f0882134e6b189b771cf80a5b2bb3670a048a5bc8c38fe0185c34fe3b19"
+      },
+      "args": [
+        "cells",
+        "19",
+        "320",
+        "0",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "root3": {
+    "out": "4735648bb1608351c3a4913d609c58919608767987c4c9ae2f65a5363fdda077",
+    "job": {
+      "code": "7fbf2c57572969015b5917bae5c9883db51211c86d1d6ba56997eb60b00ca3b8",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7",
+        "kept": "455c25f9d61fc7e099d44858aeb875c884ccc18c6c2fcb3b6a0c0223fcc38452"
+      },
+      "args": [
+        "cells",
+        "19",
+        "320",
+        "0",
+        "-",
+        "kept"
+      ]
+    }
+  },
+  "first": {
+    "out": "373721bef5b5ee13a74a624f19e089752242ba592bf3ca268a4f205610e6530a",
+    "patch": {
+      "file": "cases/cantor/first.lx",
+      "lens": 85,
+      "compressed": "c4200fd97f2a98264139ae75fe6d66be54854f62513d9f24e08caf31ef503036",
+      "size": 9097492,
+      "id": "977288b90cec9cc46f5a982ca8e8fbb387cb6bce235c4971df7c9c32d65c2887"
+    },
+    "offer": "977288b90cec9cc46f5a982ca8e8fbb387cb6bce235c4971df7c9c32d65c2887",
+    "job": {
+      "code": "a3889c5811c8bd22acc520c85fb86ff84896ebe9f5e931db8357f6f7f53f57dd",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7",
+        "test": "977288b90cec9cc46f5a982ca8e8fbb387cb6bce235c4971df7c9c32d65c2887"
+      },
+      "args": [
+        "cells",
+        "85",
+        "320",
+        "0",
+        "test",
+        "-"
+      ]
+    }
+  },
+  "east": {
+    "out": "76f14fdf5b7cdf3a55e64db6d57a0263d72db5e064694e01c3080a65066b5192",
+    "job": {
+      "code": "a107f88e826677c6f10616d31d9051e011b4f5955f5582f3f9b2e335750f433c",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7",
+        "kept": "977288b90cec9cc46f5a982ca8e8fbb387cb6bce235c4971df7c9c32d65c2887"
+      },
+      "args": [
+        "cells",
+        "85",
+        "320",
+        "0",
+        "-",
+        "kept"
+      ]
+    }
+  },
+  "spare": {
+    "out": "a5c7160772d6b0e4151cffc46e96abab20eb90ed66752e22d51230ae7827fa58",
+    "job": {
+      "code": "e579c68c1732bf24e092835ba42a24d40cee6cc969caf33a2da9542d69f937c5",
+      "inputs": {
+        "cells": "fcd3038c98fb9167e519d956a6a19ff9b915c199b2894390aa1b2a99cd8ad9b7"
+      },
+      "args": [
+        "cells",
+        "59",
+        "320",
+        "0",
+        "-",
+        "-"
+      ]
+    }
+  },
+  "infant": {
+    "out": "148014b14eede1bc119f5c34c0c7c5a21569b4f3f032539300ee2cd4b06ef03b",
+    "job": {
+      "code": "8a98ef6875ccaf5b911c8638e925423d4124cfed73c777b411d1981e21286b40",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "feed": "75b83f507dd1ec2f4b2858fc92a4f5b4bacdf9f40e5aa5764a4384a51998e5e0"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "15",
+        "19",
+        "94",
+        "0",
+        "0",
+        "1",
+        "-",
+        "-"
+      ]
+    }
+  },
+  "late0": {
+    "out": "97f11adfe5905be0e4ece5024f610ac0d08d1a19b50d5654578755e07bb1731d",
+    "patch": {
+      "file": "cases/cantor/late0.lx",
+      "lens": 94,
+      "compressed": "57290fcd70ab94f0460911ec68048a0a6efc53534215829947f442e2faf7c47f",
+      "size": 11917768,
+      "id": "1249c000016b122947c7b7603b0a7c0cfae67af137a5ab86fb26b08867bd0e34"
+    },
+    "offer": "1249c000016b122947c7b7603b0a7c0cfae67af137a5ab86fb26b08867bd0e34",
+    "job": {
+      "code": "8a98ef6875ccaf5b911c8638e925423d4124cfed73c777b411d1981e21286b40",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "1249c000016b122947c7b7603b0a7c0cfae67af137a5ab86fb26b08867bd0e34",
+        "feed": "f670d3109e93b0b8396ed3f08f655182775d3b6b4109bb94e4e0a4ff0bdaa78e"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "26",
+        "45",
+        "120",
+        "0",
+        "0",
+        "1",
+        "test",
+        "-"
+      ]
+    }
+  },
+  "late1": {
+    "out": "d9a523973d6ecf9623356d6f0a9e671a8a83925f77e7bc8f578a56e333dcb85c",
+    "patch": {
+      "file": "cases/cantor/late1.lx",
+      "lens": 94,
+      "compressed": "2e575427b576e5c3fe2e1b2184ec4980a71e7887a24df568655eb2e225150c73",
+      "size": 7921160,
+      "id": "1c27da9a850bcc90bedb8ae1adf629881679d702938899dfa584c9e612e5234b"
+    },
+    "offer": "1c27da9a850bcc90bedb8ae1adf629881679d702938899dfa584c9e612e5234b",
+    "job": {
+      "code": "5eb54e375367149c3eeb31cf7d515c646dc1abdf7cddc0cca67f8c58ddf2631b",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "1c27da9a850bcc90bedb8ae1adf629881679d702938899dfa584c9e612e5234b",
+        "kept": "1249c000016b122947c7b7603b0a7c0cfae67af137a5ab86fb26b08867bd0e34",
+        "feed": "f670d3109e93b0b8396ed3f08f655182775d3b6b4109bb94e4e0a4ff0bdaa78e"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "26",
+        "45",
+        "120",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "late2": {
+    "out": "99f15edc1de3517cc642981c43fb7d50f428edf6052f87c1d7781742df3564f7",
+    "job": {
+      "code": "86ab43e15cdc01315704b931a29b1db3fe64474c548cf8a2ee27d837d26ef988",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "kept": "1c27da9a850bcc90bedb8ae1adf629881679d702938899dfa584c9e612e5234b",
+        "feed": "f670d3109e93b0b8396ed3f08f655182775d3b6b4109bb94e4e0a4ff0bdaa78e"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "26",
+        "45",
+        "120",
+        "0",
+        "0",
+        "1",
+        "-",
+        "kept"
+      ]
+    }
+  },
+  "drive": {
+    "out": "86e0f8c365652ba731feb7fa05f2f96c69168d9ecea1df48f9888ce798346fdd",
+    "patch": {
+      "file": "cases/cantor/drive.lx",
+      "lens": 100,
+      "compressed": "1fb636150e94f09656ea4cdd7c4387a1afd6120d85e1a5355b988898254cee3f",
+      "size": 18387308,
+      "id": "b14b8c80d5ad815fde20c1b10a807df8d8d88f64fad2650f3448f8a561fad88d"
+    },
+    "offer": "b14b8c80d5ad815fde20c1b10a807df8d8d88f64fad2650f3448f8a561fad88d",
+    "job": {
+      "code": "8a98ef6875ccaf5b911c8638e925423d4124cfed73c777b411d1981e21286b40",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "b14b8c80d5ad815fde20c1b10a807df8d8d88f64fad2650f3448f8a561fad88d",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "-"
+      ]
+    }
+  },
+  "coast": {
+    "out": "241d9b52074e149792dba5295e2e13d650efd949075885f56fae6b3ec8b6be4a",
+    "patch": {
+      "file": "cases/cantor/coast.lx",
+      "lens": 100,
+      "compressed": "a6d37bc098ad0a53a62c2cd017051662efee8edce9820fc7efaf456cfccdc1b4",
+      "size": 12348112,
+      "id": "f71f3d9a89dc45b7a404e5fd6d666d31a76414f135fff0083afd67213ba3a439"
+    },
+    "offer": "f71f3d9a89dc45b7a404e5fd6d666d31a76414f135fff0083afd67213ba3a439",
+    "job": {
+      "code": "5eb54e375367149c3eeb31cf7d515c646dc1abdf7cddc0cca67f8c58ddf2631b",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "f71f3d9a89dc45b7a404e5fd6d666d31a76414f135fff0083afd67213ba3a439",
+        "kept": "b14b8c80d5ad815fde20c1b10a807df8d8d88f64fad2650f3448f8a561fad88d",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "ramp": {
+    "out": "10f6cc518a72d88b28234c35cecbe6d250d2fdf8b742356d9448aa0de52325bd",
+    "patch": {
+      "file": "cases/cantor/ramp.lx",
+      "lens": 100,
+      "compressed": "df24d267ee50f46a18b0f743714283267634817b8aa7fff1465a3ba4ccdadf68",
+      "size": 6699780,
+      "id": "cd32e47b677b9f476e0a294800cbdff62e675f234cf844a1335fe151e6838145"
+    },
+    "offer": "cd32e47b677b9f476e0a294800cbdff62e675f234cf844a1335fe151e6838145",
+    "job": {
+      "code": "86ab43e15cdc01315704b931a29b1db3fe64474c548cf8a2ee27d837d26ef988",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "cd32e47b677b9f476e0a294800cbdff62e675f234cf844a1335fe151e6838145",
+        "kept": "f71f3d9a89dc45b7a404e5fd6d666d31a76414f135fff0083afd67213ba3a439",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "aisle": {
+    "out": "685b13cdba13496c63b6f8d6fd9d8ddd54889981a76825899df1f54b611441dd",
+    "patch": {
+      "file": "cases/cantor/aisle.lx",
+      "lens": 67,
+      "compressed": "bd0dc08d8daea417b15089ce06863dafa8a4eec0d7f6d6a0688bf726a92106ed",
+      "size": 278528,
+      "id": "b3ea6254ea5efe604b98a4b0fe5e25d9573f26b0d30c0307275aa67bc2827efb"
+    },
+    "offer": "17997f3122a08710b2589203d85ef2d8d43a60c2a3456e8d1af8e18a61a58cfc",
+    "job": {
+      "code": "a8d67da472dbce05401c70ca36f63c11ab48a46c3e106d39dba9c32e25c9d2d9",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "17997f3122a08710b2589203d85ef2d8d43a60c2a3456e8d1af8e18a61a58cfc",
+        "kept": "cd32e47b677b9f476e0a294800cbdff62e675f234cf844a1335fe151e6838145",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "step41": {
+    "out": "9f43d9da8beec600c7b09eec907cef050c5bccc54210ef7a04d15b592c14a3e6",
+    "patch": {
+      "file": "cases/cantor/step41.lx",
+      "lens": 8,
+      "compressed": "d9474a672df4aedc1ab1a205ebe044853b3655519e7738227c3da2bb62cac6a1",
+      "size": 10116,
+      "id": "d1119f59913b3ca8ceb5efa81ad94291aeaf9b1d5dd9de9bdbe2f47837b4d82a"
+    },
+    "offer": "75be12cf6bb09a140ff92c61c878a62f4918cc0f7c061e85878dfddc4522a7a8",
+    "job": {
+      "code": "1a930a396a01424704adbe925a0c4e0d219b79362bb3a9841dc121832c1a4072",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "75be12cf6bb09a140ff92c61c878a62f4918cc0f7c061e85878dfddc4522a7a8",
+        "kept": "17997f3122a08710b2589203d85ef2d8d43a60c2a3456e8d1af8e18a61a58cfc",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "step35": {
+    "out": "e659312b3236781df3f40e1eee262a013cb5c9cb73248175ded61fa2ffe2c07b",
+    "patch": {
+      "file": "cases/cantor/step35.lx",
+      "lens": 9,
+      "compressed": "7b6a908b6205d7f2863e3f348913646e4e9fc88011f891c4f3c862ca0ba81db0",
+      "size": 99160,
+      "id": "7ce6db469cb8821c69eeb77b43921398af02bb801b5c4cfa8297d103d5f92a3f"
+    },
+    "offer": "2f6d9ecffdf212fc89066ac9527155ae56ecb7fa07a4520d02da56a3af11b830",
+    "job": {
+      "code": "ca3dff700975aa91b1978920b6489c7f2608ef7bc56641b80bbd9af1ac375a3b",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "2f6d9ecffdf212fc89066ac9527155ae56ecb7fa07a4520d02da56a3af11b830",
+        "kept": "75be12cf6bb09a140ff92c61c878a62f4918cc0f7c061e85878dfddc4522a7a8",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "car": {
+    "out": "ddd3a1acadc9b3b377fa762a0ed86673365334eb51b40d00c4efe5e793d7cf4f",
+    "patch": {
+      "file": "cases/cantor/car.lx",
+      "lens": 75,
+      "compressed": "de507b3f4b3a54183f1ba85042ca10b16154689e61527695adc73fea4c6510ec",
+      "size": 94836,
+      "id": "d345663dd7cebfcd6ccb62af8dd2cc91a0e21f3d6c5bfbb964e157e4ef5e19d2"
+    },
+    "offer": "dd7b2da097458a22188da6feb7ddd732f732636e87dde76153e22af21ae5f1f6",
+    "job": {
+      "code": "66b13ee798102043f7eb332d9eadf5e980fdf8cd380d9261e9fb707512a9fb11",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "dd7b2da097458a22188da6feb7ddd732f732636e87dde76153e22af21ae5f1f6",
+        "kept": "2f6d9ecffdf212fc89066ac9527155ae56ecb7fa07a4520d02da56a3af11b830",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  },
+  "low": {
+    "out": "68f78c5e35c5e0cf5133530636edc9c1155494227a589a6a5b9954132ce3d798",
+    "job": {
+      "code": "661853d85f01b3ce20368258c9414687894bdf9a90a74d91cd9509eee1fa7a6e",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "kept": "dd7b2da097458a22188da6feb7ddd732f732636e87dde76153e22af21ae5f1f6",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "-",
+        "kept"
+      ]
+    }
+  },
+  "slow": {
+    "out": "4845c4d392defa73b5af875a1a1b7cbc5f8db5c135cdf13a426d4ccf72b0f2fe",
+    "job": {
+      "code": "3d6d374d7a71387846898601e4d60a02222536202e0a96ff65f1e2b847934548",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "kept": "dd7b2da097458a22188da6feb7ddd732f732636e87dde76153e22af21ae5f1f6",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "-",
+        "kept"
+      ]
+    }
+  },
+  "needle": {
+    "out": "6228b71dc22ab1e9a9895a5147607e8af2fbebc894f8b74cdc54e62ae178dc5d",
+    "patch": {
+      "file": "cases/cantor/needle.lx",
+      "lens": 76,
+      "compressed": "25286a4c2f178c03b29a5fc2143f6372941df609a7987d8b6a4d8672c921d91e",
+      "size": 516,
+      "id": "2bdf88f36d86349a9d6cf84058b8e4426a56ebceea910edca1a92ac1d3ac6647"
+    },
+    "offer": "16fb73df48d5654ca1ebd91b4c3b338214f8e8de2a91e695a956723c26d6d5c3",
+    "job": {
+      "code": "fcc57eae65b07ba575aa5211f49c391ad26582219cfd33c09330b543a00f2beb",
+      "inputs": {
+        "cells": "bb551d4dd29845f4d0ef8f1a08907b21156bdb9464f4cca79ca8024d995a068d",
+        "due": "17f88bb351615ce5d358fcd7eb15a53d26cbfb1496d6b09a99edac23e03f46b9",
+        "test": "16fb73df48d5654ca1ebd91b4c3b338214f8e8de2a91e695a956723c26d6d5c3",
+        "kept": "dd7b2da097458a22188da6feb7ddd732f732636e87dde76153e22af21ae5f1f6",
+        "feed": "9da8b423c93ea6720a58183af2e4bb247cf12126fc9194cf98ccea4dd17932f4"
+      },
+      "args": [
+        "cells",
+        "due",
+        "feed",
+        "19",
+        "25",
+        "119",
+        "0",
+        "0",
+        "1",
+        "test",
+        "kept"
+      ]
+    }
+  }
+}
